@@ -112,7 +112,8 @@ abbr[title]:focus::after {
 .menu a[aria-current] { color: var(--inchiostro); font-weight: bold; border-bottom: 3px solid var(--accento); }
 
 /* ---------------------------------------------------------------- home */
-.benvenuto h1 { margin-bottom: .2rem; }
+.benvenuto h1 { margin-top: .1rem; margin-bottom: .2rem; }
+.soprattitolo { color: var(--tenue); margin: 1.2rem 0 0; }
 .riquadro { background: var(--carta-2); border-left: 5px solid var(--accento); padding: .8rem 1.1rem; border-radius: 4px; margin: 1.2rem 0; }
 .riquadro h2 { margin-top: .2rem; font-size: 1.1rem; }
 .del-giorno { display: grid; gap: 0; }

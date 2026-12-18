@@ -1,6 +1,7 @@
 {% extends "base.html" %}
 {% block contenuto %}
 <section class="benvenuto">
+  <p class="soprattitolo">Versione digitale del</p>
   <h1>Dizionario dialettale cerignolano</h1>
   <p class="sottotitolo">etimologico e fraseologico · di Luciano Antonellis · 2ª edizione, 2010</p>
   <p>{{ "{:,}".format(conteggi.voci).replace(",", ".") }} parole del dialetto di Cerignola con il loro significato,
