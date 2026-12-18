@@ -411,8 +411,20 @@ Citare sempre autore ed edizione e un link alla pagina dei crediti.
      Tema chiaro/scuro: di base segue l'impostazione del dispositivo; il pulsante con
      sole/luna nella testata lo cambia e la scelta resta salvata nel browser
      (`localStorage`, attributo `data-tema` su `<html>`, applicato prima del disegno).
-8. **Pubblicazione** (GitHub Pages) e istruzioni scritte per il proprietario: come correggere
-   una voce, come aggiungerne una, come ripubblicare.
+8. ✅ **Pubblicazione** su **https://cerignolano.github.io/** (organizzazione GitHub
+   `cerignolano`, repository pubblico `cerignolano/cerignolano.github.io`, ramo `main`).
+   - `.github/workflows/pubblica.yml`: a ogni `git push` su `main` GitHub installa
+     `requisiti-sito.txt`, esegue `controlli/verifica_dati.py`, `sito/genera.py` e
+     `controlli/verifica_link.py`, poi pubblica `pubblico/`. Se un controllo fallisce il sito
+     online resta com'era. Settings → Pages → Source: GitHub Actions.
+   - La storia è stata ridotta a un unico commit iniziale prima del primo caricamento, su
+     richiesta del proprietario. I commit usano l'email anonima di GitHub del proprietario
+     (impostata solo in questo repository): non usare la sua email personale.
+   - PDF e HTML originali del libro sono esclusi dal repository (`.gitignore`).
+   - `GUIDA.md`: istruzioni per il proprietario (correggere e aggiungere voci, controllare,
+     vedere in anteprima, pubblicare, leggere l'esito su
+     https://github.com/cerignolano/cerignolano.github.io/actions).
+   - Le voci aggiunte a mano possono avere `"pagina": null`: il sito non mostra il link al PDF.
 
 Procedere un passo alla volta, mostrando al proprietario un campione dei risultati prima di
 passare al successivo.

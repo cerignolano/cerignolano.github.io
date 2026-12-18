@@ -13,7 +13,7 @@ Ciascuno porta alla voce in cui si trova e alla pagina del libro.</p>
 <ul id="elenco-frasi" class="elenco-frasi">
 {% for f in frasi %}
   <li><span class="dialetto">{{ f.dialetto }}</span>{% if f.italiano %}: <span class="spiegazione">{{ f.italiano }}</span>{% endif %}
-    <span class="da-voce"><a href="{{ r }}{{ u_voce(f.v.id) }}">→ <i>{{ base_html(f.v.grafia) }}</i>{% if f.v.omografo %}<sup>{{ f.v.omografo }}</sup>{% endif %}</a> · {{ link_pdf(f.v.pagina, testo="pag. " ~ f.v.pagina) }}</span></li>
+    <span class="da-voce"><a href="{{ r }}{{ u_voce(f.v.id) }}">→ <i>{{ base_html(f.v.grafia) }}</i>{% if f.v.omografo %}<sup>{{ f.v.omografo }}</sup>{% endif %}</a>{% if f.v.pagina %} · {{ link_pdf(f.v.pagina, testo="pag. " ~ f.v.pagina) }}{% endif %}</span></li>
 {% endfor %}
 </ul>
 {% if altre %}
@@ -21,7 +21,7 @@ Ciascuno porta alla voce in cui si trova e alla pagina del libro.</p>
 <ul class="elenco-frasi">
 {% for f in altre %}
   <li><span class="etichetta">{{ f.tipo|capitalize }}</span> <span class="dialetto">{{ f.dialetto }}</span>{% if f.italiano %}: <span class="spiegazione">{{ f.italiano }}</span>{% endif %}
-    <span class="da-voce"><a href="{{ r }}{{ u_voce(f.v.id) }}">→ <i>{{ base_html(f.v.grafia) }}</i></a> · {{ link_pdf(f.v.pagina, testo="pag. " ~ f.v.pagina) }}</span></li>
+    <span class="da-voce"><a href="{{ r }}{{ u_voce(f.v.id) }}">→ <i>{{ base_html(f.v.grafia) }}</i></a>{% if f.v.pagina %} · {{ link_pdf(f.v.pagina, testo="pag. " ~ f.v.pagina) }}{% endif %}</span></li>
 {% endfor %}
 </ul>
 {% endif %}

@@ -9,7 +9,7 @@
 <p class="nota-elenco">{{ voci|length }} voci. Le parole dialettali sottolineate portano alla loro scheda.</p>
 <dl class="elenco-italiano">
 {% for x in voci %}
-  <div id="{{ x.v.id }}" class="voce-ita"><dt>{{ x.v.lemma }}</dt><dd>{{ x.html }} <span class="pag">{{ link_pdf(x.v.pagina, testo="pag. " ~ x.v.pagina) }}</span></dd></div>
+  <div id="{{ x.v.id }}" class="voce-ita"><dt>{{ x.v.lemma }}</dt><dd>{{ x.html }}{% if x.v.pagina %} <span class="pag">{{ link_pdf(x.v.pagina, testo="pag. " ~ x.v.pagina) }}</span>{% endif %}</dd></div>
 {% endfor %}
 </dl>
 {% endblock %}

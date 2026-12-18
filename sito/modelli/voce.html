@@ -41,7 +41,7 @@
   </figure>
   {% endfor %}
 
-  <p class="nel-libro">Nel libro: {{ link_pdf(v.pagina) }}</p>
+  {% if v.pagina %}<p class="nel-libro">Nel libro: {{ link_pdf(v.pagina) }}</p>{% endif %}
 
   {% if omografi or italiane or temi %}
   <section class="collegate">
