@@ -1,0 +1,6378 @@
+[
+  {
+    "id": "è",
+    "lemma": "è",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Gaj{e}",
+        "voce": "Gaje",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": []
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 299,
+    "testo_libro": "è _Gaj{e}._"
+  },
+  {
+    "id": "ebanista",
+    "lemma": "ebanista",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Ebbanist{e}",
+        "voce": "Ebbaniste",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "ebbaniste"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 299,
+    "testo_libro": "ebanista _Ebbanist{e}._"
+  },
+  {
+    "id": "ebano",
+    "lemma": "ebano",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Èbb{e}n{e}",
+        "voce": "Èbbene",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "èbbene"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 299,
+    "testo_libro": "ebano _Èbb{e}n{e}_."
+  },
+  {
+    "id": "ebbene",
+    "lemma": "ebbene?",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "E ’mbè?",
+        "voce": "E ’mbè?",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "e-mbè"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 299,
+    "testo_libro": "ebbene? _E ’mbè?_"
+  },
+  {
+    "id": "ebbrezza",
+    "lemma": "ebbrezza",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "’Mbriachezz{e}",
+        "voce": "’Mbriachezze",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "mbriachezze"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 299,
+    "testo_libro": "ebbrezza _’Mbriachezz{e}._"
+  },
+  {
+    "id": "ebete",
+    "lemma": "ebete",
+    "nota": null,
+    "traduzioni": [],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "vedi",
+        "voce": "stupido"
+      }
+    ],
+    "pagina": 299,
+    "testo_libro": "ebete v. stupido."
+  },
+  {
+    "id": "ebreo",
+    "lemma": "ebreo",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Abbroj{e}",
+        "voce": "Abbroje",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "abbroje"
+        ]
+      },
+      {
+        "grafia": "ebbroj{e}",
+        "voce": "ebbroje",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "ebbroje"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 299,
+    "testo_libro": "ebreo _Abbroj{e}, ebbroj{e}_."
+  },
+  {
+    "id": "ecatombe",
+    "lemma": "ecatombe",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Acc{e}s{e}tori{e}",
+        "voce": "Accesetorie",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "accesetorie"
+        ]
+      },
+      {
+        "grafia": "l{e}ttair{e}",
+        "voce": "lettaire",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "lettaire"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 299,
+    "testo_libro": "ecatombe _Acc{e}s{e}tori{e}, l{e}ttair{e}_."
+  },
+  {
+    "id": "ecatomèra",
+    "lemma": "Ecatomèra",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Catumair{e}",
+        "voce": "Catumaire",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "catumaire"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 299,
+    "testo_libro": "Ecatomèra _Catumair{e}_."
+  },
+  {
+    "id": "eccedenza",
+    "lemma": "eccedenza",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Sùp{e}r{e}",
+        "voce": "Sùpere",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "sùpere"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 299,
+    "testo_libro": "eccedenza _Sùp{e}r{e}_."
+  },
+  {
+    "id": "ecce-homo",
+    "lemma": "Ecce Homo",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Arceom{e}",
+        "voce": "Arceome",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": []
+      },
+      {
+        "grafia": "Ecciaom{e}",
+        "voce": "Ecciaome",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": []
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 299,
+    "testo_libro": "Ecce Homo _Arceom{e}, Ecciaom{e}_."
+  },
+  {
+    "id": "eccesso",
+    "lemma": "eccesso",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "’U tropp{e}",
+        "voce": "’U troppe",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": []
+      },
+      {
+        "grafia": "’u tropp{e} è tropp{e}",
+        "voce": "’u troppe è troppe",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": []
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 299,
+    "testo_libro": "eccesso _’U tropp{e}, ’u tropp{e} è tropp{e}_."
+  },
+  {
+    "id": "eccetera",
+    "lemma": "eccetera",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "C{e}cipp{e} e c{e}ciapp{e}",
+        "voce": "Cecippe e ceciappe",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "cecippe-e-ceciappe"
+        ]
+      },
+      {
+        "grafia": "t{e}tupp{e} e t{e}tapp{e}",
+        "voce": "tetuppe e tetappe",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "tetuppe-e-tetappe"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 299,
+    "testo_libro": "eccetera _C{e}cipp{e} e c{e}ciapp{e}, t{e}tupp{e} e t{e}tapp{e}_."
+  },
+  {
+    "id": "eccetto",
+    "lemma": "eccetto",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Four{e} ca",
+        "voce": "Foure ca",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "foure-ca"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 299,
+    "testo_libro": "eccetto _Four{e} ca_."
+  },
+  {
+    "id": "ecchimosi",
+    "lemma": "ecchimosi",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Azzuppatur{e}",
+        "voce": "Azzuppature",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "azzuppature"
+        ]
+      },
+      {
+        "grafia": "lìv{e}d{e}",
+        "voce": "lìvede",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "lìvede"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 299,
+    "testo_libro": "ecchimosi _Azzuppatur{e}, lìv{e}d{e}._"
+  },
+  {
+    "id": "eccitabile",
+    "lemma": "eccitabile",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Rattous{e}",
+        "voce": "Rattouse",
+        "omografo": null,
+        "nota": "f.: _rattos{e}_",
+        "forme": [
+          {
+            "tipo": "femminile",
+            "grafia": "rattos{e}",
+            "voce": "rattose"
+          }
+        ],
+        "id_voci": [
+          "rattouse"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 299,
+    "testo_libro": "eccitabile _Rattous{e}_ (f.: _rattos{e}_)."
+  },
+  {
+    "id": "eccitante",
+    "lemma": "eccitante",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Arrapand{e}",
+        "voce": "Arrapande",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "arrapande"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 299,
+    "testo_libro": "eccitante _Arrapand{e}._"
+  },
+  {
+    "id": "eccitarsi",
+    "lemma": "eccitarsi",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Arrapars{e}",
+        "voce": "Arraparse",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": []
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 299,
+    "testo_libro": "eccitarsi _Arrapars{e}_."
+  },
+  {
+    "id": "eccitarsi-2",
+    "lemma": "eccitarsi",
+    "nota": "di animale",
+    "traduzioni": [
+      {
+        "grafia": "’Mbrust{e}chij{e}",
+        "voce": "’Mbrustechije",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "mbrustechije"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 299,
+    "testo_libro": "eccitarsi (di animale) _’Mbrust{e}chij{e}_."
+  },
+  {
+    "id": "eccitato",
+    "lemma": "eccitato",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Arrapoit{e}",
+        "voce": "Arrapoite",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "arrapoite"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 299,
+    "testo_libro": "eccitato _Arrapoit{e}_."
+  },
+  {
+    "id": "eccitato-2",
+    "lemma": "eccitato",
+    "nota": "di animale",
+    "traduzioni": [
+      {
+        "grafia": "’Mbrust{e}cout{e}",
+        "voce": "’Mbrustecoute",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "mbrustecoute"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 299,
+    "testo_libro": "eccitato (di animale) _’Mbrust{e}cout{e}_."
+  },
+  {
+    "id": "eccitazione",
+    "lemma": "eccitazione",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Arrapamind{e}",
+        "voce": "Arrapaminde",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "arrapaminde"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 299,
+    "testo_libro": "eccitazione _Arrapamind{e}_."
+  },
+  {
+    "id": "eccitazione-2",
+    "lemma": "eccitazione",
+    "nota": "di animale",
+    "traduzioni": [
+      {
+        "grafia": "’Mbrust{e}camind{e}",
+        "voce": "’Mbrustecaminde",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "mbrustecaminde"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 299,
+    "testo_libro": "eccitazione (di animale) _’Mbrust{e}camind{e}_."
+  },
+  {
+    "id": "echeggiare",
+    "lemma": "echeggiare",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "R{e}sunè",
+        "voce": "Resunè",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "resunè"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 299,
+    "testo_libro": "echeggiare _R{e}sunè_."
+  },
+  {
+    "id": "ecclisse",
+    "lemma": "ecclisse",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Accliss{e}",
+        "voce": "Acclisse",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "acclisse"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 299,
+    "testo_libro": "ecclisse _Accliss{e}_."
+  },
+  {
+    "id": "ecco",
+    "lemma": "ecco",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Appost{e}",
+        "voce": "Apposte",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "apposte"
+        ]
+      },
+      {
+        "grafia": "ècch{e}t{e}",
+        "voce": "ècchete",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "ècchete"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 299,
+    "testo_libro": "ecco _Appost{e}, ècch{e}t{e}_."
+  },
+  {
+    "id": "eccoci",
+    "lemma": "eccoci",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Ecch{e}c{e}què",
+        "voce": "Ecchecequè",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "ecchecequè"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 299,
+    "testo_libro": "eccoci _Ecch{e}c{e}què_."
+  },
+  {
+    "id": "eccome",
+    "lemma": "eccome",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Cacchè",
+        "voce": "Cacchè",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "cacchè"
+        ]
+      },
+      {
+        "grafia": "cacoum{e}",
+        "voce": "cacoume",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "cacoume"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 299,
+    "testo_libro": "eccome _Cacchè, cacoum{e}_."
+  },
+  {
+    "id": "ecco-qua",
+    "lemma": "ecco qua",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Ecch{e}què",
+        "voce": "Ecchequè",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "ecchequè"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 299,
+    "testo_libro": "ecco qua _Ecch{e}què_."
+  },
+  {
+    "id": "eccoti-quà",
+    "lemma": "eccoti quà",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Ecch{e}t{e}què",
+        "voce": "Ecchetequè",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "ècchetequè"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 299,
+    "testo_libro": "eccoti quà _Ecch{e}t{e}què_."
+  },
+  {
+    "id": "eco",
+    "lemma": "eco",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "R{e}sunanz{e}",
+        "voce": "Resunanze",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "resunanze"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 299,
+    "testo_libro": "eco _R{e}sunanz{e}_."
+  },
+  {
+    "id": "economico",
+    "lemma": "economico",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "M{e}rcoit{e}",
+        "voce": "Mercoite",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "mercoite"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 299,
+    "testo_libro": "economico _M{e}rcoit{e}_."
+  },
+  {
+    "id": "eczema",
+    "lemma": "eczema",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Sfuch{e}",
+        "voce": "Sfuche",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "sfuche"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 299,
+    "testo_libro": "eczema _Sfuch{e}_."
+  },
+  {
+    "id": "edicola",
+    "lemma": "edicola",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Chiosch{e}",
+        "voce": "Chiosche",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "chiosche"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 299,
+    "testo_libro": "edicola _Chiosch{e}_."
+  },
+  {
+    "id": "edicola-votiva",
+    "lemma": "edicola votiva",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Altaroin{e}",
+        "voce": "Altaroine",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "altaroine"
+        ]
+      },
+      {
+        "grafia": "annicchi{e}",
+        "voce": "annicchie",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "annicchie"
+        ]
+      },
+      {
+        "grafia": "nicchi{e}",
+        "voce": "nicchie",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "nicchie"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 299,
+    "testo_libro": "edicola votiva _Altaroin{e}, annicchi{e}, nicchi{e}._"
+  },
+  {
+    "id": "edificare",
+    "lemma": "edificare",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Frabb{e}chè",
+        "voce": "Frabbechè",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "fràbbeche",
+          "frabbechè"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 299,
+    "testo_libro": "edificare _Frabb{e}chè_."
+  },
+  {
+    "id": "edificio",
+    "lemma": "edificio",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Fràbb{e}che",
+        "voce": "Fràbbeche",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "fràbbeche",
+          "frabbechè"
+        ]
+      },
+      {
+        "grafia": "frabb{e}coit{e}",
+        "voce": "frabbecoite",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "frabbecoite"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 299,
+    "testo_libro": "edificio _Fràbb{e}che, frabb{e}coit{e}_."
+  },
+  {
+    "id": "edificio-scolastico",
+    "lemma": "edificio scolastico",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Edifizzi{e}",
+        "voce": "Edifizzie",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "edifizzie"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 299,
+    "testo_libro": "edificio scolastico _Edifizzi{e}_."
+  },
+  {
+    "id": "editto",
+    "lemma": "editto",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Gurd{e}nanz{e}",
+        "voce": "Gurdenanze",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "gurdenanze"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 299,
+    "testo_libro": "editto _Gurd{e}nanz{e}_."
+  },
+  {
+    "id": "edotto",
+    "lemma": "edotto",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Ambaroit{e}",
+        "voce": "Ambaroite",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "ambaroite"
+        ]
+      },
+      {
+        "grafia": "’struoit{e}",
+        "voce": "’struoite",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": []
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 299,
+    "testo_libro": "edotto _Ambaroit{e}, ’struoit{e}_."
+  },
+  {
+    "id": "educato",
+    "lemma": "educato",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Accrianzoit{e}",
+        "voce": "Accrianzoite",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "accrianzoite"
+        ]
+      },
+      {
+        "grafia": "accust{e}moit{e}",
+        "voce": "accustemoite",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "accustemoite"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 299,
+    "testo_libro": "educato _Accrianzoit{e}_, _accust{e}moit{e}._"
+  },
+  {
+    "id": "educazione",
+    "lemma": "educazione",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Crianz{e}",
+        "voce": "Crianze",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "crianze"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 299,
+    "testo_libro": "educazione _Crianz{e}_."
+  },
+  {
+    "id": "effeminato",
+    "lemma": "effeminato",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Mezzafèm{e}n{e}",
+        "voce": "Mezzafèmene",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "mezzafèmene"
+        ]
+      },
+      {
+        "grafia": "r{e}cchiungidd{e}",
+        "voce": "recchiungidde",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "recchiungidde"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 299,
+    "testo_libro": "effeminato _Mezzafèm{e}n{e}, r{e}cchiungidd{e}_."
+  },
+  {
+    "id": "effervescente",
+    "lemma": "effervescente",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Fervescend{e}",
+        "voce": "Fervescende",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "fervescende"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 299,
+    "testo_libro": "effervescente _Fervescend{e}_."
+  },
+  {
+    "id": "effettivamente",
+    "lemma": "effettivamente",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Avv{e}ramend{e}",
+        "voce": "Avveramende",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "avveramende"
+        ]
+      },
+      {
+        "grafia": "lu{e}r{e}",
+        "voce": "luere",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "luere"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 299,
+    "testo_libro": "effettivamente _Avv{e}ramend{e}, lu{e}r{e}_."
+  },
+  {
+    "id": "effetto",
+    "lemma": "effetto",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Affètt{e}",
+        "voce": "Affètte",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "affette-1",
+          "affette-2",
+          "affettè-1",
+          "affettè-2"
+        ]
+      },
+      {
+        "grafia": "effett{e}",
+        "voce": "effette",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "effette"
+        ]
+      },
+      {
+        "grafia": "ès{e}t{e}",
+        "voce": "èsete",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "èsete"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 299,
+    "testo_libro": "effetto _Affètt{e}, effett{e}, ès{e}t{e}_."
+  },
+  {
+    "id": "efficace",
+    "lemma": "efficace",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Bun{e}",
+        "voce": "Bune",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "bune",
+          "bune-escl"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 299,
+    "testo_libro": "efficace _Bun{e}_."
+  },
+  {
+    "id": "efficiente",
+    "lemma": "efficiente",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Attoiv{e}",
+        "voce": "Attoive",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "attoive"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 299,
+    "testo_libro": "efficiente _Attoiv{e}_."
+  },
+  {
+    "id": "effigie",
+    "lemma": "effigie",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "R{e}tratt{e}",
+        "voce": "Retratte",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "retratte"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 299,
+    "testo_libro": "effigie _R{e}tratt{e}_."
+  },
+  {
+    "id": "egidio",
+    "lemma": "Egidio",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Eggidi{e}",
+        "voce": "Eggidie",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "eggidie"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 299,
+    "testo_libro": "Egidio _Eggidi{e}_."
+  },
+  {
+    "id": "egitto",
+    "lemma": "Egitto",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Eggitt{e}",
+        "voce": "Eggitte",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "eggitte"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 299,
+    "testo_libro": "Egitto _Eggitt{e}_."
+  },
+  {
+    "id": "egli",
+    "lemma": "egli",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Ghidd{e}",
+        "voce": "Ghidde",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "ghidde"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 299,
+    "testo_libro": "egli _Ghidd{e}_."
+  },
+  {
+    "id": "ehi",
+    "lemma": "ehi!",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Ou{e}!",
+        "voce": "Oue!",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "oue"
+        ]
+      },
+      {
+        "grafia": "uè!",
+        "voce": "uè!",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "uè"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 299,
+    "testo_libro": "ehi! _Ou{e}!, uè!_"
+  },
+  {
+    "id": "eiaculare",
+    "lemma": "eiaculare",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Sburrè",
+        "voce": "Sburrè",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "sburrè"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 299,
+    "testo_libro": "eiaculare _Sburrè_."
+  },
+  {
+    "id": "eiaculazione",
+    "lemma": "eiaculazione",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Sburratur{e}",
+        "voce": "Sburrature",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "sburrature"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 299,
+    "testo_libro": "eiaculazione _Sburratur{e}_."
+  },
+  {
+    "id": "elastico",
+    "lemma": "elastico",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Moll{e}",
+        "voce": "Molle",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "molle"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 299,
+    "testo_libro": "elastico _Moll{e}_."
+  },
+  {
+    "id": "elce",
+    "lemma": "elce",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Èl{e}c{e}",
+        "voce": "Èlece",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "èlece"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 299,
+    "testo_libro": "elce _Èl{e}c{e}_."
+  },
+  {
+    "id": "elegante",
+    "lemma": "elegante",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "A luss{e}",
+        "voce": "A lusse",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "a-lusse"
+        ]
+      },
+      {
+        "grafia": "ammart{e}noit{e}",
+        "voce": "ammartenoite",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "ammartenoite-1",
+          "ammartenoite-2"
+        ]
+      },
+      {
+        "grafia": "d{e} luss{e}",
+        "voce": "de lusse",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "de-lusse"
+        ]
+      },
+      {
+        "grafia": "scicch{e}",
+        "voce": "scicche",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "scicche"
+        ]
+      },
+      {
+        "grafia": "squarcioun{e}",
+        "voce": "squarcioune",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "squarcioune"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 299,
+    "testo_libro": "elegante _A luss{e}, ammart{e}noit{e}, d{e} luss{e}, scicch{e}, squarcioun{e}_."
+  },
+  {
+    "id": "eleganza",
+    "lemma": "eleganza",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Luss{e}",
+        "voce": "Lusse",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "lusse"
+        ]
+      },
+      {
+        "grafia": "sc{e}ccarij{e}",
+        "voce": "sceccarije",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "sceccarije"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 299,
+    "testo_libro": "eleganza _Luss{e}, sc{e}ccarij{e}_."
+  },
+  {
+    "id": "eleggere",
+    "lemma": "eleggere",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Num{e}nè",
+        "voce": "Numenè",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "numenè"
+        ]
+      },
+      {
+        "grafia": "vutè",
+        "voce": "vutè",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "vutè"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 299,
+    "testo_libro": "eleggere _Num{e}nè, vutè_."
+  },
+  {
+    "id": "elementare",
+    "lemma": "elementare",
+    "nota": "scuola",
+    "traduzioni": [
+      {
+        "grafia": "Alimendoir{e}",
+        "voce": "Alimendoire",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "alimendoire"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 299,
+    "testo_libro": "elementare (scuola) _Alimendoir{e}_."
+  },
+  {
+    "id": "elemosina",
+    "lemma": "elemosina",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Car{e}tà",
+        "voce": "Caretà",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "caretà"
+        ]
+      },
+      {
+        "grafia": "l{e}mòs{e}n{e}",
+        "voce": "lemòsene",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "lemòsene"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 299,
+    "testo_libro": "elemosina _Car{e}tà, l{e}mòs{e}n{e}_."
+  },
+  {
+    "id": "elemosinare",
+    "lemma": "elemosinare",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "L{e}mus{e}nè",
+        "voce": "Lemusenè",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "lemusenè"
+        ]
+      },
+      {
+        "grafia": "m{e}n{e}chè",
+        "voce": "menechè",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": []
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 299,
+    "testo_libro": "elemosinare _L{e}mus{e}nè, m{e}n{e}chè_."
+  },
+  {
+    "id": "elemosiniere",
+    "lemma": "elemosiniere",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "L{e}mus{e}nijr{e}",
+        "voce": "Lemusenijre",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "lemusenijre"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 299,
+    "testo_libro": "elemosiniere _L{e}mus{e}nijr{e}_."
+  },
+  {
+    "id": "elenco",
+    "lemma": "elenco",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "List{e}",
+        "voce": "Liste",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "liste"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 299,
+    "testo_libro": "elenco _List{e}_."
+  },
+  {
+    "id": "eletto",
+    "lemma": "eletto",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Num{e}noit{e}",
+        "voce": "Numenoite",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "numenoite"
+        ]
+      },
+      {
+        "grafia": "vutoit{e}",
+        "voce": "vutoite",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "vutoite"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 299,
+    "testo_libro": "eletto _Num{e}noit{e}, vutoit{e}_."
+  },
+  {
+    "id": "elettricista",
+    "lemma": "elettricista",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "L{e}ttricist{e}",
+        "voce": "Lettriciste",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "lettriciste"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 299,
+    "testo_libro": "elettricista _L{e}ttricist{e}_."
+  },
+  {
+    "id": "elettrizzato",
+    "lemma": "elettrizzato",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Amuinoit{e}",
+        "voce": "Amuinoite",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": []
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 300,
+    "testo_libro": "elettrizzato _Amuinoit{e}_."
+  },
+  {
+    "id": "elevare",
+    "lemma": "elevare",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Galzè",
+        "voce": "Galzè",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": []
+      },
+      {
+        "grafia": "r{e}zzè",
+        "voce": "rezzè",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "rezze",
+          "rezzè"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 300,
+    "testo_libro": "elevare _Galzè, r{e}zzè_."
+  },
+  {
+    "id": "elevato",
+    "lemma": "elevato",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Galzoit{e}",
+        "voce": "Galzoite",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "galzoite"
+        ]
+      },
+      {
+        "grafia": "r{e}zzoit{e}",
+        "voce": "rezzoite",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "rezzoite"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 300,
+    "testo_libro": "elevato _Galzoit{e}, r{e}zzoit{e}_."
+  },
+  {
+    "id": "elezione",
+    "lemma": "elezione",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Vutazzion{e}",
+        "voce": "Vutazzione",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "vutazzione"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 300,
+    "testo_libro": "elezione _Vutazzion{e}_."
+  },
+  {
+    "id": "elia",
+    "lemma": "Elia",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Elij{e}",
+        "voce": "Elije",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "elije"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 300,
+    "testo_libro": "Elia _Elij{e}_."
+  },
+  {
+    "id": "elica",
+    "lemma": "elica",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Èl{e}ch{e}",
+        "voce": "Èleche",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "èleche"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 300,
+    "testo_libro": "elica _Èl{e}ch{e}_."
+  },
+  {
+    "id": "eliminare",
+    "lemma": "eliminare",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Luè da nand{e}",
+        "voce": "Luè da nande",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": []
+      },
+      {
+        "grafia": "scang{e}llè",
+        "voce": "scangellè",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "scangellè"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 300,
+    "testo_libro": "eliminare _Luè da nand{e}, scang{e}llè_."
+  },
+  {
+    "id": "eliminare-gemme",
+    "lemma": "eliminare gemme",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Sput{e}scè",
+        "voce": "Sputescè",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": []
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 300,
+    "testo_libro": "eliminare gemme _Sput{e}scè_."
+  },
+  {
+    "id": "eliminato",
+    "lemma": "eliminato",
+    "nota": "di gemme",
+    "traduzioni": [
+      {
+        "grafia": "Sput{e}scioit{e}",
+        "voce": "Sputescioite",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": []
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 300,
+    "testo_libro": "eliminato (di gemme) _Sput{e}scioit{e}_."
+  },
+  {
+    "id": "ella",
+    "lemma": "ella",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Ghedd{e}",
+        "voce": "Ghedde",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "ghedde"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 300,
+    "testo_libro": "ella _Ghedd{e}_."
+  },
+  {
+    "id": "ellittico",
+    "lemma": "ellittico",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Ovoil{e}",
+        "voce": "Ovoile",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "ovoile"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 300,
+    "testo_libro": "ellittico _Ovoil{e}_."
+  },
+  {
+    "id": "elmo",
+    "lemma": "elmo",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Ghelm{e}",
+        "voce": "Ghelme",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "ghelme"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 300,
+    "testo_libro": "elmo _Ghelm{e}_."
+  },
+  {
+    "id": "elogiare",
+    "lemma": "elogiare",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Avvandè",
+        "voce": "Avvandè",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "avvandè"
+        ]
+      },
+      {
+        "grafia": "vandè",
+        "voce": "vandè",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": []
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 300,
+    "testo_libro": "elogiare _Avvandè, vandè_."
+  },
+  {
+    "id": "elogio",
+    "lemma": "elogio",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Vandamind{e}",
+        "voce": "Vandaminde",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "vandaminde"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 300,
+    "testo_libro": "elogio _Vandamind{e}_."
+  },
+  {
+    "id": "eludere",
+    "lemma": "eludere",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Sviè",
+        "voce": "Sviè",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "sviè"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 300,
+    "testo_libro": "eludere _Sviè_."
+  },
+  {
+    "id": "emaciato",
+    "lemma": "emaciato",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "S{e}ccoit{e}",
+        "voce": "Seccoite",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "seccoite"
+        ]
+      },
+      {
+        "grafia": "sicch{e}",
+        "voce": "sicche",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "sicche"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 300,
+    "testo_libro": "emaciato _S{e}ccoit{e}, sicch{e}_."
+  },
+  {
+    "id": "emanuele",
+    "lemma": "Emanuele",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "’Manuoil{e}",
+        "voce": "’Manuoile",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "manuoile",
+          "manuoile-sm"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 300,
+    "testo_libro": "Emanuele _’Manuoil{e}_."
+  },
+  {
+    "id": "emblema",
+    "lemma": "emblema",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Embloim{e}",
+        "voce": "Embloime",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "embloime"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 300,
+    "testo_libro": "emblema _Embloim{e}_."
+  },
+  {
+    "id": "embrice",
+    "lemma": "embrice",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Èrm{e}c{e}",
+        "voce": "Èrmece",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "èrmece"
+        ]
+      },
+      {
+        "grafia": "ìmbr{e}c{e}",
+        "voce": "ìmbrece",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "ìmbrece"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 300,
+    "testo_libro": "embrice _Èrm{e}c{e}, ìmbr{e}c{e}_."
+  },
+  {
+    "id": "emilia-o",
+    "lemma": "Emilia/o",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Emili{e}",
+        "voce": "Emilie",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "emilie"
+        ]
+      },
+      {
+        "grafia": "’Mili{e}",
+        "voce": "’Milie",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "milie"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 300,
+    "testo_libro": "Emilia/o _Emili{e}, ’Mili{e}_."
+  },
+  {
+    "id": "emorroidi",
+    "lemma": "emorroidi",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Cularoin{e}",
+        "voce": "Cularoine",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "cularoine"
+        ]
+      },
+      {
+        "grafia": "m{e}rroid{e}",
+        "voce": "merroide",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "merroide"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 300,
+    "testo_libro": "emorroidi _Cularoin{e}, m{e}rroid{e}_."
+  },
+  {
+    "id": "emostatico",
+    "lemma": "emostatico",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Stagnatour{e}",
+        "voce": "Stagnatoure",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "stagnatoure"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 300,
+    "testo_libro": "emostatico _Stagnatour{e}_."
+  },
+  {
+    "id": "emottisi",
+    "lemma": "emottisi",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Butt{e} d{e} sangh{e}",
+        "voce": "Butte de sanghe",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": []
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 300,
+    "testo_libro": "emottisi _Butt{e} d{e} sangh{e}_."
+  },
+  {
+    "id": "emozionarsi",
+    "lemma": "emozionarsi",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Amuinars{e}",
+        "voce": "Amuinarse",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": []
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 300,
+    "testo_libro": "emozionarsi _Amuinars{e}_."
+  },
+  {
+    "id": "emozione",
+    "lemma": "emozione",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Amuijn{e}",
+        "voce": "Amuijne",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "amuijne"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 300,
+    "testo_libro": "emozione _Amuijn{e}_."
+  },
+  {
+    "id": "enciclopedico",
+    "lemma": "enciclopedico",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Capacchioun{e}",
+        "voce": "Capacchioune",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "capacchioune"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 300,
+    "testo_libro": "enciclopedico _Capacchioun{e}_."
+  },
+  {
+    "id": "endice",
+    "lemma": "endice",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Èn{e}c{e}",
+        "voce": "Ènece",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "ènece"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 300,
+    "testo_libro": "endice _Èn{e}c{e}_."
+  },
+  {
+    "id": "enfiare",
+    "lemma": "enfiare",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Abbufacchiè",
+        "voce": "Abbufacchiè",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "abbufacchiè"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 300,
+    "testo_libro": "enfiare _Abbufacchiè_."
+  },
+  {
+    "id": "enfiato",
+    "lemma": "enfiato",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Abbufacchioit{e}",
+        "voce": "Abbufacchioite",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "abbufacchioite"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 300,
+    "testo_libro": "enfiato _Abbufacchioit{e}_."
+  },
+  {
+    "id": "enorme",
+    "lemma": "enorme",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Four{e} m{e}sur{e}",
+        "voce": "Foure mesure",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "foure-mesure"
+        ]
+      },
+      {
+        "grafia": "gruss{e}",
+        "voce": "grusse",
+        "omografo": null,
+        "nota": "f.: _gross{e}_",
+        "forme": [
+          {
+            "tipo": "femminile",
+            "grafia": "gross{e}",
+            "voce": "grosse"
+          }
+        ],
+        "id_voci": [
+          "grusse"
+        ]
+      },
+      {
+        "grafia": "assè",
+        "voce": "assè",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "asse-1",
+          "asse-2",
+          "assè-1",
+          "assè-2"
+        ]
+      },
+      {
+        "grafia": "str{e}veri{e}",
+        "voce": "streverie",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "streverie"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 300,
+    "testo_libro": "enorme _Four{e} m{e}sur{e}, gruss{e}_ (f.: _gross{e}_), _assè, str{e}veri{e}_."
+  },
+  {
+    "id": "enormità",
+    "lemma": "enormità",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Zamm{e}in{e}",
+        "voce": "Zammeine",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "zammeine"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 300,
+    "testo_libro": "enormità _Zamm{e}in{e}_."
+  },
+  {
+    "id": "entra-ed-esci",
+    "lemma": "entra ed esci",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Ghind{e} e four{e}",
+        "voce": "Ghinde e foure",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": []
+      },
+      {
+        "grafia": "trois{e} e ghiss{e}",
+        "voce": "troise e ghisse",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "troise-e-ghisse"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 300,
+    "testo_libro": "entra ed esci _Ghind{e} e four{e}, trois{e} e ghiss{e}_."
+  },
+  {
+    "id": "entragna",
+    "lemma": "entragna",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "’Ndragn{e}",
+        "voce": "’Ndragne",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "ndragne"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 300,
+    "testo_libro": "entragna _’Ndragn{e}_."
+  },
+  {
+    "id": "entrare",
+    "lemma": "entrare",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Trasij{e}",
+        "voce": "Trasije",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "trasije"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 300,
+    "testo_libro": "entrare _Trasij{e}_."
+  },
+  {
+    "id": "entrare-in-coma",
+    "lemma": "entrare in coma",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "’Ndr{e}stij{e}",
+        "voce": "’Ndrestije",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": []
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 300,
+    "testo_libro": "entrare in coma _’Ndr{e}stij{e}_."
+  },
+  {
+    "id": "entrarvi",
+    "lemma": "entrarvi",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Capè",
+        "voce": "Capè",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "cape",
+          "capè-1",
+          "capè-2"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 300,
+    "testo_libro": "entrarvi _Capè_."
+  },
+  {
+    "id": "entrata",
+    "lemma": "entrata",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Trasut{e}",
+        "voce": "Trasute",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "trasute"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 300,
+    "testo_libro": "entrata _Trasut{e}_."
+  },
+  {
+    "id": "entro",
+    "lemma": "entro",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "’Ngoip{e}",
+        "voce": "’Ngoipe",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "ngoipe"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 300,
+    "testo_libro": "entro _’Ngoip{e}_."
+  },
+  {
+    "id": "enuresi",
+    "lemma": "enuresi",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "P{e}scè ’u litt{e}",
+        "voce": "Pescè ’u litte",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": []
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 300,
+    "testo_libro": "enuresi _P{e}scè ’u litt{e}._"
+  },
+  {
+    "id": "enunetico",
+    "lemma": "enunetico",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "P{e}scialitt{e}",
+        "voce": "Pescialitte",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "pescialitte"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 300,
+    "testo_libro": "enunetico _P{e}scialitt{e}_."
+  },
+  {
+    "id": "è-ora-di-finirla",
+    "lemma": "è ora di finirla!",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Mogaj{e}!",
+        "voce": "Mogaje!",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "mogaje"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 300,
+    "testo_libro": "è ora di finirla! _Mogaj{e}!_"
+  },
+  {
+    "id": "epidemia",
+    "lemma": "epidemia",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Mort{e}",
+        "voce": "Morte",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "morte-1",
+          "morte-2"
+        ]
+      },
+      {
+        "grafia": "pest{e}",
+        "voce": "peste",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "peste",
+          "pestè"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 300,
+    "testo_libro": "epidemia _Mort{e}, pest{e}_."
+  },
+  {
+    "id": "epidemia-influenzale",
+    "lemma": "epidemia influenzale",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Spagnol{e}",
+        "voce": "Spagnole",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "spagnole-1",
+          "spagnole-2"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 300,
+    "testo_libro": "epidemia influenzale _Spagnol{e}_."
+  },
+  {
+    "id": "epidermide",
+    "lemma": "epidermide",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Pell{e}",
+        "voce": "Pelle",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "pelle"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 300,
+    "testo_libro": "epidermide _Pell{e}_."
+  },
+  {
+    "id": "epidermide-dura",
+    "lemma": "epidermide dura",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Cori{e}",
+        "voce": "Corie",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "corie"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 300,
+    "testo_libro": "epidermide dura _Cori{e}_."
+  },
+  {
+    "id": "epifania",
+    "lemma": "epifania",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Bufanij{e}",
+        "voce": "Bufanije",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "bufanije"
+        ]
+      },
+      {
+        "grafia": "Pasquabbufanij{e}",
+        "voce": "Pasquabbufanije",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "pasquabbufanije"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 300,
+    "testo_libro": "epifania _Bufanij{e}, Pasquabbufanij{e}_."
+  },
+  {
+    "id": "episcopio",
+    "lemma": "episcopio",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Palazz{e} d{e} Monz{e}gnour{e}",
+        "voce": "Palazze de Monzegnoure",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": []
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 300,
+    "testo_libro": "episcopio _Palazz{e} d{e} Monz{e}gnour{e}_."
+  },
+  {
+    "id": "epoca",
+    "lemma": "epoca",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Èpuch{e}",
+        "voce": "Èpuche",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "èpuche"
+        ]
+      },
+      {
+        "grafia": "staggion{e}",
+        "voce": "staggione",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "staggione"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 300,
+    "testo_libro": "epoca _Èpuch{e}, staggion{e}_."
+  },
+  {
+    "id": "eppure",
+    "lemma": "eppure",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Eppour{e}",
+        "voce": "Eppoure",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "eppoure"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 300,
+    "testo_libro": "eppure _Eppour{e}_."
+  },
+  {
+    "id": "epulone",
+    "lemma": "Epulone",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "’P{e}loun{e}",
+        "voce": "’Peloune",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "peloune",
+          "peloune-sm"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 300,
+    "testo_libro": "Epulone _’P{e}loun{e}_."
+  },
+  {
+    "id": "equalano",
+    "lemma": "equalano",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Gualoin{e}",
+        "voce": "Gualoine",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "gualoine"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 300,
+    "testo_libro": "equalano _Gualoin{e}_."
+  },
+  {
+    "id": "equino",
+    "lemma": "equino",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Cavaddoin{e}",
+        "voce": "Cavaddoine",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "cavaddoine"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 300,
+    "testo_libro": "equino _Cavaddoin{e}_."
+  },
+  {
+    "id": "equino-deperito",
+    "lemma": "equino deperito",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Sch{e}rcioun{e}",
+        "voce": "Schercioune",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "schercioune"
+        ]
+      },
+      {
+        "grafia": "strappoun{e}",
+        "voce": "strappoune",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "strappoune"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 300,
+    "testo_libro": "equino deperito _Sch{e}rcioun{e}, strappoun{e}_."
+  },
+  {
+    "id": "equo",
+    "lemma": "equo",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Giust{e}",
+        "voce": "Giuste",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "giuste"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 300,
+    "testo_libro": "equo _Giust{e}_."
+  },
+  {
+    "id": "erba",
+    "lemma": "erba",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Erv{e}",
+        "voce": "Erve",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "erve"
+        ]
+      },
+      {
+        "grafia": "gherv{e}",
+        "voce": "gherve",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "gherve"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 300,
+    "testo_libro": "erba _Erv{e}, gherv{e}_."
+  },
+  {
+    "id": "erbaiolo",
+    "lemma": "erbaiolo",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Ervajul{e}",
+        "voce": "Ervajule",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "ervajule"
+        ]
+      },
+      {
+        "grafia": "ghervajul{e}",
+        "voce": "ghervajule",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": []
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 300,
+    "testo_libro": "erbaiolo _Ervajul{e}, ghervajul{e}_."
+  },
+  {
+    "id": "erba-lanosa",
+    "lemma": "erba lanosa",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Lanair{e}",
+        "voce": "Lanaire",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "lanaire"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 300,
+    "testo_libro": "erba lanosa _Lanair{e}_."
+  },
+  {
+    "id": "erba-odorosa",
+    "lemma": "erba odorosa",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "P{e}mp{e}nell{e}",
+        "voce": "Pempenelle",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "pempenelle"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 300,
+    "testo_libro": "erba odorosa _P{e}mp{e}nell{e}_."
+  },
+  {
+    "id": "erbatura",
+    "lemma": "erbatura",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Ervatur{e}",
+        "voce": "Ervature",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": []
+      },
+      {
+        "grafia": "ghervatur{e}",
+        "voce": "ghervature",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "ghervature"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 300,
+    "testo_libro": "erbatura _Ervatur{e}, ghervatur{e}_."
+  },
+  {
+    "id": "erbetta",
+    "lemma": "erbetta",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Ervuzz{e}",
+        "voce": "Ervuzze",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "ervuzze"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 300,
+    "testo_libro": "erbetta _Ervuzz{e}_."
+  },
+  {
+    "id": "ercole",
+    "lemma": "Ercole",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Erculoin{e}",
+        "voce": "Erculoine",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "erculoine"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 300,
+    "testo_libro": "Ercole _Erculoin{e}_."
+  },
+  {
+    "id": "erede",
+    "lemma": "erede",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Eroid{e}",
+        "voce": "Eroide",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "eroide"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 300,
+    "testo_libro": "erede _Eroid{e}_."
+  },
+  {
+    "id": "eremo",
+    "lemma": "eremo",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "R{e}m{e}tagg{e}",
+        "voce": "Remetagge",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "remetagge"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 300,
+    "testo_libro": "eremo _R{e}m{e}tagg{e}_."
+  },
+  {
+    "id": "eresipola",
+    "lemma": "eresipola",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "R{e}sìpul{e}",
+        "voce": "Resìpule",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": []
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 300,
+    "testo_libro": "eresipola _R{e}sìpul{e}_."
+  },
+  {
+    "id": "eretto",
+    "lemma": "eretto",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "All’impid{e}",
+        "voce": "All’impide",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "allimpide"
+        ]
+      },
+      {
+        "grafia": "empid{e}",
+        "voce": "empide",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "empide"
+        ]
+      },
+      {
+        "grafia": "’ngr{e}cch{e}lloit{e}",
+        "voce": "’ngrecchelloite",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "ngrecchelloite"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 300,
+    "testo_libro": "eretto _All’impid{e}, empid{e}, ’ngr{e}cch{e}lloit{e}_."
+  },
+  {
+    "id": "ergere",
+    "lemma": "ergere",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Aderg{e}",
+        "voce": "Aderge",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "aderge"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 300,
+    "testo_libro": "ergere _Aderg{e}_."
+  },
+  {
+    "id": "eritreo",
+    "lemma": "eritreo",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Abb{e}ss{e}nois{e}",
+        "voce": "Abbessenoise",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "abbessenoise"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 300,
+    "testo_libro": "eritreo _Abb{e}ss{e}nois{e}_."
+  },
+  {
+    "id": "erma",
+    "lemma": "erma",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Mizz{e}bbust{e}",
+        "voce": "Mizzebbuste",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "mizzebbuste"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 300,
+    "testo_libro": "erma _Mizz{e}bbust{e}._"
+  },
+  {
+    "id": "ermanno",
+    "lemma": "Ermanno",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Armann{e}",
+        "voce": "Armanne",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "armanne"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 300,
+    "testo_libro": "Ermanno _Armann{e}_."
+  },
+  {
+    "id": "ermelinda",
+    "lemma": "Ermelinda",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "M{e}lind{e}",
+        "voce": "Melinde",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "melinde"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 300,
+    "testo_libro": "Ermelinda _M{e}lind{e}_."
+  },
+  {
+    "id": "erminia-o",
+    "lemma": "Erminia/o",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Armini{e}",
+        "voce": "Arminie",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "arminie"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 300,
+    "testo_libro": "Erminia/o _Armini{e}._"
+  },
+  {
+    "id": "ermisino",
+    "lemma": "ermisino",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Erm{e}soin{e}",
+        "voce": "Ermesoine",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "ermesoine"
+        ]
+      },
+      {
+        "grafia": "orm{e}soin{e}",
+        "voce": "ormesoine",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": []
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 300,
+    "testo_libro": "ermisino _Erm{e}soin{e}, orm{e}soin{e}_."
+  },
+  {
+    "id": "ernia",
+    "lemma": "ernia",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Cugghi{e}",
+        "voce": "Cugghie",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "cugghie"
+        ]
+      },
+      {
+        "grafia": "uall{e}",
+        "voce": "ualle",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "ualle"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 300,
+    "testo_libro": "ernia _Cugghi{e}, uall{e}._"
+  },
+  {
+    "id": "ernia-scrotale",
+    "lemma": "ernia scrotale",
+    "nota": "inizio di",
+    "traduzioni": [
+      {
+        "grafia": "Cugghiaredd{e}",
+        "voce": "Cugghiaredde",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "cugghiaredde"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 300,
+    "testo_libro": "ernia scrotale (inizio di) _Cugghiaredd{e}_."
+  },
+  {
+    "id": "erode",
+    "lemma": "Erode",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "’Roud{e}",
+        "voce": "’Roude",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "roude"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 300,
+    "testo_libro": "Erode _’Roud{e}_."
+  },
+  {
+    "id": "erompere",
+    "lemma": "erompere",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Sbuffè",
+        "voce": "Sbuffè",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": []
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 300,
+    "testo_libro": "erompere _Sbuffè_."
+  },
+  {
+    "id": "erpes-labiale",
+    "lemma": "erpes labiale",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Fr{e}v{e}",
+        "voce": "Freve",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "freve"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 300,
+    "testo_libro": "erpes labiale _Fr{e}v{e}_."
+  },
+  {
+    "id": "erpicare",
+    "lemma": "erpicare",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Arp{e}chè",
+        "voce": "Arpechè",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "arpechè"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 300,
+    "testo_libro": "erpicare _Arp{e}chè._"
+  },
+  {
+    "id": "erpice",
+    "lemma": "erpice",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Arp{e}cioin{e}",
+        "voce": "Arpecioine",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": []
+      },
+      {
+        "grafia": "èrp{e}c{e}",
+        "voce": "èrpece",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "èrpece"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 300,
+    "testo_libro": "erpice _Arp{e}cioin{e}, èrp{e}c{e}_."
+  },
+  {
+    "id": "erpice-rustico",
+    "lemma": "erpice rustico",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Strascijn{e}",
+        "voce": "Strascijne",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "strascijne"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 300,
+    "testo_libro": "erpice rustico _Strascijn{e}._"
+  },
+  {
+    "id": "errare",
+    "lemma": "errare",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Sgarrè",
+        "voce": "Sgarrè",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "sgarre",
+          "sgarrè"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 300,
+    "testo_libro": "errare _Sgarrè_."
+  },
+  {
+    "id": "errare-2",
+    "lemma": "errare",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Scij{e} spirt{e}",
+        "voce": "Scije spirte",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": []
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 300,
+    "testo_libro": "errare _Scij{e} spirt{e}_."
+  },
+  {
+    "id": "errato",
+    "lemma": "errato",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Sgarroit{e}",
+        "voce": "Sgarroite",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "sgarroite"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 300,
+    "testo_libro": "errato _Sgarroit{e}_."
+  },
+  {
+    "id": "errore",
+    "lemma": "errore",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Orrour{e}",
+        "voce": "Orroure",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "orroure"
+        ]
+      },
+      {
+        "grafia": "sbagli{e}",
+        "voce": "sbaglie",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "sbaglie",
+          "sbagliè"
+        ]
+      },
+      {
+        "grafia": "sgarr{e}",
+        "voce": "sgarre",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "sgarre",
+          "sgarrè"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 300,
+    "testo_libro": "errore _Orrour{e}, sbagli{e}, sgarr{e}_."
+  },
+  {
+    "id": "errori-o-equivoci-nel-parlare",
+    "lemma": "errori o equivoci nel parlare",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Pr{e}cuch{e}",
+        "voce": "Precuche",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "precuche"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 300,
+    "testo_libro": "errori o equivoci nel parlare _Pr{e}cuch{e}_."
+  },
+  {
+    "id": "erudito",
+    "lemma": "erudito",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "’Struoit{e}",
+        "voce": "’Struoite",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": []
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 300,
+    "testo_libro": "erudito _’Struoit{e}_."
+  },
+  {
+    "id": "esagerato",
+    "lemma": "esagerato",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "M{e}rach{e}lous{e}",
+        "voce": "Merachelouse",
+        "omografo": null,
+        "nota": "f.: _m{e}rach{e}los{e}_",
+        "forme": [
+          {
+            "tipo": "femminile",
+            "grafia": "m{e}rach{e}los{e}",
+            "voce": "merachelose"
+          }
+        ],
+        "id_voci": [
+          "merachelouse"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 300,
+    "testo_libro": "esagerato _M{e}rach{e}lous{e}_ (f.: _m{e}rach{e}los{e}_)."
+  },
+  {
+    "id": "esagerato-2",
+    "lemma": "esagerato!",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "A quand{e} i vinn{e}?",
+        "voce": "A quande i vinne?",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "a-quande-i-vinne"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 300,
+    "testo_libro": "esagerato! _A quand{e} i vinn{e}?_"
+  },
+  {
+    "id": "esagerazione",
+    "lemma": "esagerazione",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "M{e}ràcul{e}",
+        "voce": "Meràcule",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "meràcule"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 300,
+    "testo_libro": "esagerazione _M{e}ràcul{e}_."
+  },
+  {
+    "id": "esasperare",
+    "lemma": "esasperare",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "’Mbuchè",
+        "voce": "’Mbuchè",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "mbuchè-1"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 300,
+    "testo_libro": "esasperare _’Mbuchè_."
+  },
+  {
+    "id": "esattamente",
+    "lemma": "esattamente",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Giust{e}-giust{e}",
+        "voce": "Giuste-giuste",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "giuste-giuste"
+        ]
+      },
+      {
+        "grafia": "satta-satt{e}",
+        "voce": "satta-satte",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "satta-satte"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 300,
+    "testo_libro": "esattamente _Giust{e}-giust{e}, satta-satt{e}_."
+  },
+  {
+    "id": "esatto",
+    "lemma": "esatto",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Giust{e}",
+        "voce": "Giuste",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "giuste"
+        ]
+      },
+      {
+        "grafia": "satt{e}",
+        "voce": "satte",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "satte"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 301,
+    "testo_libro": "esatto _Giust{e}, satt{e}_."
+  },
+  {
+    "id": "esattoria",
+    "lemma": "esattoria",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Fundiari{e}",
+        "voce": "Fundiarie",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "fundiarie"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 301,
+    "testo_libro": "esattoria _Fundiari{e}_."
+  },
+  {
+    "id": "esautorare",
+    "lemma": "esautorare",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Scalvacchè",
+        "voce": "Scalvacchè",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "scalvacchè"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 301,
+    "testo_libro": "esautorare _Scalvacchè_."
+  },
+  {
+    "id": "esca",
+    "lemma": "esca",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "C{e}iv{e}",
+        "voce": "Ceive",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "ceive"
+        ]
+      },
+      {
+        "grafia": "ès{e}ch{e}",
+        "voce": "èseche",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "èseche-1",
+          "èseche-2"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 301,
+    "testo_libro": "esca _C{e}iv{e}, ès{e}ch{e}_."
+  },
+  {
+    "id": "escoriare",
+    "lemma": "escoriare",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Scurcè",
+        "voce": "Scurcè",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "scurcè"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 301,
+    "testo_libro": "escoriare _Scurcè_."
+  },
+  {
+    "id": "escoriato",
+    "lemma": "escoriato",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Scurcioit{e}",
+        "voce": "Scurcioite",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": []
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 301,
+    "testo_libro": "escoriato _Scurcioit{e}._"
+  },
+  {
+    "id": "escoriazione",
+    "lemma": "escoriazione",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Scurciatur{e}",
+        "voce": "Scurciature",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": []
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 301,
+    "testo_libro": "escoriazione _Scurciatur{e}_."
+  },
+  {
+    "id": "escremento-di-animale",
+    "lemma": "escremento di animale",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Fumijr{e}",
+        "voce": "Fumijre",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "fumijre"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 301,
+    "testo_libro": "escremento di animale _Fumijr{e}_."
+  },
+  {
+    "id": "escremento-di-insetto",
+    "lemma": "escremento di insetto",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Cacazzoim{e}",
+        "voce": "Cacazzoime",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "cacazzoime"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 301,
+    "testo_libro": "escremento di insetto _Cacazzoim{e}_."
+  },
+  {
+    "id": "escremento-di-uomo",
+    "lemma": "escremento di uomo",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Callerrizz{e}",
+        "voce": "Callerrizze",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "callerrizze"
+        ]
+      },
+      {
+        "grafia": "merd{e}",
+        "voce": "merde",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "merde"
+        ]
+      },
+      {
+        "grafia": "strunz{e}",
+        "voce": "strunze",
+        "omografo": null,
+        "nota": "pl. : _strùnz{e}l{e}_",
+        "forme": [
+          {
+            "tipo": "plurale",
+            "grafia": "strùnz{e}l{e}",
+            "voce": "strùnzele"
+          }
+        ],
+        "id_voci": [
+          "strunze"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 301,
+    "testo_libro": "escremento di uomo _Callerrizz{e}, merd{e}, strunz{e}_ (pl. : _strùnz{e}l{e}_)."
+  },
+  {
+    "id": "esempio",
+    "lemma": "esempio",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Esembi{e}",
+        "voce": "Esembie",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "esembie"
+        ]
+      },
+      {
+        "grafia": "’nz{e}gnamind{e}",
+        "voce": "’nzegnaminde",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "nzegnaminde"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 301,
+    "testo_libro": "esempio _Esembi{e}, ’nz{e}gnamind{e}_."
+  },
+  {
+    "id": "esequie",
+    "lemma": "esequie",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Funeroil{e}",
+        "voce": "Funeroile",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "funeroile"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 301,
+    "testo_libro": "esequie _Funeroil{e}_."
+  },
+  {
+    "id": "esercito",
+    "lemma": "esercito",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "I suldoit{e}",
+        "voce": "I suldoite",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": []
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 301,
+    "testo_libro": "esercito _I suldoit{e}_."
+  },
+  {
+    "id": "esibire",
+    "lemma": "esibire",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Pr{e}s{e}ndè",
+        "voce": "Presendè",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "presendè"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 301,
+    "testo_libro": "esibire _Pr{e}s{e}ndè_."
+  },
+  {
+    "id": "esistere",
+    "lemma": "esistere",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Esist{e}",
+        "voce": "Esiste",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "esiste"
+        ]
+      },
+      {
+        "grafia": "ghess{e}",
+        "voce": "ghesse",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "ghesse"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 301,
+    "testo_libro": "esistere _Esist{e}, ghess{e}_."
+  },
+  {
+    "id": "esitare",
+    "lemma": "esitare",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Fè ’u poir{e} e spoir{e}",
+        "voce": "Fè ’u poire e spoire",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": []
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 301,
+    "testo_libro": "esitare _Fè ’u poir{e} e spoir{e}_."
+  },
+  {
+    "id": "esito-di-purgante",
+    "lemma": "esito di purgante",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Effett{e}",
+        "voce": "Effette",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "effette"
+        ]
+      },
+      {
+        "grafia": "ès{e}t{e}",
+        "voce": "èsete",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "èsete"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 301,
+    "testo_libro": "esito di purgante _Effett{e}, ès{e}t{e}_."
+  },
+  {
+    "id": "esofago",
+    "lemma": "esofago",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Cannaroil{e}",
+        "voce": "Cannaroile",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "cannaroile"
+        ]
+      },
+      {
+        "grafia": "fouch{e}",
+        "voce": "fouche",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "fouche"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 301,
+    "testo_libro": "esofago _Cannaroil{e}, fouch{e}_."
+  },
+  {
+    "id": "esonerare",
+    "lemma": "esonerare",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Affranghè",
+        "voce": "Affranghè",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "affranghè"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 301,
+    "testo_libro": "esonerare _Affranghè_."
+  },
+  {
+    "id": "esordire",
+    "lemma": "esordire",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Accum{e}nzè",
+        "voce": "Accumenzè",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "accumenzè"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 301,
+    "testo_libro": "esordire _Accum{e}nzè_."
+  },
+  {
+    "id": "esortare",
+    "lemma": "esortare",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Ammariè",
+        "voce": "Ammariè",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "ammariè"
+        ]
+      },
+      {
+        "grafia": "’nguraggè",
+        "voce": "’nguraggè",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": []
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 301,
+    "testo_libro": "esortare _Ammariè, ’nguraggè_."
+  },
+  {
+    "id": "espandere",
+    "lemma": "espandere",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Spann{e}",
+        "voce": "Spanne",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "spanne"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 301,
+    "testo_libro": "espandere _Spann{e}_."
+  },
+  {
+    "id": "espanso",
+    "lemma": "espanso",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Spannout{e}",
+        "voce": "Spannoute",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "spannoute"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 301,
+    "testo_libro": "espanso _Spannout{e}_."
+  },
+  {
+    "id": "espediente",
+    "lemma": "espediente",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Mag{e}steri{e}",
+        "voce": "Magesterie",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "magesterie"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 301,
+    "testo_libro": "espediente _Mag{e}steri{e}_."
+  },
+  {
+    "id": "espedientista",
+    "lemma": "espedientista",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Sp{e}d{e}cchioun{e}",
+        "voce": "Spedecchioune",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "spedecchioune"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 301,
+    "testo_libro": "espedientista _Sp{e}d{e}cchioun{e}_."
+  },
+  {
+    "id": "espedito",
+    "lemma": "Espedito",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "’Sp{e}doit{e}",
+        "voce": "’Spedoite",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "spedoite"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 301,
+    "testo_libro": "Espedito _’Sp{e}doit{e}_."
+  },
+  {
+    "id": "espellere",
+    "lemma": "espellere",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Caccè",
+        "voce": "Caccè",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "caccè"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 301,
+    "testo_libro": "espellere _Caccè._"
+  },
+  {
+    "id": "esperienza-di-vita",
+    "lemma": "esperienza di vita",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "La bì e la bà",
+        "voce": "La bì e la bà",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "la-bì-e-la-bà"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 301,
+    "testo_libro": "esperienza di vita _La bì e la bà_."
+  },
+  {
+    "id": "esperto",
+    "lemma": "esperto",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Scurr{e}tour{e}",
+        "voce": "Scurretoure",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "scurretoure"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 301,
+    "testo_libro": "esperto _Scurr{e}tour{e}_."
+  },
+  {
+    "id": "espiare",
+    "lemma": "espiare",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Scundè",
+        "voce": "Scundè",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "scundè"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 301,
+    "testo_libro": "espiare _Scundè_."
+  },
+  {
+    "id": "espiato",
+    "lemma": "espiato",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Scundoit{e}",
+        "voce": "Scundoite",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "scundoite"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 301,
+    "testo_libro": "espiato _Scundoit{e}_."
+  },
+  {
+    "id": "esplodere",
+    "lemma": "esplodere",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Skuppiè",
+        "voce": "Skuppiè",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "skuppie",
+          "skuppiè"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 301,
+    "testo_libro": "esplodere _Skuppiè_."
+  },
+  {
+    "id": "esplosione",
+    "lemma": "esplosione",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Skuppi{e}",
+        "voce": "Skuppie",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "skuppie",
+          "skuppiè"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 301,
+    "testo_libro": "esplosione _Skuppi{e}_."
+  },
+  {
+    "id": "esploso",
+    "lemma": "esploso",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Skuppioit{e}",
+        "voce": "Skuppioite",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": []
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 301,
+    "testo_libro": "esploso _Skuppioit{e}_."
+  },
+  {
+    "id": "esporre",
+    "lemma": "esporre",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Mustrè",
+        "voce": "Mustrè",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "mustrè"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 301,
+    "testo_libro": "esporre _Mustrè_."
+  },
+  {
+    "id": "esposizione-di-corredo",
+    "lemma": "esposizione di corredo",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Cunzegn{e}",
+        "voce": "Cunzegne",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "cunzegne",
+          "cunzegnè"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 301,
+    "testo_libro": "esposizione di corredo _Cunzegn{e}._"
+  },
+  {
+    "id": "esposto",
+    "lemma": "esposto",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Mustroit{e}",
+        "voce": "Mustroite",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": []
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 301,
+    "testo_libro": "esposto _Mustroit{e}_."
+  },
+  {
+    "id": "espressamente",
+    "lemma": "espressamente",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Espressamend{e}",
+        "voce": "Espressamende",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "espressamende"
+        ]
+      },
+      {
+        "grafia": "pus{e}t{e}vamend{e}",
+        "voce": "pusetevamende",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": []
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 301,
+    "testo_libro": "espressamente _Espressamend{e}, pus{e}t{e}vamend{e}._"
+  },
+  {
+    "id": "espressione-del-viso",
+    "lemma": "espressione del viso",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "C{e}r{e}",
+        "voce": "Cere",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "cere"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 301,
+    "testo_libro": "espressione del viso _C{e}r{e}_."
+  },
+  {
+    "id": "espressione-severa",
+    "lemma": "espressione severa",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "C{e}ratur{e}",
+        "voce": "Cerature",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "cerature"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 301,
+    "testo_libro": "espressione severa _C{e}ratur{e}_."
+  },
+  {
+    "id": "espresso",
+    "lemma": "espresso",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Espress{e}",
+        "voce": "Espresse",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "espresse"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 301,
+    "testo_libro": "espresso _Espress{e}_."
+  },
+  {
+    "id": "esprimere",
+    "lemma": "esprimere",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "D{e}ic{e}",
+        "voce": "Deice",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "deice"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 301,
+    "testo_libro": "esprimere _D{e}ic{e}_."
+  },
+  {
+    "id": "espulso",
+    "lemma": "espulso",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Caccioit{e}",
+        "voce": "Caccioite",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": []
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 301,
+    "testo_libro": "espulso _Caccioit{e}_."
+  },
+  {
+    "id": "espurgare",
+    "lemma": "espurgare",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Spurghè",
+        "voce": "Spurghè",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "spurghe",
+          "spurghè"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 301,
+    "testo_libro": "espurgare _Spurghè_."
+  },
+  {
+    "id": "espurgatore-di-pozzi-neri",
+    "lemma": "espurgatore di pozzi neri",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Pulizzas{e}ndain{e}",
+        "voce": "Pulizzasendaine",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "pulizzasendaine"
+        ]
+      },
+      {
+        "grafia": "s{e}nd{e}najul{e}",
+        "voce": "sendenajule",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "sendenajule"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 301,
+    "testo_libro": "espurgatore di pozzi neri _Pulizzas{e}ndain{e}, s{e}nd{e}najul{e}._"
+  },
+  {
+    "id": "espurgo",
+    "lemma": "espurgo",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Spurgh{e}",
+        "voce": "Spurghe",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "spurghe",
+          "spurghè"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 301,
+    "testo_libro": "espurgo _Spurgh{e}_."
+  },
+  {
+    "id": "essa",
+    "lemma": "essa",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Ghedd{e}",
+        "voce": "Ghedde",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "ghedde"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 301,
+    "testo_libro": "essa _Ghedd{e}_."
+  },
+  {
+    "id": "esse-i",
+    "lemma": "esse/i",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Chidd{e}",
+        "voce": "Chidde",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "chidde"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 301,
+    "testo_libro": "esse/i _Chidd{e}_."
+  },
+  {
+    "id": "essenza",
+    "lemma": "essenza",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Senz{e}",
+        "voce": "Senze",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "senze-1",
+          "senze-2",
+          "senze-3"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 301,
+    "testo_libro": "essenza _Senz{e}_."
+  },
+  {
+    "id": "essenzio",
+    "lemma": "essenzio",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Assenz{e}",
+        "voce": "Assenze",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "assenze"
+        ]
+      },
+      {
+        "grafia": "senz{e}",
+        "voce": "senze",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "senze-1",
+          "senze-2",
+          "senze-3"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 301,
+    "testo_libro": "essenzio _Assenz{e}, senz{e}_."
+  },
+  {
+    "id": "essere",
+    "lemma": "essere",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Ghess{e}",
+        "voce": "Ghesse",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "ghesse"
+        ]
+      },
+      {
+        "grafia": "esist{e}",
+        "voce": "esiste",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "esiste"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 301,
+    "testo_libro": "essere _Ghess{e}, esist{e}_."
+  },
+  {
+    "id": "essere-creditore",
+    "lemma": "essere creditore",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Avvanzè",
+        "voce": "Avvanzè",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "avvanzè"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 301,
+    "testo_libro": "essere creditore _Avvanzè_."
+  },
+  {
+    "id": "essere-disponibile",
+    "lemma": "essere disponibile",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Stè a còm{e}d{e}",
+        "voce": "Stè a còmede",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "stè-a-còmede"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 301,
+    "testo_libro": "essere disponibile _Stè a còm{e}d{e}_."
+  },
+  {
+    "id": "essere-ingaggiato",
+    "lemma": "essere ingaggiato",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "R{e}solv{e}",
+        "voce": "Resolve",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "resolve"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 301,
+    "testo_libro": "essere ingaggiato _R{e}solv{e}._"
+  },
+  {
+    "id": "essere-promosso",
+    "lemma": "essere promosso",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Passè",
+        "voce": "Passè",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "passe",
+          "passè"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 301,
+    "testo_libro": "essere promosso _Passè_."
+  },
+  {
+    "id": "essiccare",
+    "lemma": "essiccare",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Ass{e}cchè",
+        "voce": "Assecchè",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "assecchè"
+        ]
+      },
+      {
+        "grafia": "s{e}cchè",
+        "voce": "secchè",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "secche-1",
+          "secche-2"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 301,
+    "testo_libro": "essiccare _Ass{e}cchè, s{e}cchè_."
+  },
+  {
+    "id": "essiccato",
+    "lemma": "essiccato",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Ass{e}ccoit{e}",
+        "voce": "Asseccoite",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "asseccoite"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 301,
+    "testo_libro": "essiccato _Ass{e}ccoit{e}._"
+  },
+  {
+    "id": "esso",
+    "lemma": "esso",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Ghidd{e}",
+        "voce": "Ghidde",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "ghidde"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 301,
+    "testo_libro": "esso _Ghidd{e}_."
+  },
+  {
+    "id": "estaglio",
+    "lemma": "estaglio",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Stagghi{e}",
+        "voce": "Stagghie",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "stagghie-1",
+          "stagghie-2",
+          "stagghie-3",
+          "stagghiè-1",
+          "stagghiè-2"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 301,
+    "testo_libro": "estaglio _Stagghi{e}_."
+  },
+  {
+    "id": "estasiato",
+    "lemma": "estasiato",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "’Nzùcch{e}t{e}-’nzùcch{e}t{e}",
+        "voce": "’Nzùcchete-’nzùcchete",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "nzùcchete-nzùcchete"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 301,
+    "testo_libro": "estasiato _’Nzùcch{e}t{e}-’nzùcch{e}t{e}_."
+  },
+  {
+    "id": "estate",
+    "lemma": "estate",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Està",
+        "voce": "Està",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "està"
+        ]
+      },
+      {
+        "grafia": "staggion{e}",
+        "voce": "staggione",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "staggione"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 301,
+    "testo_libro": "estate _Està, staggion{e}_."
+  },
+  {
+    "id": "estendere",
+    "lemma": "estendere",
+    "nota": null,
+    "traduzioni": [],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "vedi",
+        "voce": "stendere"
+      }
+    ],
+    "pagina": 301,
+    "testo_libro": "estendere v. stendere."
+  },
+  {
+    "id": "esterrefatto",
+    "lemma": "esterrefatto",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Attassoit{e}",
+        "voce": "Attassoite",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": []
+      },
+      {
+        "grafia": "’nd{e}fatt{e}",
+        "voce": "’ndefatte",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "ndefatte"
+        ]
+      },
+      {
+        "grafia": "strav{e}dout{e}",
+        "voce": "stravedoute",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": []
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 301,
+    "testo_libro": "esterrefatto _Attassoit{e}, ’nd{e}fatt{e}, strav{e}dout{e}_."
+  },
+  {
+    "id": "esteriorità",
+    "lemma": "esteriorità",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Applò",
+        "voce": "Applò",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "applò"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 301,
+    "testo_libro": "esteriorità _Applò_."
+  },
+  {
+    "id": "esternamente",
+    "lemma": "esternamente",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Da four{e}",
+        "voce": "Da foure",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "da-foure"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 301,
+    "testo_libro": "esternamente _Da four{e}_."
+  },
+  {
+    "id": "estero",
+    "lemma": "estero",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Èst{e}r{e}",
+        "voce": "Èstere",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "èstere"
+        ]
+      },
+      {
+        "grafia": "stranijr{e}",
+        "voce": "stranijre",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "stranijre"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 301,
+    "testo_libro": "estero _Èst{e}r{e}, stranijr{e}_."
+  },
+  {
+    "id": "esteso",
+    "lemma": "esteso",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Largh{e} e lungh{e}",
+        "voce": "Larghe e lunghe",
+        "omografo": null,
+        "nota": "f.: _longh{e}_",
+        "forme": [
+          {
+            "tipo": "femminile",
+            "grafia": "longh{e}",
+            "voce": "longhe"
+          }
+        ],
+        "id_voci": []
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 301,
+    "testo_libro": "esteso _Largh{e} e lungh{e}_ (f.: _longh{e}_)."
+  },
+  {
+    "id": "estinguere",
+    "lemma": "estinguere",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "F{e}rnesc{e} d{e} paghè",
+        "voce": "Fernesce de paghè",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": []
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 301,
+    "testo_libro": "estinguere _F{e}rnesc{e} d{e} paghè_."
+  },
+  {
+    "id": "estinto",
+    "lemma": "estinto",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Murt{e}",
+        "voce": "Murte",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "murte"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 301,
+    "testo_libro": "estinto _Murt{e}_."
+  },
+  {
+    "id": "estinto-2",
+    "lemma": "estinto",
+    "nota": "agg.",
+    "traduzioni": [
+      {
+        "grafia": "F{e}rnout{e} d{e} paghè",
+        "voce": "Fernoute de paghè",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": []
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 301,
+    "testo_libro": "estinto (agg.) _F{e}rnout{e} d{e} paghè_."
+  },
+  {
+    "id": "estirpare",
+    "lemma": "estirpare",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Schiandè",
+        "voce": "Schiandè",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "schiandè"
+        ]
+      },
+      {
+        "grafia": "sciuppè",
+        "voce": "sciuppè",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "sciuppè"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 301,
+    "testo_libro": "estirpare _Schiandè, sciuppè_."
+  },
+  {
+    "id": "estirpato",
+    "lemma": "estirpato",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Schiandoit{e}",
+        "voce": "Schiandoite",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "schiandoite"
+        ]
+      },
+      {
+        "grafia": "sciuppoit{e}",
+        "voce": "sciuppoite",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "sciuppoite"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 301,
+    "testo_libro": "estirpato _Schiandoit{e}, sciuppoit{e}_."
+  },
+  {
+    "id": "estorsione",
+    "lemma": "estorsione",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Lamb{e}",
+        "voce": "Lambe",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "lambe-1",
+          "lambe-2",
+          "lambe-3",
+          "lambe-4"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 301,
+    "testo_libro": "estorsione _Lamb{e}_."
+  },
+  {
+    "id": "estraneo",
+    "lemma": "estraneo",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Strani{e}",
+        "voce": "Stranie",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "stranie"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 301,
+    "testo_libro": "estraneo _Strani{e}_."
+  },
+  {
+    "id": "estrarre",
+    "lemma": "estrarre",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Cavè",
+        "voce": "Cavè",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "cavè"
+        ]
+      },
+      {
+        "grafia": "sciuppè",
+        "voce": "sciuppè",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "sciuppè"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 301,
+    "testo_libro": "estrarre _Cavè, sciuppè_."
+  },
+  {
+    "id": "estratto",
+    "lemma": "estratto",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Cavoit{e}",
+        "voce": "Cavoite",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "cavoite"
+        ]
+      },
+      {
+        "grafia": "sciuppoit{e}",
+        "voce": "sciuppoite",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "sciuppoite"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 301,
+    "testo_libro": "estratto _Cavoit{e}, sciuppoit{e}_."
+  },
+  {
+    "id": "estratto-2",
+    "lemma": "estratto",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Estratt{e}",
+        "voce": "Estratte",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "estratte"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 301,
+    "testo_libro": "estratto _Estratt{e}_."
+  },
+  {
+    "id": "estrema-unzione",
+    "lemma": "Estrema unzione",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Ugghi{e}sand{e}",
+        "voce": "Ugghiesande",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "ugghie-sande"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 301,
+    "testo_libro": "Estrema unzione _Ugghi{e}sand{e}._"
+  },
+  {
+    "id": "estremità",
+    "lemma": "estremità",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Pond{e}",
+        "voce": "Ponde",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "ponde-1",
+          "ponde-2"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 301,
+    "testo_libro": "estremità _Pond{e}_."
+  },
+  {
+    "id": "estremità-di-sfilatino",
+    "lemma": "estremità di sfilatino",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Cuzz{e}tidd{e}",
+        "voce": "Cuzzetidde",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": []
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 301,
+    "testo_libro": "estremità di sfilatino _Cuzz{e}tidd{e}_."
+  },
+  {
+    "id": "estro",
+    "lemma": "estro",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Geni{e}",
+        "voce": "Genie",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "genie"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 301,
+    "testo_libro": "estro _Geni{e}._"
+  },
+  {
+    "id": "esumare",
+    "lemma": "esumare",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Sfussè",
+        "voce": "Sfussè",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "sfussè"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 301,
+    "testo_libro": "esumare _Sfussè_."
+  },
+  {
+    "id": "esumato",
+    "lemma": "esumato",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Sfussoit{e}",
+        "voce": "Sfussoite",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "sfussoite"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 301,
+    "testo_libro": "esumato _Sfussoit{e}_."
+  },
+  {
+    "id": "esumatore",
+    "lemma": "esumatore",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Sfussatour{e}",
+        "voce": "Sfussatoure",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "sfussatoure"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 301,
+    "testo_libro": "esumatore _Sfussatour{e}._"
+  },
+  {
+    "id": "esumazione",
+    "lemma": "esumazione",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Sfussatur{e}",
+        "voce": "Sfussature",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "sfussature"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 301,
+    "testo_libro": "esumazione _Sfussatur{e}_."
+  },
+  {
+    "id": "età",
+    "lemma": "età",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Dietait{e}",
+        "voce": "Dietaite",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "dietaite"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 301,
+    "testo_libro": "età _Dietait{e}_."
+  },
+  {
+    "id": "eterno-padre",
+    "lemma": "eterno Padre",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Padretern{e}",
+        "voce": "Padreterne",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "padreterne"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 301,
+    "testo_libro": "eterno Padre _Padretern{e}._"
+  },
+  {
+    "id": "eterno-riposo",
+    "lemma": "eterno riposo",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "R{e}quiammatern{e}",
+        "voce": "Requiammaterne",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "requiammaterne"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 301,
+    "testo_libro": "eterno riposo _R{e}quiammatern{e}._"
+  },
+  {
+    "id": "etichetta",
+    "lemma": "etichetta",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Cart{e}lloin{e}",
+        "voce": "Cartelloine",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "cartelloine"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 301,
+    "testo_libro": "etichetta _Cart{e}lloin{e}._"
+  },
+  {
+    "id": "ettaro",
+    "lemma": "ettaro",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Ètt{e}r{e}",
+        "voce": "Èttere",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "èttere"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 301,
+    "testo_libro": "ettaro _Ètt{e}r{e}_."
+  },
+  {
+    "id": "ettore",
+    "lemma": "Ettore",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Ett{e}riucc{e}",
+        "voce": "Etteriucce",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "etteriucce"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 302,
+    "testo_libro": "Ettore _Ett{e}riucc{e}_."
+  },
+  {
+    "id": "euforia",
+    "lemma": "euforia",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Sfazi{e}",
+        "voce": "Sfazie",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "sfazie"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 302,
+    "testo_libro": "euforia _Sfazi{e}_."
+  },
+  {
+    "id": "euforia-fanciullesca",
+    "lemma": "euforia fanciullesca",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Jòch{e}l{e}",
+        "voce": "Jòchele",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "jòchele"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 302,
+    "testo_libro": "euforia fanciullesca _Jòch{e}l{e}_."
+  },
+  {
+    "id": "eustachio",
+    "lemma": "Eustachio",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Ustacchi{e}",
+        "voce": "Ustacchie",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "ustacchie"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 302,
+    "testo_libro": "Eustachio _Ustacchi{e}_."
+  },
+  {
+    "id": "evadere",
+    "lemma": "evadere",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Scapparsinn{e}",
+        "voce": "Scapparsinne",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "scapparsinne"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 302,
+    "testo_libro": "evadere _Scapparsinn{e}_."
+  },
+  {
+    "id": "evangelico",
+    "lemma": "evangelico",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Evang{e}list{e}",
+        "voce": "Evangeliste",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "evangeliste"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 302,
+    "testo_libro": "evangelico _Evang{e}list{e}_."
+  },
+  {
+    "id": "evangelista",
+    "lemma": "evangelista",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Evang{e}list{e}",
+        "voce": "Evangeliste",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "evangeliste"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 302,
+    "testo_libro": "evangelista _Evang{e}list{e}_."
+  },
+  {
+    "id": "evaporare",
+    "lemma": "evaporare",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Svapurij{e}",
+        "voce": "Svapurije",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "svapurije"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 302,
+    "testo_libro": "evaporare _Svapurij{e}_."
+  },
+  {
+    "id": "evaporato",
+    "lemma": "evaporato",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Svapuroit{e}",
+        "voce": "Svapuroite",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": []
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 302,
+    "testo_libro": "evaporato _Svapuroit{e}._"
+  },
+  {
+    "id": "evaso",
+    "lemma": "evaso",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Scappoit{e}",
+        "voce": "Scappoite",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": []
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 302,
+    "testo_libro": "evaso _Scappoit{e}_."
+  },
+  {
+    "id": "evento",
+    "lemma": "evento",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Fatt{e}",
+        "voce": "Fatte",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "fatte"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 302,
+    "testo_libro": "evento _Fatt{e}_."
+  },
+  {
+    "id": "evidente",
+    "lemma": "evidente",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Lamband{e}",
+        "voce": "Lambande",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "lambande"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 302,
+    "testo_libro": "evidente _Lamband{e}_."
+  },
+  {
+    "id": "evidentemente",
+    "lemma": "evidentemente",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Eccetest{e}",
+        "voce": "Ecceteste",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "ecceteste"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 302,
+    "testo_libro": "evidentemente _Eccetest{e}_."
+  },
+  {
+    "id": "evirare",
+    "lemma": "evirare",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Castrè",
+        "voce": "Castrè",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "castrè"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 302,
+    "testo_libro": "evirare _Castrè_."
+  },
+  {
+    "id": "evirato",
+    "lemma": "evirato",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Castroit{e}",
+        "voce": "Castroite",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "castroite"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 302,
+    "testo_libro": "evirato _Castroit{e}_."
+  },
+  {
+    "id": "evitare",
+    "lemma": "evitare",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Gav{e}tè",
+        "voce": "Gavetè",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "gàvete",
+          "gavetè-1"
+        ]
+      },
+      {
+        "grafia": "scambè",
+        "voce": "scambè",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "scambè"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 302,
+    "testo_libro": "evitare _Gav{e}tè, scambè_."
+  },
+  {
+    "id": "evviva",
+    "lemma": "evviva!",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Ebbiv{e}!",
+        "voce": "Ebbive!",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "ebbive"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 302,
+    "testo_libro": "evviva! _Ebbiv{e}!_"
+  },
+  {
+    "id": "exclaustrarsi",
+    "lemma": "exclaustrarsi",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Sfratars{e}",
+        "voce": "Sfratarse",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "sfratarse"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 302,
+    "testo_libro": "exclaustrarsi _Sfratars{e}_."
+  },
+  {
+    "id": "exclaustrato",
+    "lemma": "exclaustrato",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Sfratoit{e}",
+        "voce": "Sfratoite",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": []
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 302,
+    "testo_libro": "exclaustrato _Sfratoit{e}_."
+  },
+  {
+    "id": "ezechiele",
+    "lemma": "Ezechiele",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Zacchill{e}",
+        "voce": "Zacchille",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "zacchille"
+        ]
+      },
+      {
+        "grafia": "Z{e}chill{e}",
+        "voce": "Zechille",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "zechille"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 302,
+    "testo_libro": "Ezechiele _Zacchill{e}, Z{e}chill{e}_."
+  }
+]

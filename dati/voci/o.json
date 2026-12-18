@@ -1,0 +1,1712 @@
+[
+  {
+    "id": "ò-1",
+    "lemma": "ò",
+    "grafia": "ò",
+    "omografo": 1,
+    "categoria": "v.",
+    "etimologia": {
+      "testo": "voce del _v._ avere",
+      "da_voci": []
+    },
+    "significati": [
+      "Ha"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "espressione",
+        "dialetto": "_Ò ditt{e}_",
+        "italiano": "ha detto"
+      }
+    ],
+    "rimandi": [],
+    "pagina": 161,
+    "testo_libro": "ò^1 _v._ (voce del _v._ avere) Ha || _Ò ditt{e}:_ ha detto."
+  },
+  {
+    "id": "ò-2",
+    "lemma": "ò",
+    "grafia": "ò",
+    "omografo": 2,
+    "categoria": "v.",
+    "etimologia": {
+      "testo": "voce del _v._ essere",
+      "da_voci": []
+    },
+    "significati": [
+      "È"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "espressione",
+        "dialetto": "_Ò sciut{e}_",
+        "italiano": "è andato"
+      },
+      {
+        "tipo": "espressione",
+        "dialetto": "_Ò stoit{e}_",
+        "italiano": "è stato"
+      }
+    ],
+    "rimandi": [],
+    "pagina": 161,
+    "testo_libro": "ò^2 _v._ (voce del _v._ essere) È || _Ò sciut{e}:_ è andato; _Ò stoit{e}:_ è stato."
+  },
+  {
+    "id": "òbbeche",
+    "lemma": "òbbeche",
+    "grafia": "òbb{e}ch{e}",
+    "omografo": null,
+    "categoria": "arc.",
+    "etimologia": null,
+    "significati": [],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "forma_arcaica",
+        "voce": "òbbleghe",
+        "grafia": "òbbl{e}gh{e}"
+      }
+    ],
+    "pagina": 161,
+    "testo_libro": "òbb{e}ch{e} _arc._ di _òbbl{e}gh{e}_."
+  },
+  {
+    "id": "òbbleghe",
+    "lemma": "òbbleghe",
+    "grafia": "òbbl{e}gh{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _obligare_",
+      "da_voci": []
+    },
+    "significati": [
+      "Obbligazione, gratitudine"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "espressione",
+        "dialetto": "_T{e}n{e}j{e} l’òbbl{e}gh{e}_",
+        "italiano": "essere in obbligo"
+      },
+      {
+        "tipo": "espressione",
+        "dialetto": "_Luè l’òbbl{e}gh{e}_",
+        "italiano": "disobbligarsi"
+      },
+      {
+        "tipo": "espressione",
+        "dialetto": "_Assij{e} for{e} òbbl{e}gh{e}_",
+        "italiano": "ricompensare o ricambiare il favore ricevuto"
+      },
+      {
+        "tipo": "espressione",
+        "dialetto": "_S{e} d{e}ich{e} grazi{e}, ghess{e} for’òbbl{e}gh{e}_",
+        "italiano": "non ti ringrazio per rimanere obbligato nei tuoi confronti"
+      }
+    ],
+    "rimandi": [],
+    "pagina": 161,
+    "testo_libro": "òbbl{e}gh{e} _s.m._ (lat. _obligare_) Obbligazione, gratitudine || _T{e}n{e}j{e} l’òbbl{e}gh{e}:_ essere in obbligo; _Luè l’òbbl{e}gh{e}:_ disobbligarsi; _Assij{e} for{e} òbbl{e}gh{e}:_ ricompensare o ricambiare il favore ricevuto; _S{e} d{e}ich{e} grazi{e}, ghess{e} for’òbbl{e}gh{e}:_ non ti ringrazio per rimanere obbligato nei tuoi confronti."
+  },
+  {
+    "id": "obboise",
+    "lemma": "obboise",
+    "grafia": "obbois{e}",
+    "omografo": null,
+    "categoria": "agg.",
+    "etimologia": {
+      "testo": "lat. _obesum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Panciuto, obeso"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 161,
+    "testo_libro": "obbois{e} _agg._ (lat. _obesum_) Panciuto, obeso."
+  },
+  {
+    "id": "occhialoire",
+    "lemma": "occhialoire",
+    "grafia": "occhialoir{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _occhioil{e}_",
+      "da_voci": [
+        "occhioile"
+      ]
+    },
+    "significati": [
+      "Venditore e riparatore di occhiali"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 161,
+    "testo_libro": "occhialoir{e} _s.m._ (da _occhioil{e}_) Venditore e riparatore di occhiali."
+  },
+  {
+    "id": "òcchiere",
+    "lemma": "òcchiere",
+    "grafia": "òcchi{e}r{e}",
+    "omografo": null,
+    "categoria": "pl.",
+    "etimologia": null,
+    "significati": [],
+    "fraseologia": [
+      {
+        "tipo": "proverbio",
+        "dialetto": "_Pr{e}im{e} ca goun{e} trois{e} a cast{e}, cìch{e}l{e} l’òcchi{e}r{e}_",
+        "italiano": null
+      },
+      {
+        "tipo": "proverbio",
+        "dialetto": "_Chi soip{e} legg{e} e scriv{e}, t{e}n{e} quatt’òcchi{e}r{e}_",
+        "italiano": null
+      }
+    ],
+    "rimandi": [
+      {
+        "tipo": "plurale",
+        "voce": "ucchie",
+        "grafia": "ucchi{e}"
+      }
+    ],
+    "pagina": 161,
+    "testo_libro": "òcchi{e}r{e} _pl._ di _ucchi{e}_ || _prov.: Pr{e}im{e} ca goun{e} trois{e} a cast{e}, cìch{e}l{e} l’òcchi{e}r{e}; Chi soip{e} legg{e} e scriv{e}, t{e}n{e} quatt’òcchi{e}r{e}_."
+  },
+  {
+    "id": "occhierosse",
+    "lemma": "occhierosse",
+    "grafia": "occhi{e}ross{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": null,
+    "significati": [
+      "Varietà di mandorla"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 161,
+    "testo_libro": "occhi{e}ross{e} _s.f._ Varietà di mandorla."
+  },
+  {
+    "id": "occhioile",
+    "lemma": "occhioile",
+    "grafia": "occhioil{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _òcchi{e}r{e}_",
+      "da_voci": [
+        "òcchiere"
+      ]
+    },
+    "significati": [
+      "Occhiali, lenti"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 161,
+    "testo_libro": "occhioil{e} _s.m._ (da _òcchi{e}r{e}_) Occhiali, lenti."
+  },
+  {
+    "id": "odie",
+    "lemma": "odie",
+    "grafia": "odi{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _odium_",
+      "da_voci": []
+    },
+    "significati": [
+      "Odio, avversione"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 161,
+    "testo_libro": "odi{e} _s.m._ (lat. _odium_) Odio, avversione."
+  },
+  {
+    "id": "offenne",
+    "lemma": "offenne",
+    "grafia": "offenn{e}",
+    "omografo": null,
+    "categoria": "v.",
+    "etimologia": {
+      "testo": "lat. _offendere_",
+      "da_voci": []
+    },
+    "significati": [
+      "Offendere"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 161,
+    "testo_libro": "offenn{e} _v._ (lat. _offendere_) Offendere."
+  },
+  {
+    "id": "òffete",
+    "lemma": "Òffete",
+    "grafia": "Òff{e}t{e}",
+    "omografo": null,
+    "categoria": "n.pr.",
+    "etimologia": {
+      "testo": "lat. _Aufidum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Ofanto"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "espressione",
+        "dialetto": "_S{e} froich{e} l’Òff{e}t{e} ch{e} tutt{e} ’u Crapell{e}_",
+        "italiano": "mangia tutto ciò che si produce sulle sponde dell’Ofanto e del Carapelle (fame da lupo)"
+      }
+    ],
+    "rimandi": [],
+    "pagina": 161,
+    "testo_libro": "Òff{e}t{e} _n.pr._ (lat. _Aufidum_) Ofanto || _S{e} froich{e} l’Òff{e}t{e} ch{e} tutt{e} ’u Crapell{e}:_ mangia tutto ciò che si produce sulle sponde dell’Ofanto e del Carapelle (fame da lupo)."
+  },
+  {
+    "id": "offoise",
+    "lemma": "offoise",
+    "grafia": "offois{e}",
+    "omografo": null,
+    "categoria": "agg.",
+    "etimologia": {
+      "testo": "da _offenn{e}_",
+      "da_voci": [
+        "offenne"
+      ]
+    },
+    "significati": [
+      "Paralitico"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 161,
+    "testo_libro": "offois{e} _agg._ (da _offenn{e}_) Paralitico."
+  },
+  {
+    "id": "ofoine",
+    "lemma": "ofoine",
+    "grafia": "ofoin{e}",
+    "omografo": null,
+    "categoria": "agg.",
+    "etimologia": {
+      "testo": "sp. _ufano_",
+      "da_voci": []
+    },
+    "significati": [
+      "Vanitoso"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 161,
+    "testo_libro": "ofoin{e} _agg._ (sp. _ufano_) Vanitoso."
+  },
+  {
+    "id": "ogne-1",
+    "lemma": "ogne",
+    "grafia": "ogn{e}",
+    "omografo": 1,
+    "categoria": "agg. e pron.",
+    "etimologia": {
+      "testo": "lat. _omnem_",
+      "da_voci": []
+    },
+    "significati": [
+      "Ogni, ciascuno"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 161,
+    "testo_libro": "ogn{e}^1 _agg._ e _pron._ (lat. _omnem_) Ogni, ciascuno."
+  },
+  {
+    "id": "ogne-2",
+    "lemma": "ogne",
+    "grafia": "ogn{e}",
+    "omografo": 2,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "lat. _unculam_",
+      "da_voci": []
+    },
+    "significati": [
+      "Unghia"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 161,
+    "testo_libro": "ogn{e}^2 _s.f._ (lat. _unculam_) Unghia."
+  },
+  {
+    "id": "ogne-anne",
+    "lemma": "ogne anne",
+    "grafia": "ogne ann{e}",
+    "omografo": null,
+    "categoria": "avv.",
+    "etimologia": null,
+    "significati": [
+      "Annualmente"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 161,
+    "testo_libro": "ogne ann{e} _avv._ Annualmente."
+  },
+  {
+    "id": "ognegoune",
+    "lemma": "ognegoune",
+    "grafia": "ognegoun{e}",
+    "omografo": null,
+    "categoria": "pron.",
+    "etimologia": {
+      "testo": "da _ogn{e}_+_goun{e}_",
+      "da_voci": [
+        "ogne",
+        "goune"
+      ]
+    },
+    "significati": [
+      "Ognuno"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 161,
+    "testo_libro": "ognegoun{e} _pron._ (da _ogn{e}_+_goun{e}_) Ognuno."
+  },
+  {
+    "id": "ogne-jurne",
+    "lemma": "ogne jurne",
+    "grafia": "ogne jurn{e}",
+    "omografo": null,
+    "categoria": "avv.",
+    "etimologia": null,
+    "significati": [
+      "Quotidianamente"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 161,
+    "testo_libro": "ogne jurn{e} _avv._ Quotidianamente."
+  },
+  {
+    "id": "ogne-maise",
+    "lemma": "ogne maise",
+    "grafia": "ogne mais{e}",
+    "omografo": null,
+    "categoria": "avv.",
+    "etimologia": null,
+    "significati": [
+      "Mensilmente"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 161,
+    "testo_libro": "ogne mais{e} _avv._ Mensilmente."
+  },
+  {
+    "id": "ogne-ndande",
+    "lemma": "ogne ’ndande",
+    "grafia": "ogne ’ndand{e}",
+    "omografo": null,
+    "categoria": "avv.",
+    "etimologia": null,
+    "significati": [
+      "Saltuariamente"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 161,
+    "testo_libro": "ogne ’ndand{e} _avv._ Saltuariamente."
+  },
+  {
+    "id": "ogne-oure",
+    "lemma": "ogne oure",
+    "grafia": "ogne our{e}",
+    "omografo": null,
+    "categoria": "avv.",
+    "etimologia": null,
+    "significati": [
+      "Di ora in ora"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 161,
+    "testo_libro": "ogne our{e} _avv._ Di ora in ora."
+  },
+  {
+    "id": "ògnere",
+    "lemma": "ògnere",
+    "grafia": "ògn{e}r{e}",
+    "omografo": null,
+    "categoria": "pl.",
+    "etimologia": null,
+    "significati": [],
+    "fraseologia": [
+      {
+        "tipo": "espressione",
+        "dialetto": "_All{e}ccars{e} l’ògn{e}r{e}_",
+        "italiano": "leccarsi le dita"
+      }
+    ],
+    "rimandi": [
+      {
+        "tipo": "plurale",
+        "voce": "ogne",
+        "grafia": "ogn{e}^2"
+      }
+    ],
+    "pagina": 161,
+    "testo_libro": "ògn{e}r{e} _pl._ di _ogn{e}^2_ || _All{e}ccars{e} l’ògn{e}r{e}:_ leccarsi le dita."
+  },
+  {
+    "id": "oiche",
+    "lemma": "oiche",
+    "grafia": "oich{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _acus_",
+      "da_voci": []
+    },
+    "significati": [
+      "Ago"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "espressione",
+        "dialetto": "_Oich{e} sacuroil{e}_",
+        "italiano": "grosso ago per cucire sacchi di juta"
+      },
+      {
+        "tipo": "espressione",
+        "dialetto": "_Dall’oich{e} fingh’au feil{e}_",
+        "italiano": "aver bisogno di ogni cosa"
+      },
+      {
+        "tipo": "proverbio",
+        "dialetto": "_L’oich{e} è p{e}cc{e}nunn{e}, ma p{e}s{e} assè_",
+        "italiano": null
+      },
+      {
+        "tipo": "proverbio",
+        "dialetto": "_L’oich{e} gaj{e} zappa sord{e}_",
+        "italiano": null
+      }
+    ],
+    "rimandi": [],
+    "pagina": 161,
+    "testo_libro": "oich{e} _s.m._ (lat. _acus_) Ago || _Oich{e} sacuroil{e}:_ grosso ago per cucire sacchi di juta; _Dall’oich{e} fingh’au feil{e}:_ aver bisogno di ogni cosa || _prov.: L’oich{e} è p{e}cc{e}nunn{e}, ma p{e}s{e} assè; L’oich{e} gaj{e} zappa sord{e}_."
+  },
+  {
+    "id": "òine",
+    "lemma": "òine",
+    "grafia": "òin{e}",
+    "omografo": null,
+    "categoria": "avv.",
+    "etimologia": {
+      "testo": "fr. ant. _oil_",
+      "da_voci": []
+    },
+    "significati": [
+      "Sì, va bene"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 161,
+    "testo_libro": "òin{e} _avv._ (fr. ant. _oil_) Sì, va bene."
+  },
+  {
+    "id": "oipe",
+    "lemma": "oipe",
+    "grafia": "oip{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "lat. _apem_",
+      "da_voci": []
+    },
+    "significati": [
+      "Ape"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 161,
+    "testo_libro": "oip{e} _s.f._ (lat. _apem_) Ape."
+  },
+  {
+    "id": "olimbie",
+    "lemma": "Olimbie",
+    "grafia": "Olimbi{e}",
+    "omografo": null,
+    "categoria": "n.pr.",
+    "etimologia": {
+      "testo": "gr. _olympos_",
+      "da_voci": []
+    },
+    "significati": [
+      "Olimpia"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 161,
+    "testo_libro": "Olimbi{e} _n.pr._ (gr. _olympos_) Olimpia."
+  },
+  {
+    "id": "ondulazzione",
+    "lemma": "ondulazzione",
+    "grafia": "ondulazzion{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "da _ondulè_",
+      "da_voci": [
+        "ondulè"
+      ]
+    },
+    "significati": [
+      "Arricciatura di capelli"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 161,
+    "testo_libro": "ondulazzion{e} _s.f._ (da _ondulè_) Arricciatura di capelli."
+  },
+  {
+    "id": "ondulè",
+    "lemma": "ondulè",
+    "grafia": "ondulè",
+    "omografo": null,
+    "categoria": "v.",
+    "etimologia": {
+      "testo": "lat. _undulare_",
+      "da_voci": []
+    },
+    "significati": [
+      "Arricciare i capelli, ondulare"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 161,
+    "testo_libro": "ondulè _v._ (lat. _undulare_) Arricciare i capelli, ondulare."
+  },
+  {
+    "id": "onduloite",
+    "lemma": "onduloite",
+    "grafia": "onduloit{e}",
+    "omografo": null,
+    "categoria": "agg.",
+    "etimologia": {
+      "testo": "da _ondulè_",
+      "da_voci": [
+        "ondulè"
+      ]
+    },
+    "significati": [
+      "Ondulato"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 161,
+    "testo_libro": "onduloit{e} _agg._ (da _ondulè_) Ondulato."
+  },
+  {
+    "id": "onestità",
+    "lemma": "onestità",
+    "grafia": "onestità",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "lat. _honestatem_",
+      "da_voci": []
+    },
+    "significati": [
+      "Rettitudine"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 161,
+    "testo_libro": "onestità _s.f._ (lat. _honestatem_) Rettitudine."
+  },
+  {
+    "id": "onge",
+    "lemma": "onge",
+    "grafia": "ong{e}",
+    "omografo": null,
+    "categoria": "v.",
+    "etimologia": {
+      "testo": "lat. _ungere_",
+      "da_voci": []
+    },
+    "significati": [
+      "Ungere",
+      "Pagare sottomano per un favore",
+      "Bastonare (anche: _gong{e}_)"
+    ],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "variante",
+        "voce": "gonge",
+        "grafia": "gong{e}"
+      }
+    ],
+    "pagina": 161,
+    "testo_libro": "ong{e} _v._ (lat. _ungere_) Ungere; Pagare sottomano per un favore; Bastonare (anche: _gong{e}_)."
+  },
+  {
+    "id": "onne",
+    "lemma": "onne",
+    "grafia": "onn{e}",
+    "omografo": null,
+    "categoria": "v.",
+    "etimologia": {
+      "testo": "voce arc. dei _v._ essere e avere",
+      "da_voci": []
+    },
+    "significati": [
+      "Sono",
+      "Hanno"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "espressione",
+        "dialetto": "_Non c{e} n’onn{e} chiù_",
+        "italiano": "non ce ne sono più"
+      },
+      {
+        "tipo": "espressione",
+        "dialetto": "_Onn{e} avout{e}_",
+        "italiano": "hanno avuto"
+      },
+      {
+        "tipo": "espressione",
+        "dialetto": "_Onn{e} doit{e}_",
+        "italiano": "hanno dato"
+      }
+    ],
+    "rimandi": [],
+    "pagina": 161,
+    "testo_libro": "onn{e} _v._ (voce arc. dei _v._ essere e avere) Sono; Hanno || _Non c{e} n’onn{e} chiù:_ non ce ne sono più; _Onn{e} avout{e}:_ hanno avuto; _Onn{e} doit{e}:_ hanno dato."
+  },
+  {
+    "id": "onoroite",
+    "lemma": "onoroite",
+    "grafia": "onoroit{e}",
+    "omografo": null,
+    "categoria": "agg.",
+    "etimologia": {
+      "testo": "da _onour{e}_",
+      "da_voci": [
+        "onoure"
+      ]
+    },
+    "significati": [
+      "Onorata/o"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 161,
+    "testo_libro": "onoroit{e} _agg._ (da _onour{e}_) Onorata/o."
+  },
+  {
+    "id": "onoure",
+    "lemma": "onoure",
+    "grafia": "onour{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "lat. _honorem_",
+      "da_voci": []
+    },
+    "significati": [
+      "Onore, decoro"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "espressione",
+        "dialetto": "_Scij{e} a bij{e} d’onour{e}_",
+        "italiano": "visita dei parenti stretti di un giovane a quelli della ragazza per chiederne ufficialmente la mano (letter.: andare per la via dell’onore)"
+      }
+    ],
+    "rimandi": [],
+    "pagina": 161,
+    "testo_libro": "onour{e} _s.f._ (lat. _honorem_) Onore, decoro || _Scij{e} a bij{e} d’onour{e}:_ visita dei parenti stretti di un giovane a quelli della ragazza per chiederne ufficialmente la mano (letter.: andare per la via dell’onore)."
+  },
+  {
+    "id": "onze",
+    "lemma": "onze",
+    "grafia": "onz{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "lat. _unciam_",
+      "da_voci": []
+    },
+    "significati": [
+      "Oncia (anche: _gonz{e}_)"
+    ],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "variante",
+        "voce": "gonze",
+        "grafia": "gonz{e}"
+      }
+    ],
+    "pagina": 161,
+    "testo_libro": "onz{e} _s.f._ (lat. _unciam_) Oncia (anche: _gonz{e}_)."
+  },
+  {
+    "id": "operazzione",
+    "lemma": "operazzione",
+    "grafia": "operazzion{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "lat. _operari_",
+      "da_voci": []
+    },
+    "significati": [
+      "Intervento chirurgico"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 161,
+    "testo_libro": "operazzion{e} _s.f._ (lat. _operari_) Intervento chirurgico."
+  },
+  {
+    "id": "operettiste",
+    "lemma": "operettiste",
+    "grafia": "operettist{e}",
+    "omografo": null,
+    "categoria": "s.",
+    "etimologia": {
+      "testo": "da _opr{e}_",
+      "da_voci": [
+        "opre"
+      ]
+    },
+    "significati": [
+      "Cantante lirico"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 161,
+    "testo_libro": "operettist{e} _s._ (da _opr{e}_) Cantante lirico."
+  },
+  {
+    "id": "opre",
+    "lemma": "opre",
+    "grafia": "opr{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "lat. _operam_",
+      "da_voci": []
+    },
+    "significati": [
+      "Opera lirica",
+      "Lite, questione"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "espressione",
+        "dialetto": "_Opr{e} d’i poup{e}_",
+        "italiano": "teatro dei burattini"
+      },
+      {
+        "tipo": "espressione",
+        "dialetto": "_Fè l’opr{e}_",
+        "italiano": "litigare con molto chiasso"
+      }
+    ],
+    "rimandi": [],
+    "pagina": 161,
+    "testo_libro": "opr{e} _s.f._ (lat. _operam_) Opera lirica; Lite, questione || _Opr{e} d’i poup{e}:_ teatro dei burattini; _Fè l’opr{e}:_ litigare con molto chiasso."
+  },
+  {
+    "id": "oramè",
+    "lemma": "oramè",
+    "grafia": "oramè",
+    "omografo": null,
+    "categoria": "avv.",
+    "etimologia": {
+      "testo": "da _our{e}_+_mè_",
+      "da_voci": [
+        "oure",
+        "mè"
+      ]
+    },
+    "significati": [
+      "Ormai"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 162,
+    "testo_libro": "oramè _avv._ (da _our{e}_+_mè_) Ormai."
+  },
+  {
+    "id": "orarie",
+    "lemma": "orarie",
+    "grafia": "orari{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": null,
+    "significati": [
+      "Tempo, momento, ora"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 162,
+    "testo_libro": "orari{e} _s.m._ Tempo, momento, ora."
+  },
+  {
+    "id": "orazzie",
+    "lemma": "Orazzie",
+    "grafia": "Orazzi{e}",
+    "omografo": null,
+    "categoria": "n.pr.",
+    "etimologia": {
+      "testo": "lat. _Horatium_",
+      "da_voci": []
+    },
+    "significati": [
+      "Orazio"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 162,
+    "testo_libro": "Orazzi{e} _n.pr._ (lat. _Horatium_) Orazio."
+  },
+  {
+    "id": "orchestre",
+    "lemma": "orchestre",
+    "grafia": "orchestr{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "gr. _orkestra_",
+      "da_voci": []
+    },
+    "significati": [
+      "Cassa armonica, palco per complesso bandistico"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 162,
+    "testo_libro": "orchestr{e} _s.f._ (gr. _orkestra_) Cassa armonica, palco per complesso bandistico."
+  },
+  {
+    "id": "òrdene",
+    "lemma": "òrdene",
+    "grafia": "òrd{e}n{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _ordinem_",
+      "da_voci": []
+    },
+    "significati": [
+      "Ordine, comando, assetto (anche: _gòrd{e}n{e}_ e _cumann{e}_)"
+    ],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "variante",
+        "voce": "gòrdene",
+        "grafia": "gòrd{e}n{e}"
+      },
+      {
+        "tipo": "variante",
+        "voce": "cumanne",
+        "grafia": "cumann{e}"
+      }
+    ],
+    "pagina": 162,
+    "testo_libro": "òrd{e}n{e} _s.m._ (lat. _ordinem_) Ordine, comando, assetto (anche: _gòrd{e}n{e}_ e _cumann{e}_)."
+  },
+  {
+    "id": "orèfece",
+    "lemma": "orèfece",
+    "grafia": "orèf{e}c{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _our{e}^2_",
+      "da_voci": [
+        "oure"
+      ]
+    },
+    "significati": [
+      "Orefice, orafo"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 162,
+    "testo_libro": "orèf{e}c{e} _s.m._ (da _our{e}^2_) Orefice, orafo."
+  },
+  {
+    "id": "organiste",
+    "lemma": "organiste",
+    "grafia": "organist{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _òrgh{e}n{e}_",
+      "da_voci": [
+        "òrghene"
+      ]
+    },
+    "significati": [
+      "Organista"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 162,
+    "testo_libro": "organist{e} _s.m._ (da _òrgh{e}n{e}_) Organista."
+  },
+  {
+    "id": "organze",
+    "lemma": "organze",
+    "grafia": "organz{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "fr. _organdi_ da _urgandisch,_ mercato cinese della seta",
+      "da_voci": []
+    },
+    "significati": [
+      "Organdis (tessuto di cotone leggero e trasparente ma rigido)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 162,
+    "testo_libro": "organz{e} _s.m._ (fr. _organdi_ da _urgandisch,_ mercato cinese della seta) Organdis (tessuto di cotone leggero e trasparente ma rigido)."
+  },
+  {
+    "id": "òrghene",
+    "lemma": "òrghene",
+    "grafia": "òrgh{e}n{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _organum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Organo"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 162,
+    "testo_libro": "òrgh{e}n{e} _s.m._ (lat. _organum_) Organo."
+  },
+  {
+    "id": "orleanze",
+    "lemma": "orleanze",
+    "grafia": "orleanz{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "fr. _orleans_",
+      "da_voci": []
+    },
+    "significati": [
+      "Orlansa (tessuto lucido e leggero di lana e cotone)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 162,
+    "testo_libro": "orleanz{e} _s.m._ (fr. _orleans_) Orlansa (tessuto lucido e leggero di lana e cotone)."
+  },
+  {
+    "id": "orlocie",
+    "lemma": "orlocie",
+    "grafia": "orloci{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _horologium_",
+      "da_voci": []
+    },
+    "significati": [
+      "Orologio (arc.: _arloci{e}_)"
+    ],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "forma_arcaica",
+        "voce": "arlocie",
+        "grafia": "arloci{e}"
+      }
+    ],
+    "pagina": 162,
+    "testo_libro": "orloci{e} _s.m._ (lat. _horologium_) Orologio (arc.: _arloci{e}_)."
+  },
+  {
+    "id": "orlocioire",
+    "lemma": "orlocioire",
+    "grafia": "orlocioir{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _orloci{e}_",
+      "da_voci": [
+        "orlocie"
+      ]
+    },
+    "significati": [
+      "Orologiaio (anche: _arlocioir{e}_)"
+    ],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "variante",
+        "voce": "arlocioire",
+        "grafia": "arlocioir{e}"
+      }
+    ],
+    "pagina": 162,
+    "testo_libro": "orlocioir{e} _s.m._ (da _orloci{e}_) Orologiaio (anche: _arlocioir{e}_)."
+  },
+  {
+    "id": "orroure",
+    "lemma": "orroure",
+    "grafia": "orrour{e}",
+    "omografo": null,
+    "categoria": "s.m. arc.",
+    "etimologia": {
+      "testo": "lat. _errorem_",
+      "da_voci": []
+    },
+    "significati": [
+      "Errore, sbaglio (anche: _arrour{e};_ mod.: _sbagli{e}_)"
+    ],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "variante",
+        "voce": "arroure",
+        "grafia": "arrour{e}"
+      },
+      {
+        "tipo": "variante",
+        "voce": "sbaglie",
+        "grafia": "sbagli{e}"
+      }
+    ],
+    "pagina": 162,
+    "testo_libro": "orrour{e} _s.m. arc._ (lat. _errorem_) Errore, sbaglio (anche: _arrour{e};_ mod.: _sbagli{e}_)."
+  },
+  {
+    "id": "òscene",
+    "lemma": "òscene",
+    "grafia": "òsc{e}n{e}",
+    "omografo": null,
+    "categoria": "agg.",
+    "etimologia": {
+      "testo": "gr. _oxinos_",
+      "da_voci": []
+    },
+    "significati": [
+      "Stanco, debilitato"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 162,
+    "testo_libro": "òsc{e}n{e} _agg._ (gr. _oxinos_) Stanco, debilitato."
+  },
+  {
+    "id": "oscure",
+    "lemma": "oscure",
+    "grafia": "oscur{e}",
+    "omografo": null,
+    "categoria": "agg.",
+    "etimologia": {
+      "testo": "lat. _obscurum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Scuro"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 162,
+    "testo_libro": "oscur{e} _agg._ (lat. _obscurum_) Scuro."
+  },
+  {
+    "id": "òssere",
+    "lemma": "òssere",
+    "grafia": "òss{e}r{e}",
+    "omografo": null,
+    "categoria": "pl.",
+    "etimologia": null,
+    "significati": [],
+    "fraseologia": [
+      {
+        "tipo": "espressione",
+        "dialetto": "_Damm{e} ’sti quatt’òss{e}r{e}_",
+        "italiano": "dammi la mano (perché voglio stringerla)"
+      }
+    ],
+    "rimandi": [
+      {
+        "tipo": "plurale",
+        "voce": "usse",
+        "grafia": "uss{e}"
+      }
+    ],
+    "pagina": 162,
+    "testo_libro": "òss{e}r{e} _pl._ di _uss{e}_ || _Damm{e} ’sti quatt’òss{e}r{e}:_ dammi la mano (perché voglio stringerla)."
+  },
+  {
+    "id": "ostie",
+    "lemma": "ostie",
+    "grafia": "osti{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "lat. _hostiam_",
+      "da_voci": []
+    },
+    "significati": [
+      "Ostia, particola",
+      "Cosa sottile come una fettina di prosciutto o salame"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 162,
+    "testo_libro": "osti{e} _s.f._ (lat. _hostiam_) Ostia, particola; Cosa sottile come una fettina di prosciutto o salame."
+  },
+  {
+    "id": "otre",
+    "lemma": "otre",
+    "grafia": "otr{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _utrem_",
+      "da_voci": []
+    },
+    "significati": [
+      "Otre"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 162,
+    "testo_libro": "otr{e} _s.m._ (lat. _utrem_) Otre."
+  },
+  {
+    "id": "ottaive",
+    "lemma": "ottaive",
+    "grafia": "ottaiv{e}",
+    "omografo": null,
+    "categoria": "agg.",
+    "etimologia": {
+      "testo": "da _Ottati,_ paese del Salento",
+      "da_voci": [
+        "Ottati"
+      ]
+    },
+    "significati": [
+      "Dottato (varietà di fico)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 162,
+    "testo_libro": "ottaiv{e} _agg._ (da _Ottati,_ paese del Salento) Dottato (varietà di fico)."
+  },
+  {
+    "id": "ottavarie",
+    "lemma": "ottavarie",
+    "grafia": "ottavari{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _ottoiv{e}_",
+      "da_voci": [
+        "ottoive"
+      ]
+    },
+    "significati": [
+      "Preghiera che si ripete per otto giorni"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 162,
+    "testo_libro": "ottavari{e} _s.m._ (da _ottoiv{e}_) Preghiera che si ripete per otto giorni."
+  },
+  {
+    "id": "ottavie",
+    "lemma": "Ottavie",
+    "grafia": "Ottavi{e}",
+    "omografo": null,
+    "categoria": "n.pr.",
+    "etimologia": {
+      "testo": "lat. _octavum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Ottavio"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 162,
+    "testo_libro": "Ottavi{e} _n.pr._ (lat. _octavum_) Ottavio."
+  },
+  {
+    "id": "otte",
+    "lemma": "otte",
+    "grafia": "ott{e}",
+    "omografo": null,
+    "categoria": "agg. num.",
+    "etimologia": {
+      "testo": "lat. _octo_",
+      "da_voci": []
+    },
+    "significati": [
+      "Otto (anche: _gott{e}_)"
+    ],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "variante",
+        "voce": "gotte",
+        "grafia": "gott{e}"
+      }
+    ],
+    "pagina": 162,
+    "testo_libro": "ott{e} _agg. num._ (lat. _octo_) Otto (anche: _gott{e}_)."
+  },
+  {
+    "id": "ottobbre",
+    "lemma": "ottobbre",
+    "grafia": "ottobbr{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _octobrem_",
+      "da_voci": []
+    },
+    "significati": [
+      "Ottobre"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 162,
+    "testo_libro": "ottobbr{e} _s.m._ (lat. _octobrem_) Ottobre."
+  },
+  {
+    "id": "ottoive",
+    "lemma": "ottoive",
+    "grafia": "ottoiv{e}",
+    "omografo": null,
+    "categoria": "s.f. e agg. num. ord.",
+    "etimologia": {
+      "testo": "lat. _octavum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Ottavo giorno dopo una data o una festa religiosa",
+      "Ottavo (anche: _uttoiv{e}_)"
+    ],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "variante",
+        "voce": "uttoive",
+        "grafia": "uttoiv{e}"
+      }
+    ],
+    "pagina": 162,
+    "testo_libro": "ottoiv{e} _s.f._ e _agg. num. ord._ (lat. _octavum_) Ottavo giorno dopo una data o una festa religiosa; Ottavo (anche: _uttoiv{e}_)."
+  },
+  {
+    "id": "ottomoine",
+    "lemma": "ottomoine",
+    "grafia": "ottomoin{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "tosc. _ottomanne_",
+      "da_voci": []
+    },
+    "significati": [
+      "Canapè con materasso e spalliera, utilizzabile come letto"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 162,
+    "testo_libro": "ottomoin{e} _s.m._ (tosc. _ottomanne_) Canapè con materasso e spalliera, utilizzabile come letto."
+  },
+  {
+    "id": "ottoune",
+    "lemma": "ottoune",
+    "grafia": "ottoun{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "ar. _latun_",
+      "da_voci": []
+    },
+    "significati": [
+      "Ottone"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "proverbio",
+        "dialetto": "_Chi non t{e}n{e} ottoun{e}, non pot{e} fè fibbi{e}_",
+        "italiano": null
+      }
+    ],
+    "rimandi": [],
+    "pagina": 162,
+    "testo_libro": "ottoun{e} _s.m._ (ar. _latun_) Ottone || _prov.: Chi non t{e}n{e} ottoun{e}, non pot{e} fè fibbi{e}_."
+  },
+  {
+    "id": "oue",
+    "lemma": "oue!",
+    "grafia": "ou{e}!",
+    "omografo": null,
+    "categoria": "escl.",
+    "etimologia": null,
+    "significati": [
+      "Ehi!"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 162,
+    "testo_libro": "ou{e}! _escl._ Ehi!"
+  },
+  {
+    "id": "oume",
+    "lemma": "oume",
+    "grafia": "oum{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _hominem_",
+      "da_voci": []
+    },
+    "significati": [
+      "Uomo, maschio",
+      "Persona seria (anche: _goum{e}_)"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "espressione",
+        "dialetto": "_Oum{e} d{e} pitt{e}, d{e} t{e}nout{e}, d{e} pussanz{e}_",
+        "italiano": "uomo dal carattere forte e serio"
+      },
+      {
+        "tipo": "proverbio",
+        "dialetto": "_Quann{e} l’oum{e} arr{e}iv{e} a c{e}nguand’ann{e}, ogne mat{e}in{e} s{e} galz{e} ch{e} nu malann{e}_",
+        "italiano": null
+      },
+      {
+        "tipo": "proverbio",
+        "dialetto": "_La m{e}gghi{e}ra sand{e} foic{e} l’oum{e} eremoit{e}_",
+        "italiano": null
+      },
+      {
+        "tipo": "proverbio",
+        "dialetto": "_Oum{e} d{e} voin{e}, cind{e} a carloin{e}_",
+        "italiano": null
+      }
+    ],
+    "rimandi": [
+      {
+        "tipo": "variante",
+        "voce": "goume",
+        "grafia": "goum{e}"
+      }
+    ],
+    "pagina": 162,
+    "testo_libro": "oum{e} _s.m._ (lat. _hominem_) Uomo, maschio; Persona seria (anche: _goum{e}_) || _Oum{e} d{e} pitt{e}, d{e} t{e}nout{e}, d{e} pussanz{e}:_ uomo dal carattere forte e serio || _prov.: Quann{e} l’oum{e} arr{e}iv{e} a c{e}nguand’ann{e}, ogne mat{e}in{e} s{e} galz{e} ch{e} nu malann{e}; La m{e}gghi{e}ra sand{e} foic{e} l’oum{e} eremoit{e}; Oum{e} d{e} voin{e}, cind{e} a carloin{e}_."
+  },
+  {
+    "id": "oume-de-sottai-casce",
+    "lemma": "oume de sott’ai casce",
+    "grafia": "oum{e} d{e} sott’ai casc{e}",
+    "omografo": null,
+    "categoria": "loc.",
+    "etimologia": {
+      "testo": "letter.: uomo tanto piccolo da potere infilarsi sotto una cassa",
+      "da_voci": []
+    },
+    "significati": [
+      "Ometto, bambino vestito da uomo"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 162,
+    "testo_libro": "oum{e} d{e} sott’ai casc{e} _loc._ (letter.: uomo tanto piccolo da potere infilarsi sotto una cassa) Ometto, bambino vestito da uomo."
+  },
+  {
+    "id": "oune",
+    "lemma": "oune",
+    "grafia": "oun{e}",
+    "omografo": null,
+    "categoria": "agg. num.",
+    "etimologia": {
+      "testo": "lat. _unum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Uno (anche: _goun{e}_)"
+    ],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "variante",
+        "voce": "goune",
+        "grafia": "goun{e}"
+      }
+    ],
+    "pagina": 162,
+    "testo_libro": "oun{e} _agg. num._ (lat. _unum_) Uno (anche: _goun{e}_)."
+  },
+  {
+    "id": "oure-1",
+    "lemma": "oure",
+    "grafia": "our{e}",
+    "omografo": 1,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "lat. _horam_",
+      "da_voci": []
+    },
+    "significati": [
+      "Ora"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "espressione",
+        "dialetto": "_Our{e} canòn{e}ch{e}_",
+        "italiano": "ore canoniche stabilite per la recita delle preghiere dell’ufficio dalle sei del mattino: _matutoin{e}, terz{e}, sest{e}, noun{e}, vindunour{e}, ’mmespr{e}, vindiquattour{e}, deour{e}_ (v. le singole voci; la più importante è l’ora nona, le tre pomeridiane, ora della morte di Cristo)"
+      }
+    ],
+    "rimandi": [],
+    "pagina": 162,
+    "testo_libro": "our{e}^1 _s.f._ (lat. _horam_) Ora || _Our{e} canòn{e}ch{e}:_ ore canoniche stabilite per la recita delle preghiere dell’ufficio dalle sei del mattino: _matutoin{e}, terz{e}, sest{e}, noun{e}, vindunour{e}, ’mmespr{e}, vindiquattour{e}, deour{e}_ (v. le singole voci; la più importante è l’ora nona, le tre pomeridiane, ora della morte di Cristo)."
+  },
+  {
+    "id": "oure-2",
+    "lemma": "oure",
+    "grafia": "our{e}",
+    "omografo": 2,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _aurum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Oro"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 162,
+    "testo_libro": "our{e}^2 _s.m._ (lat. _aurum_) Oro."
+  },
+  {
+    "id": "ousce",
+    "lemma": "ousce",
+    "grafia": "ousc{e}",
+    "omografo": null,
+    "categoria": "avv.",
+    "etimologia": {
+      "testo": "lat. _hodie_",
+      "da_voci": []
+    },
+    "significati": [
+      "Oggi (anche: _gousc{e}_)"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "espressione",
+        "dialetto": "_Ousc{e} nonn’aj{e} cume aijr{e}_",
+        "italiano": "oggi è un altro giorno"
+      }
+    ],
+    "rimandi": [
+      {
+        "tipo": "variante",
+        "voce": "gousce",
+        "grafia": "gousc{e}"
+      }
+    ],
+    "pagina": 162,
+    "testo_libro": "ousc{e} _avv._ (lat. _hodie_) Oggi (anche: _gousc{e}_) || _Ousc{e} nonn’aj{e} cume aijr{e}:_ oggi è un altro giorno."
+  },
+  {
+    "id": "oute",
+    "lemma": "oute",
+    "grafia": "out{e}",
+    "omografo": null,
+    "categoria": "agg. e avv.",
+    "etimologia": {
+      "testo": "ingl. _other_",
+      "da_voci": []
+    },
+    "significati": [
+      "Altro (anche nella forma _jout{e}_)"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "espressione",
+        "dialetto": "_Tu jout{e}_",
+        "italiano": "tu altro, anche tu"
+      },
+      {
+        "tipo": "espressione",
+        "dialetto": "_L’out{e} jurn{e}_",
+        "italiano": "ieri l’altro"
+      }
+    ],
+    "rimandi": [],
+    "pagina": 162,
+    "testo_libro": "out{e} _agg._ e _avv._ (ingl. _other_) Altro (anche nella forma _jout{e}_) || _Tu jout{e}:_ tu altro, anche tu; _L’out{e} jurn{e}:_ ieri l’altro."
+  },
+  {
+    "id": "oute-ca",
+    "lemma": "oute ca",
+    "grafia": "out{e} ca",
+    "omografo": null,
+    "categoria": "loc.",
+    "etimologia": null,
+    "significati": [
+      "Altro che, fuori che"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 162,
+    "testo_libro": "out{e} ca _loc._ Altro che, fuori che."
+  },
+  {
+    "id": "ovarole",
+    "lemma": "ovarole",
+    "grafia": "ovarol{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "da _ov{e}_",
+      "da_voci": [
+        "ove"
+      ]
+    },
+    "significati": [
+      "Ovaia delle galline (anche: _uvarol{e}_)"
+    ],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "variante",
+        "voce": "uvarole",
+        "grafia": "uvarol{e}"
+      }
+    ],
+    "pagina": 162,
+    "testo_libro": "ovarol{e} _s.f._ (da _ov{e}_) Ovaia delle galline (anche: _uvarol{e}_)."
+  },
+  {
+    "id": "ove",
+    "lemma": "ove",
+    "grafia": "ov{e}",
+    "omografo": null,
+    "categoria": "pl.",
+    "etimologia": null,
+    "significati": [],
+    "fraseologia": [
+      {
+        "tipo": "proverbio",
+        "dialetto": "_L’ov{e} ca non s{e} màng{e}n{e} a Pasqu{e}, non s{e} màng{e}n{e} chiù_",
+        "italiano": null
+      },
+      {
+        "tipo": "proverbio",
+        "dialetto": "_L’ov{e} d’i mòn{e}ch{e}: bell{e}, gross{e}, fresk{e} e m{e}rcoit{e}_",
+        "italiano": null
+      },
+      {
+        "tipo": "proverbio",
+        "dialetto": "_I parol{e} sò scorz{e} d’ov{e}_",
+        "italiano": null
+      }
+    ],
+    "rimandi": [
+      {
+        "tipo": "plurale",
+        "voce": "uve",
+        "grafia": "uv{e}"
+      }
+    ],
+    "pagina": 162,
+    "testo_libro": "ov{e} _pl._ di _uv{e}_ || _prov.: L’ov{e} ca non s{e} màng{e}n{e} a Pasqu{e}, non s{e} màng{e}n{e} chiù; L’ov{e} d’i mòn{e}ch{e}: bell{e}, gross{e}, fresk{e} e m{e}rcoit{e}; I parol{e} sò scorz{e} d’ov{e}._"
+  },
+  {
+    "id": "ovoile",
+    "lemma": "ovoile",
+    "grafia": "ovoil{e}",
+    "omografo": null,
+    "categoria": "agg.",
+    "etimologia": {
+      "testo": "da _ov{e}_",
+      "da_voci": [
+        "ove"
+      ]
+    },
+    "significati": [
+      "Ovale"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 162,
+    "testo_libro": "ovoil{e} _agg._ (da _ov{e}_) Ovale."
+  },
+  {
+    "id": "ozze",
+    "lemma": "ozze",
+    "grafia": "ozz{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "gr. _ozos_",
+      "da_voci": []
+    },
+    "significati": [
+      "Pezzo di legno che ferma ciascun lato del collare del cavallo al carro"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 162,
+    "testo_libro": "ozz{e} _s.m._(gr. _ozos_) Pezzo di legno che ferma ciascun lato del collare del cavallo al carro."
+  },
+  {
+    "id": "òzzeme",
+    "lemma": "òzzeme",
+    "grafia": "òzz{e}m{e}",
+    "omografo": null,
+    "categoria": "s.m. arc.",
+    "etimologia": {
+      "testo": "gr. _oziumon_",
+      "da_voci": []
+    },
+    "significati": [
+      "Basilico in pianticella"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 162,
+    "testo_libro": "òzz{e}m{e} _s.m. arc._ (gr. _oziumon_) Basilico in pianticella."
+  }
+]

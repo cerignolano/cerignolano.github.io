@@ -1,0 +1,6699 @@
+[
+  {
+    "id": "va-bene",
+    "lemma": "va bene!",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Joul{e}!",
+        "voce": "Joule!",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "joule"
+        ]
+      },
+      {
+        "grafia": "s{e}in{e}!",
+        "voce": "seine!",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "seine"
+        ]
+      },
+      {
+        "grafia": "vabbun{e}!",
+        "voce": "vabbune!",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "vabbune"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 390,
+    "testo_libro": "va bene! _Joul{e}!_, _s{e}in{e}!, vabbun{e}!_"
+  },
+  {
+    "id": "vacca",
+    "lemma": "vacca",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Vacch{e}",
+        "voce": "Vacche",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "vacche"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 390,
+    "testo_libro": "vacca _Vacch{e}_."
+  },
+  {
+    "id": "vaccariccia",
+    "lemma": "Vaccariccia",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Vaccarizz{e}",
+        "voce": "Vaccarizze",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "vaccarizze"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 390,
+    "testo_libro": "Vaccariccia _Vaccarizz{e}_."
+  },
+  {
+    "id": "vaccinazione",
+    "lemma": "vaccinazione",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "’Nnest{e}",
+        "voce": "’Nneste",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "nneste"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 390,
+    "testo_libro": "vaccinazione _’Nnest{e}._"
+  },
+  {
+    "id": "vacillare",
+    "lemma": "vacillare",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "’Mballariè",
+        "voce": "’Mballariè",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "mballariè"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 390,
+    "testo_libro": "vacillare _’Mballariè_."
+  },
+  {
+    "id": "vagabondo",
+    "lemma": "vagabondo",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Lazzaridd{e}",
+        "voce": "Lazzaridde",
+        "omografo": null,
+        "nota": "f.: _lazzaredd{e}_",
+        "forme": [
+          {
+            "tipo": "femminile",
+            "grafia": "lazzaredd{e}",
+            "voce": "lazzaredde"
+          }
+        ],
+        "id_voci": [
+          "lazzaridde"
+        ]
+      },
+      {
+        "grafia": "magabbond{e}",
+        "voce": "magabbonde",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "magabbonde"
+        ]
+      },
+      {
+        "grafia": "trusciand{e}",
+        "voce": "trusciande",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "trusciande"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 390,
+    "testo_libro": "vagabondo _Lazzaridd{e}_ (f.: _lazzaredd{e}_), _magabbond{e}, trusciand{e}_."
+  },
+  {
+    "id": "vagante",
+    "lemma": "vagante",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "D{e}mirt{e}",
+        "voce": "Demirte",
+        "omografo": null,
+        "nota": "f.: _d{e}mert{e}_",
+        "forme": [
+          {
+            "tipo": "femminile",
+            "grafia": "d{e}mert{e}",
+            "voce": "demerte"
+          }
+        ],
+        "id_voci": [
+          "demirte-1",
+          "demirte-2"
+        ]
+      },
+      {
+        "grafia": "spirt{e}",
+        "voce": "spirte",
+        "omografo": null,
+        "nota": "f.: _spert{e}_",
+        "forme": [
+          {
+            "tipo": "femminile",
+            "grafia": "spert{e}",
+            "voce": "sperte"
+          }
+        ],
+        "id_voci": [
+          "spirte"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 390,
+    "testo_libro": "vagante _D{e}mirt{e}_ (f.: _d{e}mert{e}_), _spirt{e}_ (f.: _spert{e}_)."
+  },
+  {
+    "id": "vagare",
+    "lemma": "vagare",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Scij{e} spirt{e}",
+        "voce": "Scije spirte",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": []
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 390,
+    "testo_libro": "vagare _Scij{e} spirt{e}_."
+  },
+  {
+    "id": "vagheggino",
+    "lemma": "vagheggino",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Musch{e}gghioun{e}",
+        "voce": "Muschegghioune",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "muschegghioune"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 390,
+    "testo_libro": "vagheggino _Musch{e}gghioun{e}_."
+  },
+  {
+    "id": "vagone-ferroviario",
+    "lemma": "vagone ferroviario",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Carrozz{e}",
+        "voce": "Carrozze",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "carrozze"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 390,
+    "testo_libro": "vagone ferroviario _Carrozz{e}_."
+  },
+  {
+    "id": "valenzanese",
+    "lemma": "valenzanese",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Valzanois{e}",
+        "voce": "Valzanoise",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "valzanoise"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 390,
+    "testo_libro": "valenzanese _Valzanois{e}_."
+  },
+  {
+    "id": "valere",
+    "lemma": "valere",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Val{e}j{e}",
+        "voce": "Valeje",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "valeje"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 390,
+    "testo_libro": "valere _Val{e}j{e}_."
+  },
+  {
+    "id": "valigetta",
+    "lemma": "valigetta",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Bal{e}ggett{e}",
+        "voce": "Baleggette",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": []
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 390,
+    "testo_libro": "valigetta _Bal{e}ggett{e}_."
+  },
+  {
+    "id": "valigetta-da-donna",
+    "lemma": "valigetta da donna",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Bal{e}ggiott{e}",
+        "voce": "Baleggiotte",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "baleggiotte"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 390,
+    "testo_libro": "valigetta da donna _Bal{e}ggiott{e}_."
+  },
+  {
+    "id": "valigia",
+    "lemma": "valigia",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Balijg{e}",
+        "voce": "Balijge",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "balijge"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 390,
+    "testo_libro": "valigia _Balijg{e}_."
+  },
+  {
+    "id": "valigiona",
+    "lemma": "valigiona",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Bal{e}ggioun{e}",
+        "voce": "Baleggioune",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "baleggioune"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 390,
+    "testo_libro": "valigiona _Bal{e}ggioun{e}_."
+  },
+  {
+    "id": "valutare-oro-o-argento",
+    "lemma": "valutare oro o argento",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Appr{e}zzè",
+        "voce": "Apprezzè",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "apprezzè"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 390,
+    "testo_libro": "valutare oro o argento _Appr{e}zzè_."
+  },
+  {
+    "id": "valutato",
+    "lemma": "valutato",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Appr{e}zzoit{e}",
+        "voce": "Apprezzoite",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "apprezzoite"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 390,
+    "testo_libro": "valutato _Appr{e}zzoit{e}_."
+  },
+  {
+    "id": "valvola",
+    "lemma": "valvola",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Valv{e}",
+        "voce": "Valve",
+        "omografo": null,
+        "nota": "pl.: _vàlvul{e}_",
+        "forme": [
+          {
+            "tipo": "plurale",
+            "grafia": "vàlvul{e}",
+            "voce": "vàlvule"
+          }
+        ],
+        "id_voci": [
+          "valve"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 390,
+    "testo_libro": "valvola _Valv{e}_ (pl.: _vàlvul{e}_)."
+  },
+  {
+    "id": "valzer",
+    "lemma": "valzer",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Valz{e}",
+        "voce": "Valze",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "valze"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 390,
+    "testo_libro": "valzer _Valz{e}_."
+  },
+  {
+    "id": "vanaglorioso",
+    "lemma": "vanaglorioso",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Vandasciott{e}",
+        "voce": "Vandasciotte",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "vandasciotte"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 390,
+    "testo_libro": "vanaglorioso _Vandasciott{e}_."
+  },
+  {
+    "id": "vanaglorioso-di-forza",
+    "lemma": "vanaglorioso di forza",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Pappanzill{e}",
+        "voce": "Pappanzille",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "pappanzille"
+        ]
+      },
+      {
+        "grafia": "pennabbell{e}",
+        "voce": "pennabbelle",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": []
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 390,
+    "testo_libro": "vanaglorioso di forza _Pappanzill{e}, pennabbell{e}_."
+  },
+  {
+    "id": "vanamente",
+    "lemma": "vanamente",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Aspitt{e} e aspitt{e}",
+        "voce": "Aspitte e aspitte",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "aspitte-e-aspitte"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 390,
+    "testo_libro": "vanamente _Aspitt{e} e aspitt{e}_."
+  },
+  {
+    "id": "vangelese",
+    "lemma": "Vangelese",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Vang{e}lais{e}",
+        "voce": "Vangelaise",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "vangelaise"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 390,
+    "testo_libro": "Vangelese _Vang{e}lais{e}._"
+  },
+  {
+    "id": "vangelo",
+    "lemma": "Vangelo",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Vangioil{e}",
+        "voce": "Vangioile",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": []
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 390,
+    "testo_libro": "Vangelo _Vangioil{e}._"
+  },
+  {
+    "id": "vanitoso",
+    "lemma": "vanitoso",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Fanous{e}",
+        "voce": "Fanouse",
+        "omografo": null,
+        "nota": "f.: _fanos{e}_",
+        "forme": [
+          {
+            "tipo": "femminile",
+            "grafia": "fanos{e}",
+            "voce": "fanose"
+          }
+        ],
+        "id_voci": [
+          "fanouse"
+        ]
+      },
+      {
+        "grafia": "stuppagghious{e}",
+        "voce": "stuppagghiouse",
+        "omografo": null,
+        "nota": "f.: _stuppagghios{e}_",
+        "forme": [
+          {
+            "tipo": "femminile",
+            "grafia": "stuppagghios{e}",
+            "voce": "stuppagghiose"
+          }
+        ],
+        "id_voci": [
+          "stuppagghiouse"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 390,
+    "testo_libro": "vanitoso _Fanous{e}_ (f.: _fanos{e}_), _stuppagghious{e}_ (f.: _stuppagghios{e}_)."
+  },
+  {
+    "id": "vantare",
+    "lemma": "vantare",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Avvandè",
+        "voce": "Avvandè",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "avvandè"
+        ]
+      },
+      {
+        "grafia": "vandè",
+        "voce": "vandè",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": []
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 390,
+    "testo_libro": "vantare _Avvandè, vandè_."
+  },
+  {
+    "id": "vantato",
+    "lemma": "vantato",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Avvandoit{e}",
+        "voce": "Avvandoite",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "avvandoite"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 390,
+    "testo_libro": "vantato _Avvandoit{e}_."
+  },
+  {
+    "id": "vanto",
+    "lemma": "vanto",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Vandamind{e}",
+        "voce": "Vandaminde",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "vandaminde"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 390,
+    "testo_libro": "vanto _Vandamind{e}_."
+  },
+  {
+    "id": "vanto-di-supremazia",
+    "lemma": "vanto di supremazia",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Lengu{e}",
+        "voce": "Lengue",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "lengue"
+        ]
+      },
+      {
+        "grafia": "ualand{e}",
+        "voce": "ualande",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "ualande"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 390,
+    "testo_libro": "vanto di supremazia _Lengu{e}, ualand{e}_."
+  },
+  {
+    "id": "varechina",
+    "lemma": "varechina",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Acquafort{e}",
+        "voce": "Acquaforte",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "acquaforte"
+        ]
+      },
+      {
+        "grafia": "estratt{e}",
+        "voce": "estratte",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "estratte"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 390,
+    "testo_libro": "varechina _Acquafort{e}, estratt{e}_."
+  },
+  {
+    "id": "variopinto",
+    "lemma": "variopinto",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Pind{e}",
+        "voce": "Pinde",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "pinde"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 390,
+    "testo_libro": "variopinto _Pind{e}_."
+  },
+  {
+    "id": "vasaio",
+    "lemma": "vasaio",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Furnacioir{e}",
+        "voce": "Furnacioire",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "furnacioire"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 390,
+    "testo_libro": "vasaio _Furnacioir{e}_."
+  },
+  {
+    "id": "vasca-di-pietra",
+    "lemma": "vasca di pietra",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "P{e}il{e}",
+        "voce": "Peile",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "peile"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 390,
+    "testo_libro": "vasca di pietra _P{e}il{e}_."
+  },
+  {
+    "id": "vasca-per-olive",
+    "lemma": "vasca per olive",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Cam{e}in{e}",
+        "voce": "Cameine",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "cameine"
+        ]
+      },
+      {
+        "grafia": "chiangh{e} d’al{e}iv{e}",
+        "voce": "chianghe d’aleive",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "chianghe-daleive"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 390,
+    "testo_libro": "vasca per olive _Cam{e}in{e}, chiangh{e} d’al{e}iv{e}_."
+  },
+  {
+    "id": "vaschetta-per-lacqua-sporca-di-rigovernatura",
+    "lemma": "vaschetta per l’acqua sporca di rigovernatura",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "J{e}ttatour{e}",
+        "voce": "Jettatoure",
+        "omografo": 2,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "jettatoure-2"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 390,
+    "testo_libro": "vaschetta per l’acqua sporca di rigovernatura _J{e}ttatour{e}^2_."
+  },
+  {
+    "id": "vascone-di-pietra",
+    "lemma": "vascone di pietra",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "P{e}loun{e}",
+        "voce": "Peloune",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "peloune",
+          "peloune-sm"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 390,
+    "testo_libro": "vascone di pietra _P{e}loun{e}_."
+  },
+  {
+    "id": "vasellame",
+    "lemma": "vasellame",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "S{e}rvizzi{e}",
+        "voce": "Servizzie",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "servizzie"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 390,
+    "testo_libro": "vasellame _S{e}rvizzi{e}_."
+  },
+  {
+    "id": "vasetto-da-notte",
+    "lemma": "vasetto da notte",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "P{e}sciaturidd{e}",
+        "voce": "Pesciaturidde",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "pesciaturidde"
+        ]
+      },
+      {
+        "grafia": "r{e}nalicchi{e}",
+        "voce": "renalicchie",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "renalicchie"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 390,
+    "testo_libro": "vasetto da notte _P{e}sciaturidd{e}, r{e}nalicchi{e}_."
+  },
+  {
+    "id": "vasetto-di-terracotta",
+    "lemma": "vasetto di terracotta",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Skattoun{e}",
+        "voce": "Skattoune",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "skattoune"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 390,
+    "testo_libro": "vasetto di terracotta _Skattoun{e}_."
+  },
+  {
+    "id": "vaso-cilindrico-di-creta-per-bisogni-corporali",
+    "lemma": "vaso cilindrico di creta per bisogni corporali",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Cànt{e}r{e}",
+        "voce": "Càntere",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "càntere"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 390,
+    "testo_libro": "vaso cilindrico di creta per bisogni corporali _Cànt{e}r{e}_."
+  },
+  {
+    "id": "vaso-da-fiori",
+    "lemma": "vaso da fiori",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Grast{e}",
+        "voce": "Graste",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "graste"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 390,
+    "testo_libro": "vaso da fiori _Grast{e}_."
+  },
+  {
+    "id": "vaso-da-notte",
+    "lemma": "vaso da notte",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "P{e}sciatour{e}",
+        "voce": "Pesciatoure",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "pesciatoure"
+        ]
+      },
+      {
+        "grafia": "r{e}noil{e}",
+        "voce": "renoile",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "renoile"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 390,
+    "testo_libro": "vaso da notte _P{e}sciatour{e}, r{e}noil{e}_."
+  },
+  {
+    "id": "vaso-di-terracotta",
+    "lemma": "vaso di terracotta",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Ciòc{e}l{e}",
+        "voce": "Ciòcele",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "ciòcele"
+        ]
+      },
+      {
+        "grafia": "congh{e}",
+        "voce": "conghe",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "conghe"
+        ]
+      },
+      {
+        "grafia": "gravatt{e}",
+        "voce": "gravatte",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "gravatte"
+        ]
+      },
+      {
+        "grafia": "skafaroj{e}",
+        "voce": "skafaroje",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "skafaroje"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 390,
+    "testo_libro": "vaso di terracotta _Ciòc{e}l{e}, congh{e}, gravatt{e}, skafaroj{e}_."
+  },
+  {
+    "id": "vaso-per-acqua",
+    "lemma": "vaso per acqua",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Brocch{e}",
+        "voce": "Brocche",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "brocche"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 390,
+    "testo_libro": "vaso per acqua _Brocch{e}_."
+  },
+  {
+    "id": "vaso-per-defecare",
+    "lemma": "vaso per defecare",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Cànd{e}r{e}",
+        "voce": "Càndere",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "càndere"
+        ]
+      },
+      {
+        "grafia": "ch{e}moun{e}",
+        "voce": "chemoune",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": []
+      },
+      {
+        "grafia": "donbepp{e}",
+        "voce": "donbeppe",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "donbeppe"
+        ]
+      },
+      {
+        "grafia": "monz{e}gnour{e}",
+        "voce": "monzegnoure",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "monzegnoure"
+        ]
+      },
+      {
+        "grafia": "pr{e}is{e}",
+        "voce": "preise",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "preise"
+        ]
+      },
+      {
+        "grafia": "z{e}pepp{e}",
+        "voce": "zepeppe",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": []
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 390,
+    "testo_libro": "vaso per defecare _Cànd{e}r{e}, ch{e}moun{e}, donbepp{e}, monz{e}gnour{e}, pr{e}is{e}, z{e}pepp{e}_."
+  },
+  {
+    "id": "vassoietto",
+    "lemma": "vassoietto",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Guand{e}redd{e}",
+        "voce": "Guanderedde",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "guanderedde"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 390,
+    "testo_libro": "vassoietto _Guand{e}redd{e}_."
+  },
+  {
+    "id": "vassoio",
+    "lemma": "vassoio",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Guandijr{e}",
+        "voce": "Guandijre",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "guandijre"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 390,
+    "testo_libro": "vassoio _Guandijr{e}_."
+  },
+  {
+    "id": "vattelappesca",
+    "lemma": "vattelappesca",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Vatracchi{e}",
+        "voce": "Vatracchie",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "vatracchie"
+        ]
+      },
+      {
+        "grafia": "vattrouv{e}",
+        "voce": "vattrouve",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "vattrouve"
+        ]
+      },
+      {
+        "grafia": "ve t{e} l’acchi{e}",
+        "voce": "ve te l’acchie",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": []
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 390,
+    "testo_libro": "vattelappesca _Vatracchi{e}, vattrouv{e}, ve t{e} l’acchi{e}_."
+  },
+  {
+    "id": "vàttelo",
+    "lemma": "vàttelo",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Àtt{e}lu",
+        "voce": "Àttelu",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "àttelu"
+        ]
+      },
+      {
+        "grafia": "vàtt{e}lu",
+        "voce": "vàttelu",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": []
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 390,
+    "testo_libro": "vàttelo _Àtt{e}lu, vàtt{e}lu._"
+  },
+  {
+    "id": "vecchia-o",
+    "lemma": "vecchia/o",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Vecchi{e}",
+        "voce": "Vecchie",
+        "omografo": null,
+        "nota": "pl.: _vicchi{e}_",
+        "forme": [
+          {
+            "tipo": "plurale",
+            "grafia": "vicchi{e}",
+            "voce": "vicchie"
+          }
+        ],
+        "id_voci": [
+          "vecchie"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 390,
+    "testo_libro": "vecchia/o _Vecchi{e}_ (pl.: _vicchi{e}_)."
+  },
+  {
+    "id": "vecchiaia",
+    "lemma": "vecchiaia",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "V{e}cchiezz{e}",
+        "voce": "Vecchiezze",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "vecchiezze"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 390,
+    "testo_libro": "vecchiaia _V{e}cchiezz{e}_."
+  },
+  {
+    "id": "vecchierello",
+    "lemma": "vecchierello",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "V{e}cchiaridd{e}",
+        "voce": "Vecchiaridde",
+        "omografo": null,
+        "nota": "f.: _v{e}cchiaredd{e}_",
+        "forme": [
+          {
+            "tipo": "femminile",
+            "grafia": "v{e}cchiaredd{e}",
+            "voce": "vecchiaredde"
+          }
+        ],
+        "id_voci": []
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 390,
+    "testo_libro": "vecchierello _V{e}cchiaridd{e}_ (f.: _v{e}cchiaredd{e}_)."
+  },
+  {
+    "id": "veccia",
+    "lemma": "veccia",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Avezz{e}",
+        "voce": "Avezze",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "avezze"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 390,
+    "testo_libro": "veccia _Avezz{e}_."
+  },
+  {
+    "id": "vedere",
+    "lemma": "vedere",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Acc{e}chè",
+        "voce": "Accechè",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": []
+      },
+      {
+        "grafia": "aff{e}ttè",
+        "voce": "affettè",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "affette-1",
+          "affette-2",
+          "affettè-1",
+          "affettè-2"
+        ]
+      },
+      {
+        "grafia": "alluscè",
+        "voce": "alluscè",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "alluscè"
+        ]
+      },
+      {
+        "grafia": "guardè",
+        "voce": "guardè",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": []
+      },
+      {
+        "grafia": "v{e}d{e}j{e}",
+        "voce": "vedeje",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": []
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 390,
+    "testo_libro": "vedere _Acc{e}chè, aff{e}ttè, alluscè, guardè, v{e}d{e}j{e}_."
+  },
+  {
+    "id": "vedi",
+    "lemma": "vedi?",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "’U vì?",
+        "voce": "’U vì?",
+        "omografo": null,
+        "nota": "f.: _la vì?_",
+        "forme": [
+          {
+            "tipo": "femminile",
+            "grafia": "la vì?",
+            "voce": "la vì?"
+          }
+        ],
+        "id_voci": [
+          "u-vì"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 390,
+    "testo_libro": "vedi? _’U vì?_ (f.: _la vì?_)."
+  },
+  {
+    "id": "vedova",
+    "lemma": "Vedova",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Vedu{e}",
+        "voce": "Vedue",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "vedue",
+          "vedue-sf"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 390,
+    "testo_libro": "Vedova _Vedu{e}._"
+  },
+  {
+    "id": "vedovare",
+    "lemma": "vedovare",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "’Nv{e}duè",
+        "voce": "’Nveduè",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "nveduè"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 390,
+    "testo_libro": "vedovare _’Nv{e}duè_."
+  },
+  {
+    "id": "vedovella",
+    "lemma": "vedovella",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "V{e}duell{e}",
+        "voce": "Veduelle",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "veduelle"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 390,
+    "testo_libro": "vedovella _V{e}duell{e}_."
+  },
+  {
+    "id": "vedovo",
+    "lemma": "vedovo",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Vidu{e}",
+        "voce": "Vidue",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "vidue"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 390,
+    "testo_libro": "vedovo _Vidu{e}_."
+  },
+  {
+    "id": "veemente",
+    "lemma": "veemente",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "F{e}cous{e}",
+        "voce": "Fecouse",
+        "omografo": null,
+        "nota": "f.: _f{e}cos{e}_",
+        "forme": [
+          {
+            "tipo": "femminile",
+            "grafia": "f{e}cos{e}",
+            "voce": "fecose"
+          }
+        ],
+        "id_voci": [
+          "fecouse"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 391,
+    "testo_libro": "veemente _F{e}cous{e}_ (f.: _f{e}cos{e}_)."
+  },
+  {
+    "id": "veglione",
+    "lemma": "veglione",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "F{e}stoin{e}",
+        "voce": "Festoine",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "festoine"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 391,
+    "testo_libro": "veglione _F{e}stoin{e}_."
+  },
+  {
+    "id": "veicolo-a-tre-ruote",
+    "lemma": "veicolo a tre ruote",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Tr{e}cicl{e}",
+        "voce": "Trecicle",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": []
+      },
+      {
+        "grafia": "trerrout{e}",
+        "voce": "trerroute",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "trerroute"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 391,
+    "testo_libro": "veicolo a tre ruote _Tr{e}cicl{e}, trerrout{e}_."
+  },
+  {
+    "id": "veicolo-basso-a-tre-ruote",
+    "lemma": "veicolo basso a tre ruote",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Cariol{e}",
+        "voce": "Cariole",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "cariole"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 391,
+    "testo_libro": "veicolo basso a tre ruote _Cariol{e}._"
+  },
+  {
+    "id": "ve-la",
+    "lemma": "ve la",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "V{e} la",
+        "voce": "Ve la",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": []
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 391,
+    "testo_libro": "ve la _V{e} la_."
+  },
+  {
+    "id": "ve-le",
+    "lemma": "ve le",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "V’i",
+        "voce": "V’i",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": []
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 391,
+    "testo_libro": "ve le _V’i_."
+  },
+  {
+    "id": "veleno",
+    "lemma": "veleno",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Ciàngul{e}",
+        "voce": "Ciàngule",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "ciàngule"
+        ]
+      },
+      {
+        "grafia": "tusch{e}",
+        "voce": "tusche",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "tusche"
+        ]
+      },
+      {
+        "grafia": "v{e}loin{e}",
+        "voce": "veloine",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": []
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 391,
+    "testo_libro": "veleno _Ciàngul{e}, tusch{e}, v{e}loin{e}_."
+  },
+  {
+    "id": "veletta",
+    "lemma": "veletta",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "V{e}lett{e}",
+        "voce": "Velette",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "velette"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 391,
+    "testo_libro": "veletta _V{e}lett{e}_."
+  },
+  {
+    "id": "ve-li",
+    "lemma": "ve li",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "V’i",
+        "voce": "V’i",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": []
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 391,
+    "testo_libro": "ve li _V’i_."
+  },
+  {
+    "id": "velluto-di-lana",
+    "lemma": "velluto di lana",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Velurr{e}",
+        "voce": "Velurre",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "velurre"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 391,
+    "testo_libro": "velluto di lana _Velurr{e}_."
+  },
+  {
+    "id": "velluto-setato",
+    "lemma": "velluto setato",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "V{e}llout{e} sciffonn{e}",
+        "voce": "Velloute sciffonne",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": []
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 391,
+    "testo_libro": "velluto setato _V{e}llout{e} sciffonn{e}_."
+  },
+  {
+    "id": "velluto",
+    "lemma": "velluto",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "V{e}llout{e}",
+        "voce": "Velloute",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "velloute"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 391,
+    "testo_libro": "velluto _V{e}llout{e}_."
+  },
+  {
+    "id": "ve-lo",
+    "lemma": "ve lo",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "V’u",
+        "voce": "V’u",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "vu"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 391,
+    "testo_libro": "ve lo _V’u._"
+  },
+  {
+    "id": "velo",
+    "lemma": "velo",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Voil{e}",
+        "voce": "Voile",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "voile"
+        ]
+      },
+      {
+        "grafia": "vuall{e}",
+        "voce": "vualle",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "vualle"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 391,
+    "testo_libro": "velo _Voil{e}, vuall{e}_."
+  },
+  {
+    "id": "velo-con-filigrana",
+    "lemma": "velo con filigrana",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "P{e}zzill{e}",
+        "voce": "Pezzille",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "pezzille"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 391,
+    "testo_libro": "velo con filigrana _P{e}zzill{e}_."
+  },
+  {
+    "id": "veloce",
+    "lemma": "veloce",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Curr{e}dour{e}",
+        "voce": "Curredoure",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "curredoure"
+        ]
+      },
+      {
+        "grafia": "svelt{e}",
+        "voce": "svelte",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": []
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 391,
+    "testo_libro": "veloce _Curr{e}dour{e}, svelt{e}_."
+  },
+  {
+    "id": "velocemente",
+    "lemma": "velocemente",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Currenn{e} currenn{e}",
+        "voce": "Currenne currenne",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "currenne-currenne"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 391,
+    "testo_libro": "velocemente _Currenn{e} currenn{e}_."
+  },
+  {
+    "id": "velo-limaccioso",
+    "lemma": "velo limaccioso",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Lipp{e}",
+        "voce": "Lippe",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "lippe"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 391,
+    "testo_libro": "velo limaccioso _Lipp{e}_."
+  },
+  {
+    "id": "velo-pendulo",
+    "lemma": "velo pendulo",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "P{e}nnìcul{e}",
+        "voce": "Pennìcule",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "pennìcule"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 391,
+    "testo_libro": "velo pendulo _P{e}nnìcul{e}_."
+  },
+  {
+    "id": "vena",
+    "lemma": "vena",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Vain{e}",
+        "voce": "Vaine",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "vaine"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 391,
+    "testo_libro": "vena _Vain{e}_."
+  },
+  {
+    "id": "vendemmia",
+    "lemma": "vendemmia",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "V{e}nnegn{e}",
+        "voce": "Vennegne",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "vennegne"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 391,
+    "testo_libro": "vendemmia _V{e}nnegn{e}_."
+  },
+  {
+    "id": "vendemmiare",
+    "lemma": "vendemmiare",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "V{e}n{e}gnè",
+        "voce": "Venegnè",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "venegnè"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 391,
+    "testo_libro": "vendemmiare _V{e}n{e}gnè_."
+  },
+  {
+    "id": "vendere",
+    "lemma": "vendere",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Venn{e}",
+        "voce": "Venne",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "venne"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 391,
+    "testo_libro": "vendere _Venn{e}_."
+  },
+  {
+    "id": "venditore-a-posto-fisso",
+    "lemma": "venditore a posto fisso",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "N{e}guzziand{e}",
+        "voce": "Neguzziande",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "neguzziande"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 391,
+    "testo_libro": "venditore a posto fisso _N{e}guzziand{e}_."
+  },
+  {
+    "id": "venditore-di-agrumi",
+    "lemma": "venditore di agrumi",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "L{e}munoir{e}",
+        "voce": "Lemunoire",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "lemunoire"
+        ]
+      },
+      {
+        "grafia": "marangioir{e}",
+        "voce": "marangioire",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "marangioire"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 391,
+    "testo_libro": "venditore di agrumi _L{e}munoir{e}, marangioir{e}_."
+  },
+  {
+    "id": "venditore-di-carbone",
+    "lemma": "venditore di carbone",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Carvunijr{e}",
+        "voce": "Carvunijre",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "carvunijre"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 391,
+    "testo_libro": "venditore di carbone _Carvunijr{e}_."
+  },
+  {
+    "id": "venditore-di-cavalli",
+    "lemma": "venditore di cavalli",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Zèngh{e}r{e}",
+        "voce": "Zènghere",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "zènghere"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 391,
+    "testo_libro": "venditore di cavalli _Zèngh{e}r{e}_."
+  },
+  {
+    "id": "venditore-di-generi-alimentari",
+    "lemma": "venditore di generi alimentari",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Pan{e}ttijr{e}",
+        "voce": "Panettijre",
+        "omografo": null,
+        "nota": "f.: _pan{e}tt{e}r{e}_",
+        "forme": [
+          {
+            "tipo": "femminile",
+            "grafia": "pan{e}tt{e}r{e}",
+            "voce": "panettere"
+          }
+        ],
+        "id_voci": [
+          "panettijre"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 391,
+    "testo_libro": "venditore di generi alimentari _Pan{e}ttijr{e}_ (f.: _pan{e}tt{e}r{e}_)."
+  },
+  {
+    "id": "venditore-di-legna",
+    "lemma": "venditore di legna",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "L{e}gnaroul{e}",
+        "voce": "Legnaroule",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "legnaroule"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 391,
+    "testo_libro": "venditore di legna _L{e}gnaroul{e}_."
+  },
+  {
+    "id": "venditore-di-maglieria",
+    "lemma": "venditore di maglieria",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Maglielain{e}",
+        "voce": "Maglielaine",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "maglielaine"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 391,
+    "testo_libro": "venditore di maglieria _Maglielain{e}_."
+  },
+  {
+    "id": "venditore-di-meloni",
+    "lemma": "venditore di meloni",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "M{e}lunoir{e}",
+        "voce": "Melunoire",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "melunoire"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 391,
+    "testo_libro": "venditore di meloni _M{e}lunoir{e}_."
+  },
+  {
+    "id": "venditore-di-occhiali",
+    "lemma": "venditore di occhiali",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Occhialoir{e}",
+        "voce": "Occhialoire",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "occhialoire"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 391,
+    "testo_libro": "venditore di occhiali _Occhialoir{e}_."
+  },
+  {
+    "id": "venditore-di-olio",
+    "lemma": "venditore di olio",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Ugghiaroul{e}",
+        "voce": "Ugghiaroule",
+        "omografo": null,
+        "nota": "f.: _ugghiarol{e}_",
+        "forme": [
+          {
+            "tipo": "femminile",
+            "grafia": "ugghiarol{e}",
+            "voce": "ugghiarole"
+          }
+        ],
+        "id_voci": [
+          "ugghiaroule"
+        ]
+      },
+      {
+        "grafia": "mundanoir{e}",
+        "voce": "mundanoire",
+        "omografo": null,
+        "nota": "f.: _mundanair{e}_",
+        "forme": [
+          {
+            "tipo": "femminile",
+            "grafia": "mundanair{e}",
+            "voce": "mundanaire"
+          }
+        ],
+        "id_voci": [
+          "mundanoire"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 391,
+    "testo_libro": "venditore di olio _Ugghiaroul{e}_ (f.: _ugghiarol{e}_), _mundanoir{e}_ (f.: _mundanair{e}_)."
+  },
+  {
+    "id": "venditore-di-orci",
+    "lemma": "venditore di orci",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Giarroir{e}",
+        "voce": "Giarroire",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "giarroire"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 391,
+    "testo_libro": "venditore di orci _Giarroir{e}_."
+  },
+  {
+    "id": "venditore-di-palloncini",
+    "lemma": "venditore di palloncini",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Pallunoir{e}",
+        "voce": "Pallunoire",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "pallunoire"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 391,
+    "testo_libro": "venditore di palloncini _Pallunoir{e}_."
+  },
+  {
+    "id": "venditore-di-patate",
+    "lemma": "venditore di patate",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Patanoir{e}",
+        "voce": "Patanoire",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "patanoire-1",
+          "patanoire-2"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 391,
+    "testo_libro": "venditore di patate _Patanoir{e}_."
+  },
+  {
+    "id": "venditore-di-pellame",
+    "lemma": "venditore di pellame",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "P{e}lloir{e}",
+        "voce": "Pelloire",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "pelloire"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 391,
+    "testo_libro": "venditore di pellame _P{e}lloir{e}_."
+  },
+  {
+    "id": "venditore-di-peperoni",
+    "lemma": "venditore di peperoni",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Paparuloir{e}",
+        "voce": "Paparuloire",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "paparuloire"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 391,
+    "testo_libro": "venditore di peperoni _Paparuloir{e}_."
+  },
+  {
+    "id": "venditore-di-piatti",
+    "lemma": "venditore di piatti",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Piattoir{e}",
+        "voce": "Piattoire",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "piattoire"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 391,
+    "testo_libro": "venditore di piatti _Piattoir{e}_."
+  },
+  {
+    "id": "venditore-di-pignatte",
+    "lemma": "venditore di pignatte",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Giarroir{e}",
+        "voce": "Giarroire",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "giarroire"
+        ]
+      },
+      {
+        "grafia": "p{e}gnatoir{e}",
+        "voce": "pegnatoire",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "pegnatoire"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 391,
+    "testo_libro": "venditore di pignatte _Giarroir{e}, p{e}gnatoir{e}_."
+  },
+  {
+    "id": "venditore-di-polli",
+    "lemma": "venditore di polli",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Gadd{e}noir{e}",
+        "voce": "Gaddenoire",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "gaddenoire"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 391,
+    "testo_libro": "venditore di polli _Gadd{e}noir{e}_."
+  },
+  {
+    "id": "venditore-di-stoffe",
+    "lemma": "venditore di stoffe",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "M{e}rcand{e}",
+        "voce": "Mercande",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "mercande"
+        ]
+      },
+      {
+        "grafia": "pannaccioir{e}",
+        "voce": "pannaccioire",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "pannaccioire"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 391,
+    "testo_libro": "venditore di stoffe _M{e}rcand{e}, pannaccioir{e}_."
+  },
+  {
+    "id": "venditore-di-taralli",
+    "lemma": "venditore di taralli",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Taralloir{e}",
+        "voce": "Taralloire",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "taralloire"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 391,
+    "testo_libro": "venditore di taralli _Taralloir{e}_."
+  },
+  {
+    "id": "venditore-di-verdure",
+    "lemma": "venditore di verdure",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "C{e}curioir{e}",
+        "voce": "Cecurioire",
+        "omografo": null,
+        "nota": "f.: _c{e}curiair{e}_",
+        "forme": [
+          {
+            "tipo": "femminile",
+            "grafia": "c{e}curiair{e}",
+            "voce": "cecuriaire"
+          }
+        ],
+        "id_voci": [
+          "cecurioire"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 391,
+    "testo_libro": "venditore di verdure _C{e}curioir{e}_ (f.: _c{e}curiair{e}_)."
+  },
+  {
+    "id": "venditore-di-castagne-e-frutta-secca",
+    "lemma": "venditore di castagne e frutta secca",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Castagnoir{e}",
+        "voce": "Castagnoire",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "castagnoire"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 391,
+    "testo_libro": "venditore di castagne e frutta secca _Castagnoir{e}_."
+  },
+  {
+    "id": "venditrice-di-lampascioni",
+    "lemma": "venditrice di lampascioni",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Lambasciunair{e}",
+        "voce": "Lambasciunaire",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": []
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 391,
+    "testo_libro": "venditrice di lampascioni _Lambasciunair{e}_."
+  },
+  {
+    "id": "veneranda",
+    "lemma": "Veneranda",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "V{e}n{e}rann{e}",
+        "voce": "Veneranne",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "veneranne"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 391,
+    "testo_libro": "Veneranda _V{e}n{e}rann{e}_."
+  },
+  {
+    "id": "venerdì",
+    "lemma": "venerdì",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "V{e}nardij{e}",
+        "voce": "Venardije",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "venardije"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 391,
+    "testo_libro": "venerdì _V{e}nardij{e}_."
+  },
+  {
+    "id": "venire",
+    "lemma": "venire",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "V{e}nij{e}",
+        "voce": "Venije",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": []
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 391,
+    "testo_libro": "venire _V{e}nij{e}_."
+  },
+  {
+    "id": "venire-a-sapere",
+    "lemma": "venire a sapere",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Appurè",
+        "voce": "Appurè",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "appurè"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 391,
+    "testo_libro": "venire a sapere _Appurè_."
+  },
+  {
+    "id": "venir-meno",
+    "lemma": "venir meno",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Manghè",
+        "voce": "Manghè",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "manghe-1",
+          "manghe-2",
+          "manghè"
+        ]
+      },
+      {
+        "grafia": "sv{e}nij{e}",
+        "voce": "svenije",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "svenije"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 391,
+    "testo_libro": "venir meno _Manghè, sv{e}nij{e}_."
+  },
+  {
+    "id": "ventaglio",
+    "lemma": "ventaglio",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "V{e}ndagghi{e}",
+        "voce": "Vendagghie",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "vendagghie"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 391,
+    "testo_libro": "ventaglio _V{e}ndagghi{e}_."
+  },
+  {
+    "id": "ventaglio-a-bandiera",
+    "lemma": "ventaglio a bandiera",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "V{e}ndarol{e}",
+        "voce": "Vendarole",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "vendarole"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 391,
+    "testo_libro": "ventaglio a bandiera _V{e}ndarol{e}_."
+  },
+  {
+    "id": "venti",
+    "lemma": "venti",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Vind{e}",
+        "voce": "Vinde",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "vinde-1",
+          "vinde-2"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 391,
+    "testo_libro": "venti _Vind{e}_."
+  },
+  {
+    "id": "venticello",
+    "lemma": "venticello",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "V{e}nd{e}cidd{e}",
+        "voce": "Vendecidde",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "vendecidde"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 391,
+    "testo_libro": "venticello _V{e}nd{e}cidd{e}_."
+  },
+  {
+    "id": "ventiquattrore",
+    "lemma": "ventiquattrore",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Vindiquattour{e}",
+        "voce": "Vindiquattoure",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "vindiquattoure"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 391,
+    "testo_libro": "ventiquattrore _Vindiquattour{e}_."
+  },
+  {
+    "id": "vento",
+    "lemma": "vento",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Vind{e}",
+        "voce": "Vinde",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "vinde-1",
+          "vinde-2"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 391,
+    "testo_libro": "vento _Vind{e}_."
+  },
+  {
+    "id": "vento-garganico",
+    "lemma": "vento garganico",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Test{e} d{e} mond{e}",
+        "voce": "Teste de monde",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": []
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 391,
+    "testo_libro": "vento garganico _Test{e} d{e} mond{e}_."
+  },
+  {
+    "id": "vento-impetuoso",
+    "lemma": "vento impetuoso",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "V{e}nd{e}latori{e}",
+        "voce": "Vendelatorie",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "vendelatorie"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 391,
+    "testo_libro": "vento impetuoso _V{e}nd{e}latori{e}_."
+  },
+  {
+    "id": "vento-levantino",
+    "lemma": "vento levantino",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Al{e}toin{e}",
+        "voce": "Aletoine",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "aletoine"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 391,
+    "testo_libro": "vento levantino _Al{e}toin{e}_."
+  },
+  {
+    "id": "vento-murgese",
+    "lemma": "vento murgese",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Murgiais{e}",
+        "voce": "Murgiaise",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "murgiaise"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 391,
+    "testo_libro": "vento murgese _Murgiais{e}_."
+  },
+  {
+    "id": "ventolato",
+    "lemma": "ventolato",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Pal{e}scioit{e}",
+        "voce": "Palescioite",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "palescioite"
+        ]
+      },
+      {
+        "grafia": "sciuscioit{e}",
+        "voce": "sciuscioite",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": []
+      },
+      {
+        "grafia": "v{e}nd{e}l{e}scioit{e}",
+        "voce": "vendelescioite",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": []
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 391,
+    "testo_libro": "ventolato _Pal{e}scioit{e}, sciuscioit{e}, v{e}nd{e}l{e}scioit{e}_."
+  },
+  {
+    "id": "ventolare",
+    "lemma": "ventolare",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Sciuscè",
+        "voce": "Sciuscè",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "sciuscè"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 391,
+    "testo_libro": "ventolare _Sciuscè_."
+  },
+  {
+    "id": "ventolare-il-grano",
+    "lemma": "ventolare il grano",
+    "nota": "con la pala",
+    "traduzioni": [
+      {
+        "grafia": "Pal{e}scè",
+        "voce": "Palescè",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "palescè"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 391,
+    "testo_libro": "ventolare il grano (con la pala) _Pal{e}scè_."
+  },
+  {
+    "id": "ventre",
+    "lemma": "ventre",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Vendr{e}",
+        "voce": "Vendre",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "vendre"
+        ]
+      }
+    ],
+    "fraseologia": [
+      {
+        "italiano": "Nel ventre",
+        "dialetto": "_ind’i trisc{e}_"
+      }
+    ],
+    "rimandi": [],
+    "pagina": 391,
+    "testo_libro": "ventre _Vendr{e}_ || Nel ventre: _ind’i trisc{e}_."
+  },
+  {
+    "id": "ventunore",
+    "lemma": "ventunore",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Vindunour{e}",
+        "voce": "Vindunoure",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "vindunoure"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 391,
+    "testo_libro": "ventunore _Vindunour{e}_."
+  },
+  {
+    "id": "ventura",
+    "lemma": "ventura",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "F{e}rtun{e}",
+        "voce": "Fertune",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "fertune",
+          "fertune-sf"
+        ]
+      },
+      {
+        "grafia": "sort{e}",
+        "voce": "sorte",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "sorte-1",
+          "sorte-2"
+        ]
+      },
+      {
+        "grafia": "v{e}ndur{e}",
+        "voce": "vendure",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "vendure"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 391,
+    "testo_libro": "ventura _F{e}rtun{e}, sort{e}, v{e}ndur{e}_."
+  },
+  {
+    "id": "verbalmente",
+    "lemma": "verbalmente",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "A vouc{e}",
+        "voce": "A vouce",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "a-vouce"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 391,
+    "testo_libro": "verbalmente _A vouc{e}_."
+  },
+  {
+    "id": "verdastro",
+    "lemma": "verdastro",
+    "nota": "di colorito facciale",
+    "traduzioni": [
+      {
+        "grafia": "Sm{e}rd{e}coit{e}",
+        "voce": "Smerdecoite",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "smerdecoite"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 391,
+    "testo_libro": "verdastro (di colorito facciale) _Sm{e}rd{e}coit{e}_."
+  },
+  {
+    "id": "verde",
+    "lemma": "verde",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Sc{e}lard{e}",
+        "voce": "Scelarde",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "scelarde"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 391,
+    "testo_libro": "verde _Sc{e}lard{e}_."
+  },
+  {
+    "id": "verdura",
+    "lemma": "verdura",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Fogghi{e}",
+        "voce": "Fogghie",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "fogghie"
+        ]
+      },
+      {
+        "grafia": "fronn{e}",
+        "voce": "fronne",
+        "omografo": null,
+        "nota": "pl.: _frunn{e}_",
+        "forme": [
+          {
+            "tipo": "plurale",
+            "grafia": "frunn{e}",
+            "voce": "frunne"
+          }
+        ],
+        "id_voci": [
+          "fronne"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 391,
+    "testo_libro": "verdura _Fogghi{e}, fronn{e}_ (pl.: _frunn{e}_)."
+  },
+  {
+    "id": "veramente",
+    "lemma": "veramente",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "All’avveramend{e}",
+        "voce": "All’avveramende",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "allavveramende"
+        ]
+      },
+      {
+        "grafia": "avveramend{e}",
+        "voce": "avveramende",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "avveramende"
+        ]
+      },
+      {
+        "grafia": "lu{e}r{e}",
+        "voce": "luere",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "luere"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 391,
+    "testo_libro": "veramente _All’avveramend{e}, avveramend{e}, lu{e}r{e}_."
+  },
+  {
+    "id": "vera-nuziale",
+    "lemma": "vera nuziale",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Anidd{e}",
+        "voce": "Anidde",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "anidde"
+        ]
+      },
+      {
+        "grafia": "faid{e}",
+        "voce": "faide",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "faide"
+        ]
+      },
+      {
+        "grafia": "’nidd{e}",
+        "voce": "’nidde",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "nidde"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 391,
+    "testo_libro": "vera nuziale _Anidd{e}, faid{e}, ’nidd{e}_."
+  },
+  {
+    "id": "vergogna",
+    "lemma": "vergogna",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Svr{e}gogn{e}",
+        "voce": "Svregogne",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "svregogne"
+        ]
+      },
+      {
+        "grafia": "vr{e}gogn{e}",
+        "voce": "vregogne",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "vregogne"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 391,
+    "testo_libro": "vergogna _Svr{e}gogn{e}, vr{e}gogn{e}_."
+  },
+  {
+    "id": "verme",
+    "lemma": "verme",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Verm{e}",
+        "voce": "Verme",
+        "omografo": null,
+        "nota": "pl.: _virm{e}_",
+        "forme": [
+          {
+            "tipo": "plurale",
+            "grafia": "virm{e}",
+            "voce": "virme"
+          }
+        ],
+        "id_voci": []
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 391,
+    "testo_libro": "verme _Verm{e}_ (pl.: _virm{e}_)."
+  },
+  {
+    "id": "vermicello",
+    "lemma": "vermicello",
+    "nota": "pasta",
+    "traduzioni": [
+      {
+        "grafia": "F{e}latidd{e}",
+        "voce": "Felatidde",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "felatidde"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 391,
+    "testo_libro": "vermicello (pasta) _F{e}latidd{e}_."
+  },
+  {
+    "id": "verminaio",
+    "lemma": "verminaio",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "V{e}rm{e}nait{e}",
+        "voce": "Vermenaite",
+        "omografo": 2,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "vermenaite"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 391,
+    "testo_libro": "verminaio _V{e}rm{e}nait{e}^2_."
+  },
+  {
+    "id": "verminosi",
+    "lemma": "verminosi",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "V{e}rm{e}nos{e}",
+        "voce": "Vermenose",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "vermenose-1",
+          "vermenose-2"
+        ]
+      },
+      {
+        "grafia": "i virm{e}",
+        "voce": "i virme",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": []
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 391,
+    "testo_libro": "verminosi _V{e}rm{e}nos{e}, i virm{e}_."
+  },
+  {
+    "id": "verminotico",
+    "lemma": "verminotico",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "V{e}rm{e}nous{e}",
+        "voce": "Vermenouse",
+        "omografo": null,
+        "nota": "f.: _v{e}rm{e}nos{e}_",
+        "forme": [
+          {
+            "tipo": "femminile",
+            "grafia": "v{e}rm{e}nos{e}",
+            "voce": "vermenose"
+          }
+        ],
+        "id_voci": [
+          "vermenouse"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 391,
+    "testo_libro": "verminotico _V{e}rm{e}nous{e}_ (f.: _v{e}rm{e}nos{e}_)."
+  },
+  {
+    "id": "vernice",
+    "lemma": "vernice",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "V{e}rnaic{e}",
+        "voce": "Vernaice",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "vernaice"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 391,
+    "testo_libro": "vernice _V{e}rnaic{e}_."
+  },
+  {
+    "id": "verniciare",
+    "lemma": "verniciare",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "V{e}rn{e}cè",
+        "voce": "Vernecè",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "vernecè"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 391,
+    "testo_libro": "verniciare _V{e}rn{e}cè_."
+  },
+  {
+    "id": "verniciato",
+    "lemma": "verniciato",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "V{e}rn{e}cioit{e}",
+        "voce": "Vernecioite",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "vernecioite"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 391,
+    "testo_libro": "verniciato _V{e}rn{e}cioit{e}_."
+  },
+  {
+    "id": "veronica",
+    "lemma": "Veronica",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "V{e}ròn{e}ch{e}",
+        "voce": "Veròneche",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "veròneche",
+          "veròneche-sf"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 391,
+    "testo_libro": "Veronica _V{e}ròn{e}ch{e}_."
+  },
+  {
+    "id": "verruca",
+    "lemma": "verruca",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Purr{e}",
+        "voce": "Purre",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "purre"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 391,
+    "testo_libro": "verruca _Purr{e}_."
+  },
+  {
+    "id": "versura",
+    "lemma": "versura",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "V{e}rsur{e}",
+        "voce": "Versure",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "versure"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 391,
+    "testo_libro": "versura _V{e}rsur{e}_."
+  },
+  {
+    "id": "vertigine",
+    "lemma": "vertigine",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Coip{e}turn{e}",
+        "voce": "Coipeturne",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "coipeturne"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 391,
+    "testo_libro": "vertigine _Coip{e}turn{e}_."
+  },
+  {
+    "id": "vescica",
+    "lemma": "vescica",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "V{e}ss{e}ich{e}",
+        "voce": "Vesseiche",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "vesseiche"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 392,
+    "testo_libro": "vescica _V{e}ss{e}ich{e}_."
+  },
+  {
+    "id": "vescichetta-luetica",
+    "lemma": "vescichetta luetica",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "’Mb{e}st{e}im{e}",
+        "voce": "’Mbesteime",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "mbesteime"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 392,
+    "testo_libro": "vescichetta luetica _’Mb{e}st{e}im{e}_."
+  },
+  {
+    "id": "vescovado",
+    "lemma": "vescovado",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "’U palazz{e} d{e} Monz{e}gnour{e}",
+        "voce": "’U palazze de Monzegnoure",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": []
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 392,
+    "testo_libro": "vescovado _’U palazz{e} d{e} Monz{e}gnour{e}_."
+  },
+  {
+    "id": "vescovo",
+    "lemma": "Vescovo",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Monz{e}gnour{e}",
+        "voce": "Monzegnoure",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "monzegnoure"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 392,
+    "testo_libro": "Vescovo _Monz{e}gnour{e}_."
+  },
+  {
+    "id": "vespro",
+    "lemma": "vespro",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "’Mmespr{e}",
+        "voce": "’Mmespre",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "mmespre"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 392,
+    "testo_libro": "vespro _’Mmespr{e}_."
+  },
+  {
+    "id": "vestina",
+    "lemma": "vestina",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "V{e}st{e}cedd{e}",
+        "voce": "Vestecedde",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "vestecedde"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 392,
+    "testo_libro": "vestina _V{e}st{e}cedd{e}._"
+  },
+  {
+    "id": "vestire",
+    "lemma": "vestire",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Vest{e}",
+        "voce": "Veste",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "veste-1",
+          "veste-2"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 392,
+    "testo_libro": "vestire _Vest{e}_."
+  },
+  {
+    "id": "vestire-con-cura",
+    "lemma": "vestire con cura",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "’Ngr{e}ccars{e}",
+        "voce": "’Ngreccarse",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "ngreccarse-2"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 392,
+    "testo_libro": "vestire con cura _’Ngr{e}ccars{e}_."
+  },
+  {
+    "id": "vestiti",
+    "lemma": "vestiti",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "I pann{e}",
+        "voce": "I panne",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": []
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 392,
+    "testo_libro": "vestiti _I pann{e}_."
+  },
+  {
+    "id": "vestito",
+    "lemma": "vestito",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Adirt{e}",
+        "voce": "Adirte",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "adirte"
+        ]
+      },
+      {
+        "grafia": "vest{e}",
+        "voce": "veste",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "veste-1",
+          "veste-2"
+        ]
+      },
+      {
+        "grafia": "v{e}stoit{e}",
+        "voce": "vestoite",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "vestoite"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 392,
+    "testo_libro": "vestito _Adirt{e}, vest{e}, v{e}stoit{e}_."
+  },
+  {
+    "id": "vestito-con-cura",
+    "lemma": "vestito con cura",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "’Ngr{e}ccoit{e}",
+        "voce": "’Ngreccoite",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "ngreccoite",
+          "ngreccoite-agg"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 392,
+    "testo_libro": "vestito con cura _’Ngr{e}ccoit{e}_."
+  },
+  {
+    "id": "vestito-elegante",
+    "lemma": "vestito elegante",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Tulett{e}",
+        "voce": "Tulette",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "tulette"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 392,
+    "testo_libro": "vestito elegante _Tulett{e}_."
+  },
+  {
+    "id": "vetrata",
+    "lemma": "vetrata",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "V{e}trait{e}",
+        "voce": "Vetraite",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "vetraite"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 392,
+    "testo_libro": "vetrata _V{e}trait{e}_."
+  },
+  {
+    "id": "vetrina",
+    "lemma": "vetrina",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "V{e}dut{e}",
+        "voce": "Vedute",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "vedute"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 392,
+    "testo_libro": "vetrina _V{e}dut{e}_."
+  },
+  {
+    "id": "vetriolo",
+    "lemma": "vetriolo",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "V{e}triul{e}",
+        "voce": "Vetriule",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "vetriule"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 392,
+    "testo_libro": "vetriolo _V{e}triul{e}_."
+  },
+  {
+    "id": "vetro",
+    "lemma": "vetro",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Lastr{e}",
+        "voce": "Lastre",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "lastre"
+        ]
+      },
+      {
+        "grafia": "vitr{e}",
+        "voce": "vitre",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": []
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 392,
+    "testo_libro": "vetro _Lastr{e}, vitr{e}_."
+  },
+  {
+    "id": "vetta",
+    "lemma": "vetta",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Cim{e}",
+        "voce": "Cime",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "cime"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 392,
+    "testo_libro": "vetta _Cim{e}_."
+  },
+  {
+    "id": "vettovaglia",
+    "lemma": "vettovaglia",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "C{e}vaj{e}",
+        "voce": "Cevaje",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": []
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 392,
+    "testo_libro": "vettovaglia _C{e}vaj{e}_."
+  },
+  {
+    "id": "vetturino",
+    "lemma": "vetturino",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Carruzzijr{e}",
+        "voce": "Carruzzijre",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "carruzzijre"
+        ]
+      },
+      {
+        "grafia": "cucchijr{e}",
+        "voce": "cucchijre",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "cucchijre"
+        ]
+      },
+      {
+        "grafia": "fiacch{e}rist{e}",
+        "voce": "fiaccheriste",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "fiaccheriste"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 392,
+    "testo_libro": "vetturino _Carruzzijr{e}, cucchijr{e}, fiacch{e}rist{e}_."
+  },
+  {
+    "id": "vezzo",
+    "lemma": "vezzo",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Mustrazzion{e}",
+        "voce": "Mustrazzione",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "mustrazzione"
+        ]
+      },
+      {
+        "grafia": "muttett{e}",
+        "voce": "muttette",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "muttette"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 392,
+    "testo_libro": "vezzo _Mustrazzion{e}, muttett{e}_."
+  },
+  {
+    "id": "vi",
+    "lemma": "vi",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "V{e}",
+        "voce": "Ve",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "ve"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 392,
+    "testo_libro": "vi _V{e}_."
+  },
+  {
+    "id": "via",
+    "lemma": "via",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Straid{e}",
+        "voce": "Straide",
+        "omografo": null,
+        "nota": "pl.: _stràt{e}l{e}_",
+        "forme": [
+          {
+            "tipo": "plurale",
+            "grafia": "stràt{e}l{e}",
+            "voce": "stràtele"
+          }
+        ],
+        "id_voci": [
+          "straide"
+        ]
+      },
+      {
+        "grafia": "vij{e}",
+        "voce": "vije",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "vije"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 392,
+    "testo_libro": "via _Straid{e}_ (pl.: _stràt{e}l{e}_)_, vij{e}_."
+  },
+  {
+    "id": "via-2",
+    "lemma": "via!",
+    "nota": "a persona",
+    "traduzioni": [
+      {
+        "grafia": "Buzzarà!",
+        "voce": "Buzzarà!",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "buzzarà"
+        ]
+      },
+      {
+        "grafia": "giasamingh{e}!",
+        "voce": "giasaminghe!",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "giasaminghe"
+        ]
+      },
+      {
+        "grafia": "vattinn{e}!",
+        "voce": "vattinne!",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": []
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 392,
+    "testo_libro": "via! (a persona) _Buzzarà!, giasamingh{e}!, vattinn{e}!_"
+  },
+  {
+    "id": "via-3",
+    "lemma": "via!",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Sc{e}tt{e}rè",
+        "voce": "Scetterè",
+        "omografo": null,
+        "nota": "a gatto",
+        "forme": [],
+        "id_voci": [
+          "scetterè"
+        ]
+      },
+      {
+        "grafia": "sciò",
+        "voce": "sciò",
+        "omografo": null,
+        "nota": "a mosca e pollo",
+        "forme": [],
+        "id_voci": [
+          "sciò"
+        ]
+      },
+      {
+        "grafia": "zà",
+        "voce": "zà",
+        "omografo": null,
+        "nota": "a cane",
+        "forme": [],
+        "id_voci": [
+          "zà"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 392,
+    "testo_libro": "via! _Sc{e}tt{e}rè_ (a gatto), _sciò_ (a mosca e pollo), _zà_ (a cane)."
+  },
+  {
+    "id": "via-di-corsa",
+    "lemma": "via di corsa!",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Att{e}lufrich{e}!",
+        "voce": "Attelufriche!",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": []
+      },
+      {
+        "grafia": "vatt{e}lufrich{e}!",
+        "voce": "vattelufriche!",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "vattelufriche"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 392,
+    "testo_libro": "via di corsa! _Att{e}lufrich{e}!, vatt{e}lufrich{e}!_"
+  },
+  {
+    "id": "viale",
+    "lemma": "viale",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Vioil{e}",
+        "voce": "Vioile",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "vioile"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 392,
+    "testo_libro": "viale _Vioil{e}_."
+  },
+  {
+    "id": "viale-di-campagna",
+    "lemma": "viale di campagna",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Stratoun{e}",
+        "voce": "Stratoune",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "stratoune"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 392,
+    "testo_libro": "viale di campagna _Stratoun{e}_."
+  },
+  {
+    "id": "via-via",
+    "lemma": "via via",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Facenn{e}-facenn{e}",
+        "voce": "Facenne-facenne",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "facenne-facenne"
+        ]
+      },
+      {
+        "grafia": "p{e} la vij{e}",
+        "voce": "pe la vije",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "pe-la-vije"
+        ]
+      },
+      {
+        "grafia": "scenn{e}-scenn{e}",
+        "voce": "scenne-scenne",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "scenne-scenne"
+        ]
+      },
+      {
+        "grafia": "vija-vij{e}",
+        "voce": "vija-vije",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": []
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 392,
+    "testo_libro": "via via _Facenn{e}-facenn{e}, p{e} la vij{e}, scenn{e}-scenn{e}, vija-vij{e}._"
+  },
+  {
+    "id": "vicino",
+    "lemma": "vicino",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Accust{e}",
+        "voce": "Accuste",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "accuste",
+          "accustè"
+        ]
+      },
+      {
+        "grafia": "v{e}cioin{e}",
+        "voce": "vecioine",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "vecioine"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 392,
+    "testo_libro": "vicino _Accust{e}, v{e}cioin{e}_."
+  },
+  {
+    "id": "vicino-a-qualcuno",
+    "lemma": "vicino a qualcuno",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Arrazzoit{e}",
+        "voce": "Arrazzoite",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "arrazzoite"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 392,
+    "testo_libro": "vicino a qualcuno _Arrazzoit{e}_."
+  },
+  {
+    "id": "vigilante-di-trappeto",
+    "lemma": "vigilante di trappeto",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Coip{e}vutt{e}",
+        "voce": "Coipevutte",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "coipevutte"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 392,
+    "testo_libro": "vigilante di trappeto _Coip{e}vutt{e}_."
+  },
+  {
+    "id": "vigile",
+    "lemma": "vigile",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "’Nzoj{e}",
+        "voce": "’Nzoje",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "nzoje"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 392,
+    "testo_libro": "vigile _’Nzoj{e}_."
+  },
+  {
+    "id": "vigile-urbano",
+    "lemma": "vigile urbano",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Guardi{e}",
+        "voce": "Guardie",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "guardie"
+        ]
+      },
+      {
+        "grafia": "guardiap{e}sciacchi{e}",
+        "voce": "guardiapesciacchie",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": []
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 392,
+    "testo_libro": "vigile urbano _Guardi{e}, guardiap{e}sciacchi{e}_."
+  },
+  {
+    "id": "vigilia",
+    "lemma": "vigilia",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "V{e}ggili{e}",
+        "voce": "Veggilie",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "veggilie"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 392,
+    "testo_libro": "vigilia _V{e}ggili{e}_."
+  },
+  {
+    "id": "vigliacco",
+    "lemma": "vigliacco",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Carogn{e}",
+        "voce": "Carogne",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "carogne"
+        ]
+      },
+      {
+        "grafia": "v{e}lacchioun{e}",
+        "voce": "velacchioune",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "velacchioune"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 392,
+    "testo_libro": "vigliacco _Carogn{e}, v{e}lacchioun{e}_."
+  },
+  {
+    "id": "vigna",
+    "lemma": "vigna",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Vign{e}",
+        "voce": "Vigne",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "vigne"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 392,
+    "testo_libro": "vigna _Vign{e}_."
+  },
+  {
+    "id": "vignaiolo",
+    "lemma": "vignaiolo",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "V{e}gnaroul{e}",
+        "voce": "Vegnaroule",
+        "omografo": null,
+        "nota": "f.: _v{e}gnarol{e}_",
+        "forme": [
+          {
+            "tipo": "femminile",
+            "grafia": "v{e}gnarol{e}",
+            "voce": "vegnarole"
+          }
+        ],
+        "id_voci": [
+          "vegnaroule"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 392,
+    "testo_libro": "vignaiolo _V{e}gnaroul{e}_ (f.: _v{e}gnarol{e}_)."
+  },
+  {
+    "id": "vignale",
+    "lemma": "vignale",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "V{e}gnoil{e}",
+        "voce": "Vegnoile",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "vegnoile"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 392,
+    "testo_libro": "vignale _V{e}gnoil{e}_."
+  },
+  {
+    "id": "vignetino",
+    "lemma": "vignetino",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "V{e}gnaredd{e}",
+        "voce": "Vegnaredde",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "vegnaredde"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 392,
+    "testo_libro": "vignetino _V{e}gnaredd{e}_."
+  },
+  {
+    "id": "vigneto",
+    "lemma": "vigneto",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Vign{e}",
+        "voce": "Vigne",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "vigne"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 392,
+    "testo_libro": "vigneto _Vign{e}_."
+  },
+  {
+    "id": "vigneto-a-tendone",
+    "lemma": "vigneto a tendone",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "T{e}ndoun{e}",
+        "voce": "Tendoune",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "tendoune"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 392,
+    "testo_libro": "vigneto a tendone _T{e}ndoun{e}_."
+  },
+  {
+    "id": "vigneto-giovane",
+    "lemma": "vigneto giovane",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Pastanidd{e}",
+        "voce": "Pastanidde",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "pastanidde"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 392,
+    "testo_libro": "vigneto giovane _Pastanidd{e}_."
+  },
+  {
+    "id": "vile",
+    "lemma": "vile",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Maramand{e}",
+        "voce": "Maramande",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "maramande"
+        ]
+      },
+      {
+        "grafia": "v{e}lacchioun{e}",
+        "voce": "velacchioune",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "velacchioune"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 392,
+    "testo_libro": "vile _Maramand{e}, v{e}lacchioun{e}_."
+  },
+  {
+    "id": "villano",
+    "lemma": "villano",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Cafoun{e}",
+        "voce": "Cafoune",
+        "omografo": null,
+        "nota": "f.: _cafon{e}, vajass{e}_",
+        "forme": [
+          {
+            "tipo": "femminile",
+            "grafia": "cafon{e}, vajass{e}",
+            "voce": "cafone, vajasse"
+          }
+        ],
+        "id_voci": [
+          "cafoune"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 392,
+    "testo_libro": "villano _Cafoun{e}_ (f.: _cafon{e}, vajass{e}_)."
+  },
+  {
+    "id": "villino",
+    "lemma": "villino",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Scialè",
+        "voce": "Scialè",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "scialè-1",
+          "scialè-2"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 392,
+    "testo_libro": "villino _Scialè_."
+  },
+  {
+    "id": "villoso",
+    "lemma": "villoso",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "’Mb{e}loit{e}",
+        "voce": "’Mbeloite",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": []
+      },
+      {
+        "grafia": "p{e}lous{e}",
+        "voce": "pelouse",
+        "omografo": null,
+        "nota": "f.: _p{e}los{e}_",
+        "forme": [
+          {
+            "tipo": "femminile",
+            "grafia": "p{e}los{e}",
+            "voce": "pelose"
+          }
+        ],
+        "id_voci": []
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 392,
+    "testo_libro": "villoso _’Mb{e}loit{e}, p{e}lous{e}_ (f.: _p{e}los{e}_)."
+  },
+  {
+    "id": "vinaccia",
+    "lemma": "vinaccia",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "L{e}nazz{e}",
+        "voce": "Lenazze",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "lenazze"
+        ]
+      },
+      {
+        "grafia": "v{e}nazz{e}",
+        "voce": "venazze",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "venazze"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 392,
+    "testo_libro": "vinaccia _L{e}nazz{e}_, _v{e}nazz{e}_."
+  },
+  {
+    "id": "vincenza",
+    "lemma": "Vincenza",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "V{e}cenz{e}",
+        "voce": "Vecenze",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "vecenze"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 392,
+    "testo_libro": "Vincenza _V{e}cenz{e}_."
+  },
+  {
+    "id": "vincenzo",
+    "lemma": "Vincenzo",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "V{e}cinz{e}",
+        "voce": "Vecinze",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "vecinze"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 392,
+    "testo_libro": "Vincenzo _V{e}cinz{e}_."
+  },
+  {
+    "id": "vincere",
+    "lemma": "vincere",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Veng{e}",
+        "voce": "Venge",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "venge"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 392,
+    "testo_libro": "vincere _Veng{e}_."
+  },
+  {
+    "id": "vinco",
+    "lemma": "vinco",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Vinchi{e}",
+        "voce": "Vinchie",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": []
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 392,
+    "testo_libro": "vinco _Vinchi{e}_."
+  },
+  {
+    "id": "vinello",
+    "lemma": "vinello",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Acquoit{e}",
+        "voce": "Acquoite",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "acquoite"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 392,
+    "testo_libro": "vinello _Acquoit{e}_."
+  },
+  {
+    "id": "vino",
+    "lemma": "vino",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Triusch{e}",
+        "voce": "Triusche",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "triusche"
+        ]
+      },
+      {
+        "grafia": "voin{e}",
+        "voce": "voine",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "voine"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 392,
+    "testo_libro": "vino _Triusch{e}, voin{e}_."
+  },
+  {
+    "id": "vino-acetoso",
+    "lemma": "vino acetoso",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "C{e}foich{e}",
+        "voce": "Cefoiche",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "cefoiche"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 392,
+    "testo_libro": "vino acetoso _C{e}foich{e}_."
+  },
+  {
+    "id": "vino-annacquato",
+    "lemma": "vino annacquato",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Acquaredd{e}",
+        "voce": "Acquaredde",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "acquaredde"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 392,
+    "testo_libro": "vino annacquato _Acquaredd{e}_"
+  },
+  {
+    "id": "vino-denso",
+    "lemma": "vino denso",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Str{e}ng{e}tour{e}",
+        "voce": "Strengetoure",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "strengetoure"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 392,
+    "testo_libro": "vino denso _Str{e}ng{e}tour{e}_."
+  },
+  {
+    "id": "vino-di-botte-colma",
+    "lemma": "vino di botte colma",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Sop{e}chioir{e}",
+        "voce": "Sopechioire",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "sopechioire"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 392,
+    "testo_libro": "vino di botte colma _Sop{e}chioir{e}_."
+  },
+  {
+    "id": "vino-di-botte-svuotata",
+    "lemma": "vino di botte svuotata",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Sottachioir{e}",
+        "voce": "Sottachioire",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "sottachioire"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 392,
+    "testo_libro": "vino di botte svuotata _Sottachioir{e}_."
+  },
+  {
+    "id": "vino-guasto",
+    "lemma": "vino guasto",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Sembetern{e}",
+        "voce": "Sembeterne",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "sembeterne"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 392,
+    "testo_libro": "vino guasto _Sembetern{e}_."
+  },
+  {
+    "id": "vino-limpido",
+    "lemma": "vino limpido",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Chiarenz{e}",
+        "voce": "Chiarenze",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "chiarenze"
+        ]
+      },
+      {
+        "grafia": "chiarous{e}",
+        "voce": "chiarouse",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": []
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 392,
+    "testo_libro": "vino limpido _Chiarenz{e}, chiarous{e}._"
+  },
+  {
+    "id": "vino-nero",
+    "lemma": "vino nero",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Gnostr{e}",
+        "voce": "Gnostre",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "gnostre"
+        ]
+      },
+      {
+        "grafia": "mir{e}",
+        "voce": "mire",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "mire"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 392,
+    "testo_libro": "vino nero _Gnostr{e}, mir{e}_."
+  },
+  {
+    "id": "viola",
+    "lemma": "viola",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Vioul{e}",
+        "voce": "Vioule",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "vioule-1",
+          "vioule-2"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 392,
+    "testo_libro": "viola _Vioul{e}_."
+  },
+  {
+    "id": "viola-del-pensiero",
+    "lemma": "viola del pensiero",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Panzè",
+        "voce": "Panzè",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "panze",
+          "panzè"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 392,
+    "testo_libro": "viola del pensiero _Panzè_."
+  },
+  {
+    "id": "violaceo",
+    "lemma": "violaceo",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Lillà",
+        "voce": "Lillà",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "lillà"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 392,
+    "testo_libro": "violaceo _Lillà_."
+  },
+  {
+    "id": "violinista",
+    "lemma": "violinista",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Viul{e}nist{e}",
+        "voce": "Viuleniste",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "viuleniste"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 392,
+    "testo_libro": "violinista _Viul{e}nist{e}_."
+  },
+  {
+    "id": "violino",
+    "lemma": "violino",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Viuloin{e}",
+        "voce": "Viuloine",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "viuloine"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 392,
+    "testo_libro": "violino _Viuloin{e}_."
+  },
+  {
+    "id": "viottolo",
+    "lemma": "viottolo",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Carasciul{e}",
+        "voce": "Carasciule",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": []
+      },
+      {
+        "grafia": "passatour{e}",
+        "voce": "passatoure",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": []
+      },
+      {
+        "grafia": "ras{e}loin{e}",
+        "voce": "raseloine",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "raseloine"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 392,
+    "testo_libro": "viottolo _Carasciul{e}, passatour{e}, ras{e}loin{e}_."
+  },
+  {
+    "id": "virago",
+    "lemma": "virago",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Cavaddon{e}",
+        "voce": "Cavaddone",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "cavaddone"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 392,
+    "testo_libro": "virago _Cavaddon{e}_."
+  },
+  {
+    "id": "viscoso",
+    "lemma": "viscoso",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Azz{e}ccous{e}",
+        "voce": "Azzeccouse",
+        "omografo": null,
+        "nota": "f.: _azz{e}ccos{e}_",
+        "forme": [
+          {
+            "tipo": "femminile",
+            "grafia": "azz{e}ccos{e}",
+            "voce": "azzeccose"
+          }
+        ],
+        "id_voci": [
+          "azzeccouse"
+        ]
+      },
+      {
+        "grafia": "’ngudd{e}cous{e}",
+        "voce": "’nguddecouse",
+        "omografo": null,
+        "nota": "f.: _’ngudd{e}cos{e}_",
+        "forme": [
+          {
+            "tipo": "femminile",
+            "grafia": "’ngudd{e}cos{e}",
+            "voce": "’nguddecose"
+          }
+        ],
+        "id_voci": [
+          "nguddecouse"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 392,
+    "testo_libro": "viscoso _Azz{e}ccous{e}_ (f.: _azz{e}ccos{e}_), _’ngudd{e}cous{e}_ (f.: _’ngudd{e}cos{e}_)."
+  },
+  {
+    "id": "visino",
+    "lemma": "visino",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Facciodd{e}",
+        "voce": "Facciodde",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "facciodde"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 392,
+    "testo_libro": "visino _Facciodd{e}_."
+  },
+  {
+    "id": "viso",
+    "lemma": "viso",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Facc{e}",
+        "voce": "Facce",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "facce"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 392,
+    "testo_libro": "viso _Facc{e}_."
+  },
+  {
+    "id": "vispo",
+    "lemma": "vispo",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Vìv{e}l{e}",
+        "voce": "Vìvele",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "vìvele"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 392,
+    "testo_libro": "vispo _Vìv{e}l{e}_."
+  },
+  {
+    "id": "vita",
+    "lemma": "vita",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "V{e}it{e}",
+        "voce": "Veite",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "veite-1",
+          "veite-2"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 392,
+    "testo_libro": "vita _V{e}it{e}_."
+  },
+  {
+    "id": "vite",
+    "lemma": "vite",
+    "nota": "pianta",
+    "traduzioni": [
+      {
+        "grafia": "Ciocch{e}",
+        "voce": "Ciocche",
+        "omografo": null,
+        "nota": "pl.: _ciòcch{e}r{e}_",
+        "forme": [
+          {
+            "tipo": "plurale",
+            "grafia": "ciòcch{e}r{e}",
+            "voce": "ciòcchere"
+          }
+        ],
+        "id_voci": []
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 392,
+    "testo_libro": "vite (pianta) _Ciocch{e}_ (pl.: _ciòcch{e}r{e}_)."
+  },
+  {
+    "id": "vite-2",
+    "lemma": "vite",
+    "nota": "organo di collegamento",
+    "traduzioni": [
+      {
+        "grafia": "V{e}it{e}",
+        "voce": "Veite",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "veite-1",
+          "veite-2"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 392,
+    "testo_libro": "vite (organo di collegamento) _V{e}it{e}_."
+  },
+  {
+    "id": "vite-perniata-di-magliolo",
+    "lemma": "vite perniata di magliolo",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Mamm{e}",
+        "voce": "Mamme",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "mamme"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 392,
+    "testo_libro": "vite perniata di magliolo _Mamm{e}_."
+  },
+  {
+    "id": "vitello",
+    "lemma": "vitello",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "V{e}tidd{e}",
+        "voce": "Vetidde",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "vetidde"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 392,
+    "testo_libro": "vitello _V{e}tidd{e}_."
+  },
+  {
+    "id": "vitello-di-due-anni",
+    "lemma": "vitello di due anni",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Ciavarr{e}",
+        "voce": "Ciavarre",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "ciavarre"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 392,
+    "testo_libro": "vitello di due anni _Ciavarr{e}_."
+  },
+  {
+    "id": "vitello-di-un-anno",
+    "lemma": "vitello di un anno",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Annecchi{e}",
+        "voce": "Annecchie",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "annecchie-1",
+          "annecchie-2"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 392,
+    "testo_libro": "vitello di un anno _Annecchi{e}_."
+  },
+  {
+    "id": "viticcio",
+    "lemma": "viticcio",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "V{e}t{e}cedd{e}",
+        "voce": "Vetecedde",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "vetecedde"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 392,
+    "testo_libro": "viticcio _V{e}t{e}cedd{e}_."
+  },
+  {
+    "id": "vito",
+    "lemma": "Vito",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Voit{e}",
+        "voce": "Voite",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "voite"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 392,
+    "testo_libro": "Vito _Voit{e}_."
+  },
+  {
+    "id": "vitto",
+    "lemma": "vitto",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Cagliomm{e}",
+        "voce": "Cagliomme",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "cagliomme"
+        ]
+      },
+      {
+        "grafia": "mangè",
+        "voce": "mangè",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "mangè-1",
+          "mangè-2"
+        ]
+      },
+      {
+        "grafia": "strafuch{e}",
+        "voce": "strafuche",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "strafuche"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 392,
+    "testo_libro": "vitto _Cagliomm{e}, mangè, strafuch{e}_."
+  },
+  {
+    "id": "viuzza",
+    "lemma": "viuzza",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Stratell{e}",
+        "voce": "Stratelle",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "stratelle"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 392,
+    "testo_libro": "viuzza _Stratell{e}_."
+  },
+  {
+    "id": "vivacchiare",
+    "lemma": "vivacchiare",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Abbeng{e}",
+        "voce": "Abbenge",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "abbenge"
+        ]
+      },
+      {
+        "grafia": "aderg{e}",
+        "voce": "aderge",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "aderge"
+        ]
+      },
+      {
+        "grafia": "ass{e}n{e}chè",
+        "voce": "assenechè",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "assenechè-1",
+          "assenechè-2"
+        ]
+      },
+      {
+        "grafia": "camb{e}scè",
+        "voce": "cambescè",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "cambescè"
+        ]
+      },
+      {
+        "grafia": "mbattè",
+        "voce": "mbattè",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "mbattè"
+        ]
+      },
+      {
+        "grafia": "strappè",
+        "voce": "strappè",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "strappè"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 392,
+    "testo_libro": "vivacchiare _Abbeng{e}, aderg{e}, ass{e}n{e}chè, camb{e}scè, mbattè, strappè._"
+  },
+  {
+    "id": "vivanda",
+    "lemma": "vivanda",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "V{e}dann{e}",
+        "voce": "Vedanne",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "vedanne"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 392,
+    "testo_libro": "vivanda _V{e}dann{e}_."
+  },
+  {
+    "id": "vivere",
+    "lemma": "vivere",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Cambè",
+        "voce": "Cambè",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "cambè"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 392,
+    "testo_libro": "vivere _Cambè_."
+  },
+  {
+    "id": "vivo",
+    "lemma": "vivo",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Viv{e}",
+        "voce": "Vive",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "vive"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 392,
+    "testo_libro": "vivo _Viv{e}_."
+  },
+  {
+    "id": "viziare",
+    "lemma": "viziare",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Amm{e}zziè",
+        "voce": "Ammezziè",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "ammezziè"
+        ]
+      },
+      {
+        "grafia": "’ngarnè",
+        "voce": "’ngarnè",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": []
+      },
+      {
+        "grafia": "v{e}zziè",
+        "voce": "vezziè",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": []
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 393,
+    "testo_libro": "viziare _Amm{e}zziè, ’ngarnè, v{e}zziè_."
+  },
+  {
+    "id": "viziato",
+    "lemma": "viziato",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Amm{e}zzioit{e}",
+        "voce": "Ammezzioite",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "ammezzioite"
+        ]
+      },
+      {
+        "grafia": "’ngarnoit{e}",
+        "voce": "’ngarnoite",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "ngarnoite"
+        ]
+      },
+      {
+        "grafia": "v{e}zzioit{e}",
+        "voce": "vezzioite",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": []
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 393,
+    "testo_libro": "viziato _Amm{e}zzioit{e}, ’ngarnoit{e}, v{e}zzioit{e}_."
+  },
+  {
+    "id": "vizio",
+    "lemma": "vizio",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Vizzi{e}",
+        "voce": "Vizzie",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "vizzie"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 393,
+    "testo_libro": "vizio _Vizzi{e}_."
+  },
+  {
+    "id": "vizioso",
+    "lemma": "vizioso",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "R{e}bbuscioit{e}",
+        "voce": "Rebbuscioite",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "rebbuscioite"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 393,
+    "testo_libro": "vizioso _R{e}bbuscioit{e}_."
+  },
+  {
+    "id": "vocazione-religiosa",
+    "lemma": "vocazione religiosa",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Chiamait{e}",
+        "voce": "Chiamaite",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "chiamaite"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 393,
+    "testo_libro": "vocazione religiosa _Chiamait{e}_."
+  },
+  {
+    "id": "voce",
+    "lemma": "voce",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Vouc{e}",
+        "voce": "Vouce",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "vouce"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 393,
+    "testo_libro": "voce _Vouc{e}_."
+  },
+  {
+    "id": "voglia",
+    "lemma": "voglia",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Geni{e}",
+        "voce": "Genie",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "genie"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 393,
+    "testo_libro": "voglia _Geni{e}_."
+  },
+  {
+    "id": "voglioso",
+    "lemma": "voglioso",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Allangoit{e}",
+        "voce": "Allangoite",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "allangoite"
+        ]
+      },
+      {
+        "grafia": "vul{e}scious{e}",
+        "voce": "vulesciouse",
+        "omografo": null,
+        "nota": "f.: _vul{e}scios{e}_",
+        "forme": [
+          {
+            "tipo": "femminile",
+            "grafia": "vul{e}scios{e}",
+            "voce": "vulesciose"
+          }
+        ],
+        "id_voci": [
+          "vulesciouse"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 393,
+    "testo_libro": "voglioso _Allangoit{e}, vul{e}scious{e}_ (f.: _vul{e}scios{e}_)."
+  },
+  {
+    "id": "voi",
+    "lemma": "voi",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Vu{e}",
+        "voce": "Vue",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "vue"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 393,
+    "testo_libro": "voi _Vu{e}_."
+  },
+  {
+    "id": "volare",
+    "lemma": "volare",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Vulè",
+        "voce": "Vulè",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "vule",
+          "vulè"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 393,
+    "testo_libro": "volare _Vulè_."
+  },
+  {
+    "id": "volenteroso",
+    "lemma": "volenteroso",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "G{e}nious{e}",
+        "voce": "Geniouse",
+        "omografo": null,
+        "nota": "f.: _g{e}nios{e}_",
+        "forme": [
+          {
+            "tipo": "femminile",
+            "grafia": "g{e}nios{e}",
+            "voce": "geniose"
+          }
+        ],
+        "id_voci": [
+          "geniouse"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 393,
+    "testo_libro": "volenteroso _G{e}nious{e}_ (f.: _g{e}nios{e}_)."
+  },
+  {
+    "id": "volentieri",
+    "lemma": "volentieri",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "A cind{e} moin{e}",
+        "voce": "A cinde moine",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "a-cinde-moine"
+        ]
+      },
+      {
+        "grafia": "ch{e} tutt’u cour{e}",
+        "voce": "che tutt’u coure",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": []
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 393,
+    "testo_libro": "volentieri _A cind{e} moin{e}, ch{e} tutt’u cour{e}_."
+  },
+  {
+    "id": "volere",
+    "lemma": "volere",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Vul{e}j{e}",
+        "voce": "Vuleje",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "vuleje"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 393,
+    "testo_libro": "volere _Vul{e}j{e}_."
+  },
+  {
+    "id": "voler-lavorare",
+    "lemma": "voler lavorare",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "’Nguzzè",
+        "voce": "’Nguzzè",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "nguzzè"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 393,
+    "testo_libro": "voler lavorare _’Nguzzè_."
+  },
+  {
+    "id": "volgare",
+    "lemma": "volgare",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Sbuccoit{e}",
+        "voce": "Sbuccoite",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "sbuccoite"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 393,
+    "testo_libro": "volgare _Sbuccoit{e}_."
+  },
+  {
+    "id": "volo",
+    "lemma": "volo",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Vul{e}",
+        "voce": "Vule",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "vule",
+          "vulè"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 393,
+    "testo_libro": "volo _Vul{e}_."
+  },
+  {
+    "id": "volpe",
+    "lemma": "volpe",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Volp{e}",
+        "voce": "Volpe",
+        "omografo": null,
+        "nota": "pl.: _vulp{e}_",
+        "forme": [
+          {
+            "tipo": "plurale",
+            "grafia": "vulp{e}",
+            "voce": "vulpe"
+          }
+        ],
+        "id_voci": [
+          "volpe"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 393,
+    "testo_libro": "volpe _Volp{e}_ (pl.: _vulp{e}_)."
+  },
+  {
+    "id": "volpe-argentata",
+    "lemma": "volpe argentata",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "R{e}nard{e}",
+        "voce": "Renarde",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "renarde"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 393,
+    "testo_libro": "volpe argentata _R{e}nard{e}_."
+  },
+  {
+    "id": "volpone",
+    "lemma": "volpone",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Marpioun{e}",
+        "voce": "Marpioune",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "marpioune"
+        ]
+      },
+      {
+        "grafia": "v{e}lpoun{e}",
+        "voce": "velpoune",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "velpoune"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 393,
+    "testo_libro": "volpone _Marpioun{e}, v{e}lpoun{e}_."
+  },
+  {
+    "id": "volta",
+    "lemma": "volta",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Volt{e}",
+        "voce": "Volte",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "volte"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 393,
+    "testo_libro": "volta _Volt{e}_."
+  },
+  {
+    "id": "volta-2",
+    "lemma": "volta",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Lami{e}",
+        "voce": "Lamie",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "lamie"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 393,
+    "testo_libro": "volta _Lami{e}_."
+  },
+  {
+    "id": "voltafaccia",
+    "lemma": "voltafaccia",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Roit{e}poid{e}",
+        "voce": "Roitepoide",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "roitepoide"
+        ]
+      },
+      {
+        "grafia": "voltabbandijr{e}",
+        "voce": "voltabbandijre",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "voltabbandijre"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 393,
+    "testo_libro": "voltafaccia _Roit{e}poid{e}, voltabbandijr{e}_."
+  },
+  {
+    "id": "vomere",
+    "lemma": "vomere",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Vombr{e}",
+        "voce": "Vombre",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "vombre"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 393,
+    "testo_libro": "vomere _Vombr{e}_."
+  },
+  {
+    "id": "vomitare",
+    "lemma": "vomitare",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Ruv{e}scè",
+        "voce": "Ruvescè",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "ruvescè"
+        ]
+      },
+      {
+        "grafia": "sc{e}ttè",
+        "voce": "scettè",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "scettè"
+        ]
+      },
+      {
+        "grafia": "vum{e}chè",
+        "voce": "vumechè",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "vùmeche",
+          "vumechè"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 393,
+    "testo_libro": "vomitare _Ruv{e}scè, sc{e}ttè, vum{e}chè_."
+  },
+  {
+    "id": "vomito",
+    "lemma": "vomito",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Scitt{e}",
+        "voce": "Scitte",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "scitte"
+        ]
+      },
+      {
+        "grafia": "vùm{e}ch{e}",
+        "voce": "vùmeche",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "vùmeche",
+          "vumechè"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 393,
+    "testo_libro": "vomito _Scitt{e}, vùm{e}ch{e}_."
+  },
+  {
+    "id": "vomito-di-gatto",
+    "lemma": "vomito di gatto",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Sc{e}ttatidd{e}",
+        "voce": "Scettatidde",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "scettatidde"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 393,
+    "testo_libro": "vomito di gatto _Sc{e}ttatidd{e}_."
+  },
+  {
+    "id": "vongola",
+    "lemma": "vongola",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Vòngh{e}l{e}",
+        "voce": "Vònghele",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "vònghele-1",
+          "vònghele-2"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 393,
+    "testo_libro": "vongola _Vòngh{e}l{e}_."
+  },
+  {
+    "id": "vossignoria",
+    "lemma": "vossignoria",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "S{e}gn{e}rij{e}",
+        "voce": "Segnerije",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "segnerije"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 393,
+    "testo_libro": "vossignoria _S{e}gn{e}rij{e}_."
+  },
+  {
+    "id": "vostra-e",
+    "lemma": "vostra/e",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Vost{e}",
+        "voce": "Voste",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "voste"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 393,
+    "testo_libro": "vostra/e _Vost{e}_."
+  },
+  {
+    "id": "vostri-o",
+    "lemma": "vostri/o",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Vust{e}",
+        "voce": "Vuste",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "vuste"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 393,
+    "testo_libro": "vostri/o _Vust{e}_."
+  },
+  {
+    "id": "votare",
+    "lemma": "votare",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Vutè",
+        "voce": "Vutè",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "vutè"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 393,
+    "testo_libro": "votare _Vutè_."
+  },
+  {
+    "id": "votazione",
+    "lemma": "votazione",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Vutazzion{e}",
+        "voce": "Vutazzione",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "vutazzione"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 393,
+    "testo_libro": "votazione _Vutazzion{e}_."
+  },
+  {
+    "id": "voto",
+    "lemma": "voto",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Vout{e}",
+        "voce": "Voute",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "voute-1",
+          "voute-2"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 393,
+    "testo_libro": "voto _Vout{e}_."
+  },
+  {
+    "id": "vuoi",
+    "lemma": "vuoi?",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "’U vù?",
+        "voce": "’U vù?",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "u-vù"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 393,
+    "testo_libro": "vuoi? _’U vù?_"
+  },
+  {
+    "id": "vuotare",
+    "lemma": "vuotare",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Sduachè",
+        "voce": "Sduachè",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "sduachè"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 393,
+    "testo_libro": "vuotare _Sduachè_."
+  },
+  {
+    "id": "vuoto",
+    "lemma": "vuoto",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Vacand{e}",
+        "voce": "Vacande",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "vacande"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 393,
+    "testo_libro": "vuoto _Vacand{e}_."
+  }
+]

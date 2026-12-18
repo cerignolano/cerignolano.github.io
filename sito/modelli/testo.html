@@ -1,0 +1,27 @@
+{% extends "base.html" %}
+{% block titolo %}{{ titolo }} — {{ NOME_SITO }}{% endblock %}
+{% block contenuto %}
+<article class="testo testo-{{ nome }}">
+<h1>{{ titolo }}</h1>
+{% if nome == "avvertenze" %}
+<aside class="riquadro">
+  <p><b>In questo sito</b> la <span class="em">e</span> muta è scritta più piccola e in un colore più chiaro,
+  come nel libro: <i>abbind<span class="em">e</span></i> si legge «abbìnd». Le abbreviazioni
+  (<abbr title="sostantivo maschile" tabindex="0">s.m.</abbr>, <abbr title="latino" tabindex="0">lat.</abbr>…)
+  si spiegano toccandole o passandoci sopra con il mouse; l’elenco completo è nella pagina
+  <a href="{{ r }}abbreviazioni/">Abbreviazioni</a>. Le etimologie, avverte l’autore, sono ipotesi di lavoro.</p>
+</aside>
+<h2 class="sezione">Dal libro</h2>
+{% endif %}
+{% if pagine %}<p class="nel-libro">Nel libro: {{ link_pdf(pagine[0], pagine[1]) }}</p>{% endif %}
+{{ corpo }}
+{% if nome == "crediti" %}
+<h2 class="sezione">La versione digitale</h2>
+<p>Il testo è stato ricavato dal file di stampa della seconda edizione (2010) e controllato in modo
+automatico lettera per lettera. Non sono nel libro, e sono state aggiunte per il sito: le spiegazioni
+delle abbreviazioni segnate come «aggiunte» e le descrizioni delle illustrazioni per chi non le vede.
+Sono escluse la premessa di Nicola Pergola e l’appendice con il saggio di Nicola Zingarelli.
+Vedi anche le <a href="{{ r }}avvertenze/">avvertenze</a> sulla versione digitale.</p>
+{% endif %}
+</article>
+{% endblock %}

@@ -1,0 +1,1667 @@
+# Rapporto — italiano → dialetto e riquadri tematici
+
+Generato da `estrazione/analizza_italiano.py`. Non modificare a mano: si rigenera.
+
+## Numeri
+
+- Voci italiane: **9422**
+- Traduzioni dialettali: 13660, di cui collegate a una voce del dizionario dialetto → italiano: 11778 (86%)
+- Rimandi «v.»: 21
+- Modi di dire (dopo «||»): 71
+- Voci con almeno un dubbio: 1
+- Riquadri tematici: 23, con 3667 parole, di cui collegate a una voce: 3309 (90%)
+
+## Riquadri
+
+| Riquadro | Pagina | Gruppi | Parole |
+|---|---|---|---|
+| abbigliamento | 262 | copricapo, indumenti, tessuti | 126 |
+| agricoltura | 264 | — | 346 |
+| anatomia | 267 | — | 142 |
+| armi | 269 | — | 34 |
+| botanica | 275 | — | 83 |
+| casa | 282 | — | 108 |
+| cibi e bevande | 285 | alimenti, dolci, vini | 311 |
+| città e cittadini | 287 | — | 46 |
+| fisiologia | 306 | — | 297 |
+| fontane cittadine | 308 | — | 20 |
+| frutta e ortaggi | 310 | frutta, ortaggi | 89 |
+| fenomeni atmosferici | 310 | — | 36 |
+| giochi | 312 | giochi di carte, giochi infantili | 46 |
+| giorni e mesi | 313 | — | 81 |
+| masserie e contrade | 331 | — | 130 |
+| mestieri | 334 | barbiere, calzolaio, carradore, fabbro, falegname, fornaio, muratore, orologiaio, panieraio, sarto, sellaio | 662 |
+| mobili e arredi | 337 | — | 248 |
+| nomi propri | 340 | — | 150 |
+| parentela | 347 | — | 55 |
+| presepe | 354 | — | 42 |
+| recipienti | 360 | — | 101 |
+| religione | 361 | chiesa, clero, culto | 219 |
+| zoologia | 395 | insetti e volatili, mammiferi, pesci e molluschi | 295 |
+
+## Dubbi per tipo
+
+- nessuna traduzione: 1
+
+### nessuna traduzione
+
+- p. 269 · `apprendista-2` — apprendista (di singoli mestieri) (Il diminutivo del vocabolo relativo; es.: _scarparidd{e}_ da _scarpoir{e}_).
+
+## Traduzioni senza voce corrispondente nel dizionario dialetto → italiano
+
+Parole dialettali che compaiono come traduzione ma non sono a lemma nella prima parte (o lo sono con grafia diversa). Nel sito resteranno senza link.
+
+- p. 261 · **abbandonato** → Abbandunoit{e}
+- p. 261 · **abbellimento** → Abb{e}ll{e}mind{e}
+- p. 261 · **abbeverare** → Abbuv{e}rè
+- p. 261 · **abborracciamento** → Arrunzamind{e}
+- p. 261 · **abborracciatamente** → Alla sonfasonn{e}
+- p. 261 · **abborracciato** → Accialloit{e}, p{e}str{e}gghioit{e}
+- p. 261 · **abbrustolito** → Abbrust{e}lout{e}
+- p. 261 · **abituarsi male** → ’Ngarnè
+- p. 261 · **abitudinario** → Renzajoul{e}
+- p. 261 · **accademicamente** → a parol{e}, a vànv{e}r{e}
+- p. 262 · **accavallato** → ’Ngalvaccoit{e}
+- p. 262 · **acceso** → App{e}ccioit{e}
+- p. 262 · **accigliare** → ’ndruv{e}lij{e}
+- p. 262 · **accigliato** → ’ndruv{e}lout{e}
+- p. 262 · **accoccolato** → Acciupp{e}n{e}scioit{e}, accucch{e}loit{e}
+- p. 262 · **accoppiato** → Accucchioit{e}, ’ngacchioit{e}
+- p. 262 · **accorciato** → Accurtoit{e}
+- p. 262 · **accorgersi** → Addunè/-ars{e}
+- p. 262 · **accucciato** → Ajazzoit{e}
+- p. 263 · **accumulato** → Acculmoit{e}, ’nzum{e}loit{e}
+- p. 263 · **accusare** → ’ngulpè
+- p. 263 · **accusato** → Accusoit{e}, ’ngulpoit{e}
+- p. 263 · **acetato** → Spundoit{e}
+- p. 263 · **acquaiolo** → Acquarul{e}
+- p. 263 · **Acquamela** → Acquamoin{e}
+- p. 263 · **acquazzone** → Sdrupatori{e}
+- p. 263 · **acquistato** → Accattoit{e}
+- p. 263 · **addormentarsi** → p{e}gghiè sunn{e}, sc{e}rsinn{e} au sunn{e}
+- p. 263 · **addormentarsi per noia** → Appapagnars{e}
+- p. 263 · **adirarsi** → ’ngazzars{e}, ’nquiatars{e}
+- p. 263 · **adirato** → ’Ngacchioit{e}, ’nquiatoit{e}
+- p. 263 · **adontarsi** → ’Mb{e}rnacchiars{e}
+- p. 263 · **adottare** → crèsc{e}s{e}
+- p. 263 · **adottato** → Cr{e}sciout{e}
+- p. 263 · **adulazione** → Jacuvell{e}
+- p. 263 · **affaccendato** → ’mb{e}ccioit{e}
+- p. 263 · **affacciarsi** → Affacciars{e}
+- p. 263 · **affettare** → fè a fidd{e}
+- p. 263 · **affettato** → f{e}ddioit{e}, fatt{e} a fidd{e}
+- p. 264 · **afflitto** → chiangiout{e}
+- p. 265 · **afflosciato** → Ammuscioit{e}
+- p. 265 · **affrettato** → Amm{e}nazzoit{e}
+- p. 265 · **Agata** → Agatain{e}
+- p. 265 · **aggiogare** → ’Ngap{e}lè
+- p. 265 · **aggiustato** → Aggiustoit{e}, accunzoit{e}, cunzoit{e}
+- p. 265 · **aggiustatore** → Aggiustatour{e}
+- p. 265 · **agitarsi sulla sedia** → Vr{e}zz{e}cars{e}
+- p. 265 · **agitato** → Amuinoit{e}
+- p. 265 · **agosto** → aust{e}
+- p. 265 · **aia** → Àjr{e}
+- p. 265 · **aiutare** → dè ’na moin{e}
+- p. 265 · **alambicco** → lambicch{e}
+- p. 265 · **albeggiare** → Accum{e}nzè a fè jurn{e}, schiarij{e}
+- p. 265 · **albina/o** → Pesc{e}bbiangh{e}
+- p. 265 · **alleggerito** → All{e}gg{e}rout{e}
+- p. 265 · **allodola** → cuch{e}zzain{e}
+- p. 266 · **alpaca** → gàlp{e}ch{e}
+- p. 266 · **alterarsi** → ’Nnaltarars{e}
+- p. 266 · **alternativamente** → ’Na bott{e} e ’na bott{e}
+- p. 266 · **alto** → lungh{e}-lungh{e}
+- p. 266 · **altro che!** → evogghi{e}!
+- p. 266 · **altrove** → A ’n’out{e} pizz{e}, a ’n’outa vann{e}
+- p. 266 · **alzare** → Alzè, galzè
+- p. 266 · **alzata** → Alzait{e}
+- p. 266 · **amareggiarsi** → ’ndus{e}chè
+- p. 266 · **amarezza** → v{e}loin{e}
+- p. 266 · **amicizia** → Am{e}cizzi{e}
+- p. 266 · **ammaestrato** → ’nz{e}gnoit{e}, ’struoit{e}
+- p. 266 · **ammansito** → Ammanzout{e}, ammastardout{e}
+- p. 266 · **ammassarsi** → Acchiangars{e}
+- p. 266 · **ammogliato** → ’Nzuroit{e}
+- p. 266 · **ammoinarsi** → Amuinars{e}
+- p. 266 · **ammonticchiato** → Acculmoit{e}, ’nzum{e}loit{e}
+- p. 266 · **ammuffire** → ’mbalusc{e}nè
+- p. 267 · **analettico** → Mangar{e}dd{e}
+- p. 267 · **ananas** → painàpul{e}
+- p. 267 · **ancheggiante** → Pap{e}r{e}sciand{e}
+- p. 267 · **andare a genio** → scij{e} a geni{e}
+- p. 267 · **andare d’accordo** → Scij{e} a pil{e}
+- p. 267 · **andarsene** → fè v{e}sazz{e} pajis{e}
+- p. 267 · **andiamo!** → sciamanninn{e}!
+- p. 267 · **andirivieni** → ’Nd{e}r{e}ttour{e}, ’nnand{e} e roit{e}
+- p. 267 · **anellino** → An{e}lloin{e}, ’n{e}llett{e}
+- p. 267 · **anforona** → F{e}s{e}noun{e}
+- p. 267 · **Angela/o** → Gàng{e}l{e}
+- p. 267 · **angoscia** → Pisk{e} ’mbitt{e}
+- p. 267 · **anima** → angh{e}, ànz{e}ch{e}
+- p. 267 · **animale** → An{e}moil{e}
+- p. 267 · **anitra pugliese** → Marzaiol{e}
+- p. 267 · **annebbiato** → Ann{e}gghioit{e}
+- p. 267 · **annervare** → ’Ngazzè
+- p. 268 · **annervato** → ’nv{e}rsoit{e}
+- p. 268 · **annichilito** → Attassoit{e}
+- p. 268 · **annoiare** → sfast{e}diè
+- p. 268 · **annualmente** → Ann{e} p{e} gann{e}, ’na volt{e} a l’ann{e}
+- p. 268 · **annunzio di matrimonio** → Pubbl{e}cazion{e}
+- p. 268 · **annusare** → annaschè
+- p. 268 · **annuvolare** → ’ndruv{e}liè’
+- p. 268 · **annuvolato** → ’ngapannoit{e}
+- p. 268 · **ano** → Vocch{e} du curp{e}
+- p. 268 · **anticamente** → au timb{e} d{e} Vavoun{e}, i vign{e} ’mmizz’a la chiazz{e}, ’mmoin{e} a vavonn{e}
+- p. 268 · **anticipare** → ang{e}t{e}pè
+- p. 268 · **appaiato** → Accucchioit{e}
+- p. 268 · **appallottolata** → Appadduttait{e}
+- p. 268 · **appallottolata** → ’Nghiuppait{e}
+- p. 268 · **appantanare** → ’mbandanè
+- p. 268 · **appena in tempo** → ’ndimb{e}- ’ndimb{e}
+- p. 268 · **appendersi con forza** → App{e}s{e}lars{e}
+- p. 268 · **appeso** → App{e}is{e}
+- p. 268 · **appeso con forza** → App{e}s{e}loit{e}
+- p. 268 · **appiccicare** → attacchè
+- p. 268 · **appiglio** → scous{e}
+- p. 268 · **applaudire** → Abbatt{e} i moin{e}
+- p. 268 · **applauso** → Battamoin{e}
+- p. 268 · **appositamente** → pus{e}t{e}vamend{e}
+- p. 268 · **apprendere** → ’nz{e}gnars{e}
+- p. 269 · **appreso** → ’mbaroit{e}, ’nz{e}gnoit{e}
+- p. 269 · **arato** → ’mburchioit{e}
+- p. 269 · **aria** → gari{e}
+- p. 269 · **arrabattare** → Arrangè
+- p. 269 · **arrabattato** → Arrangioit{e}
+- p. 269 · **arrabbiarsi** → Arraggiars{e}, ’mb{e}rnacchiars{e}, ’mb{e}rv{e}rsars{e}, ’ngazzars{e}, ’nquiatars{e}
+- p. 269 · **arrabbiato** → ’mb{e}rnacchioit{e}, ’mb{e}rv{e}rsoit{e}
+- p. 269 · **arraffatura** → Pigghia-pigghi{e}
+- p. 269 · **arrendersi** → Accarugnars{e}, arrènn{e}s{e}
+- p. 269 · **arretrare** → scij{e} ’ndroit{e}
+- p. 269 · **arricchirsi** → Arr{e}cchirs{e}, fars{e} i t{e}rnois{e}
+- p. 269 · **arricciare** → arr{e}zz{e}chè
+- p. 269 · **arricciatura** → Ondulazion{e}
+- p. 269 · **arrivederci!** → statt{e} bon{e}!, statt{e} bun{e}!
+- p. 270 · **arroccare/-arsi** → Arrucchè
+- p. 270 · **arrossire** → fars{e} russ{e}
+- p. 270 · **arrossito** → fatt{e} russ{e}
+- p. 270 · **ascendenza** → Da roit{e} asc{e}nnenn{e}
+- p. 270 · **asciugante** → assucand{e}, sucand{e}
+- p. 270 · **asfaltato** → asfaltoit{e}
+- p. 270 · **aspirare** → T{e}rè ’u fioit{e}
+- p. 270 · **assai** → nu munn{e}, tropp’assè
+- p. 270 · **assiderato** → aggrangoit{e}
+- p. 271 · **asso pigliatutto** → Ass{e} pigghiatutt{e}
+- p. 271 · **asta alla gola** → Asca ’ngann{e}
+- p. 271 · **attaccapanni** → Capp{e}dd{e}r{e}, capp{e}llijr{e}
+- p. 271 · **attendere con ansia** → spand{e}chè
+- p. 271 · **atteso con ansia** → Pand{e}coit{e}, spand{e}coit{e}
+- p. 271 · **attivo** → ucchi{e} vìv{e}l{e}
+- p. 271 · **avanti** → Da nand{e}, da nanz{e}
+- p. 271 · **avanti e indietro** → ’Nnand{e} e roit{e}
+- p. 271 · **avere freddo** → P{e}gghiè p{e}zzill{e}
+- p. 271 · **avere paura** → z{e}llars{e}
+- p. 271 · **avventarsi** → manars{e}
+- p. 271 · **avversione** → Godi{e}
+- p. 271 · **avviare** → sbiè
+- p. 271 · **avvicinarsi** → azz{e}ccars{e}
+- p. 271 · **azienda di nettezza urbana** → Spazzamend{e}
+- p. 271 · **azzopparsi** → Acciungars{e}
+- p. 271 · **azzuffarsi** → Fr{e}cars{e} ’u pil{e}, p{e}gghiars{e} a mazzait{e}, sf{e}ssars{e}
+- p. 272 · **badare** → Abbadè
+- p. 272 · **baffone** → Mustazzoun{e}
+- p. 272 · **balbuzie** → ’Ngacagghiamind{e}
+- p. 272 · **balconcino** → Balcungioin{e}
+- p. 272 · **baldacchino** → Sejmazz{e}
+- p. 272 · **bandellone** → Salettoun{e}
+- p. 273 · **barattolino di latta** → Buattedd{e}
+- p. 273 · **barbagianni** → facciamain{e}
+- p. 273 · **bardella** → Vardell{e}
+- p. 273 · **Bartolomeo** → Bart{e}lumoj{e}
+- p. 273 · **basettona** → fauroit{e}
+- p. 273 · **bassissimo** → Vasc{e}-vasc{e}
+- p. 273 · **bastonare** → Gong{e}
+- p. 273 · **bastonatura solenne** → r{e}scungait{e}
+- p. 273 · **battipalo** → Battapoil{e}
+- p. 273 · **bavero** → cruattoin{e}
+- p. 273 · **beatamente** → ’Ngrazzi{e} d{e} Dij{e}
+- p. 274 · **beccuccio** → Pisciaridd{e}
+- p. 274 · **bellavitoso** → Cruskajoul{e}
+- p. 274 · **bene** → ’ngrazzi{e} d{e} Dij{e}
+- p. 274 · **ben fatto** → fatt{e} a règul{e}
+- p. 274 · **ben ti sta!** → bendistà!
+- p. 274 · **bighellonare** → p{e}diè, scij{e} cialoun{e}
+- p. 274 · **bigodino** → Bigodoin{e}
+- p. 274 · **bile** → v{e}loin{e}
+- p. 275 · **bisticciare** → Sciarriè, scumbagnars{e}
+- p. 275 · **bitorzoluto** → A nut{e} a nut{e}, a vuzz{e} a vuzz{e}
+- p. 275 · **bitumare** → asfaltè
+- p. 275 · **bitumato** → asfaltoit{e}
+- p. 275 · **blenorragico** → ’Mbragnoit{e}
+- p. 275 · **boccale** → Vuccoil{e}
+- p. 275 · **bollito** → Carnabbroud{e}
+- p. 275 · **bollitura** → vull{e}
+- p. 275 · **borbottio** → Mazz{e}chiait{e}
+- p. 275 · **bottaio** → Vuttojr{e}
+- p. 276 · **bracco** → Coin{e} vracch{e}
+- p. 276 · **braciere** → vrascijr{e}
+- p. 276 · **brezza** → Fr{e}skur{e}
+- p. 276 · **brezzolina** → Fr{e}skaridd{e}
+- p. 276 · **bricco** → Ciucch{e}latijr{e}
+- p. 276 · **brillante** → Br{e}lland{e}
+- p. 276 · **brivido** → Brìv{e}d{e}, vr{e}zz{e}catain{e}
+- p. 276 · **broccato** → vruccoit{e}
+- p. 276 · **brodaglia** → Quacquaroun{e}
+- p. 276 · **brodiera** → Brudajr{e}
+- p. 276 · **broncio** → muss{e} appois{e}
+- p. 276 · **brontolio** → Vruvuttamind{e}
+- p. 277 · **bugia riferita** → z{e}ngaramind{e}
+- p. 277 · **bugliolo** → ruvagn{e}, z{e}pepp{e}
+- p. 277 · **buona** → d{e} cour{e}
+- p. 277 · **buonasera** → bonas{e}r{e}
+- p. 277 · **burla** → B{e}rloun{e}
+- p. 277 · **bussata** → Tuzz{e}lait{e}
+- p. 277 · **buttare** → Manè
+- p. 278 · **caduto di lato** → Ammuccoit{e}
+- p. 278 · **caduto sotto un peso** → Scacazzoit{e}
+- p. 278 · **cafona** → vajass{e}
+- p. 278 · **cafone** → vajass{e}
+- p. 278 · **cagnolino** → Caccioun{e}, ciuridd{e}
+- p. 278 · **calarsi** → Avasciars{e}
+- p. 279 · **calmare** → calmè
+- p. 279 · **calunniare** → App{e}zz{e}chè nu fus{e}
+- p. 279 · **calvo** → sp{e}loit{e}
+- p. 279 · **calzato** → Calzoit{e}
+- p. 279 · **calzatoio** → Calzatur{e}
+- p. 279 · **calzolaio inesperto** → Ciabbattoin{e}, ciavattoin{e}
+- p. 279 · **cambiare** → fè a cang{e}
+- p. 279 · **cameretta** → camaroin{e}
+- p. 279 · **cameriere** → s{e}rv{e}tour{e}
+- p. 279 · **camicetta** → blusett{e}
+- p. 279 · **campagna** → Cambagn{e}
+- p. 279 · **canapè** → Ottomain{e}
+- p. 279 · **cancellato** → Scang{e}lloit{e}, scassoit{e}
+- p. 279 · **cancelletto** → Cang{e}dduzz{e}
+- p. 279 · **cancrena** → cangrain{e}
+- p. 280 · **cantaro** → ruvagn{e}, z{e}pepp{e}
+- p. 280 · **canto** → Canzoun{e}
+- p. 280 · **cantuccio di pane** → cuzz{e}tidd{e}
+- p. 280 · **canzonare** → purtè ’ngariol{e}, sc{e}mmiè
+- p. 280 · **capellaia** → Cap{e}ddajr{e}
+- p. 280 · **capezzale** → Cap{e}toil{e} du litt{e}
+- p. 280 · **capigliatura** → Cap{e}ddajr{e}
+- p. 280 · **capintesta** → Coipaddozzi{e}
+- p. 280 · **capodanno** → la pr{e}im{e} d{e} l’ann{e}
+- p. 281 · **caposquadra** → Coip{e}squadr{e}
+- p. 281 · **capovolgere** → R{e}vultè coip{e}sott{e}
+- p. 281 · **capovolto** → R{e}vultoit{e} coip{e}sott{e}
+- p. 281 · **cappelliera** → Capp{e}llijr{e}
+- p. 281 · **cappellino** → Capp{e}duzz{e}
+- p. 281 · **cappottato** → Accapputtoit{e}
+- p. 281 · **Cappuccini** → I Cappuccioin{e}
+- p. 281 · **capriccio** → Gh{e}r{e}bizz{e}, sgh{e}r{e}bizz{e}
+- p. 281 · **caprino** → Crapign{e}
+- p. 281 · **caramella** → caramell{e}
+- p. 281 · **carapellese** → Carap{e}llois{e}
+- p. 281 · **carcere** → Acquaross{e}, galair{e}
+- p. 281 · **carezza** → Carezz{e}
+- p. 281 · **caritatevole** → Accursiatèv{e}l{e}
+- p. 281 · **Carmela** → Carmain{e}
+- p. 281 · **Carmelo** → Carm{e}
+- p. 281 · **carne di mucca** → Carna vacc{e}in{e}
+- p. 282 · **carrello a tre ruote** → Carriol{e}
+- p. 282 · **carrettata** → ’ngarr{e}ttait{e}
+- p. 282 · **carrettiere** → Carr{e}ttijr{e}
+- p. 282 · **carretto con sedile** → Sciarabball{e}
+- p. 282 · **cartamoneta prebellica da 100 lire** → Cind{e}l{e}ir{e}
+- p. 282 · **cartamoneta prebellica da 1.000 lire** → L{e}nzoul{e}
+- p. 282 · **cartella scolastica** → Cartijr{e}
+- p. 282 · **Casimiro** → Cas{e}moir{e}
+- p. 283 · **caspita!** → coip{e}d{e}cazz{e}!
+- p. 283 · **cassone** → Cascion{e}
+- p. 283 · **catechesi per bambini** → Catechism{e}
+- p. 283 · **cattivo** → Malamend{e}
+- p. 283 · **causa** → Caus{e}
+- p. 283 · **causa legale** → Caus{e}
+- p. 283 · **cavalcare** → scij{e} a cavadd{e}
+- p. 283 · **cavallina** → Dùdec{e} e tre pass{e}
+- p. 283 · **cavallino** → skavuttidd{e}
+- p. 283 · **cavillo** → p{e}niamend{e}
+- p. 283 · **cazzottone** → Papagnoun{e}
+- p. 283 · **ce la** → C{e} la
+- p. 284 · **Ceneri** → I cern{e}
+- p. 284 · **centrato** → c{e}ndroit{e}, ch{e}gghiout{e}
+- p. 284 · **ceralacca** → cioir{e} d{e} Spagn{e}
+- p. 284 · **cercare** → scij{e} acchiann{e}
+- p. 284 · **Cerina** → La C{e}rain{e}
+- p. 284 · **certamente** → S{e}curamend{e}
+- p. 284 · **cesoia** → Furc{e} d{e} put{e}
+- p. 284 · **cestino per ricotta** → Fuscell{e}
+- p. 284 · **che cosa?** → chessò?
+- p. 284 · **che vergogna!** → Facciatou{e}!
+- p. 284 · **chiaccherata** → Ciarl{e}sciait{e}
+- p. 284 · **chiacchierone** → chiachidd{e}
+- p. 284 · **chiamarsi** → Mètt{e}s{e}
+- p. 284 · **Chiara** → Chiarain{e}
+- p. 284 · **chiarimento** → Chiaranzait{e}, d{e}chiaramend{e}
+- p. 284 · **chiarito** → chiaranzoit{e}
+- p. 284 · **chiaro** → chioir{e}
+- p. 284 · **chiaro e tondo** → Chiatt{e} e tunn{e}, papoil{e}-papoil{e}
+- p. 285 · **chicco** → Àc{e}n{e}
+- p. 285 · **chiedere la mano** → scij{e} a bì d’onour{e}
+- p. 285 · **chiedere scusa** → C{e}rchè scus{e}, sottomètt{e}s{e}
+- p. 286 · **chinarsi** → Avasciars{e}, calars{e}, vr{e}què
+- p. 286 · **chinato** → caloit{e}, vr{e}quoit{e}
+- p. 286 · **chiodino** → pund{e}nedd{e}
+- p. 286 · **chitarra** → chitarr{e}
+- p. 286 · **chitarrina** → ch{e}tarredd{e}
+- p. 286 · **chitarrista** → ch{e}tarrist{e}
+- p. 286 · **chiudere** → Achioud{e}
+- p. 286 · **chiuso** → Chious{e}
+- p. 286 · **ciabattino** → Ciabbattoin{e}
+- p. 286 · **ciabattino ambulante** → Conzascarp{e}
+- p. 286 · **ciambella fritta** → Zèppul{e}
+- p. 286 · **cianotico** → ’Nghiuv{e}lout{e}
+- p. 286 · **ciascuna/o** → App{e}dun{e}
+- p. 286 · **cibo** → ’u mangè
+- p. 286 · **cicoria amara** → Marasciul{e}
+- p. 286 · **cicoria coltivata** → cimec{e}cori{e}
+- p. 286 · **cieco ad un occhio** → Pannucchi{e}
+- p. 286 · **cinerino** → C{e}n{e}roin{e}
+- p. 286 · **cinico** → Cour{e} d{e} coin{e}
+- p. 286 · **cioccolata in tavoletta** → pogghi{e}
+- p. 287 · **cipolla** → muzzarell{e}
+- p. 287 · **circa** → A ucchi{e}
+- p. 287 · **circondato** → Atturnioit{e}
+- p. 287 · **circuito** → Arrutoit{e}, ’ngiaramoit{e}
+- p. 287 · **circuito benevolmente** → Attarandoit{e}
+- p. 287 · **cispa** → scazzidd{e}
+- p. 287 · **coabitare** → Stè a v{e}tàcul{e}
+- p. 287 · **cocente** → Cucend{e}
+- p. 287 · **cocomero** → m{e}loun{e} russ{e}
+- p. 288 · **coito** → pumbait{e}
+- p. 288 · **col** → ch’u
+- p. 288 · **colato** → Culoit{e}, sculoit{e}
+- p. 288 · **collinetta** → tupparoun{e}
+- p. 288 · **collo taurino** → Cuzz{e}land{e}
+- p. 288 · **colmare** → Acculmè; anghij{e}
+- p. 288 · **colmato** → Accufanoit{e}
+- p. 288 · **colombaia** → Palummair{e}
+- p. 288 · **colorato** → A ch{e}l{e}ur{e}
+- p. 288 · **colostro** → C{e}lost{e}
+- p. 288 · **coltella** → Curt{e}ddess{e}
+- p. 288 · **colto sul fatto** → ’Nguccioit{e}, ’ngult{e}
+- p. 288 · **comandante** → Coipaddozzi{e}
+- p. 288 · **come Dio vuole** → Cum{e} vol{e} Dij{e}, cum{e} Dij{e} vol{e}
+- p. 288 · **cominciare a lavorare** → ’Ngap{e}lè
+- p. 288 · **cominciato** → Accum{e}nzoit{e}
+- p. 289 · **commissario di polizia** → cumm{e}ssari{e} d{e} pùbbl{e}ca s{e}curezz{e}
+- p. 289 · **comodino** → Ch{e}lonnett{e}
+- p. 289 · **compare** → Cumbà
+- p. 289 · **compare!** → cumbà!
+- p. 289 · **comprato** → Accattoit{e}
+- p. 289 · **comune** → Mun{e}cipi{e}
+- p. 289 · **conciato** → Cunzoit{e}
+- p. 289 · **concimato** → ’ngrassoit{e}
+- p. 289 · **concime** → Cung{e}im{e}
+- p. 289 · **concluso** → Acquaquagghioit{e}
+- p. 289 · **condito** → Cunzoit{e}
+- p. 289 · **confettino** → cumb{e}ttidd{e}
+- p. 289 · **confezionato** → belleffatt{e}
+- p. 289 · **confidenza** → Cumb{e}denz{e}
+- p. 289 · **confinante** → Cumb{e}nand{e}
+- p. 289 · **confine** → Cumboin{e}
+- p. 290 · **confuso** → Quagghioit{e} d{e} coip{e}
+- p. 290 · **consentire** → lassè fè
+- p. 290 · **conservare** → stupè
+- p. 290 · **conservato** → Add{e}poit{e}, st{e}poit{e}, stupoit{e}
+- p. 290 · **consiglio** → Cunzigghi{e}
+- p. 290 · **contagiare** → ’Mb{e}stè
+- p. 290 · **contagiato** → ’mm{e}skoit{e}
+- p. 290 · **contato** → Cundoit{e}
+- p. 290 · **contenere** → Cap{e}j{e}
+- p. 290 · **contento** → pr{e}scioit{e}
+- p. 290 · **contrarsi** → Arrugnars{e}
+- p. 290 · **contrasto** → Rutt{e}tur{e}
+- p. 290 · **contropelo** → Condrapil{e}
+- p. 290 · **convento** → cunvend{e}
+- p. 290 · **convincere** → Cunving{e}
+- p. 290 · **copribusto** → soprabbust{e}
+- p. 291 · **coratella** → curatedd{e}
+- p. 291 · **cordicella** → spachett{e}
+- p. 291 · **coricare** → sdrupè
+- p. 291 · **Corpo dei Vigili Urbani** → Curp{e} d’i guardi{e}
+- p. 291 · **correre** → p{e}gghiè ’u pali{e}
+- p. 291 · **corrucciato** → Acc{e}rroit{e}
+- p. 291 · **corteggiare** → fè ’u scarafoun{e}
+- p. 291 · **coscientemente** → Ch{e} tutt’i sinz{e}
+- p. 291 · **cotonina** → Cutt{e}nedd{e}
+- p. 291 · **cotto** → Cuc{e}noit{e}
+- p. 292 · **cravattina** → Cruvattoin{e}
+- p. 292 · **crepare** → cr{e}pè ’ngurp{e}
+- p. 292 · **crepato** → skattoit{e}
+- p. 292 · **crepitare** → Skatt{e}r{e}scè
+- p. 292 · **crescere** → sp{e}chè
+- p. 292 · **crespo** → crepp{e} d{e} Cin{e}
+- p. 292 · **cretino** → stùbb{e}t{e}
+- p. 292 · **cruccio** → ’Ngùc{e}d{e}
+- p. 292 · **cucinato** → cuc{e}noit{e}
+- p. 292 · **cugino** → froit{e} cuggioin{e}
+- p. 293 · **cuocere in acqua** → Scallè
+- p. 293 · **curare** → dè rett{e}
+- p. 294 · **daccapo** → Pund{e} a coip{e}
+- p. 294 · **daccapo?** → ’N’outa volt{e}?
+- p. 294 · **dacchè** → giacchè
+- p. 294 · **damigianella** → Dam{e}ggianedd{e}
+- p. 294 · **dammi!** → Damm{e} què!
+- p. 294 · **danaro** → t{e}rn{e}is{e}
+- p. 294 · **dannare** → dè l’àn{e}m{e} au diàv{e}l{e}
+- p. 294 · **datore di lavoro esigente** → Croipacafoun{e}
+- p. 294 · **davanti** → Da nand{e}
+- p. 294 · **davanti e di dietro** → Da nand{e} e da roit{e}
+- p. 294 · **debilitato** → Add{e}bb{e}lout{e}, strappazzoit{e}, trapazzoit{e}
+- p. 294 · **debosciarsi** → R{e}bbusciars{e}
+- p. 294 · **decantato** → Pusoit{e}
+- p. 294 · **decidersi** → R{e}sòlv{e}s{e}
+- p. 294 · **deformare** → ’Nfalzij{e}, storc{e}
+- p. 295 · **delazione** → ’Mbamarij{e}
+- p. 295 · **delinquente** → p{e}cciutt{e}
+- p. 295 · **demonio** → Bruttabesti{e}, d{e}moni{e}, Lucìf{e}r{e}
+- p. 295 · **dentro per dentro** → ghindr{e} p{e} ghindr{e}
+- p. 295 · **deperire** → scij{e} p{e}renn{e}-p{e}renn{e}
+- p. 295 · **deretano** → cufanatour{e}
+- p. 295 · **differenza da versare** → Pr{e}catour{e}
+- p. 295 · **difficile** → ’Mbrugghi{e}lous{e}
+- p. 295 · **digiuno** → A st{e}cchett{e}
+- p. 295 · **dilapidato** → Fruscioit{e}, fuffoit{e}, scialacquoit{e}, scialoit{e}
+- p. 295 · **dileguarsi** → Squagghiè
+- p. 295 · **dilettare/-arsi** → d{e}criè
+- p. 295 · **dimenarsi** → Vr{e}zz{e}chè
+- p. 295 · **dinanzi** → Da nand{e}
+- p. 296 · **dipingere** → P{e}ttè
+- p. 296 · **dirottamente** → a z{e}ffunn{e}
+- p. 296 · **disassociarsi** → Scumbagnars{e}
+- p. 296 · **discorso senza fine** → Lazz{e} d{e} Pasqualoin{e}
+- p. 296 · **discussione** → Raggiunamend{e}
+- p. 296 · **disfare** → Sfè
+- p. 296 · **disgelare** → Schi{e}trè, squagghiè
+- p. 296 · **disordinato** → R{e}bb{e}lloit{e}
+- p. 296 · **dispaiare** → scumbagnè
+- p. 296 · **disperso** → spers{e}
+- p. 296 · **dispettosamente** → A d{e}spitt{e}
+- p. 296 · **dissonnare** → Sbaliè
+- p. 296 · **distante** → lundoin{e}
+- p. 296 · **distrarre** → Sbambè
+- p. 296 · **divagarsi** → Spassè
+- p. 296 · **divagazione** → spass{e}
+- p. 296 · **divertimento** → spass{e}
+- p. 296 · **divertire** → d{e}criè, sbambè, spassè
+- p. 296 · **documento** → dicomend{e}
+- p. 297 · **dolcificato** → ’Nzuccaroit{e}
+- p. 297 · **dolere** → Dul{e}j{e}
+- p. 297 · **dolore di pancia** → D{e}lour{e} ’ngurp{e}
+- p. 297 · **domani mattina** → Cremmat{e}in{e}
+- p. 297 · **domani pomeriggio** → Crè au jurn{e}
+- p. 297 · **domani sera** → Cress{e}r{e}
+- p. 297 · **Domenica** → Mèn{e}ch{e}
+- p. 297 · **domestico** → s{e}rv{e}tour{e}
+- p. 297 · **donna da strada** → trazzain{e}
+- p. 297 · **doppio gioco** → Da nand{e} e da roit{e}, tabbicch{e} e tabbacch{e}
+- p. 297 · **dormita** → D{e}rmut{e}
+- p. 297 · **dovunque** → A tutt’i pizz{e}, a tutt’i vann{e}
+- p. 297 · **dovunque sia** → Addogaj{e}gaj{e}
+- p. 297 · **dovuto** → D{e}vut{e}
+- p. 297 · **drizzare** → ’ngr{e}cchè
+- p. 298 · **due** → du{e}
+- p. 298 · **duecento grammi** → Nu quind{e}
+- p. 298 · **duro di cuore** → cour{e} d{e} coin{e}
+- p. 299 · **è** → Gaj{e}
+- p. 299 · **Ecce Homo** → Arceom{e}, Ecciaom{e}
+- p. 299 · **eccesso** → ’U tropp{e}, ’u tropp{e} è tropp{e}
+- p. 299 · **eccitarsi** → Arrapars{e}
+- p. 299 · **edotto** → ’struoit{e}
+- p. 299 · **elemosinare** → m{e}n{e}chè
+- p. 300 · **elettrizzato** → Amuinoit{e}
+- p. 300 · **elevare** → Galzè
+- p. 300 · **eliminare** → Luè da nand{e}
+- p. 300 · **eliminare gemme** → Sput{e}scè
+- p. 300 · **eliminato** → Sput{e}scioit{e}
+- p. 300 · **elogiare** → vandè
+- p. 300 · **emottisi** → Butt{e} d{e} sangh{e}
+- p. 300 · **emozionarsi** → Amuinars{e}
+- p. 300 · **entra ed esci** → Ghind{e} e four{e}
+- p. 300 · **entrare in coma** → ’Ndr{e}stij{e}
+- p. 300 · **enuresi** → P{e}scè ’u litt{e}
+- p. 300 · **episcopio** → Palazz{e} d{e} Monz{e}gnour{e}
+- p. 300 · **erbaiolo** → ghervajul{e}
+- p. 300 · **erbatura** → Ervatur{e}
+- p. 300 · **eresipola** → R{e}sìpul{e}
+- p. 300 · **ermisino** → orm{e}soin{e}
+- p. 300 · **erompere** → Sbuffè
+- p. 300 · **erpice** → Arp{e}cioin{e}
+- p. 300 · **errare** → Scij{e} spirt{e}
+- p. 300 · **erudito** → ’Struoit{e}
+- p. 301 · **escoriato** → Scurcioit{e}
+- p. 301 · **escoriazione** → Scurciatur{e}
+- p. 301 · **esercito** → I suldoit{e}
+- p. 301 · **esitare** → Fè ’u poir{e} e spoir{e}
+- p. 301 · **esortare** → ’nguraggè
+- p. 301 · **esploso** → Skuppioit{e}
+- p. 301 · **esposto** → Mustroit{e}
+- p. 301 · **espressamente** → pus{e}t{e}vamend{e}
+- p. 301 · **espulso** → Caccioit{e}
+- p. 301 · **esterrefatto** → Attassoit{e}, strav{e}dout{e}
+- p. 301 · **esteso** → Largh{e} e lungh{e}
+- p. 301 · **estinguere** → F{e}rnesc{e} d{e} paghè
+- p. 301 · **estinto** → F{e}rnout{e} d{e} paghè
+- p. 301 · **estremità di sfilatino** → Cuzz{e}tidd{e}
+- p. 302 · **evaporato** → Svapuroit{e}
+- p. 302 · **evaso** → Scappoit{e}
+- p. 302 · **exclaustrato** → Sfratoit{e}
+- p. 303 · **faccenda** → r{e}càt{e}p{e}, truizzi{e}
+- p. 303 · **faccende proprie** → fioit{e} di mij{e}, di tou{e}, di su{e}, di nust{e}, di vust{e}
+- p. 303 · **fagottino** → Fanguttidd{e}, mappatedd{e}
+- p. 303 · **falegname** → mest{e} d’asc{e}
+- p. 303 · **fannullone** → Chiazzajul{e}
+- p. 303 · **fa’ presto!** → spìcc{e}t{e}!
+- p. 303 · **fare e disfare** → Cusij{e} e scusij{e}
+- p. 304 · **farmacista** → Farmacist{e}
+- p. 304 · **farneticare** → Dè i numbr{e}
+- p. 304 · **farsi carne** → ’Ngarnars{e}
+- p. 304 · **favetta** → Favodd{e}
+- p. 304 · **favorito** → fauroit{e}
+- p. 304 · **febbricola** → fr{e}vodd{e}
+- p. 304 · **febbrone** → Fr{e}voun{e}
+- p. 304 · **feccia** → murghiair{e}
+- p. 304 · **fegato** → fègh{e}t{e}
+- p. 304 · **felice** → pr{e}scioit{e}
+- p. 304 · **femminilmente** → Alla f{e}m{e}nain{e}
+- p. 304 · **fenditura** → F{e}ssur{e}
+- p. 304 · **fermare** → ’ndratt{e}n{e}j{e}
+- p. 305 · **fermato** → Stagnoit{e}
+- p. 305 · **fermentato** → Cr{e}sciout{e}
+- p. 305 · **fetidezza** → F{e}t{e}ndarij{e}
+- p. 305 · **fetido** → Puzz{e}lend{e}
+- p. 305 · **fidarsi** → F{e}dars{e}
+- p. 305 · **figurato bene** → Cumbarout{e}, f{e}guroit{e}
+- p. 306 · **Filippo** → F{e}lipp{e}
+- p. 306 · **fine** → F{e}in{e}
+- p. 306 · **finestrino di vettura** → Spurtidd{e}
+- p. 306 · **finimenti** → guard{e}mind{e}
+- p. 306 · **fin lì** → fine dè
+- p. 306 · **fino a quando** → Finaquann{e}, findand{e}
+- p. 307 · **fiorito** → skuppoit{e}
+- p. 307 · **firmare** → mett{e} la firm{e}
+- p. 307 · **fischietto per quaglie** → Quaggiaroul{e}
+- p. 307 · **fissarsi** → ’ngapunij{e}
+- p. 307 · **fittato** → Aff{e}ttoit{e}
+- p. 307 · **fiutare** → Annaschè
+- p. 307 · **floscio** → Ammuscioit{e}
+- p. 307 · **fomentatore** → ’mbacajul{e}
+- p. 307 · **forca caudina** → A trangaf{e}il{e}
+- p. 308 · **forte** → fazzanout{e}
+- p. 308 · **forte** → P{e}ccand{e}
+- p. 308 · **fortemente** → Ch{e} tutt’i forze, ch{e} tutt’i ragg{e}
+- p. 308 · **forza!** → Me’! main{e}!
+- p. 309 · **fotografia dipinta a mano** → P{e}ttur{e}
+- p. 309 · **fracassare** → Sfraganè
+- p. 309 · **frammentare** → Sm{e}nuzzè
+- p. 309 · **frantumare** → Sfranzumè
+- p. 309 · **fratello di latte** → Froit{e} d{e} latt{e}
+- p. 309 · **freddato** → R{e}fr{e}ddoit{e}
+- p. 309 · **freddoloso** → pil{e}v{e}rnoin{e}
+- p. 309 · **fregato** → f{e}ttout{e}, ’mbrusoit{e}
+- p. 309 · **fregatura** → ’mbrusatur{e}
+- p. 309 · **freschetto** → Fr{e}skaridd{e}
+- p. 309 · **frescura** → Fr{e}skur{e}
+- p. 309 · **fringuello** → Fringidd{e}
+- p. 309 · **frittata** → Fr{e}ttait{e}
+- p. 309 · **frittata piegata** → Flosc{e}
+- p. 309 · **frittura** → Fr{e}ttur{e}
+- p. 309 · **frontale** → Frundoil{e}
+- p. 309 · **frullato** → Sbattout{e}
+- p. 310 · **fune da 50 cm** → Jàcul{e}
+- p. 310 · **furbacchione** → Pigghiangoul{e}
+- p. 310 · **furto** → mariulizzi{e}
+- p. 311 · **Gaetana** → Caitain{e}
+- p. 311 · **garbare** → Aggarbè
+- p. 311 · **garbato** → quadroit{e}
+- p. 311 · **gemito** → Skoim{e}
+- p. 312 · **gente** → I cr{e}stioin{e}
+- p. 312 · **genziana** → Marascioul{e}
+- p. 312 · **Geremia** → G{e}r{e}moi{e}
+- p. 312 · **germogliato** → C{e}gghioit{e}, ’mbruccoit{e}, ’ngacchioit{e}
+- p. 312 · **ghiottone** → cannarout{e}
+- p. 312 · **giaccone** → Giaccoun{e}
+- p. 312 · **giaciglio** → l{e}tt{e}r{e}
+- p. 312 · **giaretta** → Giarrett{e}, giarr{e}ttedd{e}
+- p. 313 · **gioire** → Pr{e}scè
+- p. 313 · **giornalmente** → Jurn{e} p{e} jurn{e}
+- p. 313 · **giovane litigioso** → Cap{e}zzidd{e}
+- p. 313 · **Giovanni Battista** → Giambattist{e}
+- p. 313 · **giovanotto elegante** → P{e}ch{e}scioin{e}
+- p. 313 · **girare** → Agg{e}rè, g{e}rè, vultè
+- p. 313 · **girato** → Agg{e}roit{e}, g{e}roit{e}
+- p. 313 · **girare** → sagram{e}ndè
+- p. 314 · **gliela** → C{e} la
+- p. 314 · **gobbo** → sgubboit{e}
+- p. 314 · **godere** → gud{e}j{e}
+- p. 314 · **gola** → cannaruzz{e}
+- p. 314 · **goloso** → cannarout{e}
+- p. 314 · **gonfiare** → gumbiè
+- p. 314 · **gonfio** → Abbuttoit{e}
+- p. 314 · **gonnella** → Vunn{e}dd{e}
+- p. 314 · **gorgoglione** → vr{e}v{e}gghioun{e}
+- p. 314 · **grazie!** → Grazzi{e}! grazziobb{e}in{e}!
+- p. 314 · **grido** → strill{e}
+- p. 315 · **gruccia** → Stambar{e}dd{e}
+- p. 315 · **guaito** → Skoim{e}
+- p. 315 · **guancialino** → cusc{e}nidd{e}
+- p. 315 · **guardare** → guardè
+- p. 315 · **guarnito** → Abb{e}llout{e}, guarnout{e}
+- p. 315 · **guastare** → uastè
+- p. 315 · **guerra** → uerr{e}
+- p. 316 · **hai voglia!** → evogghi{e}!
+- p. 317 · **ieri l’altro** → L’out{e} jurn{e}
+- p. 317 · **ignorante** → Alfaboit{e}
+- p. 317 · **imbastito** → ’Nghi{e}moit{e}
+- p. 317 · **imbellettare** → P{e}ttè
+- p. 317 · **imbestialito** → ’Mb{e}stialout{e}
+- p. 317 · **imbiancatura** → ’mbiangh{e}sciamind{e}
+- p. 317 · **imbizzarrire** → Attacchè la moin{e}, p{e}gghiè la moin{e}
+- p. 317 · **imbottitina** → Cutruzzedd{e}
+- p. 317 · **imbrattato** → ’Nghiaccoit{e}, ’nguacchioit{e}
+- p. 317 · **imbrattatura** → ’nghiaccamind{e}
+- p. 317 · **imbrogliato** → ’mbapucchioit{e}
+- p. 317 · **imbroglio** → vrìv{e}l{e} zambusell{e}
+- p. 317 · **imbroglione** → ’mbrugghi{e}loun{e}, m{e}statour{e}, ’ndr{e}ggioin{e}
+- p. 318 · **imbronciarsi** → ’nd{e}r{e}nghè
+- p. 318 · **imene** → fr{e}sell{e}
+- p. 318 · **immaginetta** → fiur{e}
+- p. 318 · **immalinconirsi** → ’ndr{e}stij{e}
+- p. 318 · **immalinconito** → ammangunoit{e}, ’ndr{e}stout{e}
+- p. 318 · **impacchettare** → ’mbaccuttè
+- p. 318 · **impadronirsi** → ’Mbadrunirs{e}
+- p. 318 · **impagliato** → ’Mbagghioit{e}
+- p. 318 · **impanato** → ’Mbanoit{e}
+- p. 318 · **impappinarsi** → ’mbrugghi{e}lars{e}
+- p. 318 · **imparato** → ’mbaroit{e}, ’nz{e}gnoit{e}
+- p. 318 · **impastato** → ’Mbastoit{e}
+- p. 318 · **impastoiato** → ’Mbasturoit{e}
+- p. 318 · **impavido** → Cour{e} d{e} lioun{e}
+- p. 318 · **impazzire** → sc{e}rsinn{e} all’acioit{e}, scersinn{e} d{e} coip{e}
+- p. 318 · **impeciato** → ’Mb{e}cioit{e}
+- p. 318 · **imperversare** → ’Mb{e}rv{e}rsè
+- p. 318 · **impicciare** → ’Mb{e}ccè
+- p. 318 · **impicciarsi** → ’Mb{e}cciars{e}, ’nz{e}zzars{e}
+- p. 318 · **impicciato** → ’Mb{e}ccioit{e}, ’nz{e}zzoit{e}
+- p. 318 · **impietosirsi** → ’Nd{e}n{e}rij{e}
+- p. 318 · **impietrire dal freddo** → ’mb{e}trè
+- p. 318 · **impietrito dalla sorpresa** → Attassoit{e}
+- p. 319 · **imprevisto salutare** → ’Ndrùpp{e}ch{e} ch{e} salout{e}
+- p. 319 · **impronta** → Carrijsc{e}
+- p. 319 · **in** → ’m
+- p. 319 · **inaugurare** → ’Ng{e}gnè
+- p. 319 · **inaugurato** → ’Ng{e}gnoit{e}
+- p. 319 · **incantare** → ’Ndand{e}chè
+- p. 319 · **incaponirsi** → ’Ngapunij{e}
+- p. 319 · **incaponito** → ’Ngapunoit{e}, ’nguccioit{e}
+- p. 319 · **incappucciare** → ’Ngappuccè
+- p. 319 · **incappucciato** → ’Ngappuccioit{e}
+- p. 319 · **incaricare** → ’Ngar{e}chè
+- p. 319 · **incaricato** → ’Ngar{e}coit{e}
+- p. 319 · **incarnare** → ’Ngarnè
+- p. 319 · **inchinarsi** → ’Ngh{e}nars{e}
+- p. 319 · **inchiodato** → C{e}ndroit{e}
+- p. 319 · **incignare** → ’Ng{e}gnè
+- p. 319 · **incignato** → ’Ng{e}gnoit{e}
+- p. 319 · **incitato** → Amm{e}nazzoit{e}, m{e}nazzoit{e}
+- p. 319 · **inclinato** → Ammuccoit{e}, ’ngrucch{e}loit{e}
+- p. 319 · **incollare** → attacchè
+- p. 319 · **incontrare** → Acchiè p{e} ’nnand{e}
+- p. 319 · **incontrato** → Acchioit{e} p{e} ’nnand{e}, ’nguccioit{e}
+- p. 319 · **Incoronata** → Ingurnait{e}
+- p. 319 · **incorporare** → ’Ngurparè
+- p. 319 · **incoticare** → ’Ngut{e}chè, ’ngut{e}chij{e}
+- p. 319 · **incoticato** → ’Ngut{e}coit{e}, ’ngut{e}cout{e}
+- p. 319 · **incrudito** → ’Ngrud{e}lout{e}
+- p. 319 · **indaffarato** → ’nfacend{e}
+- p. 319 · **indebitarsi** → ’nguaiars{e}
+- p. 319 · **indebolito** → Add{e}bb{e}lout{e}
+- p. 320 · **indecisione** → P{e}gghiè ’u lebbr{e} pu carr{e}
+- p. 320 · **indietro** → ’ndroit{e}-’ndroit{e}
+- p. 320 · **indignarsi** → ’Ngagnars{e}
+- p. 320 · **indignato** → ’Ngagnoit{e}
+- p. 320 · **indirizzato** → Mannoit{e}, ’ndr{e}zz{e}lloit{e}
+- p. 320 · **indomani di festività** → La mezz{e}
+- p. 320 · **indossare** → mètt{e}s{e}
+- p. 320 · **indossato** → Mois{e}
+- p. 320 · **indovinato** → Adduv{e}noit{e}, ’nduv{e}noit{e}, angarroit{e}, ’ngarroit{e}
+- p. 320 · **indurire** → ’Nd{e}sè, ’ndustè, ’ngr{e}cchè
+- p. 320 · **indurire** → ’Nguttè
+- p. 320 · **indurire** → ’Ngut{e}chij{e}
+- p. 320 · **indurito** → ’Nd{e}soit{e}
+- p. 320 · **indurito** → ’Ngut{e}cout{e}
+- p. 320 · **infamità** → ’nfam{e}tà
+- p. 320 · **infastidire** → sfast{e}diè
+- p. 320 · **infecondato** → Sciaqu{e}
+- p. 320 · **infettato** → ’Mm{e}skoit{e}
+- p. 320 · **infilare** → ’nf{e}lè
+- p. 320 · **infilato** → ’Mb{e}loit{e}
+- p. 320 · **infinocchiato** → ’Mbapucchioit{e}
+- p. 320 · **infischiarsene** → Strafòtt{e}s{e}
+- p. 320 · **infradiciare** → ’mbrac{e}dè
+- p. 320 · **ingannato** → Gabboit{e}
+- p. 320 · **inganno** → Jacuvell{e}
+- p. 321 · **inginocchiarsi** → Ang{e}nucchiars{e}, ’ng{e}nucchiars{e}
+- p. 321 · **inginocchiato** → ’ng{e}nucchioit{e}
+- p. 321 · **ingiuriato** → ’Nzultoit{e}
+- p. 321 · **ingottarsi** → ’Nguttè
+- p. 321 · **ingrassato** → ’Ngrassoit{e}
+- p. 321 · **ingravidata** → ’Ngrav{e}dait{e}
+- p. 321 · **ingrediente** → Quidd{e} ca c{e} vol{e}
+- p. 321 · **ingrossare enormente** → Squascianars{e}
+- p. 321 · **ingrossato di deretano** → Scufanoit{e}
+- p. 321 · **ingrossato enormemente** → Squascianoit{e}
+- p. 321 · **ingrugnire** → ’ngrugnè
+- p. 321 · **inguaiare** → ’Nghiav{e}chè, ’nguaiè
+- p. 321 · **inguaiato** → ’ngrafunoit{e}, ’nguaioit{e}
+- p. 321 · **iniezione** → s{e}ringh{e}
+- p. 321 · **ininterrottamente** → Una t{e}rait{e}
+- p. 321 · **innalzato** → Ad{e}rgiout{e}
+- p. 321 · **innamorarsi** → ’Mbriacars{e}
+- p. 321 · **innamorato** → ’Mbriacoit{e}
+- p. 321 · **innanzi** → ’nnanz{e}
+- p. 321 · **innervosirsi** → Arraggiars{e}, ’ngazzars{e}, ’nnaltarars{e}, fars{e} v{e}nij{e} i nirv{e}
+- p. 321 · **innervosito** → ’nnaltaroit{e}
+- p. 321 · **innesto** → ’Nzoit{e}
+- p. 321 · **insaccare** → Mett{e} ghind’au sacch{e}
+- p. 321 · **insaccato** → Mois{e} ghind’au sacch{e}
+- p. 321 · **insaporito** → Cunzoit{e}
+- p. 321 · **insegnato** → anz{e}gnoit{e}, ’mbaroit{e}, ’ndr{e}zzoit{e}, ’struoit{e}
+- p. 321 · **insolazione** → Sulagnait{e}
+- p. 322 · **insordire** → ’Nzurdij{e}
+- p. 322 · **insultare** → gium{e}ndè
+- p. 322 · **intaglio** → ’Ndagghiatur{e}
+- p. 322 · **intanato** → ’ndanoit{e}
+- p. 322 · **intarsiatore** → ’Ndarsiatour{e}
+- p. 322 · **intarsio** → ’Ndarsiatur{e}, ’ndars{e}
+- p. 322 · **intelligente** → c{e}rv{e}ddoun{e}
+- p. 322 · **intelligenza** → Lum{e}
+- p. 322 · **intenerire** → ’Nd{e}n{e}rij{e}
+- p. 322 · **interessato** → ’Mburtoit{e}, pr{e}mout{e}
+- p. 322 · **inteso come** → chiamoit{e}
+- p. 322 · **interstardirsi** → ’ngapunij{e}
+- p. 322 · **interstardito** → ’ngapunoit{e}
+- p. 322 · **intinto** → ’ng{e}l{e}scioit{e}
+- p. 322 · **intorbidire** → ’Ndruv{e}lè
+- p. 322 · **intorpidito** → Aggrangoit{e}
+- p. 322 · **intraprendente** → Coipallert{e}
+- p. 322 · **intrecciare** → ’ndr{e}ccè
+- p. 322 · **intrecciato** → Affascioit{e}, ’ndr{e}ccioit{e}
+- p. 322 · **intristire** → ’ndr{e}stij{e}
+- p. 322 · **intristito** → ammangunoit{e}, ’ndr{e}stout{e}
+- p. 322 · **intrufolarsi** → ’Ndruf{e}liars{e}, ’nz{e}zzars{e}
+- p. 322 · **intrufolato** → ’Ndruf{e}lioit{e}, ’nz{e}zzoit{e}
+- p. 322 · **inumare** → s{e}pp{e}llij{e}
+- p. 322 · **inumato** → s{e}pp{e}llout{e}
+- p. 322 · **invalido** → Acciupp{e}nout{e}
+- p. 322 · **invelenire** → ’Ndus{e}chè, ’nv{e}l{e}nij{e}
+- p. 322 · **invelenirsi** → ’Ndus{e}cars{e}, p{e}gghiars{e} v{e}loin{e}
+- p. 323 · **invernata** → ’Nv{e}rnait{e}
+- p. 323 · **invidiato** → Amm{e}dioit{e}
+- p. 323 · **involtino** → Mappatedd{e}
+- p. 323 · **inzolfato** → ’Ndrucch{e}noit{e}, pumboit{e}
+- p. 323 · **ipocrisia** → tabbicch{e} e tabbacch{e}
+- p. 323 · **irritato** → ’mbestialout{e}
+- p. 323 · **irroratura** → ’Ndrucch{e}natur{e}
+- p. 323 · **istruito** → ’mbaroit{e}, ’nz{e}gnoit{e}
+- p. 324 · **la** → La
+- p. 324 · **labbruto** → muss{e} d{e} purch{e}
+- p. 324 · **laccio di cuoio** → Cr{e}sciul{e}
+- p. 324 · **lamento** → latun{e}
+- p. 324 · **lamento** → Skoim{e}
+- p. 324 · **lappato** → surchioit{e}
+- p. 324 · **lasciare** → lassè
+- p. 325 · **lasciato** → Abbandunoit{e}, assoit{e}
+- p. 325 · **lascito** → Eredità
+- p. 325 · **lassù** → sop’a tutt{e}
+- p. 325 · **lastricato** → chiangh{e}ttoit{e}
+- p. 325 · **lato** → fiangh{e}
+- p. 325 · **laurea** → lauri{e}
+- p. 325 · **lavacro** → sciacquamind{e}
+- p. 325 · **lavar male** → ’Ngugghi{e}nij{e}
+- p. 325 · **lavatura di capelli** → Sciamb{e}
+- p. 325 · **leccare** → l{e}cchè
+- p. 325 · **leccato** → l{e}ccoit{e}
+- p. 325 · **legaccio** → l{e}gator{e}
+- p. 325 · **legare** → Attacchè
+- p. 325 · **legnaiolo** → L{e}gnarul{e}
+- p. 325 · **lenone** → magnacc{e}
+- p. 326 · **Leopoldo** → Diapoll{e}
+- p. 326 · **letto** → L{e}ggiout{e}
+- p. 326 · **levare** → Luè
+- p. 326 · **levigato** → pialloit{e}
+- p. 326 · **liberare** → Sp{e}ccè
+- p. 326 · **liberato** → Sp{e}ccioit{e}
+- p. 326 · **libidine** → L{e}bbìd{e}n{e}
+- p. 326 · **licenziare un discorso** → Attacchè a curt{e}
+- p. 326 · **lievitare eccessivamente** → scr{e}sc{e}ndè
+- p. 326 · **lievitato** → Cr{e}sciout{e}
+- p. 326 · **limite** → Cunf{e}in{e}
+- p. 326 · **lippa** → Mazze e mazzill{e}
+- p. 326 · **liquidare** → Acc{e}id{e}, luè da nand{e}
+- p. 326 · **liquirizia** → L{e}guorizzi{e}
+- p. 326 · **liretta** → l{e}r{e}cedd{e}
+- p. 326 · **lisca** → Spain{e} d{e} pesc{e}
+- p. 326 · **litigare** → App{e}zz{e}cars{e}, fè a l{e}it{e}, sciarriè
+- p. 327 · **livellare** → spianè
+- p. 327 · **livellato** → spianoit{e}
+- p. 327 · **lontano** → lundoin{e}
+- p. 327 · **loquacità** → Pupit{e} a la lengu{e}
+- p. 327 · **lubrificare** → Gong{e}
+- p. 327 · **lubrificato** → Angiout{e}, ’ngrassoit{e}
+- p. 327 · **lucidatore** → Luc{e}datour{e}
+- p. 327 · **lucidità di mente** → Lum{e}
+- p. 327 · **Lucrezia** → L{e}crezzi{e}
+- p. 327 · **luetico** → Annaccoit{e}
+- p. 327 · **lunedì in albis** → La mezz{e} d{e} Pasqu{e}
+- p. 327 · **lunghissimo** → Lungh{e}-lungh{e}
+- p. 327 · **lungo un muro** → ripa-r{e}ip{e}
+- p. 328 · **maccheroni al forno** → t{e}mboin{e}
+- p. 328 · **macchia cutanea da braciere** → Parind{e}, p{e}curell{e}
+- p. 328 · **macelleria** → Chiangarij{e}
+- p. 328 · **macinato** → Mac{e}noit{e}
+- p. 328 · **maestra!** → La me’!
+- p. 328 · **maestra d’asilo** → Majest{e} d’i criat{e}ur{e}
+- p. 328 · **maestro!** → ’U ma’!
+- p. 328 · **maestro** → mastr{e}
+- p. 328 · **magnaccia** → magnacc{e}
+- p. 329 · **magrissimo** → sicch{e}-sicch{e}
+- p. 329 · **malaticcio** → fr{e}vudd{e}
+- p. 329 · **maldicente** → tr{e}d{e}cand{e}
+- p. 329 · **male** → Malamend{e}
+- p. 329 · **maledetto** → Gast{e}moit{e}
+- p. 329 · **maligno** → Malign{e}
+- p. 329 · **malleolo** → Nouc{e} du poid{e}, nut{e} du poid{e}
+- p. 329 · **maltrattato** → ’Ngh{e}ttour{e}, strappazzoit{e}
+- p. 329 · **mamma** → mammà
+- p. 329 · **mammella** → vrin{e}
+- p. 329 · **mancante** → Mangand{e}
+- p. 329 · **mancato** → ’Ngh{e}gghiout{e}, ’ngult{e}
+- p. 329 · **maneggiare** → Maniè, purtè ch’i moin{e}
+- p. 330 · **maneggiato** → Manioit{e}, man{e}ggioit{e}, man{e}scioit{e}, purtoit{e} ch’i moin{e}
+- p. 330 · **Manfredoniano** → s{e}pundoin{e}
+- p. 330 · **mangiato** → cannaroit{e}, mangioit{e}, pappoit{e}, strafucoit{e}, taffioit{e}
+- p. 330 · **mangiato a dama** → Fuffoit{e}
+- p. 330 · **mangiato e bevuto** → Cagliummoit{e}
+- p. 330 · **maniera** → Man{e}ir{e}
+- p. 330 · **manifesto** → man{e}fest{e}
+- p. 330 · **manona** → manoun{e}
+- p. 330 · **mantello corto** → mand{e}lloin{e}
+- p. 330 · **manubrio** → Manubbri{e}
+- p. 330 · **Margherita di Savoia** → I salain{e}
+- p. 330 · **Maria** → Marì
+- p. 330 · **marinare la scuola** → fè voltamacchi{e}
+- p. 330 · **maritata** → spusait{e}
+- p. 331 · **marrato** → Ammarroit{e}
+- p. 331 · **martoriato** → Mart{e}r{e}zzoit{e}
+- p. 331 · **Masaniello** → Masanidd{e}
+- p. 331 · **mastella** → Mastedd{e}
+- p. 331 · **masticato** → Mast{e}coit{e}
+- p. 331 · **mastite** → ’U pil{e} a la menn{e}
+- p. 332 · **matrigna mia** → Matrèj{e}m{e}
+- p. 332 · **matrigna tua** → Matrèj{e}t{e}
+- p. 332 · **matrimonio civile** → ’U c{e}voil{e}
+- p. 332 · **maturato** → Ammaturoit{e}
+- p. 332 · **maturo appena** → Gridd{e}-gridd{e}
+- p. 332 · **Mauro** → Marucc{e}
+- p. 332 · **medaglia** → m{e}dagli{e}
+- p. 332 · **medaglina** → M{e}dagghiett{e}, m{e}dagliett{e}
+- p. 332 · **medaglione** → m{e}daglioun{e}
+- p. 332 · **mediano** → D{e} mizz{e}
+- p. 332 · **medicato** → M{e}d{e}coit{e}
+- p. 332 · **mediconzolo** → mìd{e}ch{e} d{e} Sturnair{e}
+- p. 332 · **me le** → M’i
+- p. 332 · **me li** → M’i
+- p. 332 · **me lo** → M’u
+- p. 332 · **menare** → Manè
+- p. 332 · **mensilmente** → ’na volt{e} au mais{e}
+- p. 333 · **mentalmente** → ghind’au c{e}rvidd{e}
+- p. 333 · **merletto** → Mallain{e}
+- p. 333 · **mescolato** → ’Mm{e}skoit{e}
+- p. 333 · **messo da parte** → Add{e}poit{e}
+- p. 333 · **messo in caldo** → Angall{e}sciout{e}
+- p. 333 · **messo in disordine** → R{e}bb{e}lloit{e}
+- p. 333 · **messo in prova** → Mois{e} a m{e}sur{e}
+- p. 333 · **mestare** → vultè
+- p. 333 · **mestatore** → M{e}statour{e}
+- p. 333 · **metro** → Metr{e}
+- p. 333 · **mettere in caldo** → scalfè
+- p. 333 · **mezzadro** → parziunoil{e}
+- p. 333 · **mezzano** → quagliir{e}
+- p. 333 · **mezzetto** → mizz{e} tùm{e}l{e}
+- p. 333 · **mezzo quarto** → Mizz{e}quart{e}
+- p. 333 · **mezz’ora dopo mezzogiorno** → La mezz{e}
+- p. 333 · **mezzule** → M{e}zzoul{e}
+- p. 333 · **mia/mie** → Maj{e}
+- p. 333 · **Michela** → M{e}ch{e}lain{e}
+- p. 335 · **mietuto** → M{e}tout{e}
+- p. 335 · **mignatta** → Magnatt{e}
+- p. 335 · **minacciato** → Amm{e}nazzoit{e}, m{e}nazzoit{e}
+- p. 336 · **minuetto** → Ballett{e}
+- p. 336 · **minutamente** → a picch{e} a picch{e}
+- p. 336 · **mischiare** → M{e}skè
+- p. 336 · **mitigato** → Addulciout{e}, ’nzuccaroit{e}
+- p. 336 · **mnemonicamente** → a momori{e}
+- p. 336 · **mobile** → Mòbbel{e}
+- p. 336 · **modo** → Man{e}ir{e}, gous{e}
+- p. 336 · **mogio mogio** → Musc{e}-musc{e}
+- p. 336 · **mollettone** → pann{e} p{e} st{e}rè
+- p. 336 · **molto** → nu cùf{e}n{e}, nu munn{e}, nu zamm{e}in{e}
+- p. 338 · **monticello** → Mundungidd{e}
+- p. 338 · **mosso** → A lonn{e}
+- p. 338 · **mostrare** → Fè avv{e}d{e}j{e}
+- p. 338 · **motivo** → Mutoiv{e}, ’u p{e}cchè
+- p. 338 · **mugnaio** → Mul{e}noir{e}
+- p. 338 · **multare** → Appundè la mult{e}
+- p. 338 · **munto** → M{e}ngiout{e}
+- p. 338 · **muovere** → quartiè
+- p. 338 · **musica** → Mùs{e}ch{e}
+- p. 338 · **musicista** → Mus{e}cand{e}
+- p. 338 · **mudandina** → Brach{e}ssain{e}
+- p. 339 · **nacchere** → Castagnett{e}
+- p. 339 · **nascondere** → nasconn{e}
+- p. 339 · **nascosto** → Ammuccioit{e}, annasch{e}nnout{e}, sch{e}ffunnoit{e}
+- p. 339 · **nastrino** → Zagarell{e}
+- p. 339 · **nato** → Nasciout{e}
+- p. 339 · **negato** → N{e}goit{e}
+- p. 339 · **negatore** → Facc{e} d{e} noiga-noigh{e}
+- p. 339 · **negli** → Ghind’ai, ghindr’ai, ind’ai
+- p. 339 · **nel** → Ghind’au, ghindr’au, ind’au
+- p. 339 · **nella** → Ghind’a la, ghindr’a la, ind’a la
+- p. 339 · **nelle** → Ghind’ai, ghindr’ai, ind’ai
+- p. 339 · **nespola/o** → Nèspul{e}
+- p. 340 · **niente assolutamente** → Zicch{e} nind{e}
+- p. 340 · **niente meno** → ’nd{e}moin{e}
+- p. 340 · **nobile** → Nòbb{e}l{e}
+- p. 340 · **nodosa** → A nut{e} a nut{e}
+- p. 340 · **noiosa/o** → s{e}ccand{e}
+- p. 340 · **non è** → Nennaj{e}, nonnaj{e}
+- p. 340 · **non ha** → Nennaiv{e}, nonnaiv{e}
+- p. 341 · **notizia** → nutizzi{e}
+- p. 341 · **nuovamente** → ’n’outa volt{e}
+- p. 341 · **nutrire** → Dè a mangè
+- p. 342 · **obliquo** → D{e} sbigh{e}
+- p. 342 · **occhiali** → Acchioil{e}
+- p. 342 · **occluso** → f{e}lciout{e}
+- p. 342 · **odiato** → ’nnand{e}pid{e}, sopanois{e}
+- p. 342 · **odio** → Godi{e}
+- p. 342 · **oggetto da buttare** → scartopp{e}, stropp{e}
+- p. 342 · **ombra** → Fr{e}skur{e}
+- p. 343 · **ondulato** → A lonn{e} a lonn{e}
+- p. 343 · **onisco** → Purc{e}dduzz{e} d{e} sand’Anduni{e}
+- p. 343 · **opacizzare** → ’mbannè
+- p. 343 · **opacizzato** → ’mbannoit{e}
+- p. 343 · **operaio a mensile** → M{e}saroul{e}
+- p. 343 · **oplà!** → Eiopp{e}!
+- p. 343 · **opportunamente** → ’Ndimb{e}-’ndimb{e}
+- p. 343 · **ora è il caso** → Mou{e} è la bott{e}
+- p. 343 · **orca** → orch{e}
+- p. 343 · **ordinario** → grezz{e}
+- p. 343 · **ordinato** → s{e}st{e}moit{e}
+- p. 343 · **ordine** → Arr{e}ggitt{e}
+- p. 343 · **orecchietta molto grande** → Recchi{e} d{e} prèv{e}t{e}
+- p. 343 · **orecchietta schiacciata** → Chiangaredd{e}
+- p. 343 · **origanato** → Arraganoit{e}
+- p. 343 · **origine familiare** → Da roit{e} asc{e}nnenn{e}
+- p. 343 · **orinaletto** → r{e}nalett{e}
+- p. 343 · **orinarsi addosso** → P{e}sciars{e}
+- p. 343 · **orinato** → P{e}scioit{e}
+- p. 343 · **ornamento** → Abb{e}ll{e}mind{e}
+- p. 344 · **ornato** → Abb{e}llout{e}
+- p. 344 · **orologio fuori uso** → Scoif{e}
+- p. 344 · **ossigenare** → Schiarij{e}
+- p. 344 · **ossigenato** → Schiarout{e}
+- p. 344 · **ostessa** → Tav{e}rnair{e}
+- p. 344 · **ostilità** → Godi{e}
+- p. 344 · **ostinazione** → ust{e}nazzion{e}
+- p. 344 · **otre** → Otri{e}
+- p. 344 · **ovale** → sp{e}rlungh{e}
+- p. 344 · **Ovidio** → Ovidi{e}
+- p. 344 · **ozioso** → sfat{e}goit{e}
+- p. 345 · **pacchetto** → pacchett{e}
+- p. 345 · **pacchianella** → Pacchianedd{e}
+- p. 345 · **pagato per tacere o ottenere** → Abbuccoit{e}
+- p. 345 · **paglia sminuzzata** → paghiazz{e}
+- p. 345 · **pagliaiolo** → Pagghajoul{e}
+- p. 345 · **pagnottella** → Pagnuttedd{e}
+- p. 345 · **palandranato** → ’Mbalandranoit{e}
+- p. 346 · **Palme** → I Palm{e}
+- p. 346 · **palpamento** → tuccamind{e}
+- p. 346 · **palpato** → Man{e}scioit{e}, tazz{e}coit{e}, tucch{e}loit{e}
+- p. 346 · **panciuto** → V{e}ndr{e}cout{e}
+- p. 346 · **pancotto** → poin{e}cutt{e}
+- p. 346 · **panino** → Pagnuttedd{e}
+- p. 346 · **pannolino** → pannuloin{e}
+- p. 346 · **pantaloni** → Calzoun{e}
+- p. 346 · **paralisi** → Paràl{e}s{e}
+- p. 346 · **paralitico** → acciupp{e}nout{e}
+- p. 346 · **parentado** → strascin{e}
+- p. 346 · **parere** → par{e}j{e}
+- p. 347 · **pari** → parapatt{e} e poic{e}
+- p. 347 · **parto** → sgravamind{e}, sgroiv{e}
+- p. 347 · **Pasqua** → Pasquaredd{e}
+- p. 347 · **passatella** → passatell{e}
+- p. 347 · **passeggiare** → scij{e} sott{e} e sop{e}, tacchiè
+- p. 347 · **pasta** → Maccar{e}un{e}
+- p. 347 · **pasta al forno** → t{e}mboin{e}
+- p. 347 · **patito** → sflamoit{e}
+- p. 347 · **patrigno** → patr{e}j{e}
+- p. 347 · **patrigno mio** → Patràstr{e}m{e}, patrèj{e}m{e}
+- p. 348 · **patrigno tuo** → Patràstr{e}t{e}, patrèj{e}t{e}
+- p. 348 · **pavimento** → Mattunait{e}
+- p. 348 · **pavoneggiarsi** → Stòrc{e}s{e}
+- p. 348 · **pazza/o** → Fr{e}coit{e} d{e} coip{e}
+- p. 348 · **pelo femminile** → Bruskon{e}
+- p. 348 · **peloso** → P{e}lous{e}
+- p. 348 · **pendiacqua** → Pennàqu{e}l{e}
+- p. 348 · **pene** → c{e}ddoun{e}
+- p. 348 · **pentire** → P{e}ndij{e}
+- p. 348 · **pentolone per brodo** → Quacquaroun{e}
+- p. 348 · **peperoncino** → Paparulidd{e}
+- p. 349 · **pera tondeggiante marrone** → Z{e}ngaredd{e}
+- p. 349 · **perchè** → ’u p{e}cchè, ’u mutoiv{e}
+- p. 349 · **perchè?** → cum’aj{e}?
+- p. 349 · **perdere la testa** → ’Mbriacars{e}
+- p. 349 · **persona influente** → Coipaddozzi{e}
+- p. 349 · **persona sveglia** → Coipallert{e}
+- p. 349 · **persuadere** → Cunving{e}
+- p. 349 · **persuaso** → cunv{e}ngiout{e}, capac{e}toit{e}
+- p. 349 · **pesato** → P{e}soit{e}
+- p. 349 · **pestare** → scazzè
+- p. 349 · **pettegola** → ’ngiuciaiol{e}, tr{e}d{e}cand{e}
+- p. 349 · **pettinatrice** → Cap{e}ddajr{e}
+- p. 350 · **pettoruta** → p{e}ttacchiut{e}
+- p. 350 · **pezzente** → m{e}nn{e}ich{e}
+- p. 350 · **pezzetto** → P{e}zzatedd{e}
+- p. 350 · **pezzuola per neonato** → Zupp{e}tedd{e}
+- p. 350 · **piacere** → ust{e}
+- p. 350 · **piacere** → piacioj{e}
+- p. 350 · **pianissimo** → sout{e}-sout{e}
+- p. 350 · **piano** → pioin{e}
+- p. 350 · **piatire** → Piatij{e}
+- p. 350 · **piatto di grande diametro** → Piatt{e} m{e}zzoin{e}
+- p. 350 · **piatto fondo** → Piatt{e} ch{e}ppout{e}
+- p. 350 · **piatto piano** → Piatt{e} spois{e}
+- p. 350 · **picchiare** → fr{e}chè ’u pil{e}, manè mazzait{e}
+- p. 350 · **piccolissimo** → P{e}cc{e}nunn{e}-p{e}cc{e}nunn{e}
+- p. 351 · **pienissimo** → zepp{e}-zepp{e}
+- p. 351 · **piloro** → Vocch{e} du stòm{e}ch{e}
+- p. 351 · **pinnacolo** → P{e}nnàqu{e}l{e}
+- p. 351 · **piovano** → Chiuvoin{e}
+- p. 351 · **piovigginare** → svav{e}scè
+- p. 351 · **piovigginato** → St{e}zz{e}coit{e}, svav{e}scioit{e}, svavugghioit{e}
+- p. 351 · **più tardi** → Mocagai{e}
+- p. 351 · **placare** → calmè
+- p. 351 · **poggiato** → pusoit{e}
+- p. 351 · **polivomere** → Polvòmbr{e}
+- p. 351 · **polizia** → pùbbl{e}ca s{e}curezz{e}
+- p. 352 · **polpetta** → Pulpett{e}
+- p. 352 · **pomeriggio** → la gousc{e}
+- p. 352 · **pompato** → Pumboit{e}
+- p. 352 · **poppare** → suchè la menn{e}
+- p. 352 · **poppatoio di stoffa** → Pupatedd{e}
+- p. 352 · **porcellana** → Pr{e}cchiacchi{e}
+- p. 352 · **porgere** → Porg{e}
+- p. 352 · **portafiori** → portafi{e}ur{e}
+- p. 352 · **portalampada a muro** → Applicch{e}
+- p. 352 · **portinaio** → purt{e}noir{e}
+- p. 352 · **portoncino** → Purtungioin{e}
+- p. 352 · **Porzia** → Porzi{e}
+- p. 352 · **Posta Angeloni** → Postang{e}loun{e}
+- p. 352 · **Posta dei Preti** → Post{e} di Prìv{e}t{e}
+- p. 352 · **Posta Fara** → Post{e} Fair{e}
+- p. 352 · **posteriormente** → A cul{e}, cul{e} e cul{e}
+- p. 352 · **potere** → Putoir{e}
+- p. 353 · **prassi** → Gous{e}, usanz{e}
+- p. 353 · **pregare** → D{e}ic{e} i razzi{e}un{e}
+- p. 353 · **pregare in suffragio dei defunti** → Add{e}fr{e}skè
+- p. 353 · **premere** → scazzè
+- p. 353 · **prendere a botte** → Fr{e}chè ’u pil{e}
+- p. 353 · **prendere alla sprovvista** → P{e}gghiè ’nzand{e}
+- p. 353 · **prendere fischi per fiaschi** → P{e}gghiè ass{e} p{e} f{e}gur{e}
+- p. 353 · **prendere freddo** → P{e}gghiè p{e}zzill{e}
+- p. 353 · **prendere in antipatia** → P{e}gghiè ’nnand{e}pitt{e}
+- p. 353 · **prendere le misure** → P{e}gghiè i m{e}sur{e}
+- p. 353 · **prendere tutto** → P{e}gghiè la màn{e}ch{e} ch{e} tutt’u sicchi{e}
+- p. 353 · **prendersela** → Attaccars{e}, p{e}gghiè a fort{e}, p{e}gghiè a moil{e}
+- p. 353 · **prendersela allegramente** → P{e}gghiè a r{e}is{e}
+- p. 353 · **preoccupare** → Cusc{e}tè
+- p. 353 · **presentazione di film** → Pròl{e}gh{e}
+- p. 353 · **presuntuoso** → Pennabbell{e}
+- p. 353 · **pretesto** → p{e}niamind{e}
+- p. 353 · **prigione** → Acquaross{e}, galair{e}
+- p. 354 · **procacciato** → Abbuskoit{e}
+- p. 354 · **processo** → Caus{e}
+- p. 354 · **proditoriamente** → assacr{e}is{e}, a trad{e}mind{e}
+- p. 354 · **profeta di sventura** → Abbacucch{e}, cucch{e}vascioul{e}
+- p. 354 · **profumo** → Addour{e}
+- p. 354 · **prole numerosa** → morr{e} d{e} figghi{e}
+- p. 354 · **promessa** → prumess{e}
+- p. 354 · **prontamente** → Bott{e}-bott{e}
+- p. 354 · **propagginato** → Abbarboit{e}
+- p. 354 · **propalare** → Manè ’u bann{e}
+- p. 354 · **propalato** → ’Mbuttanout{e}, spubbl{e}coit{e}
+- p. 354 · **proprietario terriero dispotico** → skattacaf{e}un{e}
+- p. 354 · **prosciuttella** → Pr{e}suttedd{e}
+- p. 354 · **protesto cambiario** → Prutest{e}
+- p. 354 · **provato** → M{e}suroit{e}, mois{e} a m{e}sur{e}
+- p. 355 · **pugno** → b{e}ff{e}ttoun{e}, cazzott{e}
+- p. 355 · **punta di sfilatino** → cuzz{e}tidd{e}
+- p. 355 · **puntura** → s{e}ringh{e}
+- p. 355 · **purè di fave** → Faiv{e}bbiangh{e}
+- p. 355 · **purgare** → Dè la purgh{e}, p{e}gghiè la purgh{e}
+- p. 355 · **purgato** → Curoit{e}
+- p. 355 · **pus** → puss{e}
+- p. 355 · **puttanella** → zucch{e}lecchi{e}
+- p. 355 · **puttanona** → scr{e}fon{e}
+- p. 355 · **puzza** → f{e}tour{e}
+- p. 355 · **puzzolente** → puzz{e}lend{e}
+- p. 356 · **Quarto Ducale** → ’U Quart{e}
+- p. 356 · **quattrini** → i sold{e}
+- p. 356 · **questo e quello** → quiss{e} e quidd{e}
+- p. 357 · **quindicina** → Qu{e}n{e}ciain{e}
+- p. 357 · **quindicinalmente** → Ogne quìn{e}c{e} jurn{e}
+- p. 357 · **quotidianamente** → jurn{e} p{e} jurn{e}
+- p. 358 · **rabbrividire** → Arr{e}zzè i carn{e}
+- p. 358 · **raccolto** → Acch{e}gghiout{e}, adunoit{e}, r{e}t{e}zzoit{e}
+- p. 358 · **raccomandazione** → Calc{e} ’ngul{e}, raccumannazzion{e}
+- p. 358 · **raddolcito** → ’Ndulciout{e}
+- p. 358 · **raffreddato** → R{e}fr{e}ddoit{e}
+- p. 358 · **ragazzino** → Cucch{e}zzidd{e}
+- p. 358 · **ragazzone** → Ciaulon{e}
+- p. 358 · **raggiro** → jacuvell{e}, zambusedd{e}
+- p. 359 · **ragione** → lum{e}
+- p. 359 · **rallegrarsi** → Pr{e}scè
+- p. 359 · **rammollito** → Rammuddoit{e}
+- p. 359 · **ramo secco** → Str{e}ppoun{e}
+- p. 359 · **rancido** → gràng{e}d{e}
+- p. 359 · **rapa** → Cim{e} d{e} roip{e}
+- p. 359 · **rapare** → scarusè
+- p. 359 · **raspollo** → Raciopp{e}
+- p. 359 · **rassettamento** → Arr{e}ggitt{e}
+- p. 359 · **rassicurato** → Ammarioit{e}
+- p. 359 · **ravvolto** → ’ndurt{e}gghioit{e}
+- p. 359 · **recinto di masseria** → Air{e}
+- p. 360 · **reciprocamente** → tou{e} ch{e} m{e}j{e} ghij{e} ch{e} t{e}j{e}
+- p. 360 · **regalo** → r{e}goil{e}
+- p. 360 · **regolato** → Pagoit{e}, stagghioit{e}
+- p. 360 · **Re Magi** → Remmagg{e}
+- p. 360 · **resistere** → R{e}sist{e}
+- p. 360 · **restare** → stè
+- p. 360 · **restituire** → Dè ’ndroit{e}
+- p. 360 · **resto** → rist{e}
+- p. 360 · **retrostante** → Accul{e}, ai spadd{e}
+- p. 360 · **retta** → Linije
+- p. 360 · **ribaltare** → capputtè
+- p. 361 · **ribaltato** → Accapputtoit{e}, capputtoit{e}
+- p. 361 · **ricchezza** → I l{e}ir{e}, i sold{e}
+- p. 362 · **ricordo** → r{e}curd{e}
+- p. 362 · **ricoverato** → Arr{e}cunioit{e}
+- p. 362 · **ridanciano** → R{e}racchioir{e}
+- p. 362 · **riempire** → ghegn{e}
+- p. 362 · **rifinitura** → Aff{e}namind{e}
+- p. 362 · **riformato** → Scart{e} d{e} Guvern{e}
+- p. 362 · **rifusione di denaro** → R{e}fus{e}
+- p. 362 · **rigirarsi a terra** → ’Mbrusc{e}nars{e}, mutr{e}sciars{e}
+- p. 362 · **rigo** → Linj{e}
+- p. 362 · **rimanenza** → rumanenz{e}
+- p. 362 · **rimanere** → stè
+- p. 362 · **rimbambire** → sc{e}munij{e}
+- p. 362 · **rimbambito** → sc{e}m{e}nout{e}
+- p. 362 · **rimediatore** → traff{e}coin{e}
+- p. 362 · **rimessa** → Garag{e}
+- p. 362 · **rimosso** → Sch{e}mm{e}vout{e}
+- p. 363 · **richiudere** → Achioud{e}
+- p. 363 · **rinchiuso** → Achious{e}
+- p. 363 · **rincrescere** → scunf{e}dè
+- p. 363 · **rinforzo** → R{e}mborz{e}
+- p. 363 · **rinfrescare** → Add{e}fr{e}skè, d{e}fr{e}skè
+- p. 363 · **rintanato** → ’ndanoit{e}
+- p. 363 · **rintronato** → ’Ndrunoit{e}
+- p. 363 · **riparato** → Accunzoit{e}, aggiustoit{e}
+- p. 363 · **riparatore** → Accunzatour{e}, aggiustatour{e}
+- p. 363 · **ripassare** → spassè
+- p. 363 · **ripresa** → R{e}p{e}gghiait{e}
+- p. 363 · **risatina** → R{e}satedd{e}
+- p. 363 · **riscaldare** → scalfè
+- p. 363 · **riscaldato** → Angall{e}sciout{e}
+- p. 363 · **risciacquare** → r{e}sciacquè
+- p. 363 · **riscosso** → S{e}ggiout{e}
+- p. 363 · **risentire** → R{e}s{e}ndij{e}
+- p. 363 · **risentito** → R{e}s{e}ndout{e}
+- p. 363 · **riservatamente** → A quatt’òcchi{e}r{e}, a tou{e} e ghij{e}
+- p. 363 · **risparmiatore** → Sparagnoin{e}
+- p. 363 · **ristagnare** → ’mbandanè
+- p. 364 · **ristorare** → d{e}criè
+- p. 364 · **ristorato** → d{e}crioit{e}
+- p. 364 · **ritardato** → Add{e}muroit{e}, tardoit{e}
+- p. 364 · **ritirare** → R{e}t{e}rè
+- p. 364 · **ritirarsi** → Arruccars{e}
+- p. 364 · **ritirato** → R{e}t{e}roit{e}, r{e}troit{e}
+- p. 364 · **riuscire a trovare** → Angarrè la vij{e}
+- p. 364 · **riverenza** → ’Ngoin{e}
+- p. 364 · **rivoltarsi** → R{e}bb{e}llars{e}
+- p. 364 · **robusto** → fazzanout{e}
+- p. 364 · **rompere** → sfascè, sfraganè, squaccè
+- p. 364 · **roncola** → Furc{e} di put{e}
+- p. 364 · **rossore** → skacch{e}
+- p. 364 · **rotondo** → R{e}tunn{e}
+- p. 364 · **rotto** → Scuppoit{e}
+- p. 364 · **rovesciato di fianco** → Ammuccoit{e}
+- p. 364 · **rovina finanziaria** → Vascia f{e}rtun{e}
+- p. 364 · **rovinarsi** → fr{e}cars{e}
+- p. 365 · **rovinato** → Ciun{e}coit{e}
+- p. 365 · **rovinato** → Smandulloit{e}
+- p. 365 · **rozzo** → grezz{e}
+- p. 365 · **ruberia** → Furt{e}
+- p. 365 · **ruffiana** → Bangh{e}jr{e}
+- p. 365 · **ruvido** → Rasp{e}lind{e}
+- p. 366 · **saccentino** → saputill{e}
+- p. 366 · **saltato** → Zumboit{e}
+- p. 367 · **sanato** → Sanoit{e}
+- p. 367 · **sanguisuga** → Magnatt{e}
+- p. 367 · **Santo** → Sandoin{e}
+- p. 367 · **santo** → San
+- p. 367 · **sarchiato** → Sarchioit{e}
+- p. 367 · **sbadiglio** → sbadigli{e}
+- p. 367 · **sbellicarsi** → Quagghiars{e}, p{e}sciars{e} d{e} r{e}is{e}
+- p. 367 · **sbocciato** → Skuppoit{e}
+- p. 367 · **sbottonato** → Spundoit{e}
+- p. 367 · **sbrigare** → Sp{e}ccè
+- p. 367 · **sbrodolarsi** → Sbrud{e}lè
+- p. 367 · **sbucciato** → scurcioit{e}
+- p. 367 · **sbuffo di gatto** → F{e}laisc{e}
+- p. 368 · **scalpiccio** → P{e}d{e}cuzz{e}
+- p. 368 · **scapigliare** → Scap{e}ddè
+- p. 368 · **scardassato** → Cardoit{e}
+- p. 368 · **scardinato** → Scat{e}noit{e}
+- p. 368 · **scarpa da lavoro** → Ciambroun{e}
+- p. 368 · **scartocciato** → Scuppoit{e}
+- p. 368 · **scavato** → scavoit{e}
+- p. 368 · **scelto** → sciurtoit{e}
+- p. 368 · **scemato** → Ammangoit{e}
+- p. 368 · **scemo** → stùbb{e}t{e}
+- p. 368 · **scervellare** → Sc{e}l{e}bbrè
+- p. 369 · **schiacciare** → scazzè
+- p. 369 · **schiaffetto** → scòpp{e}l{e}
+- p. 369 · **schiaffone** → mapp{e}in{e}
+- p. 369 · **schiarire** → Schiarij{e}
+- p. 369 · **schiarito** → Schiarout{e}
+- p. 369 · **schienale di sedia** → Spadd{e}r{e}
+- p. 369 · **schifato** → Sk{e}foit{e}
+- p. 369 · **schifoso** → sk{e}iv{e}
+- p. 369 · **schiodato** → Schiuvoit{e}
+- p. 369 · **schiuma** → Skum{e}
+- p. 369 · **schiuso** → Stuzzoit{e}
+- p. 369 · **sciabola** → Sciàp{e}l{e}
+- p. 369 · **scialletto** → sopaspadd{e}
+- p. 369 · **sciancato** → sdluffoit{e}
+- p. 369 · **sciatta** → sciallicchi{e}
+- p. 369 · **scimunire** → sc{e}munij{e}
+- p. 369 · **scimunito** → Nach{e}nascioul{e}, sc{e}munoit{e}
+- p. 369 · **sciogliere** → squagghiè
+- p. 369 · **sciolto** → Squagghioit{e}
+- p. 369 · **sciolto** → Sp{e}d{e}coit{e}
+- p. 369 · **sciupato** → Man{e}scioit{e}
+- p. 370 · **scolorire** → Scagnè, steng{e}
+- p. 370 · **scolorito** → Scagnoit{e}, st{e}ngiout{e}, stind{e}
+- p. 370 · **sconcludere** → Dè i numbr{e}
+- p. 370 · **sconfidarsi** → Scunf{e}dè
+- p. 370 · **scongiuro** → grattamind{e}, toccafirr{e}
+- p. 370 · **scontentato** → Scundandoit{e}
+- p. 370 · **scontento** → scundend{e}
+- p. 370 · **scopata** → Scupoit{e}
+- p. 370 · **scoperchiamento** → Sch{e}mmugghiamind{e}
+- p. 370 · **scoperchiare** → Scum{e}gghiè
+- p. 370 · **scoperto** → Appuroit{e}, scupirt{e}
+- p. 370 · **scoppio** → skoppi{e}
+- p. 370 · **scoprimento** → scupr{e}mind{e}
+- p. 370 · **scoraggiato** → scuraggioit{e}
+- p. 370 · **scornato** → scurnoit{e}
+- p. 370 · **scorreggiare** → Sp{e}l{e}tiè
+- p. 370 · **scorreggiata** → Sp{e}l{e}tiait{e}
+- p. 370 · **scorticato** → Scurcioit{e}
+- p. 370 · **scorzoso** → Sch{e}rzous{e}
+- p. 370 · **scosso** → Cut{e}loit{e}, sbattout{e}, scut{e}loit{e}
+- p. 370 · **scostarsi** → Arrassars{e}, scazz{e}cars{e}
+- p. 370 · **scotimento** → Cut{e}lait{e}, scut{e}lait{e}
+- p. 370 · **scottare** → scallè
+- p. 370 · **scotto** → Ammappoit{e}, sch{e}ngutt{e}, scutt{e}
+- p. 371 · **scrollatura** → Scut{e}lait{e}
+- p. 371 · **scroto** → Ch{e}gghi{e}un{e}
+- p. 371 · **scuocersi** → sfè
+- p. 371 · **sdegnarsi** → ’Ngr{e}cchè
+- p. 371 · **Sebastiano** → S{e}vastioin{e}
+- p. 371 · **sediaio** → Conzasigg{e}
+- p. 371 · **sedotta** → sv{e}rg{e}nait{e}
+- p. 371 · **sedurre** → romb{e} ’u castidd{e}, sv{e}rg{e}nè
+- p. 371 · **seduto** → Ass{e}ttoit{e}
+- p. 371 · **segno su muro** → sciascian{e}isc{e}
+- p. 371 · **segretamente** → A umm{e} a umm{e}
+- p. 371 · **sellato** → S{e}ddoit{e}, s{e}lloit{e}
+- p. 371 · **semestralmente** → Ogne s{e}j{e} mais{e}
+- p. 372 · **seminatore** → S{e}m{e}natour{e}
+- p. 372 · **semisazio** → A mezzapanz{e}
+- p. 372 · **sentiero** → Carasciul{e}
+- p. 372 · **sentirsi** → F{e}dars{e}
+- p. 372 · **seppellire** → s{e}pp{e}llij{e}
+- p. 372 · **seppure** → Ass{e}pur{e}
+- p. 372 · **Serafino** → Z{e}rafoin{e}
+- p. 372 · **seralmente** → Ogne s{e}r{e}
+- p. 372 · **serpente** → Serp{e}, s{e}rpend{e}
+- p. 372 · **servo** → s{e}rv{e}tour{e}
+- p. 372 · **servizio** → truizzi{e}, truezzi{e}
+- p. 372 · **sesso maschile** → c{e}ddoun{e}
+- p. 372 · **sette di denari** → Settebbell{e}
+- p. 372 · **settimanale** → D{e} la s{e}tt{e}main{e}
+- p. 372 · **settimanalmente** → Ogne s{e}tt{e}main{e}
+- p. 372 · **sfacciatissima** → Purcedd{e}
+- p. 373 · **sfacciataggine** → Facc{e}tustarj{e}
+- p. 373 · **sfasciare** → Sfascè
+- p. 373 · **sfiancare** → Sd{e}gnè, sdr{e}nè
+- p. 373 · **sfidanzarsi** → Lassars{e}
+- p. 373 · **sfilacciare** → sfr{e}nz{e}lè
+- p. 373 · **sfilata** → Sf{e}lait{e}
+- p. 373 · **sfilatino** → F{e}lungioin{e}
+- p. 373 · **sfiorare** → Sfiurè
+- p. 373 · **sfogliata** → Sfugghiatedd{e}
+- p. 373 · **sfondare** → Sfunnè
+- p. 373 · **sfondare** → Stumbagnè
+- p. 373 · **sforacchiato** → Sbucoit{e}
+- p. 373 · **sfracellare** → Sfrac{e}llè
+- p. 373 · **sfregiato** → Sfamaccioit{e}
+- p. 373 · **sfrenato** → Scap{e}c{e}rroit{e}
+- p. 373 · **sfrontato** → facc{e} d{e} p{e}pirn{e}
+- p. 373 · **sfuggire** → sfuscij{e}
+- p. 373 · **sgolare** → Sfiatè
+- p. 373 · **sgomitolato** → Sravugghioit{e}
+- p. 373 · **sgonfiare** → Sgumbiè
+- p. 373 · **sgonfiato** → Sgumbioit{e}
+- p. 373 · **sgozzato** → Scannoit{e}
+- p. 373 · **sgretolare** → Sgroin{e}scè
+- p. 374 · **sgualcito** → Ammappucciait{e}
+- p. 374 · **sicuro** → Cert{e}
+- p. 374 · **sifilide** → Crest{e} d{e} gadd{e}
+- p. 374 · **sigaretta** → S{e}garett{e}
+- p. 374 · **sigaretta fatta a mano** → Sp{e}nidd{e}
+- p. 374 · **signorina** → S{e}gnorain{e}
+- p. 374 · **signorino** → S{e}gnuroin{e}
+- p. 374 · **signorone** → s{e}gnuroun{e}
+- p. 374 · **signor zio** → ’Gnour{e}zij{e}
+- p. 374 · **sistemarsi economicamente** → s{e}st{e}mars{e}
+- p. 374 · **slancio** → Sbiannoun{e}
+- p. 374 · **slargato** → squascianoit{e}
+- p. 374 · **slegato** → sciult{e}
+- p. 374 · **sloggiare spesso per morosità** → Scij{e} cacann{e} furnidd{e}
+- p. 374 · **slombare** → sdr{e}nè
+- p. 374 · **slombato** → Scut{e}ruzzoit{e}, sdluffoit{e}
+- p. 374 · **smaltare** → smaltè
+- p. 374 · **smaltato** → smaltoit{e}
+- p. 374 · **smania** → smani{e}
+- p. 374 · **smaniare** → smaniè
+- p. 374 · **smantellato** → Smandulloit{e}
+- p. 374 · **smargiasso** → uapparidd{e}
+- p. 374 · **smonacato** → Sfratoit{e}
+- p. 374 · **smontato** → Smandulloit{e}, smundoit{e}
+- p. 374 · **smossa** → Cut{e}lait{e}
+- p. 374 · **smuovere** → Smov{e}
+- p. 374 · **snodato** → sciult{e}
+- p. 375 · **socchiuso** → Accustoit{e}
+- p. 375 · **soffiare il naso** → Jatè
+- p. 375 · **soffiato** → Jatoit{e}, sciuscioit{e}
+- p. 375 · **soffitta** → Suppign{e}
+- p. 375 · **soffocato** → Affucoit{e}
+- p. 375 · **soffritto** → Suffritt{e}
+- p. 375 · **solcato** → ’Nd{e}cchioit{e}
+- p. 375 · **solcato a zone** → ’Mburchioit{e}
+- p. 375 · **solo** → Ass{e}lout{e}
+- p. 375 · **sondare** → Tastiè
+- p. 375 · **sonnambulo** → Sunnàmbul{e}
+- p. 375 · **sopraffare** → Accarugnè
+- p. 375 · **sordità** → surdàsc{e}n{e}
+- p. 375 · **sordomuto** → Mup{e}surd{e}
+- p. 376 · **sospeso** → Appois{e}
+- p. 376 · **sottomettersi** → Manars{e} a p{e}lusc{e}
+- p. 376 · **sottoscala** → Sottascail{e}
+- p. 376 · **sottosopra** → All’ari{e}, r{e}bb{e}lloit{e}
+- p. 376 · **sottoveste** → suttanoin{e}
+- p. 376 · **spaccone** → spaccoun{e}
+- p. 376 · **spadino** → St{e}lett{e}
+- p. 376 · **spaiare** → scumbagnè
+- p. 376 · **spampanare** → Scarciuff{e}lè
+- p. 376 · **sparato** → P{e}ttain{e} ’mbus{e}mait{e}
+- p. 377 · **spaventare** → spav{e}ndè
+- p. 377 · **spaventarsi** → p{e}gghiè i mout{e}
+- p. 377 · **spazzolina** → Scup{e}ttain{e}
+- p. 377 · **spazzolino per denti** → Spazzuloin{e}
+- p. 377 · **spegnimoccolo** → Stutacannail{e}
+- p. 377 · **spellato** → Scurcioit{e}
+- p. 377 · **speranza** → Sp{e}ranz{e}
+- p. 377 · **sperma** → Cr{e}japòp{e}l{e}
+- p. 377 · **sperperare** → spenn{e} e spann{e}
+- p. 377 · **spesso** → Picchespiss{e}, spiss{e}
+- p. 377 · **spessissimo** → Spiss{e}-spiss{e}
+- p. 377 · **spezzatino** → Sp{e}zzatoin{e}
+- p. 377 · **spianare** → spianè
+- p. 377 · **spianato** → appianoit{e}, spianoit{e}
+- p. 377 · **spiffero** → S{e}rr{e}ndain{e}
+- p. 377 · **spiga** → sp{e}igh{e}
+- p. 377 · **spigare** → Sp{e}chè
+- p. 377 · **spigato** → Sp{e}goit{e}
+- p. 377 · **spigolare** → Sgran{e}scè
+- p. 377 · **spillo da balia** → Spìngul{e} d{e} s{e}curezz{e}
+- p. 378 · **spingere** → Manè
+- p. 378 · **spola** → Nav{e}ttedd{e}
+- p. 378 · **Spontavomero** → Spondavombr{e}
+- p. 378 · **sporcato** → ’Nghiaccoit{e}, ’nguacchioit{e}, suzzoit{e}
+- p. 378 · **sporcato di grasso** → Lardioit{e}
+- p. 378 · **sporcizia** → Suzzarij{e}
+- p. 378 · **sporcizia personale** → lardoum{e}
+- p. 378 · **sportello** → Spurtidd{e}
+- p. 378 · **sposare** → Spusè
+- p. 378 · **sposato** → Mar{e}toit{e}, ’nzuroit{e}
+- p. 378 · **spossare** → Sd{e}gnè
+- p. 378 · **spostato** → Fr{e}coit{e} d{e} coip{e}
+- p. 378 · **spremere** → Spr{e}m{e}
+- p. 378 · **spremuto** → Spragnoit{e}
+- p. 378 · **spruzzare** → str{e}ddiè
+- p. 378 · **squagliare** → Squagghiè
+- p. 378 · **staccato** → Luoit{e} da sott{e}
+- p. 379 · **stagnina** → Stagnir{e}
+- p. 379 · **stancare** → sd{e}gnè
+- p. 379 · **stanchissimo** → Òsc{e}m{e}
+- p. 379 · **stanco** → Abbafoit{e}, stangoit{e}, trapazzoit{e}
+- p. 379 · **stanzino** → Camaroin{e}
+- p. 379 · **stare** → Stè
+- p. 379 · **Stato** → Nazzion{e}
+- p. 379 · **stento** → Standamend{e}
+- p. 379 · **stingere** → Scagnè, steng{e}
+- p. 379 · **stinto** → Scagnoit{e}, st{e}ngiout{e}
+- p. 379 · **stiracchiarsi** → St{e}nn{e}cchiè
+- p. 379 · **stizza** → Tripp{e}till{e}
+- p. 379 · **stomaco** → Stòm{e}ch{e}
+- p. 379 · **stonacato** → Stunacoit{e}
+- p. 379 · **stonato** → Scurdoit{e}
+- p. 379 · **stordirsi al sole** → Stumbagnè
+- p. 379 · **stordito** → Stud{e}coit{e}
+- p. 379 · **stordito per profumo o lezzo** → Ann{e}gghioit{e}
+- p. 379 · **Stornarella** → Sturnarell{e}
+- p. 379 · **stornarese** → Sturnarois{e}
+- p. 380 · **storpio** → struzz{e}lloit{e}
+- p. 380 · **stracotto** → sch{e}ngutt{e}, scutt{e}, smudd{e}coit{e}
+- p. 380 · **stracuocere** → sfè, smudd{e}chè
+- p. 380 · **strada** → strait{e}
+- p. 380 · **strada alberata** → Vialoun{e}
+- p. 380 · **stradaiolo** → Chiazzajul{e}
+- p. 380 · **stradina** → Stradell{e}
+- p. 380 · **stradona a macadam** → Stradoun{e}
+- p. 380 · **strangolamento** → Cannafouch{e}
+- p. 380 · **strangolare** → mett{e} la cannafouch{e}
+- p. 380 · **stravedere** → Strav{e}d{e}j{e}, trav{e}d{e}j{e}
+- p. 380 · **stregato** → Ammascioit{e}
+- p. 380 · **stremato** → Arr{e}nnout{e}
+- p. 380 · **striscia di cuoio** → Curroisc{e}
+- p. 380 · **strizzato** → Struch{e}loit{e}
+- p. 380 · **strofinare** → vr{e}què
+- p. 380 · **strofinato** → Struscioit{e}, vr{e}quoit{e}
+- p. 380 · **strofinato** → Struch{e}loit{e}
+- p. 380 · **strozzarsi** → Annud{e}cars{e}, strafucars{e}
+- p. 380 · **stupido** → stùbb{e}t{e}
+- p. 381 · **suffragare** → Add{e}fr{e}skè, d{e}fr{e}skè
+- p. 381 · **suffragio** → Add{e}frisk{e}
+- p. 381 · **suicidarsi** → Accìd{e}rs{e}
+- p. 381 · **suora terriera** → T{e}rrajr{e}
+- p. 381 · **superiorità** → Pennabbell{e}
+- p. 381 · **svelto** → Scat{e}noit{e}
+- p. 381 · **svenimento** → sv{e}n{e}mend{e}
+- p. 381 · **svergognato** → Sputtanoit{e}
+- p. 381 · **svestito** → d{e}sabb{e}gliè
+- p. 381 · **svignarsela** → sv{e}gnàrs{e}l{e}
+- p. 381 · **svogliare** → Sbal{e}strè
+- p. 381 · **svolto** → Sravugghioit{e}
+- p. 382 · **tabaccaio** → Tabaccoir{e}
+- p. 382 · **tabernacolo** → tabb{e}rnàqu{e}l{e}
+- p. 382 · **tacere** → stars{e} citt{e}
+- p. 382 · **taciturno** → Pocaparol{e}
+- p. 382 · **tagliatella** → Laganell{e}
+- p. 382 · **tambureggiamento col piede** → Mazz{e}catedd{e}
+- p. 382 · **tappare** → tappè
+- p. 382 · **tappo** → Strupp{e}
+- p. 383 · **taverniere** → Tav{e}rnijr{e}
+- p. 383 · **tavolone** → Tav{e}loun{e}
+- p. 383 · **teatro delle marionette** → Opr{e} di poup{e}
+- p. 383 · **tegamino** → tian{e}ddozz{e}
+- p. 383 · **teglia** → Rut{e}
+- p. 383 · **tela di cotone** → Percall{e}
+- p. 383 · **tempestato** → T{e}mb{e}stoit{e}
+- p. 383 · **tendere** → ’Nd{e}sè
+- p. 383 · **Teodora/o** → Diadour{e}
+- p. 383 · **terrazzano** → Trazzanidd{e}
+- p. 383 · **teschio** → Cozz{e} d{e} murt{e}
+- p. 383 · **teso** → T{e}soit{e}
+- p. 384 · **tettarella** → Bibbì
+- p. 384 · **tetti** → I chijngh{e}
+- p. 384 · **tifoso** → t{e}fous{e}
+- p. 384 · **tintinnato** → ’Nd{e}nnout{e}
+- p. 384 · **Tizio** → ’na màsk{e}r{e}, Tizzi{e}
+- p. 384 · **toccamento** → Attandamind{e}
+- p. 384 · **togliere** → Luè
+- p. 384 · **toh!** → ma vid{e} vid{e} e tìn{e}l{e} mend{e}!, ma tu vid{e}!
+- p. 384 · **torcere** → storc{e}
+- p. 385 · **Toro** → ’U Tour{e}
+- p. 385 · **Torre Alemanna** → La Torr{e}, Torr{e}lamann{e}
+- p. 385 · **torto** → st{e}rciout{e}
+- p. 385 · **tosare** → scarusè
+- p. 385 · **tovagliolo** → Salviett{e}
+- p. 385 · **tracce di furto** → Sciascianaisc{e}
+- p. 385 · **traditore** → ’nfoim{e}
+- p. 385 · **tramonto** → La calait{e} du sol{e}
+- p. 385 · **trangugiare** → ’Ndursè
+- p. 385 · **trarre** → R{e}cavè
+- p. 385 · **trastullare** → sbambè
+- p. 385 · **trattare male** → p{e}gghiè a parol{e}
+- p. 386 · **trattenere** → ’Ndratt{e}n{e}j{e}
+- p. 386 · **travasato** → Tramutoit{e}
+- p. 386 · **travolgere** → Accarrè ’nnand{e}
+- p. 386 · **tribolare** → Spand{e}chè
+- p. 386 · **triciclo** → Tr{e}cicl{e}
+- p. 386 · **tridente** → Forch{e} a tre dind{e}
+- p. 386 · **trimestralmente** → Ogne tre mais{e}
+- p. 386 · **trincea** → Tr{e}ngiair{e}
+- p. 386 · **Trinitapoli** → ’U Casoil{e}
+- p. 386 · **tripode** → Tr{e}pid{e}
+- p. 386 · **tritare** → Sm{e}nuzzè
+- p. 386 · **troiano** → Trioin{e}
+- p. 386 · **troianello** → Trianell{e}
+- p. 386 · **tromba** → Tromb{e}
+- p. 386 · **trombetta** → Trumbett{e}
+- p. 386 · **trombettiere** → Trumb{e}ttijr{e}
+- p. 386 · **tronchetto** → trungalett{e}
+- p. 386 · **tronco** → tadd{e}
+- p. 386 · **tronfio** → Trioff{e}
+- p. 386 · **trottare** → Truttè
+- p. 386 · **trotterellato** → Truttioit{e}
+- p. 386 · **truffa** → Mariulizzi{e}
+- p. 387 · **tumefare** → Abbufagnè
+- p. 387 · **tumefatto** → Abbufagnoit{e}
+- p. 387 · **Turchia** → Turchij{e}
+- p. 387 · **tutto** → Tutt{e}
+- p. 388 · **ubriacarsi** → ’mbriacars{e}
+- p. 388 · **uccellaccio** → V{e}c{e}ddoun{e}, vuc{e}lloun{e}
+- p. 388 · **uccellino** → vuc{e}ddozz{e}
+- p. 388 · **uccello** → vucill{e}
+- p. 388 · **uccidere** → Acc{e}id{e}, luè da nand{e}
+- p. 388 · **uguale** → toil{e} e quoil{e}
+- p. 388 · **umiliarsi** → scij{e} a r{e}muss{e}
+- p. 388 · **un’altra** → Nat’oun{e}
+- p. 388 · **una volta** → ’Mmoin{e} a vavonn{e}
+- p. 388 · **uncinetto** → ’ng{e}nett{e}
+- p. 388 · **ungere** → gong{e}
+- p. 388 · **Unzione Estrema** → Viàt{e}ch{e}
+- p. 388 · **uomo dal collo taurino** → ch{e}zz{e}loun{e}
+- p. 388 · **uomo da poco** → sciacqualattough{e}
+- p. 389 · **uomo deperito e stanco** → Cr{e}s{e}mizz{e}
+- p. 389 · **uomo grosso e basso** → sacch{e} d{e} còzz{e}l{e}
+- p. 389 · **uomo tozzo** → Pr{e}zzacchi{e}, pr{e}zzacchioun{e}
+- p. 389 · **uscito** → Assout{e}
+- p. 389 · **uso** → Gous{e}, man{e}ir{e}
+- p. 390 · **vagare** → Scij{e} spirt{e}
+- p. 390 · **valigetta** → Bal{e}ggett{e}
+- p. 390 · **vanaglorioso di forza** → pennabbell{e}
+- p. 390 · **Vangelo** → Vangioil{e}
+- p. 390 · **vantare** → vandè
+- p. 390 · **vaso per defecare** → ch{e}moun{e}, z{e}pepp{e}
+- p. 390 · **vattelappesca** → ve t{e} l’acchi{e}
+- p. 390 · **vàttelo** → vàtt{e}lu
+- p. 390 · **vecchierello** → V{e}cchiaridd{e}
+- p. 390 · **vedere** → Acc{e}chè, guardè, v{e}d{e}j{e}
+- p. 391 · **veicolo a tre ruote** → Tr{e}cicl{e}
+- p. 391 · **ve la** → V{e} la
+- p. 391 · **ve le** → V’i
+- p. 391 · **veleno** → v{e}loin{e}
+- p. 391 · **ve li** → V’i
+- p. 391 · **velluto setato** → V{e}llout{e} sciffonn{e}
+- p. 391 · **veloce** → svelt{e}
+- p. 391 · **venditrice di lampascioni** → Lambasciunair{e}
+- p. 391 · **venire** → V{e}nij{e}
+- p. 391 · **vento garganico** → Test{e} d{e} mond{e}
+- p. 391 · **ventolato** → sciuscioit{e}, v{e}nd{e}l{e}scioit{e}
+- p. 391 · **verme** → Verm{e}
+- p. 391 · **verminosi** → i virm{e}
+- p. 392 · **vescovado** → ’U palazz{e} d{e} Monz{e}gnour{e}
+- p. 392 · **vestiti** → I pann{e}
+- p. 392 · **vetro** → vitr{e}
+- p. 392 · **vettovaglia** → C{e}vaj{e}
+- p. 392 · **via!** → vattinn{e}!
+- p. 392 · **via di corsa!** → Att{e}lufrich{e}!
+- p. 392 · **via via** → vija-vij{e}
+- p. 392 · **vigile urbano** → guardiap{e}sciacchi{e}
+- p. 392 · **villoso** → ’Mb{e}loit{e}, p{e}lous{e}
+- p. 392 · **vinco** → Vinchi{e}
+- p. 392 · **vino limpido** → chiarous{e}
+- p. 392 · **viottolo** → Carasciul{e}, passatour{e}
+- p. 392 · **vite** → Ciocch{e}
+- p. 393 · **viziare** → ’ngarnè, v{e}zziè
+- p. 393 · **viziato** → v{e}zzioit{e}
+- p. 393 · **volentieri** → ch{e} tutt’u cour{e}
+- p. 394 · **zampetta** → Ciambaredd{e}
+- p. 394 · **zappetta** → zappunett{e}
+- p. 394 · **Zapponeta** → Zappunait{e}
+- p. 394 · **zig-zag** → Ghind{e} e four{e}
+- p. 394 · **zingarella** → Z{e}ngaredd{e}
+- p. 394 · **zio sacerdote** → ’Gnor{e}zij{e}
+- p. 394 · **zoccolo** → Gogn{e}
+- p. 394 · **zuccherato** → ’Nzuccaroit{e}
+- p. 394 · **zuccheriera** → Zuccarajr{e}
+- p. 395 · **zucchina** → Cuch{e}zzedd{e}

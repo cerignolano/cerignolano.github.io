@@ -1,0 +1,391 @@
+[
+  {
+    "id": "i",
+    "lemma": "i",
+    "grafia": "i",
+    "omografo": null,
+    "categoria": "art.",
+    "etimologia": null,
+    "significati": [
+      "I, gli, le"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 116,
+    "testo_libro": "i _art._ I, gli, le."
+  },
+  {
+    "id": "i-escl",
+    "lemma": "i’",
+    "grafia": "i’",
+    "omografo": null,
+    "categoria": "escl.",
+    "etimologia": {
+      "testo": "abbr. di _isc{e}!_",
+      "da_voci": [
+        "isce!"
+      ]
+    },
+    "significati": [
+      "Voce per fermare il cavallo"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 116,
+    "testo_libro": "i’ _escl._ (abbr. di _isc{e}!_) Voce per fermare il cavallo."
+  },
+  {
+    "id": "iacche",
+    "lemma": "iacche!",
+    "grafia": "iacch{e}!",
+    "omografo": null,
+    "categoria": "escl.",
+    "etimologia": null,
+    "significati": [
+      "Puah!"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "espressione",
+        "dialetto": "_Iacch{e}, e damm{e} nu picch{e}_",
+        "italiano": "finto disgusto"
+      }
+    ],
+    "rimandi": [],
+    "pagina": 116,
+    "testo_libro": "iacch{e}! _escl._ Puah! || _Iacch{e}, e damm{e} nu picch{e}:_ finto disgusto."
+  },
+  {
+    "id": "iacuvelle",
+    "lemma": "iacuvelle",
+    "grafia": "iacuvell{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "lat. _jaculum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Raggiro, inganno, adulazione"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 116,
+    "testo_libro": "iacuvell{e} _s.f._ (lat. _jaculum_) Raggiro, inganno, adulazione."
+  },
+  {
+    "id": "ida",
+    "lemma": "ida!",
+    "grafia": "ida!",
+    "omografo": null,
+    "categoria": "escl.",
+    "etimologia": {
+      "testo": "lat. _ita_",
+      "da_voci": []
+    },
+    "significati": [
+      "Ma guarda un po’!"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 116,
+    "testo_libro": "ida! _escl._ (lat. _ita_) Ma guarda un po’!"
+  },
+  {
+    "id": "igghie",
+    "lemma": "igghie",
+    "grafia": "igghi{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _inguinem_",
+      "da_voci": []
+    },
+    "significati": [
+      "Fianchi e inguine"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 116,
+    "testo_libro": "igghi{e} _s.m._ (lat. _inguinem_) Fianchi e inguine."
+  },
+  {
+    "id": "ih",
+    "lemma": "ih!",
+    "grafia": "ih!",
+    "omografo": null,
+    "categoria": "escl.",
+    "etimologia": null,
+    "significati": [
+      "Uffa!"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 116,
+    "testo_libro": "ih! _escl._ Uffa!"
+  },
+  {
+    "id": "ilte",
+    "lemma": "ilte",
+    "grafia": "ilt{e}",
+    "omografo": null,
+    "categoria": "agg.",
+    "etimologia": null,
+    "significati": [
+      "Alto di statura (mod.: _galt{e}_)"
+    ],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "forma_moderna",
+        "voce": "galte",
+        "grafia": "galt{e}"
+      }
+    ],
+    "pagina": 116,
+    "testo_libro": "ilt{e} _agg._ Alto di statura (mod.: _galt{e}_)."
+  },
+  {
+    "id": "ìmbrece",
+    "lemma": "ìmbrece",
+    "grafia": "ìmbr{e}c{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _imbricem_",
+      "da_voci": []
+    },
+    "significati": [
+      "Embrice, tegola piana"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 116,
+    "testo_libro": "ìmbr{e}c{e} _s.m._ (lat. _imbricem_) Embrice, tegola piana."
+  },
+  {
+    "id": "inda-inde",
+    "lemma": "inda-inde",
+    "grafia": "inda-ind{e}",
+    "omografo": null,
+    "categoria": "loc.",
+    "etimologia": null,
+    "significati": [
+      "In fondo, proprio dentro"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 116,
+    "testo_libro": "inda-ind{e} _loc._ In fondo, proprio dentro."
+  },
+  {
+    "id": "indaise",
+    "lemma": "indaise",
+    "grafia": "indais{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "lat. _intensum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Intesa, accordo"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 116,
+    "testo_libro": "indais{e} _s.f._ (lat. _intensum_) Intesa, accordo."
+  },
+  {
+    "id": "inde",
+    "lemma": "inde",
+    "grafia": "ind{e}",
+    "omografo": null,
+    "categoria": "avv. e prep.",
+    "etimologia": {
+      "testo": "lat. _intra_",
+      "da_voci": []
+    },
+    "significati": [
+      "In, dentro (anche: _ghind{e}_ e _ghindr{e}_)"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "espressione",
+        "dialetto": "_Ind’ai trisc{e}_",
+        "italiano": "nelle viscere"
+      },
+      {
+        "tipo": "espressione",
+        "dialetto": "_Ind’ai cegghi{e}_",
+        "italiano": "pugno sulle sopracciglia"
+      },
+      {
+        "tipo": "espressione",
+        "dialetto": "_Ind’a cast{e}_",
+        "italiano": "in casa tua"
+      },
+      {
+        "tipo": "espressione",
+        "dialetto": "_Ind’a la tign{e}_",
+        "italiano": "dentro la testa"
+      }
+    ],
+    "rimandi": [
+      {
+        "tipo": "variante",
+        "voce": "ghinde",
+        "grafia": "ghind{e}"
+      },
+      {
+        "tipo": "variante",
+        "voce": "ghindre",
+        "grafia": "ghindr{e}"
+      }
+    ],
+    "pagina": 116,
+    "testo_libro": "ind{e} _avv._ e _prep._ (lat. _intra_) In, dentro (anche: _ghind{e}_ e _ghindr{e}_) || _Ind’ai trisc{e}:_ nelle viscere; _Ind’ai cegghi{e}:_ pugno sulle sopracciglia; _Ind’a cast{e}:_ in casa tua; _Ind’a la tign{e}:_ dentro la testa."
+  },
+  {
+    "id": "inde-e-foure",
+    "lemma": "inde e foure",
+    "grafia": "ind{e} e four{e}",
+    "omografo": null,
+    "categoria": "loc.",
+    "etimologia": null,
+    "significati": [
+      "Dentro e fuori: entrata e uscita in brevissimo tempo",
+      "A zig zag (detto anche _trois{e} e ghiss{e}_, è il corrispettivo della formula ecclesiastica latina _toties quoties:_ per quante volte si entra ed esce attraverso una porta di chiesa durante le Quarantore, recitando alcune preghiere, si guadagnano indulgenze)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 116,
+    "testo_libro": "ind{e} e four{e} _loc._ Dentro e fuori: entrata e uscita in brevissimo tempo; A zig zag (detto anche _trois{e} e ghiss{e}_, è il corrispettivo della formula ecclesiastica latina _toties quoties:_ per quante volte si entra ed esce attraverso una porta di chiesa durante le Quarantore, recitando alcune preghiere, si guadagnano indulgenze)."
+  },
+  {
+    "id": "inde-inde",
+    "lemma": "inde-inde",
+    "grafia": "ind{e}-ind{e}",
+    "omografo": null,
+    "categoria": "loc.",
+    "etimologia": null,
+    "significati": [
+      "Dentro per dentro, attraverso locali intercomunicanti"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 117,
+    "testo_libro": "ind{e}-ind{e} _loc._ Dentro per dentro, attraverso locali intercomunicanti."
+  },
+  {
+    "id": "indemoine",
+    "lemma": "indemoine",
+    "grafia": "ind{e}moin{e}",
+    "omografo": null,
+    "categoria": "avv.",
+    "etimologia": {
+      "testo": "da _nind{e}_+_moin{e}_",
+      "da_voci": [
+        "ninde",
+        "moine"
+      ]
+    },
+    "significati": [
+      "Niente meno"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 117,
+    "testo_libro": "ind{e}moin{e} _avv._ (da _nind{e}_+_moin{e}_) Niente meno."
+  },
+  {
+    "id": "indeparte",
+    "lemma": "indeparte",
+    "grafia": "ind{e}part{e}",
+    "omografo": null,
+    "categoria": "avv.",
+    "etimologia": {
+      "testo": "lat. _inter partes_",
+      "da_voci": []
+    },
+    "significati": [
+      "Internamente ad un appezzamento di terreno"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 117,
+    "testo_libro": "ind{e}part{e} _avv._ (lat. _inter partes_) Internamente ad un appezzamento di terreno."
+  },
+  {
+    "id": "indioine",
+    "lemma": "indioine",
+    "grafia": "indioin{e}",
+    "omografo": null,
+    "categoria": "agg. e s.m.",
+    "etimologia": null,
+    "significati": [
+      "Indiano, dell’India"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "espressione",
+        "dialetto": "_Fè l’indioin{e}_",
+        "italiano": "fare lo gnorri"
+      }
+    ],
+    "rimandi": [],
+    "pagina": 117,
+    "testo_libro": "indioin{e} _agg._ e _s.m._ Indiano, dell’India || _Fè l’indioin{e}:_ fare lo gnorri."
+  },
+  {
+    "id": "inghietoure",
+    "lemma": "inghietoure",
+    "grafia": "inghi{e}tour{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _impleturum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Brocca di creta per attingere acqua"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 117,
+    "testo_libro": "inghi{e}tour{e} _s.m._ (lat. _impleturum_) Brocca di creta per attingere acqua."
+  },
+  {
+    "id": "ingoine",
+    "lemma": "ingoine",
+    "grafia": "ingoin{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _inclinare_",
+      "da_voci": []
+    },
+    "significati": [
+      "Inchino, riverenza"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 117,
+    "testo_libro": "ingoin{e} _s.m._ (lat. _inclinare_) Inchino, riverenza."
+  },
+  {
+    "id": "inje",
+    "lemma": "Inje",
+    "grafia": "Inj{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": null,
+    "significati": [
+      "India"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 117,
+    "testo_libro": "Inj{e} _s.f._ India."
+  }
+]

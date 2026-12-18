@@ -1,0 +1,90 @@
+# Bibliografia
+
+## Bibliografia generale
+
+- <span class="sc">amador martinez e.m.</span>, _Diccionario italiano-espagnol espagnol-italiano,_ Barcelona 1961.
+- <span class="sc">bacci a.</span>, _Lexicon vocabulorum quae difficilius latine redduntur,_ Roma 1963.
+- <span class="sc">badellino o.</span>, _Dizionario italiano-latino, in correlazione con il dizionario italiano-latino Georges-Calonghi,_ Torino 1965.
+- <span class="sc">boch r.</span>, _Dizionario francese-italiano italiano-francese,_ Bologna 1978.
+- <span class="sc">calonghi f.</span>, _Dizionario latino-italiano,_ Torino 1965.
+- <span class="sc">carena g.</span>, _Vocabolario d’arti e mestieri,_ Napoli 1865.
+- <span class="sc">caressa f.</span>, _Dizionario africano-italiano ...,_ Milano 1938.
+- <span class="sc">devoto g.</span>, _Avviamento alla etimologia italiana. Dizionario etimologico,_ Firenze 1967.
+- <span class="sc">devoto g.-oli g.c.</span>, _Dizionario della lingua italiana,_ Firenze 1971.
+- <span class="sc">idem</span>, _Vocabolario illustrato della lingua italiana,_ Milano 1979.
+- <span class="sc">difz f.</span>, _Etymologisches Wôrtebuch der romanischen sprachen,_ Bonn 1878.
+- _Dizionario della lingua italiana e tedesca_ (dir. Wladimiro Macchi), Firenze-Roma 1970.
+- _Dizionario etimologico italiano,_ Roma 19551970.
+- _Dizionario Garzanti italiano-francese francese-italiano,_ Milano 1970.
+- _Dizionario Garzanti italiano-inglese inglese-italiano,_ Milano 1970.
+- _Dizionario Garzanti della lingua italiana,_ Milano 1970.
+- _Dizionario pratico di agricoltura, giardinaggio e industria agricola,_ Torino 1930-1932.
+- <span class="sc">du cange c.</span>, _Glossarium mediae et infimae latinitatis,_ Graz 1964.
+- <span class="sc">ernout a.-meillet a.</span>, _Dictionnaire étymologique de la langue latine,_ Paris 1967.
+- <span class="sc">forcellini e.</span>, _Totius latinitatis lexicon,_ Padova 1940.
+- <span class="sc">gabrielli a.</span>, _Dizionario dei sinonimi e dei contrari, analogico e nomenclatore,_ Milano 1967.
+- <span class="sc">gaisford t.</span>, _Etymologicon magnum,_ Amsterdam 1967.
+- <span class="sc">godefroy f.</span>, _Dictionnaire de l’ancienne langue francaise et de tous ses dialectes,_ Paris 1969.
+- <span class="sc">hall r. a.</span>, _Bibliografia della linguistica italiana,_ Firenze 1958.
+- <span class="sc">levi e.</span>, _Provenzalisches supplement Wôrterbuch,_ Leipzig 1892.
+- <span class="sc">martini v. a.</span>, _Grammatica araba e dizionario italiano-arabo,_ Milano 1939.
+- <span class="sc">meyer p.</span>, _Grosses konversations lexicon,_ Leipzig 1905-1908.
+- <span class="sc">meyer-lubke w.</span>, _Romanisches etymologisches Wôrterbuch,_ Heidelberg 1911.
+- <span class="sc">migliorini b.-duro a.</span>, _Prontuario etimologico della lingua italiana,_ Torino 1950.
+- <span class="sc">nannucci v.</span>, _Voci e locuzioni italiane derivate dalla lingua provenzale,_ Firenze 1840.
+- <span class="sc">nuzzo m.</span>, _Dizionario della lingua italiana_, Napoli 1973.
+- <span class="sc">olivieri d.,</span> _Dizionario etimologico italiano concordato coi dialetti, le lingue straniere e la toponomastica,_ Milano 1953.
+- <span class="sc">parlagreco c.</span>, _Dizionario portoghese-italiano italiano-portoghese,_ Milano 1956.
+- <span class="sc">robert p.,</span> _Dictionnaire alphabetique et analogique de la langue francaise,_ Paris 1973.
+- <span class="sc">rocci l.</span>, _Vocabolario greco-italiano,_ Roma 1956.
+- <span class="sc">sanesi t.</span>, _Vocabolario italiano-greco,_ Pistoia 1940.
+- <span class="sc">schrevelio c.</span>, _Schrevelii Cornelii lexicon,_ Cremona 1821.
+- _Thesaurus graecae linguae ab Henrico Stephano constructus,_ Graz 1954.
+- <span class="sc">ventura a.</span>, _Dizionario della lingua italiana,_ Milano 1978.
+- _Vocabolario universale italiano,_ Napoli 1829-1840.
+- <span class="sc">zambaldi f.</span>, _Vocabolario etimologico italiano,_ Città di Castello 1889.
+- <span class="sc">zingarelli n.</span>, _Vocabolario della lingua italiana,_ Milano 1931-1932.
+
+## Bibliografia particolare
+
+- <span class="sc">altamura a.</span>, _Dizionario dialettale napoletano,_ Napoli 1956.
+- <span class="sc">amoroso e.,</span> _Dizionario del dialetto salinaro,_ (Margherita di Savoia) 1986.
+- <span class="sc">banfi g.</span>, _Vocabolario milanese-italiano,_ Milano 1870.
+- <span class="sc">bastianeno g.</span>, _Grande vocabolario collettivo dei dialetti d’Italia,_ Napoli 1865.
+- <span class="sc">biundi g.</span>, _Dizionario siciliano-italiano,_ Palermo 1877.
+- <span class="sc">boerio g.</span>, _Dizionario del dialetto veneziano,_ Venezia 1856.
+- <span class="sc">caso v.</span>, _Dizionarietto tascabile napolitanoitaliano,_ Napoli 1896.
+- <span class="sc">cocola f.,</span> _Vocabolario dialettale bisceglieseitaliano,_ Trani 1925.
+- <span class="sc">conte m.</span>, _Tradizioni popolari di Cerignola,_ Cerignola 1910.
+- <span class="sc">cotugno, r.</span>, _Lessico dialettale andrieseitaliano,_ Bologna 1969.
+- <span class="sc">de gregorio g.-seybold c.f.</span>, _Glossario delle voci siciliane di origine araba,_ in _Studi glottologici italiani,_ Torino 1903.
+- <span class="sc">di terlizzi b.</span>, _Lessico rubastino-italiano,_ Ruvo di Puglia 1930.
+- <span class="sc">finamore g.</span>, _Vocabolario dell’uso abruzzese,_ Città di Castello 1893.
+- <span class="sc">frisoni g.</span>, _Dizionario moderno genovese-italiano e italiano-genovese,_ Bologna 1969.
+- <span class="sc">gargano g.,</span> _Vocabolario domestico napoletano-italiano,_ Napoli 1841.
+- <span class="sc">giammarco e.,</span> _Dizionario abruzzese e molisano,_ Roma 1968.
+- <span class="sc">gioeni g.</span>, _Saggio di etimologie siciliane,_ Bologna s.d.
+- <span class="sc">la sorsa s.</span>, _La sapienza popolare nei proverbi pugliesi,_ Bari 1923.
+- <span class="sc">lopez s.</span>, _L’ambiente salinaro-margheritano dal dialetto alla storia,_ Margherita di Savoia 1975.
+- <span class="sc">lucarelli a.</span>, _Saggio sui ditterii pugliesi,_ Bari 1923.
+- <span class="sc">mainoldi p.,</span> _Vocabolario del dialetto bolognese,_ Bologna 1967.
+- <span class="sc">malara g.,</span> _Vocabolario dialettale calabro-reggino-italiano,_ Bologna 1970.
+- <span class="sc">malaspina, c.</span>, _Vocabolario parmigianoitaliano,_ Bologna 1970.
+- <span class="sc">maldarelli d.</span>, _Lessico giovinazzese-italiano,_ Molfetta 1967.
+- <span class="sc">marchitelli g.</span>, _Vocabolario del dialetto santagatese,_ Roma 1983.
+- <span class="sc">mortillaro, v.</span>, _Nuovo dizionario siciliano-italiano,_ Bologna 1970.
+- <span class="sc">musaico guglielmi a.</span>, _Lessico italiano-andriese,_ Andria 1980.
+- <span class="sc">nicotra v.</span>, _Dizionario siciliano-italiano,_ Catania 1883.
+- <span class="sc">pascale l.</span>, _Il dialetto manfredoniano ossia dizionario dei vocaboli usati dal popolo di Manfredonia,_ Firenze 1931.
+- <span class="sc">piazzolla s.</span>, _Dizionario dialettale sanferdinandese,_ Trani 1982.
+- <span class="sc">ponza m.</span>, _Vocabolario piemontese-italiano e italiano-piemontese,_ Torino 1846.
+- <span class="sc">prencipe s.</span>, _Vocabolarietto dialettale etimologico garganico (Monte Sant’Angelo-Mattinata),_ Marigliano 1965.
+- <span class="sc">protetty a.</span>, _Lingua meridionale e più particolarmente calabrese,_ Catanzaro 1901.
+- _400 proverbi cerignolani_, a cura di Nicola Pergola, Cerignola (1979).
+- <span class="sc">rohlfs g.,</span> _Dizionario dialettale delle Tre Calabrie,_ Cosenza, 1968.
+- <span class="sc">idem,</span> _Vocabolario dei dialetti salentini,_ Munchen, 1956-1961.
+- <span class="sc">siniscalchi m.</span>, _Idiotismi. Voci e costrutti errati più in uso nel Mezzogiorno d’Italia,_ Cerignola 1896.
+- <span class="sc">spano g.</span>, _Vocabolario italiano-sardo e sardo-italiano,_ Cagliari 1851-1852.
+- <span class="sc">villani c.</span>, _Vocabolario domestico del dialetto foggiano,_ Napoli 1929.
+- <span class="sc">villani f.</span>, _Saggio di vocabolario familiare,_ Napoli 1841.
+- _Vocabolario domestico toscano compilato per cura di E. S. da Foggia,_ Napoli 1849.

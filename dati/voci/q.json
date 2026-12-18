@@ -1,0 +1,1885 @@
+[
+  {
+    "id": "quà",
+    "lemma": "quà!",
+    "grafia": "quà!",
+    "omografo": null,
+    "categoria": "escl.",
+    "etimologia": null,
+    "significati": [
+      "Richiamo per cani"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 183,
+    "testo_libro": "quà! _escl._ Richiamo per cani."
+  },
+  {
+    "id": "quacquaracquà",
+    "lemma": "quacquaracquà",
+    "grafia": "quacquaracquà",
+    "omografo": null,
+    "categoria": "s.m. onom.",
+    "etimologia": null,
+    "significati": [
+      "Uomo da niente capace solo di chiacchierare"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 183,
+    "testo_libro": "quacquaracquà _s.m. onom._ Uomo da niente capace solo di chiacchierare."
+  },
+  {
+    "id": "quacquarone",
+    "lemma": "quacquarone",
+    "grafia": "quacquaron{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _quaquaram_",
+      "da_voci": []
+    },
+    "significati": [
+      "Pentolone pieno di acqua che bolle, brodaglia"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 183,
+    "testo_libro": "quacquaron{e} _s.m._ (lat. _quaquaram_) Pentolone pieno di acqua che bolle, brodaglia."
+  },
+  {
+    "id": "quacqueriè",
+    "lemma": "quacqueriè",
+    "grafia": "quacqu{e}riè",
+    "omografo": null,
+    "categoria": "v. onom.",
+    "etimologia": null,
+    "significati": [
+      "Gorgogliare"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 183,
+    "testo_libro": "quacqu{e}riè _v. onom._ Gorgogliare."
+  },
+  {
+    "id": "quaderne",
+    "lemma": "quaderne",
+    "grafia": "quadern{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _quaterni_",
+      "da_voci": []
+    },
+    "significati": [
+      "Quaderno (arc.: _quatern{e}_)"
+    ],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "forma_arcaica",
+        "voce": "quaterne",
+        "grafia": "quatern{e}"
+      }
+    ],
+    "pagina": 183,
+    "testo_libro": "quadern{e} _s.m._ (lat. _quaterni_) Quaderno (arc.: _quatern{e}_)."
+  },
+  {
+    "id": "quadre-1",
+    "lemma": "quadre",
+    "grafia": "quadr{e}",
+    "omografo": 1,
+    "categoria": "agg.",
+    "etimologia": {
+      "testo": "lat. _quadrum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Quadrato"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "proverbio",
+        "dialetto": "_Chi nasc{e} tunn{e}, non mour{e} quadr{e}_",
+        "italiano": null
+      }
+    ],
+    "rimandi": [],
+    "pagina": 183,
+    "testo_libro": "quadr{e}^1 _agg._ (lat. _quadrum_) Quadrato || _prov.: Chi nasc{e} tunn{e}, non mour{e} quadr{e}_."
+  },
+  {
+    "id": "quadre-2",
+    "lemma": "quadre",
+    "grafia": "quadr{e}",
+    "omografo": 2,
+    "categoria": "s.m.",
+    "etimologia": null,
+    "significati": [
+      "Quadro, dipinto",
+      "Bacheca per avvisi sacri e pubblicazioni matrimoniali"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 183,
+    "testo_libro": "quadr{e}^2 _s.m._ Quadro, dipinto; Bacheca per avvisi sacri e pubblicazioni matrimoniali."
+  },
+  {
+    "id": "quadrè",
+    "lemma": "quadrè",
+    "grafia": "quadrè",
+    "omografo": null,
+    "categoria": "v.",
+    "etimologia": {
+      "testo": "lat. _quadrare_",
+      "da_voci": []
+    },
+    "significati": [
+      "Convenire, andare a genio, convincere"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 183,
+    "testo_libro": "quadrè _v._ (lat. _quadrare_) Convenire, andare a genio, convincere."
+  },
+  {
+    "id": "quadregliè",
+    "lemma": "quadregliè",
+    "grafia": "quadr{e}gliè",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "sp. _quadrillè_",
+      "da_voci": []
+    },
+    "significati": [
+      "Stoffa a quadretti, adoperata specialmente per panciotti"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 183,
+    "testo_libro": "quadr{e}gliè _s.m._ (sp. _quadrillè_) Stoffa a quadretti, adoperata specialmente per panciotti."
+  },
+  {
+    "id": "quadre-quadre",
+    "lemma": "quadre-quadre",
+    "grafia": "quadr{e}-quadr{e}",
+    "omografo": null,
+    "categoria": "avv.",
+    "etimologia": null,
+    "significati": [
+      "Comodamente"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 183,
+    "testo_libro": "quadr{e}-quadr{e} _avv._ Comodamente."
+  },
+  {
+    "id": "quadrette",
+    "lemma": "quadrette",
+    "grafia": "quadrett{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "dim. di _quadr{e}^2_",
+      "da_voci": [
+        "quadre"
+      ]
+    },
+    "significati": [
+      "Quadretto, piccolo dipinto"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 183,
+    "testo_libro": "quadrett{e} _s.m._ (dim. di _quadr{e}^2_) Quadretto, piccolo dipinto."
+  },
+  {
+    "id": "quadriglie",
+    "lemma": "quadriglie",
+    "grafia": "quadrigli{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "sp. _cuadrille_",
+      "da_voci": []
+    },
+    "significati": [
+      "Quadriglia (danza figurata eseguita da almeno quattro coppie, con testi improvvisati o che costituivano varianti del seguente: _Uagnù, a stè accust{e} alla fèm{e}n{e}/nenn’{e}j{e} bona crianz{e}/perciò m{e}ttìt{e}v{e} ’nnanz{e}./Fac{e}it{e} ’na bella riverenz{e}/e abballoit{e} a timb{e}, ch{e} la cadenz{e}./Mou{e} ca ’u munn{e} s’ò ’ggiustoit{e},/v{e} fac{e}it{e} ’na larga tarallait{e}./ T{e}n{e}it{e} ’na bella faccia toste:/ognegoun{e} ch{e} la fèm{e}na vost{e}!/A braccett{e} fac{e}it{e} ’na sf{e}lait{e},/longa-longh{e} cume la spaccait{e}./Ferm{e}, e senza fè vutta-vutt{e}:/p{e}gghioit{e} la fèm{e}n{e} e scioit{e} a Carvutt{e}!/Nen v’u d{e}ich{e} e nen v’u cond{e}:/m{e}ttìt{e}v{e} ai fèm{e}n{e} facc{e}frond{e}./’U cavallijr{e} ca ’mbond{e} s{e} trouv{e}/d{e} scegli{e} a ’na fèm{e}n{e} facess{e} la prov{e}./A tutt{e} l’ùm{e}n{e} ca vèn{e}n{e} appirs{e}:/p{e}gghioit{e} la fèm{e}n{e} ca stè d{e} travirs{e}!/Sùbb{e}t{e}-sùbb{e}t{e} e senza bemoll{e}/a tutt’i coppi{e}: fac{e}it{e} ’nu roll{e}!Ai màscul{e}: vultàt{e}v{e} a destr{e},/ pou{e} a mangh{e} vultàt{e}v{e} lest{e}./Ai fèm{e}n{e}: d{e} cul{e} vultàt{e}v{e}, cu’,/fac{e}it{e} li stess{e}, nen p{e}nzàt{e}c{e} chiù!/A C{e}r{e}gnoul{e} i fèm{e}n{e} sò cume ’nu fiour{e}:/fess{e} a quidd{e} ca rumoin{e} four{e}!/P{e}gghioit{e} ch{e} moin{e} la fèm{e}na vost{e},/v{e}nìt{e}m{e} appirs{e}, ama scij{e} a la Post{e}./ G{e}rann{e}-g{e}rann{e} fac{e}it{e} ’na rout{e}:/vultàt{e}v{e} tutt{e} e m{e}ttìt{e}v{e} ’ngoud{e}!/La fèm{e}n{e} accust{e} è ’na Madrabbadess{e}:/v{e}d{e}im{e} s{e} quedd{e} d{e} ’nnanz{e} è li stess{e}./Uagnù, è megghi{e} quedd{e} ca v{e}n{e} pou{e}:/s{e}ndìt{e}m{e} a m{e}j{e}, cambiàt{e}n{e} dou{e}./Uh, quedd’out{e} è degn{e} du re:/fac{e}it{e} ’na cous{e}, cambiàt{e}n{e} tre./Quess{e} ass{e}mmegghi{e} propri{e} a ’na gatt{e}:/scusoit{e} l’orrour{e}, cambiàt{e}n{e} quatt{e}./I mast{e} carrijr{e} sò bun{e} a fè i chingh{e}:/’nu pass{e} chiù ’nnand{e}, cambiàt{e}n{e} cingh{e}./S{e}it{e} ùm{e}n{e} ’nzist{e}. Fac{e}it{e} avv{e}daj{e}/a tutt’u paijs{e}: cambiàt{e}n{e} s{e}j{e}./Stè sunann{e} l’arloci{e} di Cappuccioin{e}:/angappàt{e}v{e} a quedd{e} ca v{e} stè chiù v{e}cioin{e}./Nen s{e}it{e} cundend{e}? E l’am{e} cap{e}it{e}::sc{e}gli{e}it{e} la fèm{e}n{e} ca vu{e} chiù vul{e}it{e}./Acch{e}ssì cumb{e}noit{e} fac{e}it{e} f{e}gur{e}:/turnoit{e} a la vost{e} ch{e} stè chiù s{e}cour{e}./Mou{e} ca v’av{e}it{e} da nuv{e} accucchioit{e},/ facitavill{e} ’na ruc{e}liait{e}./’Sta mùs{e}ch{e} ormai ò d{e}v{e}ndoit{e} laturn{e}:/f{e}rmàt{e}v{e} tutt{e}, avast{e} ch’i sun{e}./Abbatt{e}it{e} i moin{e}, ùm{e}n{e}, cu’!/I fèm{e}n{e}, ’mboic{e}, anna fè ’u m{e}nzù!_)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 183,
+    "testo_libro": "quadrigli{e} _s.f._ (sp. _cuadrille_) Quadriglia (danza figurata eseguita da almeno quattro coppie, con testi improvvisati o che costituivano varianti del seguente: _Uagnù, a stè accust{e} alla fèm{e}n{e}/nenn’{e}j{e} bona crianz{e}/perciò m{e}ttìt{e}v{e} ’nnanz{e}./Fac{e}it{e} ’na bella riverenz{e}/e abballoit{e} a timb{e}, ch{e} la cadenz{e}./Mou{e} ca ’u munn{e} s’ò ’ggiustoit{e},/v{e} fac{e}it{e} ’na larga tarallait{e}./ T{e}n{e}it{e} ’na bella faccia toste:/ognegoun{e} ch{e} la fèm{e}na vost{e}!/A braccett{e} fac{e}it{e} ’na sf{e}lait{e},/longa-longh{e} cume la spaccait{e}./Ferm{e}, e senza fè vutta-vutt{e}:/p{e}gghioit{e} la fèm{e}n{e} e scioit{e} a Carvutt{e}!/Nen v’u d{e}ich{e} e nen v’u cond{e}:/m{e}ttìt{e}v{e} ai fèm{e}n{e} facc{e}frond{e}./’U cavallijr{e} ca ’mbond{e} s{e} trouv{e}/d{e} scegli{e} a ’na fèm{e}n{e} facess{e} la prov{e}./A tutt{e} l’ùm{e}n{e} ca vèn{e}n{e} appirs{e}:/p{e}gghioit{e} la fèm{e}n{e} ca stè d{e} travirs{e}!/Sùbb{e}t{e}-sùbb{e}t{e} e senza bemoll{e}/a tutt’i coppi{e}: fac{e}it{e} ’nu roll{e}!Ai màscul{e}: vultàt{e}v{e} a destr{e},/ pou{e} a mangh{e} vultàt{e}v{e} lest{e}./Ai fèm{e}n{e}: d{e} cul{e} vultàt{e}v{e}, cu’,/fac{e}it{e} li stess{e}, nen p{e}nzàt{e}c{e} chiù!/A C{e}r{e}gnoul{e} i fèm{e}n{e} sò cume ’nu fiour{e}:/fess{e} a quidd{e} ca rumoin{e} four{e}!/P{e}gghioit{e} ch{e} moin{e} la fèm{e}na vost{e},/v{e}nìt{e}m{e} appirs{e}, ama scij{e} a la Post{e}./ G{e}rann{e}-g{e}rann{e} fac{e}it{e} ’na rout{e}:/vultàt{e}v{e} tutt{e} e m{e}ttìt{e}v{e} ’ngoud{e}!/La fèm{e}n{e} accust{e} è ’na Madrabbadess{e}:/v{e}d{e}im{e} s{e} quedd{e} d{e} ’nnanz{e} è li stess{e}./Uagnù, è megghi{e} quedd{e} ca v{e}n{e} pou{e}:/s{e}ndìt{e}m{e} a m{e}j{e}, cambiàt{e}n{e} dou{e}./Uh, quedd’out{e} è degn{e} du re:/fac{e}it{e} ’na cous{e}, cambiàt{e}n{e} tre./Quess{e} ass{e}mmegghi{e} propri{e} a ’na gatt{e}:/scusoit{e} l’orrour{e}, cambiàt{e}n{e} quatt{e}./I mast{e} carrijr{e} sò bun{e} a fè i chingh{e}:/’nu pass{e} chiù ’nnand{e}, cambiàt{e}n{e} cingh{e}./S{e}it{e} ùm{e}n{e} ’nzist{e}. Fac{e}it{e} avv{e}daj{e}/a tutt’u paijs{e}: cambiàt{e}n{e} s{e}j{e}./Stè sunann{e} l’arloci{e} di Cappuccioin{e}:/angappàt{e}v{e} a quedd{e} ca v{e} stè chiù v{e}cioin{e}./Nen s{e}it{e} cundend{e}? E l’am{e} cap{e}it{e}::sc{e}gli{e}it{e} la fèm{e}n{e} ca vu{e} chiù vul{e}it{e}./Acch{e}ssì cumb{e}noit{e} fac{e}it{e} f{e}gur{e}:/turnoit{e} a la vost{e} ch{e} stè chiù s{e}cour{e}./Mou{e} ca v’av{e}it{e} da nuv{e} accucchioit{e},/ facitavill{e} ’na ruc{e}liait{e}./’Sta mùs{e}ch{e} ormai ò d{e}v{e}ndoit{e} laturn{e}:/f{e}rmàt{e}v{e} tutt{e}, avast{e} ch’i sun{e}./Abbatt{e}it{e} i moin{e}, ùm{e}n{e}, cu’!/I fèm{e}n{e}, ’mboic{e}, anna fè ’u m{e}nzù!_)."
+  },
+  {
+    "id": "quagghiaite",
+    "lemma": "quagghiaite",
+    "grafia": "quagghiait{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "da _quagghiè^1_",
+      "da_voci": [
+        "quagghiè"
+      ]
+    },
+    "significati": [
+      "Cagliata di latte, caglio"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 183,
+    "testo_libro": "quagghiait{e} _s.f._ (da _quagghiè^1_) Cagliata di latte, caglio."
+  },
+  {
+    "id": "quagghiaridde",
+    "lemma": "quagghiaridde",
+    "grafia": "quagghiaridd{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _quagghi{e}_",
+      "da_voci": [
+        "quagghie"
+      ]
+    },
+    "significati": [
+      "Vescica di agnello riempita di latte che, disseccato, diventa caglio",
+      "Scroto"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 186,
+    "testo_libro": "quagghiaridd{e} _s.m._ (da _quagghi{e}_) Vescica di agnello riempita di latte che, disseccato, diventa caglio; Scroto."
+  },
+  {
+    "id": "quagghiaroule",
+    "lemma": "quagghiaroule",
+    "grafia": "quagghiaroul{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _quagghi{e}_",
+      "da_voci": [
+        "quagghie"
+      ]
+    },
+    "significati": [
+      "Fischietto per attirare le quaglie"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 186,
+    "testo_libro": "quagghiaroul{e} _s.m._ (da _quagghi{e}_) Fischietto per attirare le quaglie."
+  },
+  {
+    "id": "quagghiaroune",
+    "lemma": "quagghiaroune",
+    "grafia": "quagghiaroun{e}",
+    "omografo": null,
+    "categoria": null,
+    "etimologia": null,
+    "significati": [],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "vedi",
+        "voce": "quacquaroune",
+        "grafia": "quacquaroun{e}"
+      }
+    ],
+    "pagina": 186,
+    "testo_libro": "quagghiaroun{e} v. _quacquaroun{e}_."
+  },
+  {
+    "id": "quagghie-1",
+    "lemma": "quagghie",
+    "grafia": "quagghi{e}",
+    "omografo": 1,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _coagulum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Caglio di latte",
+      "Sperma"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 186,
+    "testo_libro": "quagghi{e}^1 _s.m._ (lat. _coagulum_) Caglio di latte; Sperma."
+  },
+  {
+    "id": "quagghie-2",
+    "lemma": "quagghie",
+    "grafia": "quagghi{e}",
+    "omografo": 2,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "lat. _coaculam_",
+      "da_voci": []
+    },
+    "significati": [
+      "Quaglia"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 186,
+    "testo_libro": "quagghi{e}^2 _s.f._ (lat. _coaculam_) Quaglia."
+  },
+  {
+    "id": "quagghiè-1",
+    "lemma": "quagghiè",
+    "grafia": "quagghiè",
+    "omografo": 1,
+    "categoria": "v.",
+    "etimologia": {
+      "testo": "lat. _coagulare_",
+      "da_voci": []
+    },
+    "significati": [
+      "Coagulare, cagliare (del latte)",
+      "Concludere, conseguire un risultato positivo (anche: _acquaquagghiè_)"
+    ],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "variante",
+        "voce": "acquaquagghiè",
+        "grafia": "acquaquagghiè"
+      }
+    ],
+    "pagina": 186,
+    "testo_libro": "quagghiè^1 _v._ (lat. _coagulare_) Coagulare, cagliare (del latte); Concludere, conseguire un risultato positivo (anche: _acquaquagghiè_)."
+  },
+  {
+    "id": "quagghiè-2",
+    "lemma": "quagghiè",
+    "grafia": "quagghiè",
+    "omografo": 2,
+    "categoria": "v. onom.",
+    "etimologia": null,
+    "significati": [
+      "Sbellicarsi dalle risate"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 186,
+    "testo_libro": "quagghiè^2 _v. onom._ Sbellicarsi dalle risate."
+  },
+  {
+    "id": "quagghiè-3",
+    "lemma": "quagghiè",
+    "grafia": "quagghiè",
+    "omografo": 3,
+    "categoria": "v.",
+    "etimologia": {
+      "testo": "sp. _callar_",
+      "da_voci": []
+    },
+    "significati": [
+      "Perdersi d’animo, ridursi al silenzio"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "espressione",
+        "dialetto": "_Quagghiè d{e} coip{e}_",
+        "italiano": "imbrogliarsi, confondersi"
+      }
+    ],
+    "rimandi": [],
+    "pagina": 186,
+    "testo_libro": "quagghiè^3 _v._ (sp. _callar_) Perdersi d’animo, ridursi al silenzio || _Quagghiè d{e} coip{e}:_ imbrogliarsi, confondersi."
+  },
+  {
+    "id": "quagghijre",
+    "lemma": "quagghijre",
+    "grafia": "quagghijr{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _quagghi{e}^2_",
+      "da_voci": [
+        "quagghie"
+      ]
+    },
+    "significati": [
+      "Quagliere (strumento a forma di borsetta usato come richiamo per le quaglie)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 186,
+    "testo_libro": "quagghijr{e} _s.m._ (da _quagghi{e}^2_) Quagliere (strumento a forma di borsetta usato come richiamo per le quaglie)."
+  },
+  {
+    "id": "quagghioite",
+    "lemma": "quagghioite",
+    "grafia": "quagghioit{e}",
+    "omografo": null,
+    "categoria": "agg.",
+    "etimologia": {
+      "testo": "da _quagghiè^1_",
+      "da_voci": [
+        "quagghiè"
+      ]
+    },
+    "significati": [
+      "Coagulato"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 186,
+    "testo_libro": "quagghioit{e} _agg._ (da _quagghiè^1_) Coagulato."
+  },
+  {
+    "id": "quaglijre",
+    "lemma": "quaglijre",
+    "grafia": "quaglijr{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "trasl. dal lat. _coaculam_",
+      "da_voci": []
+    },
+    "significati": [
+      "Procacciatore di donne, mezzano"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 186,
+    "testo_libro": "quaglijr{e} _s.m._ (trasl. dal lat. _coaculam_) Procacciatore di donne, mezzano."
+  },
+  {
+    "id": "quagliozze",
+    "lemma": "quagliozze",
+    "grafia": "quagliozz{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _quagghi{e}_",
+      "da_voci": [
+        "quagghie"
+      ]
+    },
+    "significati": [
+      "Scroto di bambino"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 186,
+    "testo_libro": "quagliozz{e} _s.m._ (da _quagghi{e}_) Scroto di bambino."
+  },
+  {
+    "id": "qualetà",
+    "lemma": "qualetà",
+    "grafia": "qual{e}tà",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "lat. _qualitatem_",
+      "da_voci": []
+    },
+    "significati": [
+      "Specie, qualità"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 186,
+    "testo_libro": "qual{e}tà _s.f._ (lat. _qualitatem_) Specie, qualità."
+  },
+  {
+    "id": "qualsije",
+    "lemma": "qualsije",
+    "grafia": "qualsij{e}",
+    "omografo": null,
+    "categoria": "agg.",
+    "etimologia": {
+      "testo": "da _quoil{e}_+_sij{e}_",
+      "da_voci": [
+        "quoile",
+        "sije"
+      ]
+    },
+    "significati": [
+      "Qualsiasi"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 186,
+    "testo_libro": "qualsij{e} _agg._ (da _quoil{e}_+_sij{e}_) Qualsiasi."
+  },
+  {
+    "id": "quande",
+    "lemma": "quande",
+    "grafia": "quand{e}",
+    "omografo": null,
+    "categoria": "agg., avv. e pron.",
+    "etimologia": {
+      "testo": "lat. _quantum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Quanto"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "espressione",
+        "dialetto": "_’U tand{e} e ’u quand{e}_",
+        "italiano": "il tanto e il quanto"
+      }
+    ],
+    "rimandi": [],
+    "pagina": 186,
+    "testo_libro": "quand{e} _agg., avv._ e _pron._ (lat. _quantum_) Quanto || _’U tand{e} e ’u quand{e}:_ il tanto e il quanto."
+  },
+  {
+    "id": "quannaje",
+    "lemma": "quannaje",
+    "grafia": "quannaj{e}",
+    "omografo": null,
+    "categoria": "avv.",
+    "etimologia": {
+      "testo": "da _quann{e}_+_gaj{e}_",
+      "da_voci": [
+        "quanne",
+        "gaje"
+      ]
+    },
+    "significati": [
+      "Quand’è tempo"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 186,
+    "testo_libro": "quannaj{e} _avv._ (da _quann{e}_+_gaj{e}_) Quand’è tempo."
+  },
+  {
+    "id": "quanne",
+    "lemma": "quanne",
+    "grafia": "quann{e}",
+    "omografo": null,
+    "categoria": "avv.",
+    "etimologia": {
+      "testo": "lat. _quando_",
+      "da_voci": []
+    },
+    "significati": [
+      "Quando"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 186,
+    "testo_libro": "quann{e} _avv._ (lat. _quando_) Quando."
+  },
+  {
+    "id": "quaquigghie",
+    "lemma": "quaquigghie",
+    "grafia": "quaquigghi{e}",
+    "omografo": null,
+    "categoria": "s.m. onom.",
+    "etimologia": null,
+    "significati": [
+      "Cosa mal fatta"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "proverbio",
+        "dialetto": "_Chi lass{e} e pigghi{e}, foic{e} quaquigghi{e}_",
+        "italiano": null
+      }
+    ],
+    "rimandi": [],
+    "pagina": 186,
+    "testo_libro": "quaquigghi{e} _s.m. onom._ Cosa mal fatta || _prov.: Chi lass{e} e pigghi{e}, foic{e} quaquigghi{e}_."
+  },
+  {
+    "id": "quaraile",
+    "lemma": "quaraile",
+    "grafia": "quarail{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "lat. _querelam_",
+      "da_voci": []
+    },
+    "significati": [
+      "Querela"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 186,
+    "testo_libro": "quarail{e} _s.f._ (lat. _querelam_) Querela."
+  },
+  {
+    "id": "quarandaine",
+    "lemma": "quarandaine",
+    "grafia": "quarandain{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "fr. _quarantaine_",
+      "da_voci": []
+    },
+    "significati": [
+      "Quarantena, periodo di quaranta giorni",
+      "Quaresima"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 186,
+    "testo_libro": "quarandain{e} _s.f._ (fr. _quarantaine_) Quarantena, periodo di quaranta giorni; Quaresima."
+  },
+  {
+    "id": "quarande",
+    "lemma": "quarande",
+    "grafia": "quarand{e}",
+    "omografo": null,
+    "categoria": "agg. num.",
+    "etimologia": {
+      "testo": "lat. _quadraginta_",
+      "da_voci": []
+    },
+    "significati": [
+      "Quaranta"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "espressione",
+        "dialetto": "_Quarand{e}, màm{e}t{e} è vacand{e}, attàn{e}t{e} è t{e}gnous{e}, mitt{e} la moin{e} ind’au p{e}rtous{e}!_",
+        "italiano": "filastrocca che il ragazzo più grandicello di una combriccola diceva quando uno più piccolo pronunziava la parola _quarand{e}._ Il ragazzino veniva trascinato, impaurito, verso il primo foro a portata di mano per inserirgli la mano. Se il bambino era furbo evitava di pronunziare la parola incriminata, sostituendola con varianti come _trend{e} chiù dic{e}._ Il gioco, che avveniva anche per il numero _uttand{e}_, doveva smaliziare i più piccoli"
+      }
+    ],
+    "rimandi": [],
+    "pagina": 186,
+    "testo_libro": "quarand{e} _agg. num._ (lat. _quadraginta_) Quaranta || _Quarand{e}, màm{e}t{e} è vacand{e}, attàn{e}t{e} è t{e}gnous{e}, mitt{e} la moin{e} ind’au p{e}rtous{e}!:_ filastrocca che il ragazzo più grandicello di una combriccola diceva quando uno più piccolo pronunziava la parola _quarand{e}._ Il ragazzino veniva trascinato, impaurito, verso il primo foro a portata di mano per inserirgli la mano. Se il bambino era furbo evitava di pronunziare la parola incriminata, sostituendola con varianti come _trend{e} chiù dic{e}._ Il gioco, che avveniva anche per il numero _uttand{e}_, doveva smaliziare i più piccoli."
+  },
+  {
+    "id": "quarandoure",
+    "lemma": "Quarandoure",
+    "grafia": "Quarandour{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "da _quarand{e}_+_our{e}_",
+      "da_voci": [
+        "quarande",
+        "oure"
+      ]
+    },
+    "significati": [
+      "Quarantore (ciclo di preghiere in chiesa che durava tre giorni per complessive 40 ore, con esposizione e adorazione del SS. Sacramento e con prediche, in ricordo delle ore trascorse da Gesù nel sepolcro. Detto ciclo, svolto a turno in tutte le chiese della città, fu istituito da papa Clemente VIII nel 1592, con l’esercizio del _Toties quoties ,_ ovvero _’u trois{e} e ghiss{e}_)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 186,
+    "testo_libro": "Quarandour{e} _s.f._ (da _quarand{e}_+_our{e}_) Quarantore (ciclo di preghiere in chiesa che durava tre giorni per complessive 40 ore, con esposizione e adorazione del SS. Sacramento e con prediche, in ricordo delle ore trascorse da Gesù nel sepolcro. Detto ciclo, svolto a turno in tutte le chiese della città, fu istituito da papa Clemente VIII nel 1592, con l’esercizio del _Toties quoties ,_ ovvero _’u trois{e} e ghiss{e}_)."
+  },
+  {
+    "id": "quarandotte",
+    "lemma": "quarandotte",
+    "grafia": "quarandott{e}",
+    "omografo": null,
+    "categoria": "agg. num. e s.m.",
+    "etimologia": {
+      "testo": "con riferimento ai fatti storici del 1848",
+      "da_voci": []
+    },
+    "significati": [
+      "Quarantotto, il quarantotto, confusione, tumulto"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 186,
+    "testo_libro": "quarandott{e} _agg. num._ e _s.m._ (con riferimento ai fatti storici del 1848) Quarantotto, il quarantotto, confusione, tumulto."
+  },
+  {
+    "id": "quaratoine",
+    "lemma": "quaratoine",
+    "grafia": "quaratoin{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _Quaroit{e}_",
+      "da_voci": [
+        "Quaroite"
+      ]
+    },
+    "significati": [
+      "Abitante di Corato",
+      "Salumiere"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 186,
+    "testo_libro": "quaratoin{e} _s.m._ (da _Quaroit{e}_) Abitante di Corato; Salumiere."
+  },
+  {
+    "id": "quaresemaliste",
+    "lemma": "quaresemaliste",
+    "grafia": "quares{e}malist{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _Quarès{e}m{e}_",
+      "da_voci": [
+        "Quarèseme"
+      ]
+    },
+    "significati": [
+      "Predicatore (frate o prete che curava l’omelia di tutto il periodo quaresimale – nelle chiese parrocchiali o sedi di confraternite – che si concludeva con l’_Agunij{e}._ Le prediche si tenevano dall’alto del pulpito, spesso in maniera teatrale specie nella parte conclusiva, con frasi ad effetto. In molte chiese si faceva a gara nel far venire quaresimalisti di chiara fama da altri paesi: spesso specialisti che non di rado davano alle stampe i “quaresimali”)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 186,
+    "testo_libro": "quares{e}malist{e} _s.m._ (da _Quarès{e}m{e}_) Predicatore (frate o prete che curava l’omelia di tutto il periodo quaresimale – nelle chiese parrocchiali o sedi di confraternite – che si concludeva con l’_Agunij{e}._ Le prediche si tenevano dall’alto del pulpito, spesso in maniera teatrale specie nella parte conclusiva, con frasi ad effetto. In molte chiese si faceva a gara nel far venire quaresimalisti di chiara fama da altri paesi: spesso specialisti che non di rado davano alle stampe i “quaresimali”)."
+  },
+  {
+    "id": "quarèseme",
+    "lemma": "Quarèseme",
+    "grafia": "Quarès{e}m{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "lat. _Quadragesimam_",
+      "da_voci": []
+    },
+    "significati": [
+      "Quaresima, periodo di penitenza in preparazione della Pasqua (anche: _quarandain{e}_)"
+    ],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "variante",
+        "voce": "quarandaine",
+        "grafia": "quarandain{e}"
+      }
+    ],
+    "pagina": 186,
+    "testo_libro": "Quarès{e}m{e} _s.f._ (lat. _Quadragesimam_) Quaresima, periodo di penitenza in preparazione della Pasqua (anche: _quarandain{e}_)."
+  },
+  {
+    "id": "quaroite",
+    "lemma": "Quaroite",
+    "grafia": "Quaroit{e}",
+    "omografo": null,
+    "categoria": "n.pr.",
+    "etimologia": null,
+    "significati": [
+      "Corato"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 186,
+    "testo_libro": "Quaroit{e} _n.pr._ Corato."
+  },
+  {
+    "id": "quartaine",
+    "lemma": "quartaine",
+    "grafia": "quartain{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "da _quart{e}^3_",
+      "da_voci": [
+        "quarte"
+      ]
+    },
+    "significati": [
+      "Febbre quartana, intermittente, con innalzamento della temperatura corporea ogni quattro giorni"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 186,
+    "testo_libro": "quartain{e} _s.f._ (da _quart{e}^3_) Febbre quartana, intermittente, con innalzamento della temperatura corporea ogni quattro giorni."
+  },
+  {
+    "id": "quartaire",
+    "lemma": "quartaire",
+    "grafia": "quartair{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "lat. basso _quartaram_",
+      "da_voci": []
+    },
+    "significati": [
+      "Recipiente di terracotta a forma di anfora",
+      "Quartara (misura di capacità pari a 10,106 l)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 186,
+    "testo_libro": "quartair{e} _s.f._ (lat. basso _quartaram_) Recipiente di terracotta a forma di anfora; Quartara (misura di capacità pari a 10,106 l)."
+  },
+  {
+    "id": "quartaredde",
+    "lemma": "quartaredde",
+    "grafia": "quartaredd{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "dim. di _quartair{e}_",
+      "da_voci": [
+        "quartaire"
+      ]
+    },
+    "significati": [
+      "Anforetta"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 186,
+    "testo_libro": "quartaredd{e} _s.f._ (dim. di _quartair{e}_) Anforetta."
+  },
+  {
+    "id": "quartàscene",
+    "lemma": "quartàscene",
+    "grafia": "quartàsc{e}n{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "da _quartair{e}_",
+      "da_voci": [
+        "quartaire"
+      ]
+    },
+    "significati": [
+      "Donnone"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 186,
+    "testo_libro": "quartàsc{e}n{e} _s.f._ (da _quartair{e}_) Donnone."
+  },
+  {
+    "id": "quarte",
+    "lemma": "Quarte",
+    "grafia": "Quart{e}",
+    "omografo": null,
+    "categoria": "n.pr.",
+    "etimologia": null,
+    "significati": [
+      "Quarto Ducale o Torre Quarto (contrada e masseria fortificata dell’agro di Cerignola: già sede di importante stabilimento vinicolo, e oggi anche locale di ricevimenti)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 186,
+    "testo_libro": "Quart{e} _n.pr._ Quarto Ducale o Torre Quarto (contrada e masseria fortificata dell’agro di Cerignola: già sede di importante stabilimento vinicolo, e oggi anche locale di ricevimenti)."
+  },
+  {
+    "id": "quarte-1",
+    "lemma": "quarte",
+    "grafia": "quart{e}",
+    "omografo": 1,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "sp. _cuarto_",
+      "da_voci": []
+    },
+    "significati": [
+      "La quarta parte"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "espressione",
+        "dialetto": "_’Na quart{e}_",
+        "italiano": "250 grammi (un quarto di chilo)"
+      }
+    ],
+    "rimandi": [],
+    "pagina": 186,
+    "testo_libro": "quart{e}^1 _s.f._ (sp. _cuarto_) La quarta parte ||_’Na quart{e}:_ 250 grammi (un quarto di chilo)."
+  },
+  {
+    "id": "quarte-2",
+    "lemma": "quarte",
+    "grafia": "quart{e}",
+    "omografo": 2,
+    "categoria": "s.m.",
+    "etimologia": null,
+    "significati": [
+      "Mezzo davanti di vestito",
+      "Quarto di luna"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "espressione",
+        "dialetto": "_Ò fatt{e} ’u quart{e}_",
+        "italiano": "fenomeno atmosferico (pioggia, neve, ecc.) che si ripete ogni giorno fino alla successiva fase lunare"
+      }
+    ],
+    "rimandi": [],
+    "pagina": 187,
+    "testo_libro": "quart{e}^2 _s.m._ Mezzo davanti di vestito; Quarto di luna || _Ò fatt{e} ’u quart{e}:_ fenomeno atmosferico (pioggia, neve, ecc.) che si ripete ogni giorno fino alla successiva fase lunare."
+  },
+  {
+    "id": "quarte-3",
+    "lemma": "quarte",
+    "grafia": "quart{e}",
+    "omografo": 3,
+    "categoria": "agg.num. ord.",
+    "etimologia": null,
+    "significati": [
+      "Quarto"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 187,
+    "testo_libro": "quart{e}^3 _agg.num. ord._ Quarto."
+  },
+  {
+    "id": "quartiarse",
+    "lemma": "quartiarse",
+    "grafia": "quartiars{e}",
+    "omografo": null,
+    "categoria": "v.",
+    "etimologia": {
+      "testo": "fr. _quartier_",
+      "da_voci": []
+    },
+    "significati": [
+      "Muoversi, scostarsi leggermente",
+      "Pavoneggiarsi"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 187,
+    "testo_libro": "quartiars{e} _v._ (fr. _quartier_) Muoversi, scostarsi leggermente; Pavoneggiarsi."
+  },
+  {
+    "id": "quartijre",
+    "lemma": "quartijre",
+    "grafia": "quartijr{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "fr. _quartier_",
+      "da_voci": []
+    },
+    "significati": [
+      "Quartiere, rione",
+      "Caserma"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "espressione",
+        "dialetto": "_R{e}t’a quartijr{e}_",
+        "italiano": "via Storto Letizia (alle spalle del palazzo Chiomenti, o “delle colonne”, ex caserma di Cerignola)"
+      }
+    ],
+    "rimandi": [],
+    "pagina": 187,
+    "testo_libro": "quartijr{e} _s.m._ (fr. _quartier_) Quartiere, rione; Caserma || _R{e}t’a quartijr{e}:_ via Storto Letizia (alle spalle del palazzo Chiomenti, o “delle colonne”, ex caserma di Cerignola)."
+  },
+  {
+    "id": "quartoine",
+    "lemma": "quartoine",
+    "grafia": "quartoin{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "sp. _cuartillo_",
+      "da_voci": []
+    },
+    "significati": [
+      "Appartamento"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 187,
+    "testo_libro": "quartoin{e} _s.m._ (sp. _cuartillo_) Appartamento."
+  },
+  {
+    "id": "quatroine",
+    "lemma": "quatroine",
+    "grafia": "quatroin{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _quatt{e}_",
+      "da_voci": [
+        "quatte"
+      ]
+    },
+    "significati": [
+      "Quattrino, denaro"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 187,
+    "testo_libro": "quatroin{e} _s.m._ (da _quatt{e}_) Quattrino, denaro."
+  },
+  {
+    "id": "quatalizzie",
+    "lemma": "quatalizzie",
+    "grafia": "quatalizzi{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _quotam_",
+      "da_voci": []
+    },
+    "significati": [
+      "Quotalizio (impegno fra cliente e avvocato a spartire il ricavo in caso di vittoria in un procedimento legale)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 187,
+    "testo_libro": "quatalizzi{e} _s.m._ (lat. _quotam_) Quotalizio (impegno fra cliente e avvocato a spartire il ricavo in caso di vittoria in un procedimento legale)."
+  },
+  {
+    "id": "quaterne",
+    "lemma": "quaterne",
+    "grafia": "quatern{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": null,
+    "significati": [
+      "Quaterna (al gioco del lotto o della tombola)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 187,
+    "testo_libro": "quatern{e} _s.f._ Quaterna (al gioco del lotto o della tombola)."
+  },
+  {
+    "id": "quatte",
+    "lemma": "quatte",
+    "grafia": "quatt{e}",
+    "omografo": null,
+    "categoria": "agg. num.",
+    "etimologia": {
+      "testo": "lat. _quattuor_",
+      "da_voci": []
+    },
+    "significati": [
+      "Quattro"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 187,
+    "testo_libro": "quatt{e} _agg. num._ (lat. _quattuor_) Quattro."
+  },
+  {
+    "id": "quattetembe",
+    "lemma": "Quattetembe",
+    "grafia": "Quatt{e}temb{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "da _quatt{e}_+_timb{e}_",
+      "da_voci": [
+        "quatte",
+        "timbe"
+      ]
+    },
+    "significati": [
+      "“Quattro tempora” (periodi dell’anno liturgico)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 187,
+    "testo_libro": "Quatt{e}temb{e} _s.f._ (da _quatt{e}_+_timb{e}_) “Quattro tempora” (periodi dell’anno liturgico)."
+  },
+  {
+    "id": "quattòdece",
+    "lemma": "quattòdece",
+    "grafia": "quattòd{e}c{e}",
+    "omografo": null,
+    "categoria": "agg. num.",
+    "etimologia": {
+      "testo": "lat. _quattuordecim_",
+      "da_voci": []
+    },
+    "significati": [
+      "Quattordici"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "proverbio",
+        "dialetto": "_Sand’Andoni{e} foic{e} trìd{e}c{e} grazi{e}, sand{e} Mangioun{e} n{e} foic{e} quattòd{e}c{e}_",
+        "italiano": null
+      }
+    ],
+    "rimandi": [],
+    "pagina": 187,
+    "testo_libro": "quattòd{e}c{e} _agg. num._ (lat. _quattuordecim_) Quattordici || _prov.: Sand’Andoni{e} foic{e} trìd{e}c{e} grazi{e}, sand{e} Mangioun{e} n{e} foic{e} quattòd{e}c{e}_."
+  },
+  {
+    "id": "quattucchie",
+    "lemma": "quattucchie",
+    "grafia": "quattucchi{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _quatt{e}_+_ucchi{e}_",
+      "da_voci": [
+        "quatte",
+        "ucchie"
+      ]
+    },
+    "significati": [
+      "Chi porta gli occhiali da vista, occhialuto"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 187,
+    "testo_libro": "quattucchi{e} _s.m._ (da _quatt{e}_+_ucchi{e}_) Chi porta gli occhiali da vista, occhialuto."
+  },
+  {
+    "id": "quazzolde",
+    "lemma": "quazzolde",
+    "grafia": "quazzold{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "da _quatt{e}_+_sold{e}_",
+      "da_voci": [
+        "quatte",
+        "solde"
+      ]
+    },
+    "significati": [
+      "Ventino, nichelino, monetina da venti centesimi di lira pari a quattro soldi (anche: _n{e}chell{e}_)"
+    ],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "variante",
+        "voce": "nechelle",
+        "grafia": "n{e}chell{e}"
+      }
+    ],
+    "pagina": 187,
+    "testo_libro": "quazzold{e} _s.f._ (da _quatt{e}_+_sold{e}_) Ventino, nichelino, monetina da venti centesimi di lira pari a quattro soldi (anche: _n{e}chell{e}_)."
+  },
+  {
+    "id": "què",
+    "lemma": "què",
+    "grafia": "què",
+    "omografo": null,
+    "categoria": "avv.",
+    "etimologia": {
+      "testo": "lat. _eccumhic_",
+      "da_voci": []
+    },
+    "significati": [
+      "Qui"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 187,
+    "testo_libro": "què _avv._ (lat. _eccumhic_) Qui."
+  },
+  {
+    "id": "quebbasce",
+    "lemma": "quebbasce",
+    "grafia": "quebbasc{e}",
+    "omografo": null,
+    "categoria": "avv.",
+    "etimologia": {
+      "testo": "da _què_+_abbasc{e}_",
+      "da_voci": [
+        "què",
+        "abbasce"
+      ]
+    },
+    "significati": [
+      "Quaggiù"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 187,
+    "testo_libro": "quebbasc{e} _avv._ (da _què_+_abbasc{e}_) Quaggiù."
+  },
+  {
+    "id": "quedde",
+    "lemma": "quedde",
+    "grafia": "quedd{e}",
+    "omografo": null,
+    "categoria": "agg. e pron.",
+    "etimologia": {
+      "testo": "lat. _quam illam_",
+      "da_voci": []
+    },
+    "significati": [
+      "Quella, colei"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "proverbio",
+        "dialetto": "_Quann{e} v{e}id{e} robba f{e}in{e}, quedd{e} è l’ùt{e}m{e} e quedd{e} è la pr{e}im{e}_",
+        "italiano": null
+      }
+    ],
+    "rimandi": [],
+    "pagina": 187,
+    "testo_libro": "quedd{e} _agg._ e _pron._ (lat. _quam illam_) Quella, colei || _prov.: Quann{e} v{e}id{e} robba f{e}in{e}, quedd{e} è l’ùt{e}m{e} e quedd{e} è la pr{e}im{e}_."
+  },
+  {
+    "id": "queddaddè",
+    "lemma": "queddaddè",
+    "grafia": "queddaddè",
+    "omografo": null,
+    "categoria": "agg. e pron.",
+    "etimologia": {
+      "testo": "da _quedd{e}_+_dè_",
+      "da_voci": [
+        "quedde",
+        "dè"
+      ]
+    },
+    "significati": [
+      "Codesta, quella lì"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 187,
+    "testo_libro": "queddaddè _agg._ e _pron._ (da _quedd{e}_+_dè_) Codesta, quella lì."
+  },
+  {
+    "id": "queddoute",
+    "lemma": "queddoute",
+    "grafia": "queddout{e}",
+    "omografo": null,
+    "categoria": "pron.",
+    "etimologia": {
+      "testo": "da _quedd{e}_+_out{e}_",
+      "da_voci": [
+        "quedde",
+        "oute"
+      ]
+    },
+    "significati": [
+      "Quell’altra"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 187,
+    "testo_libro": "queddout{e} _pron._ (da _quedd{e}_+_out{e}_) Quell’altra."
+  },
+  {
+    "id": "quemmizze",
+    "lemma": "quemmizze",
+    "grafia": "quemmizz{e}",
+    "omografo": null,
+    "categoria": "loc.",
+    "etimologia": {
+      "testo": "da _què+’mmizz{e}_",
+      "da_voci": [
+        "què+’mmizze"
+      ]
+    },
+    "significati": [
+      "Qui al centro"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 187,
+    "testo_libro": "quemmizz{e} _loc._ (da _què+’mmizz{e}_) Qui al centro."
+  },
+  {
+    "id": "quendalagge",
+    "lemma": "quendalagge",
+    "grafia": "qu{e}ndalagg{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _qu{e}ndoil{e}_",
+      "da_voci": [
+        "quendoile"
+      ]
+    },
+    "significati": [
+      "Carico o peso in quintali",
+      "Retribuzione a quintali"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 187,
+    "testo_libro": "qu{e}ndalagg{e} _s.m._ (da _qu{e}ndoil{e}_) Carico o peso in quintali; Retribuzione a quintali."
+  },
+  {
+    "id": "quendiglie",
+    "lemma": "quendiglie",
+    "grafia": "qu{e}ndigli{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _quind{e}_",
+      "da_voci": [
+        "quinde"
+      ]
+    },
+    "significati": [
+      "Quintiglio (tressette giocato in cinque)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 187,
+    "testo_libro": "qu{e}ndigli{e} _s.m._ (da _quind{e}_) Quintiglio (tressette giocato in cinque)."
+  },
+  {
+    "id": "quendoile",
+    "lemma": "quendoile",
+    "grafia": "qu{e}ndoil{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "ar. _quintar_",
+      "da_voci": []
+    },
+    "significati": [
+      "Quintale"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 187,
+    "testo_libro": "qu{e}ndoil{e} _s.m._ (ar. _quintar_) Quintale."
+  },
+  {
+    "id": "quennande",
+    "lemma": "quennande",
+    "grafia": "quennand{e}",
+    "omografo": null,
+    "categoria": "loc.",
+    "etimologia": {
+      "testo": "da _què+’nnand{e}_",
+      "da_voci": [
+        "què+’nnande"
+      ]
+    },
+    "significati": [
+      "Qui avanti"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 187,
+    "testo_libro": "quennand{e} _loc._ (da _què+’nnand{e}_) Qui avanti."
+  },
+  {
+    "id": "querroite",
+    "lemma": "querroite",
+    "grafia": "querroit{e}",
+    "omografo": null,
+    "categoria": "loc.",
+    "etimologia": {
+      "testo": "da _què+roit{e}_",
+      "da_voci": [
+        "què+roite"
+      ]
+    },
+    "significati": [
+      "Qui dietro"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 187,
+    "testo_libro": "querroit{e} _loc._ (da _què+roit{e}_) Qui dietro."
+  },
+  {
+    "id": "quessaquè",
+    "lemma": "quessaquè",
+    "grafia": "quessaquè",
+    "omografo": null,
+    "categoria": "agg. e pron.",
+    "etimologia": {
+      "testo": "da _quess{e}+què_",
+      "da_voci": [
+        "quesse+què"
+      ]
+    },
+    "significati": [
+      "Questa qui"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 187,
+    "testo_libro": "quessaquè _agg._ e _pron._ (da _quess{e}+què_) Questa qui."
+  },
+  {
+    "id": "quesse",
+    "lemma": "quesse",
+    "grafia": "quess{e}",
+    "omografo": null,
+    "categoria": "agg. e pron.",
+    "etimologia": {
+      "testo": "lat. _quam istam_",
+      "da_voci": []
+    },
+    "significati": [
+      "Questa, costei"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 187,
+    "testo_libro": "quess{e} _agg._ e _pron._ (lat. _quam istam_) Questa, costei."
+  },
+  {
+    "id": "quessope",
+    "lemma": "quessope",
+    "grafia": "quessop{e}",
+    "omografo": null,
+    "categoria": "loc.",
+    "etimologia": {
+      "testo": "da _què+sop{e}_",
+      "da_voci": [
+        "què+sope"
+      ]
+    },
+    "significati": [
+      "Qui sopra"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 187,
+    "testo_libro": "quessop{e} _loc._ (da _què+sop{e}_) Qui sopra."
+  },
+  {
+    "id": "quessotte",
+    "lemma": "quessotte",
+    "grafia": "quessott{e}",
+    "omografo": null,
+    "categoria": "loc.",
+    "etimologia": {
+      "testo": "da _què+sott{e}_",
+      "da_voci": [
+        "què+sotte"
+      ]
+    },
+    "significati": [
+      "Qui sotto"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 187,
+    "testo_libro": "quessott{e} _loc._ (da _què+sott{e}_) Qui sotto."
+  },
+  {
+    "id": "quessoute",
+    "lemma": "quessoute",
+    "grafia": "quessout{e}",
+    "omografo": null,
+    "categoria": "agg. e pron.",
+    "etimologia": {
+      "testo": "da _quess{e}_+_out{e}_",
+      "da_voci": [
+        "quesse",
+        "oute"
+      ]
+    },
+    "significati": [
+      "Quest’altra"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 187,
+    "testo_libro": "quessout{e} _agg._ e _pron._ (da _quess{e}_+_out{e}_) Quest’altra."
+  },
+  {
+    "id": "questione",
+    "lemma": "questione",
+    "grafia": "qu{e}stion{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "lat. _quaestionem_",
+      "da_voci": []
+    },
+    "significati": [
+      "Discussione"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 187,
+    "testo_libro": "qu{e}stion{e} _s.f._ (lat. _quaestionem_) Discussione."
+  },
+  {
+    "id": "quetturne",
+    "lemma": "quetturne",
+    "grafia": "quetturn{e}",
+    "omografo": null,
+    "categoria": "loc.",
+    "etimologia": {
+      "testo": "da _què+atturn{e}_",
+      "da_voci": [
+        "què+atturne"
+      ]
+    },
+    "significati": [
+      "Qui intorno"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 187,
+    "testo_libro": "quetturn{e} _loc._ (da _què+atturn{e}_) Qui intorno."
+  },
+  {
+    "id": "quiaite-1",
+    "lemma": "quiaite",
+    "grafia": "quiait{e}",
+    "omografo": 1,
+    "categoria": "f.",
+    "etimologia": null,
+    "significati": [],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "femminile",
+        "voce": "quioite",
+        "grafia": "quioit{e}"
+      }
+    ],
+    "pagina": 187,
+    "testo_libro": "quiait{e}^1 _f_. di _quioit{e}_."
+  },
+  {
+    "id": "quiaite-2",
+    "lemma": "quiaite",
+    "grafia": "quiait{e}",
+    "omografo": 2,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "lat. _quietem_",
+      "da_voci": []
+    },
+    "significati": [
+      "Quiete"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 187,
+    "testo_libro": "quiait{e}^2 _s.f._ (lat. _quietem_) Quiete."
+  },
+  {
+    "id": "quiatè",
+    "lemma": "quiatè",
+    "grafia": "quiatè",
+    "omografo": null,
+    "categoria": "v.",
+    "etimologia": {
+      "testo": "lat. _quietare_",
+      "da_voci": []
+    },
+    "significati": [
+      "Calmare"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 187,
+    "testo_libro": "quiatè _v._ (lat. _quietare_) Calmare."
+  },
+  {
+    "id": "quiatoite",
+    "lemma": "quiatoite",
+    "grafia": "quiatoit{e}",
+    "omografo": null,
+    "categoria": "agg.",
+    "etimologia": {
+      "testo": "da _quiatè_",
+      "da_voci": [
+        "quiatè"
+      ]
+    },
+    "significati": [
+      "Calmo"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "proverbio",
+        "dialetto": "_Tann{e} la Terravecchi{e} stè quiatait{e}, quann{e} la tranais{e} stè malait{e}_",
+        "italiano": null
+      }
+    ],
+    "rimandi": [],
+    "pagina": 187,
+    "testo_libro": "quiatoit{e} _agg._ (da _quiatè_) Calmo || _prov.: Tann{e} la Terravecchi{e} stè quiatait{e}, quann{e} la tranais{e} stè malait{e}._"
+  },
+  {
+    "id": "quidde",
+    "lemma": "quidde",
+    "grafia": "quidd{e}",
+    "omografo": null,
+    "categoria": "agg. e pron.",
+    "etimologia": null,
+    "significati": [
+      "Quello, colui"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "espressione",
+        "dialetto": "_Quidd{e} quidd{e}_",
+        "italiano": "quell’oggetto"
+      },
+      {
+        "tipo": "proverbio",
+        "dialetto": "_’U p{e}ccoit{e} è quidd{e} ca ghess{e}, noun{e} quidd{e} ca trois{e}_",
+        "italiano": null
+      }
+    ],
+    "rimandi": [],
+    "pagina": 187,
+    "testo_libro": "quidd{e} _agg._ e _pron._ Quello, colui || _Quidd{e} quidd{e}:_ quell’oggetto || _prov.: ’U p{e}ccoit{e} è quidd{e} ca ghess{e}, noun{e} quidd{e} ca trois{e}._"
+  },
+  {
+    "id": "quiddeddè",
+    "lemma": "quiddeddè",
+    "grafia": "quidd{e}ddè",
+    "omografo": null,
+    "categoria": "agg. e pron.",
+    "etimologia": null,
+    "significati": [
+      "Codesto"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 187,
+    "testo_libro": "quidd{e}ddè _agg._ e _pron._ Codesto."
+  },
+  {
+    "id": "quiddoute",
+    "lemma": "quiddoute",
+    "grafia": "quiddout{e}",
+    "omografo": null,
+    "categoria": "pron.",
+    "etimologia": {
+      "testo": "da _quidd{e}_+_out{e}_",
+      "da_voci": [
+        "quidde",
+        "oute"
+      ]
+    },
+    "significati": [
+      "Quell’altro"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 187,
+    "testo_libro": "quiddout{e} _pron._ (da _quidd{e}_+_out{e}_) Quell’altro."
+  },
+  {
+    "id": "quinde-1",
+    "lemma": "quinde",
+    "grafia": "quind{e}",
+    "omografo": 1,
+    "categoria": "agg. num. ord.",
+    "etimologia": {
+      "testo": "lat. _quintum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Quinto"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 187,
+    "testo_libro": "quind{e}^1 _agg. num. ord._ (lat. _quintum_) Quinto."
+  },
+  {
+    "id": "quinde-2",
+    "lemma": "quinde",
+    "grafia": "quind{e}",
+    "omografo": 2,
+    "categoria": "s.m.",
+    "etimologia": null,
+    "significati": [
+      "Peso pari a 200 grammi (1/5 di chilogrammo)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 187,
+    "testo_libro": "quind{e}^2 _s.m._ Peso pari a 200 grammi (1/5 di chilogrammo)."
+  },
+  {
+    "id": "quìnece",
+    "lemma": "quìnece",
+    "grafia": "quìn{e}c{e}",
+    "omografo": null,
+    "categoria": "agg. num.",
+    "etimologia": {
+      "testo": "lat. _quindecim_",
+      "da_voci": []
+    },
+    "significati": [
+      "Quindici"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 187,
+    "testo_libro": "quìn{e}c{e} _agg. num._ (lat. _quindecim_) Quindici."
+  },
+  {
+    "id": "quineciaine",
+    "lemma": "quineciaine",
+    "grafia": "quin{e}ciain{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "da _quìn{e}c{e}_",
+      "da_voci": [
+        "quìnece"
+      ]
+    },
+    "significati": [
+      "Quindicina",
+      "Pagamento quindicinale",
+      "Nel passato, cambio di donne nelle case chiuse"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 187,
+    "testo_libro": "quin{e}ciain{e} _s.f._ (da _quìn{e}c{e}_) Quindicina; Pagamento quindicinale; Nel passato, cambio di donne nelle case chiuse."
+  },
+  {
+    "id": "quioite",
+    "lemma": "quioite",
+    "grafia": "quioit{e}",
+    "omografo": null,
+    "categoria": "agg.",
+    "etimologia": {
+      "testo": "lat. _quietum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Quieto, tranquillo"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "espressione",
+        "dialetto": "_Statt{e} quioit{e}_",
+        "italiano": "sta’ fermo"
+      }
+    ],
+    "rimandi": [],
+    "pagina": 187,
+    "testo_libro": "quioit{e} _agg._ (lat. _quietum_) Quieto, tranquillo || _Statt{e} quioit{e}:_ sta’ fermo."
+  },
+  {
+    "id": "quisse",
+    "lemma": "quisse",
+    "grafia": "quiss{e}",
+    "omografo": null,
+    "categoria": "agg. e avv.",
+    "etimologia": {
+      "testo": "lat. _quem istum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Questo, costui"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "espressione",
+        "dialetto": "_Quiss{e} e quidd{e} sò cume chidd{e}_",
+        "italiano": null
+      }
+    ],
+    "rimandi": [],
+    "pagina": 187,
+    "testo_libro": "quiss{e} _agg._ e _avv._ (lat. _quem istum_) Questo, costui || _Quiss{e} e quidd{e} sò cume chidd{e}_."
+  },
+  {
+    "id": "quissequè",
+    "lemma": "quissequè",
+    "grafia": "quiss{e}què",
+    "omografo": null,
+    "categoria": "agg. e pron.",
+    "etimologia": {
+      "testo": "da _quiss{e}_+_què_",
+      "da_voci": [
+        "quisse",
+        "què"
+      ]
+    },
+    "significati": [
+      "Costui"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 187,
+    "testo_libro": "quiss{e}què _agg._ e _pron._ (da _quiss{e}_+_què_) Costui."
+  },
+  {
+    "id": "quissoute",
+    "lemma": "quissoute",
+    "grafia": "quissout{e}",
+    "omografo": null,
+    "categoria": "agg. e pron.",
+    "etimologia": {
+      "testo": "da _quiss{e}_+_out{e}_",
+      "da_voci": [
+        "quisse",
+        "oute"
+      ]
+    },
+    "significati": [
+      "Quest’altro"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 187,
+    "testo_libro": "quissout{e} _agg._ e _pron._ (da _quiss{e}_+_out{e}_) Quest’altro."
+  },
+  {
+    "id": "quoile",
+    "lemma": "quoile",
+    "grafia": "quoil{e}",
+    "omografo": null,
+    "categoria": "agg. e pron.",
+    "etimologia": {
+      "testo": "lat. _qualem_",
+      "da_voci": []
+    },
+    "significati": [
+      "Quale"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "espressione",
+        "dialetto": "_Toil{e} e quoil{e}_",
+        "italiano": "uguale, tale e quale"
+      }
+    ],
+    "rimandi": [],
+    "pagina": 187,
+    "testo_libro": "quoil{e} _agg._ e _pron._ (lat. _qualem_) Quale || _Toil{e} e quoil{e}:_ uguale, tale e quale."
+  },
+  {
+    "id": "quoise",
+    "lemma": "quoise",
+    "grafia": "quois{e}",
+    "omografo": null,
+    "categoria": "avv. e cong.",
+    "etimologia": {
+      "testo": "lat. _quasi_",
+      "da_voci": []
+    },
+    "significati": [
+      "Quasi"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 187,
+    "testo_libro": "quois{e} _avv._ e _cong._ (lat. _quasi_) Quasi."
+  },
+  {
+    "id": "quoise-quoise",
+    "lemma": "quoise-quoise",
+    "grafia": "quois{e}-quois{e}",
+    "omografo": null,
+    "categoria": "avv.",
+    "etimologia": null,
+    "significati": [
+      "Quasi quasi"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 187,
+    "testo_libro": "quois{e}-quois{e} _avv._ Quasi quasi."
+  }
+]

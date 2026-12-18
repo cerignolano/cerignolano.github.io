@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% block titolo %}Lettera {{ lettera|upper }} (dialetto → italiano) — {{ NOME_SITO }}{% endblock %}
+{% block descrizione %}Le parole del dialetto cerignolano che iniziano con la lettera {{ lettera|upper }}, con il loro significato.{% endblock %}
+{% block contenuto %}
+<h1>Dialetto → italiano: {{ lettera|upper }}</h1>
+<nav class="alfabeto" aria-label="Lettere">
+{% for l in lettere_dialetto %}<a href="{{ r }}{{ u_lettera(l) }}"{% if l == lettera %} aria-current="page"{% endif %}>{{ l|upper }}</a>{% endfor %}
+</nav>
+<p class="nota-elenco">{{ voci|length }} voci. Tocca una parola per vederne la scheda completa.</p>
+<ul class="elenco-voci">
+{% for x in voci %}
+  <li><a href="{{ r }}{{ u_voce(x.v.id) }}"><b>{{ x.grafia }}</b>{% if x.v.omografo %}<sup>{{ x.v.omografo }}</sup>{% endif %}</a>
+    {% if x.categoria %}<span class="categoria">{{ x.categoria }}</span>{% endif %}
+    <span class="breve">{{ x.breve }}</span></li>
+{% endfor %}
+</ul>
+{% endblock %}

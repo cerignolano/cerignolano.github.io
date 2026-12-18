@@ -1,0 +1,5207 @@
+[
+  {
+    "id": "bà",
+    "lemma": "bà!",
+    "grafia": "bà!",
+    "omografo": null,
+    "categoria": "escl.",
+    "etimologia": null,
+    "significati": [
+      "Risposta all’escl. _“Tabbì”,_ nascondendo il viso dietro le mani, giocando con bambini di pochi mesi"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 45,
+    "testo_libro": "bà! _escl._ Risposta all’escl. _“Tabbì”,_ nascondendo il viso dietro le mani, giocando con bambini di pochi mesi."
+  },
+  {
+    "id": "babbasoune",
+    "lemma": "babbasoune",
+    "grafia": "babbasoun{e}",
+    "omografo": null,
+    "categoria": "agg.",
+    "etimologia": null,
+    "significati": [
+      "Corpulento e sciocco"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 45,
+    "testo_libro": "babbasoun{e} _agg._ Corpulento e sciocco."
+  },
+  {
+    "id": "babbelonie",
+    "lemma": "babbelonie",
+    "grafia": "babb{e}loni{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "letter.: Babilonia",
+      "da_voci": []
+    },
+    "significati": [
+      "Chiasso, confusione (come alla torre di Babele)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 45,
+    "testo_libro": "babb{e}loni{e} _s.m._ (letter.: Babilonia) Chiasso, confusione (come alla torre di Babele)."
+  },
+  {
+    "id": "babbie",
+    "lemma": "babbie",
+    "grafia": "babbi{e}",
+    "omografo": null,
+    "categoria": "agg. e s.m.",
+    "etimologia": {
+      "testo": "sp. dial. _babion_",
+      "da_voci": []
+    },
+    "significati": [
+      "Scemo, stupido, tonto"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 45,
+    "testo_libro": "babbi{e} _agg._ e _s.m._ (sp. dial. _babion_) Scemo, stupido, tonto."
+  },
+  {
+    "id": "babbioune",
+    "lemma": "babbioune",
+    "grafia": "babbioun{e}",
+    "omografo": null,
+    "categoria": "agg. e s.m.",
+    "etimologia": {
+      "testo": "accr. di _babbi{e}_",
+      "da_voci": [
+        "babbie"
+      ]
+    },
+    "significati": [
+      "Scemone, stupidone"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 45,
+    "testo_libro": "babbioun{e} _agg._ e _s.m._ (accr. di _babbi{e}_) Scemone, stupidone."
+  },
+  {
+    "id": "babbule",
+    "lemma": "babbule",
+    "grafia": "babbul{e}",
+    "omografo": null,
+    "categoria": "agg.",
+    "etimologia": {
+      "testo": "lat_. babulum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Tonto, stupido"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 45,
+    "testo_libro": "babbul{e} _agg._ (lat_. babulum_) Tonto, stupido."
+  },
+  {
+    "id": "baccagliè",
+    "lemma": "baccagliè",
+    "grafia": "baccagliè",
+    "omografo": null,
+    "categoria": "v.",
+    "etimologia": {
+      "testo": "lat. _bacchanal_",
+      "da_voci": []
+    },
+    "significati": [
+      "Protestare, schiamazzare, rimostrare"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 45,
+    "testo_libro": "baccagliè _v._ (lat. _bacchanal_) Protestare, schiamazzare, rimostrare."
+  },
+  {
+    "id": "baccagliuzze",
+    "lemma": "baccagliuzze",
+    "grafia": "baccagliuzz{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _baccagliè_",
+      "da_voci": [
+        "baccagliè"
+      ]
+    },
+    "significati": [
+      "Uomo chiassoso, poco serio, di molte parole e pochi fatti",
+      "Stupido, idiota"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 45,
+    "testo_libro": "baccagliuzz{e} _s.m._ (da _baccagliè_) Uomo chiassoso, poco serio, di molte parole e pochi fatti; Stupido, idiota."
+  },
+  {
+    "id": "baccalà",
+    "lemma": "baccalà",
+    "grafia": "baccalà",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "sp. _bacalao_",
+      "da_voci": []
+    },
+    "significati": [
+      "Baccalà, pesce secco e salato",
+      "Chi si fa prendere facilmente in giro"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "proverbio",
+        "dialetto": "_’U baccalà, pour{e} pesc{e} gaj{e}_",
+        "italiano": null
+      },
+      {
+        "tipo": "proverbio",
+        "dialetto": "_Arràng{e}t{e} cu baccalà, ca ’u pesc{e} vè coir{e}_",
+        "italiano": null
+      }
+    ],
+    "rimandi": [],
+    "pagina": 45,
+    "testo_libro": "baccalà _s.m._ (sp. _bacalao_) Baccalà, pesce secco e salato; Chi si fa prendere facilmente in giro || _prov.: ’U baccalà, pour{e} pesc{e} gaj{e}; Arràng{e}t{e} cu baccalà, ca ’u pesc{e} vè coir{e}._"
+  },
+  {
+    "id": "bacchette",
+    "lemma": "bacchette",
+    "grafia": "bacchett{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "lat. _baculum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Bastoncino, verga"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 45,
+    "testo_libro": "bacchett{e} _s.f._ (lat. _baculum_) Bastoncino, verga."
+  },
+  {
+    "id": "bacchettoune",
+    "lemma": "bacchettoune",
+    "grafia": "bacch{e}ttoun{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _bacchett{e}_",
+      "da_voci": [
+        "bacchette"
+      ]
+    },
+    "significati": [
+      "Uomo alto e magro"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 45,
+    "testo_libro": "bacch{e}ttoun{e} _s.m._ (da _bacchett{e}_) Uomo alto e magro."
+  },
+  {
+    "id": "baccotte",
+    "lemma": "baccotte",
+    "grafia": "baccott{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "_arc._ di _paccott{e}_ e _pacchett{e}_",
+      "da_voci": [
+        "arc",
+        "paccotte",
+        "pacchette"
+      ]
+    },
+    "significati": [
+      "Pacchetto di sigarette o di tabacco",
+      "Fagottino"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 45,
+    "testo_libro": "baccott{e} _s.m._ (_arc._ di _paccott{e}_ e _pacchett{e}_) Pacchetto di sigarette o di tabacco; Fagottino."
+  },
+  {
+    "id": "baconghe",
+    "lemma": "baconghe",
+    "grafia": "bacongh{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "it. _Bagonghi_",
+      "da_voci": []
+    },
+    "significati": [
+      "Nano"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 45,
+    "testo_libro": "bacongh{e} _s.m._ (it. _Bagonghi_) Nano."
+  },
+  {
+    "id": "bacucche-1",
+    "lemma": "bacucche",
+    "grafia": "bacucch{e}",
+    "omografo": 1,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "ar. _Habacuc_",
+      "da_voci": []
+    },
+    "significati": [
+      "Saccente, profeta di sventure"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 45,
+    "testo_libro": "bacucch{e}^1 _s.m._ (ar. _Habacuc_) Saccente, profeta di sventure."
+  },
+  {
+    "id": "bacucche-2",
+    "lemma": "bacucche",
+    "grafia": "bacucch{e}",
+    "omografo": 2,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "ar. _bacoq_",
+      "da_voci": []
+    },
+    "significati": [
+      "Panno di lana per coprirsi la testa durante le tempeste di sabbia nel deserto",
+      "Orco, spauracchio per bambini"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 45,
+    "testo_libro": "bacucch{e}^2 _s.m._ (ar. _bacoq_) Panno di lana per coprirsi la testa durante le tempeste di sabbia nel deserto; Orco, spauracchio per bambini."
+  },
+  {
+    "id": "bagasce",
+    "lemma": "bagasce",
+    "grafia": "bagasc{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "fr. _bajasse_",
+      "da_voci": []
+    },
+    "significati": [
+      "Prostituta"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 45,
+    "testo_libro": "bagasc{e} _s.f._ (fr. _bajasse_) Prostituta."
+  },
+  {
+    "id": "bagascione",
+    "lemma": "bagascione",
+    "grafia": "bagascion{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "accr. di _bagasc{e}_",
+      "da_voci": [
+        "bagasce"
+      ]
+    },
+    "significati": [
+      "Prostituta di infimo grado"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 45,
+    "testo_libro": "bagascion{e} _s.f._ (accr. di _bagasc{e}_) Prostituta di infimo grado."
+  },
+  {
+    "id": "bagnarole",
+    "lemma": "bagnarole",
+    "grafia": "bagnarol{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "fr. _bagnoire_",
+      "da_voci": []
+    },
+    "significati": [
+      "Tinozza, recipiente ovale di zinco per il bagno dei bambini"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 45,
+    "testo_libro": "bagnarol{e} _s.f._ (fr. _bagnoire_) Tinozza, recipiente ovale di zinco per il bagno dei bambini."
+  },
+  {
+    "id": "baguglie",
+    "lemma": "baguglie",
+    "grafia": "bagugli{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "sp. _baul_",
+      "da_voci": []
+    },
+    "significati": [
+      "Bara, cassa da morto (anche: _tavout{e}_)"
+    ],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "variante",
+        "voce": "tavoute",
+        "grafia": "tavout{e}"
+      }
+    ],
+    "pagina": 45,
+    "testo_libro": "bagugli{e} _s.m._ (sp. _baul_) Bara, cassa da morto (anche: _tavout{e}_)."
+  },
+  {
+    "id": "bagugliette",
+    "lemma": "bagugliette",
+    "grafia": "bagugliett{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "dim. di _bagugli{e}_",
+      "da_voci": [
+        "baguglie"
+      ]
+    },
+    "significati": [
+      "Cassa da morto per bambini"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 45,
+    "testo_libro": "bagugliett{e} _s.m._ (dim. di _bagugli{e}_) Cassa da morto per bambini."
+  },
+  {
+    "id": "bajocche",
+    "lemma": "bajocche",
+    "grafia": "bajocch{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "dalla moneta merovingia _baiocas_",
+      "da_voci": []
+    },
+    "significati": [
+      "Baiocco (antica moneta di rame del valore di 5 centesimi), denaro"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 45,
+    "testo_libro": "bajocch{e} _s.m._ (dalla moneta merovingia _baiocas_) Baiocco (antica moneta di rame del valore di 5 centesimi), denaro."
+  },
+  {
+    "id": "balande",
+    "lemma": "Balande",
+    "grafia": "Baland{e}",
+    "omografo": null,
+    "categoria": "n.pr.",
+    "etimologia": null,
+    "significati": [
+      "Balante (re, personaggio de _I Reali di Francia,_ uccise in battaglia Fiorello, padre di Fioravante; molto noto nel teatro delle marionette, è sinonimo di uomo coraggioso, impavido, anche se un po’ spaccone)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 45,
+    "testo_libro": "Baland{e} _n.pr._ Balante (re, personaggio de _I Reali di Francia,_ uccise in battaglia Fiorello, padre di Fioravante; molto noto nel teatro delle marionette, è sinonimo di uomo coraggioso, impavido, anche se un po’ spaccone)."
+  },
+  {
+    "id": "balarde",
+    "lemma": "Balarde",
+    "grafia": "Balard{e}",
+    "omografo": null,
+    "categoria": "cognome",
+    "etimologia": {
+      "testo": "fr. _Bajard{e}_",
+      "da_voci": []
+    },
+    "significati": [
+      "Baiardo"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "espressione",
+        "dialetto": "_N’ò fatt{e} chiù ghidd{e} ca Pitr{e} Balard{e}_",
+        "italiano": "ne ha fatte più lui che Pietro Baiardo (Pierre Terrail Bajarde, il “cavaliere senza macchia e senza paura”, dal 1494 combattè tutte le guerre del re di Francia, divenendo famoso per il suo valore. Fu a fianco di Luigi d’Armagnac, duca di Nemours, nella battaglia di Cerignola del 28 aprile 1503 tra francesi e spagnoli. La frase è riferita a persona dal trascorso burrascoso o a donna dal passato poco morale)"
+      }
+    ],
+    "rimandi": [],
+    "pagina": 45,
+    "testo_libro": "Balard{e} _cognome_ (fr. _Bajard{e}_) Baiardo || _N’ò fatt{e} chiù ghidd{e} ca Pitr{e} Balard{e}:_ ne ha fatte più lui che Pietro Baiardo (Pierre Terrail Bajarde, il “cavaliere senza macchia e senza paura”, dal 1494 combattè tutte le guerre del re di Francia, divenendo famoso per il suo valore. Fu a fianco di Luigi d’Armagnac, duca di Nemours, nella battaglia di Cerignola del 28 aprile 1503 tra francesi e spagnoli. La frase è riferita a persona dal trascorso burrascoso o a donna dal passato poco morale)."
+  },
+  {
+    "id": "balbaine",
+    "lemma": "Balbaine",
+    "grafia": "Balbain{e}",
+    "omografo": null,
+    "categoria": "n.pr.",
+    "etimologia": {
+      "testo": "dim. di Alba dal lat. _Albam_",
+      "da_voci": [
+        "Albam"
+      ]
+    },
+    "significati": [
+      "Albina"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 45,
+    "testo_libro": "Balbain{e} _n.pr._ (dim. di Alba dal lat. _Albam_) Albina."
+  },
+  {
+    "id": "balcoune",
+    "lemma": "balcoune",
+    "grafia": "balcoun{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "long. _balko_",
+      "da_voci": []
+    },
+    "significati": [
+      "Balcone (dim.: _balcungioin{e}_)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 45,
+    "testo_libro": "balcoun{e} _s.m._ (long. _balko_) Balcone (dim.: _balcungioin{e}_)."
+  },
+  {
+    "id": "baldracche",
+    "lemma": "baldracche",
+    "grafia": "baldracch{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": null,
+    "significati": [
+      "Prostituta, donna di facili costumi (dal nome di un’osteria medievale fiorentina derivata dal nome della città di Baldacco)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 45,
+    "testo_libro": "baldracch{e} _s.f._ Prostituta, donna di facili costumi (dal nome di un’osteria medievale fiorentina derivata dal nome della città di Baldacco)."
+  },
+  {
+    "id": "baleggiotte",
+    "lemma": "baleggiotte",
+    "grafia": "bal{e}ggiott{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _balijg{e}_",
+      "da_voci": [
+        "balijge"
+      ]
+    },
+    "significati": [
+      "Valigiotto, valigia a soffietto molto grande e capace"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 45,
+    "testo_libro": "bal{e}ggiott{e} _s.m._ (da _balijg{e}_) Valigiotto, valigia a soffietto molto grande e capace."
+  },
+  {
+    "id": "baleggioune",
+    "lemma": "baleggioune",
+    "grafia": "bal{e}ggioun{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "accr. di _balijg{e}_",
+      "da_voci": [
+        "balijge"
+      ]
+    },
+    "significati": [
+      "Valigiona"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 46,
+    "testo_libro": "bal{e}ggioun{e} _s.m._ (accr. di _balijg{e}_) Valigiona."
+  },
+  {
+    "id": "balenghe",
+    "lemma": "balenghe",
+    "grafia": "balengh{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "ar. _balag_",
+      "da_voci": []
+    },
+    "significati": [
+      "Squilibrato, scemo"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 46,
+    "testo_libro": "balengh{e} _s.m._ (ar. _balag_) Squilibrato, scemo."
+  },
+  {
+    "id": "balijge",
+    "lemma": "balijge",
+    "grafia": "balijg{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "sp. _balija_",
+      "da_voci": []
+    },
+    "significati": [
+      "Valigia"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 46,
+    "testo_libro": "balijg{e} _s.f._ (sp. _balija_) Valigia."
+  },
+  {
+    "id": "ballatoure",
+    "lemma": "ballatoure",
+    "grafia": "ballatour{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _ballatorium_",
+      "da_voci": []
+    },
+    "significati": [
+      "Pianerottolo, ballatoio, spazio di disimpegno e riposo tra una rampa e l’altra o al culmine di una scalinata"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 46,
+    "testo_libro": "ballatour{e} _s.m._ (lat. _ballatorium_) Pianerottolo, ballatoio, spazio di disimpegno e riposo tra una rampa e l’altra o al culmine di una scalinata."
+  },
+  {
+    "id": "balleraine",
+    "lemma": "balleraine",
+    "grafia": "ballerain{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "letter.: ballerina",
+      "da_voci": []
+    },
+    "significati": [
+      "Specchiera con cassettini, poco ingombrante, sostenuta da due montanti, tipica dei camerini dei teatri"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 46,
+    "testo_libro": "ballerain{e} _s.f._ (letter.: ballerina) Specchiera con cassettini, poco ingombrante, sostenuta da due montanti, tipica dei camerini dei teatri."
+  },
+  {
+    "id": "bambarre",
+    "lemma": "bambarre",
+    "grafia": "bambarr{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "fr. _fanfare_",
+      "da_voci": []
+    },
+    "significati": [
+      "Fanfara, banda musicale con soli strumenti di ottone"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 46,
+    "testo_libro": "bambarr{e} _s.f._ (fr. _fanfare_) Fanfara, banda musicale con soli strumenti di ottone."
+  },
+  {
+    "id": "bambaine",
+    "lemma": "Bambaine",
+    "grafia": "Bambaine",
+    "omografo": null,
+    "categoria": "n.pr.",
+    "etimologia": null,
+    "significati": [
+      "Maria Bambina (nome un tempo molto popolare e diffuso, ora desueto)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 46,
+    "testo_libro": "Bambaine _n.pr._ Maria Bambina (nome un tempo molto popolare e diffuso, ora desueto)."
+  },
+  {
+    "id": "bambenelle",
+    "lemma": "Bambenelle",
+    "grafia": "Bamb{e}nell{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": null,
+    "significati": [
+      "Bambinella (festività di Maria Vergine bambina, non più sentita nel popolo)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 46,
+    "testo_libro": "Bamb{e}nell{e} _s.f._ Bambinella (festività di Maria Vergine bambina, non più sentita nel popolo)."
+  },
+  {
+    "id": "bambenille",
+    "lemma": "Bambenille",
+    "grafia": "Bamb{e}nill{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": null,
+    "significati": [
+      "Il Bambin Gesù che si depone nella grotta del presepe"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 46,
+    "testo_libro": "Bamb{e}nill{e} _s.m._ Il Bambin Gesù che si depone nella grotta del presepe."
+  },
+  {
+    "id": "banderedde",
+    "lemma": "banderedde",
+    "grafia": "band{e}redd{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "dim. di _bandijr{e},_ mod.: _band{e}rell{e}_",
+      "da_voci": [
+        "bandijre",
+        "banderelle"
+      ]
+    },
+    "significati": [
+      "Banderuola",
+      "Segnavento",
+      "Bandierina (specie quella di colore rosso esposta come insegna di spaccio privato per la vendita di vino di propria produzione)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 46,
+    "testo_libro": "band{e}redd{e} _s.f._ (dim. di _bandijr{e},_ mod.: _band{e}rell{e}_) Banderuola; Segnavento; Bandierina (specie quella di colore rosso esposta come insegna di spaccio privato per la vendita di vino di propria produzione)."
+  },
+  {
+    "id": "banderoune",
+    "lemma": "banderoune",
+    "grafia": "band{e}roun{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "accr. di _bandijr{e}_",
+      "da_voci": [
+        "bandijre"
+      ]
+    },
+    "significati": [
+      "Bandierona"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 46,
+    "testo_libro": "band{e}roun{e} _s.m._ (accr. di _bandijr{e}_) Bandierona."
+  },
+  {
+    "id": "bandijre",
+    "lemma": "bandijre",
+    "grafia": "bandijr{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "ant. fr. _bannier_",
+      "da_voci": []
+    },
+    "significati": [
+      "Bandiera",
+      "Gioco di ragazzi",
+      "Pasta fatta in casa con _cavatidd{e}_ (bianco) misti a _rouch{e}_ (verde) e conditi con salsa (rosso)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 46,
+    "testo_libro": "bandijr{e} _s.f._ (ant. fr. _bannier_) Bandiera; Gioco di ragazzi; Pasta fatta in casa con _cavatidd{e}_ (bianco) misti a _rouch{e}_ (verde) e conditi con salsa (rosso)."
+  },
+  {
+    "id": "bangaine",
+    "lemma": "bangaine",
+    "grafia": "bangain{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "da _bangh{e}_",
+      "da_voci": [
+        "banghe"
+      ]
+    },
+    "significati": [
+      "Panchina",
+      "Marciapiedi"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 46,
+    "testo_libro": "bangain{e} _s.f._ (da _bangh{e}_) Panchina; Marciapiedi."
+  },
+  {
+    "id": "bangaire",
+    "lemma": "bangaire",
+    "grafia": "bangair{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "da _bangh{e}_",
+      "da_voci": [
+        "banghe"
+      ]
+    },
+    "significati": [
+      "Ruffiana",
+      "Tenutaria di casa di tolleranza"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 46,
+    "testo_libro": "bangair{e} _s.f._ (da _bangh{e}_) Ruffiana; Tenutaria di casa di tolleranza."
+  },
+  {
+    "id": "bangaredde",
+    "lemma": "bangaredde",
+    "grafia": "bangaredd{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "dim. di _bangh{e}_",
+      "da_voci": [
+        "banghe"
+      ]
+    },
+    "significati": [
+      "Bancarella di vendita (mod.: _bangarell{e}_)"
+    ],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "forma_moderna",
+        "voce": "bangarelle",
+        "grafia": "bangarell{e}"
+      }
+    ],
+    "pagina": 46,
+    "testo_libro": "bangaredd{e} _s.f._ (dim. di _bangh{e}_) Bancarella di vendita (mod.: _bangarell{e}_)."
+  },
+  {
+    "id": "bangaridde",
+    "lemma": "bangaridde",
+    "grafia": "bangaridd{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _bangh{e}_",
+      "da_voci": [
+        "banghe"
+      ]
+    },
+    "significati": [
+      "Deschetto di calzolaio"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 46,
+    "testo_libro": "bangaridd{e} _s.m._ (da _bangh{e}_) Deschetto di calzolaio."
+  },
+  {
+    "id": "banghe",
+    "lemma": "banghe",
+    "grafia": "bangh{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "germ. _bank_",
+      "da_voci": []
+    },
+    "significati": [
+      "Panca con o senza schienale e, in chiesa, qualche volta completa di inginocchiatoio",
+      "Banca, istituto di credito"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 46,
+    "testo_libro": "bangh{e} _s.f._ (germ. _bank_) Panca con o senza schienale e, in chiesa, qualche volta completa di inginocchiatoio; Banca, istituto di credito."
+  },
+  {
+    "id": "bangheruzze",
+    "lemma": "bangheruzze",
+    "grafia": "bangh{e}ruzz{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _bangh{e}_",
+      "da_voci": [
+        "banghe"
+      ]
+    },
+    "significati": [
+      "Banco di vendita di piccole dimensioni",
+      "Antica cantina, una volta sita nei pressi della chiesetta di San Giuseppe, citata in documenti notarili dalla prima metà del ’600 col termine latino _cellarium_ (da cui _c{e}ddoir{e}_)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 46,
+    "testo_libro": "bangh{e}ruzz{e} _s.m._ (da _bangh{e}_) Banco di vendita di piccole dimensioni; Antica cantina, una volta sita nei pressi della chiesetta di San Giuseppe, citata in documenti notarili dalla prima metà del ’600 col termine latino _cellarium_ (da cui _c{e}ddoir{e}_)."
+  },
+  {
+    "id": "banghijne",
+    "lemma": "banghijne",
+    "grafia": "banghijn{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "da _bangh{e}_",
+      "da_voci": [
+        "banghe"
+      ]
+    },
+    "significati": [
+      "Piano superiore della macchina da trebbia che ospita il battitore"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 46,
+    "testo_libro": "banghijn{e} _s.f._ (da _bangh{e}_) Piano superiore della macchina da trebbia che ospita il battitore."
+  },
+  {
+    "id": "banghijre",
+    "lemma": "banghijre",
+    "grafia": "banghijr{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _bangh{e}_",
+      "da_voci": [
+        "banghe"
+      ]
+    },
+    "significati": [
+      "Bambino cattivello e amante del gioco; al _f._, _bangh{e}jr{e}:_ Ruffiana, tenutaria di postribolo (desueto)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 46,
+    "testo_libro": "banghijr{e} _s.m._ (da _bangh{e}_) Bambino cattivello e amante del gioco; al _f._, _bangh{e}jr{e}:_ Ruffiana, tenutaria di postribolo (desueto)."
+  },
+  {
+    "id": "bangoune",
+    "lemma": "bangoune",
+    "grafia": "bangoun{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "accr. di _bangh{e}_",
+      "da_voci": [
+        "banghe"
+      ]
+    },
+    "significati": [
+      "Banco di lavoro o di vendita"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 46,
+    "testo_libro": "bangoun{e} _s.m._ (accr. di _bangh{e}_) Banco di lavoro o di vendita."
+  },
+  {
+    "id": "banne-1",
+    "lemma": "banne",
+    "grafia": "bann{e}",
+    "omografo": 1,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "got. _bandwo_",
+      "da_voci": []
+    },
+    "significati": [
+      "Banda musicale"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "espressione",
+        "dialetto": "_L’ùt{e}m{e} strumend{e} d{e} la bann{e}_",
+        "italiano": "non contare niente"
+      }
+    ],
+    "rimandi": [],
+    "pagina": 46,
+    "testo_libro": "bann{e}^1 _s.f._ (got. _bandwo_) Banda musicale || _L’ùt{e}m{e} strumend{e} d{e} la bann{e}:_ non contare niente."
+  },
+  {
+    "id": "banne-2",
+    "lemma": "banne",
+    "grafia": "bann{e}",
+    "omografo": 2,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _bandum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Bando (scritto o trasmesso a voce dal banditore)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 46,
+    "testo_libro": "bann{e}^2 _s.m._ (lat. _bandum_) Bando (scritto o trasmesso a voce dal banditore)."
+  },
+  {
+    "id": "bannejre",
+    "lemma": "bannejre",
+    "grafia": "bann{e}jr{e}",
+    "omografo": null,
+    "categoria": "f.",
+    "etimologia": null,
+    "significati": [],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "femminile",
+        "voce": "bannijre",
+        "grafia": "bannijr{e}"
+      }
+    ],
+    "pagina": 46,
+    "testo_libro": "bann{e}jr{e} _f._ di _bannijr{e}_."
+  },
+  {
+    "id": "bannijre",
+    "lemma": "bannijre",
+    "grafia": "bannijr{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _bann{e}^2_",
+      "da_voci": [
+        "banne"
+      ]
+    },
+    "significati": [
+      "Banditore"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 46,
+    "testo_libro": "bannijr{e} _s.m._ (da _bann{e}^2_) Banditore."
+  },
+  {
+    "id": "banniste",
+    "lemma": "banniste",
+    "grafia": "bannist{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _bann{e}^1_",
+      "da_voci": [
+        "banne"
+      ]
+    },
+    "significati": [
+      "Suonatore di banda"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 46,
+    "testo_libro": "bannist{e} _s.m._ (da _bann{e}^1_) Suonatore di banda."
+  },
+  {
+    "id": "baraccoine",
+    "lemma": "baraccoine",
+    "grafia": "baraccoin{e}",
+    "omografo": null,
+    "categoria": null,
+    "etimologia": null,
+    "significati": [],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "vedi",
+        "voce": "barraccoine",
+        "grafia": "barraccoin{e}"
+      }
+    ],
+    "pagina": 46,
+    "testo_libro": "baraccoin{e} v. _barraccoin{e}._"
+  },
+  {
+    "id": "barbaggioine",
+    "lemma": "barbaggioine",
+    "grafia": "barbaggioin{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": null,
+    "significati": [
+      "Barbagianni"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 46,
+    "testo_libro": "barbaggioin{e} _s.m._ Barbagianni."
+  },
+  {
+    "id": "barbanoire",
+    "lemma": "barbanoire",
+    "grafia": "barbanoir{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _barb{e}_+_noir{e}_",
+      "da_voci": [
+        "barbe",
+        "noire"
+      ]
+    },
+    "significati": [
+      "Barbanera (calendario molto in auge nel popolo, ricco di previsioni meteorologiche, proverbi, consigli utili)"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "espressione",
+        "dialetto": "_Gousc{e} ’u Barbanoir{e} ammett{e} mazzait{e}_",
+        "italiano": "per oggi Barbanera prevede botte (si diceva ai bambini per farli stare buoni)"
+      }
+    ],
+    "rimandi": [],
+    "pagina": 46,
+    "testo_libro": "barbanoir{e} _s.m._ (da _barb{e}_+_noir{e}_) Barbanera (calendario molto in auge nel popolo, ricco di previsioni meteorologiche, proverbi, consigli utili) || _Gousc{e} ’u Barbanoir{e} ammett{e} mazzait{e}:_ per oggi Barbanera prevede botte (si diceva ai bambini per farli stare buoni)."
+  },
+  {
+    "id": "barbariè",
+    "lemma": "barbariè",
+    "grafia": "barbariè",
+    "omografo": null,
+    "categoria": "v.",
+    "etimologia": {
+      "testo": "da Barbara, usato solo alla terza persona singolare del presente indicativo",
+      "da_voci": []
+    },
+    "significati": [
+      "Indica che nel giorno di santa Barbara ci saranno le stesse condizioni atmosferiche dei giorni di santa Caterina e di Natale"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "proverbio",
+        "dialetto": "_Cum{e} catar{e}noisc{e}, acch{e}ssì barbarioisc{e}; cum{e} barbarioisc{e}, acch{e}ssì natalioisc{e}_",
+        "italiano": null
+      }
+    ],
+    "rimandi": [],
+    "pagina": 46,
+    "testo_libro": "barbariè _v._ (da Barbara, usato solo alla terza persona singolare del presente indicativo) Indica che nel giorno di santa Barbara ci saranno le stesse condizioni atmosferiche dei giorni di santa Caterina e di Natale || _prov.: Cum{e} catar{e}noisc{e}, acch{e}ssì barbarioisc{e}; cum{e} barbarioisc{e}, acch{e}ssì natalioisc{e}_."
+  },
+  {
+    "id": "barbatelle",
+    "lemma": "barbatelle",
+    "grafia": "barbatell{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": null,
+    "significati": [
+      "Pianta di vite già fornita di radici a forma di barba"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 46,
+    "testo_libro": "barbatell{e} _s.f._ Pianta di vite già fornita di radici a forma di barba."
+  },
+  {
+    "id": "bardasce",
+    "lemma": "bardasce",
+    "grafia": "bardasc{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "pers. _bardag_",
+      "da_voci": []
+    },
+    "significati": [
+      "Prostituta"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 46,
+    "testo_libro": "bardasc{e} _s.f._ (pers. _bardag_) Prostituta."
+  },
+  {
+    "id": "bardiessù",
+    "lemma": "bardiessù",
+    "grafia": "bardiessù",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "ar. _barda ’a_",
+      "da_voci": []
+    },
+    "significati": [
+      "Mantello adatto per andare a cavallo"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 46,
+    "testo_libro": "bardiessù _s.m._ (ar. _barda ’a_) Mantello adatto per andare a cavallo."
+  },
+  {
+    "id": "barlette",
+    "lemma": "Barlette",
+    "grafia": "Barlett{e}",
+    "omografo": null,
+    "categoria": "n.pr.",
+    "etimologia": null,
+    "significati": [
+      "Barletta"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 46,
+    "testo_libro": "Barlett{e} _n.pr._ Barletta."
+  },
+  {
+    "id": "barlettoine",
+    "lemma": "barlettoine",
+    "grafia": "barl{e}ttoin{e}",
+    "omografo": null,
+    "categoria": "agg. e s.m.",
+    "etimologia": null,
+    "significati": [
+      "Barlettano"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 46,
+    "testo_libro": "barl{e}ttoin{e} _agg._ e _s.m._ Barlettano."
+  },
+  {
+    "id": "baroise",
+    "lemma": "baroise",
+    "grafia": "barois{e}",
+    "omografo": null,
+    "categoria": "agg. e s.m.",
+    "etimologia": null,
+    "significati": [
+      "Barese"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 46,
+    "testo_libro": "barois{e} _agg._ e _s.m._ Barese."
+  },
+  {
+    "id": "baroune",
+    "lemma": "baroune",
+    "grafia": "baroun{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _baronem_",
+      "da_voci": []
+    },
+    "significati": [
+      "Barone",
+      "Grosso cane da guardia"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 46,
+    "testo_libro": "baroun{e} _s.m._ (lat. _baronem_) Barone; Grosso cane da guardia."
+  },
+  {
+    "id": "barracche",
+    "lemma": "barracche",
+    "grafia": "barracch{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "sp. _barraca_",
+      "da_voci": []
+    },
+    "significati": [
+      "Casupola in legno o in muratura"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 46,
+    "testo_libro": "barracch{e} _s.f._ (sp. _barraca_) Casupola in legno o in muratura."
+  },
+  {
+    "id": "barraccoine",
+    "lemma": "barraccoine",
+    "grafia": "barraccoin{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "fr. _barre_",
+      "da_voci": []
+    },
+    "significati": [
+      "Sponda laterale di carretto",
+      "Radio ricetrasmittente"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 46,
+    "testo_libro": "barraccoin{e} _s.m._ (fr. _barre_) Sponda laterale di carretto; Radio ricetrasmittente."
+  },
+  {
+    "id": "barracoine",
+    "lemma": "barracoine",
+    "grafia": "barracoin{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "ar. _baracan_",
+      "da_voci": []
+    },
+    "significati": [
+      "Ampio mantello da uomo"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 46,
+    "testo_libro": "barracoin{e} _s.m._ (ar. _baracan_) Ampio mantello da uomo."
+  },
+  {
+    "id": "barre",
+    "lemma": "barre",
+    "grafia": "barr{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "ingl. _bar_",
+      "da_voci": []
+    },
+    "significati": [
+      "Caffetteria (anche: _cafè_)"
+    ],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "variante",
+        "voce": "cafè",
+        "grafia": "cafè"
+      }
+    ],
+    "pagina": 46,
+    "testo_libro": "barr{e} _s.m._ (ingl. _bar_) Caffetteria (anche: _cafè_)."
+  },
+  {
+    "id": "barrijre",
+    "lemma": "barrijre",
+    "grafia": "barrijr{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "fr. _barrier_",
+      "da_voci": []
+    },
+    "significati": [
+      "Barriera, garitta daziaria, confine tra campagna ed abitato"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 47,
+    "testo_libro": "barrijr{e} _s.f._ (fr. _barrier_) Barriera, garitta daziaria, confine tra campagna ed abitato."
+  },
+  {
+    "id": "barriste",
+    "lemma": "barriste",
+    "grafia": "barrist{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "ingl. _bar_",
+      "da_voci": []
+    },
+    "significati": [
+      "Caffettiere, banconista di caffetteria (anche: _caff{e}ttijr{e}_)"
+    ],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "variante",
+        "voce": "caffettijre",
+        "grafia": "caff{e}ttijr{e}"
+      }
+    ],
+    "pagina": 47,
+    "testo_libro": "barrist{e} _s.m._ (ingl. _bar_) Caffettiere, banconista di caffetteria (anche: _caff{e}ttijr{e}_)."
+  },
+  {
+    "id": "bartafoglie",
+    "lemma": "bartafoglie",
+    "grafia": "bartafogli{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "arc. di _portafogli{e}_",
+      "da_voci": [
+        "portafoglie"
+      ]
+    },
+    "significati": [
+      "Portafogli (anche: _màn{e}c{e}_)"
+    ],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "variante",
+        "voce": "mànece",
+        "grafia": "màn{e}c{e}"
+      }
+    ],
+    "pagina": 47,
+    "testo_libro": "bartafogli{e} _s.m._ (arc. di _portafogli{e}_) Portafogli (anche: _màn{e}c{e}_)."
+  },
+  {
+    "id": "bartelumeje",
+    "lemma": "Bartelumeje",
+    "grafia": "Bart{e}lum{e}j{e}",
+    "omografo": null,
+    "categoria": "n.pr.",
+    "etimologia": {
+      "testo": "ebr. _bar Tolmai_",
+      "da_voci": []
+    },
+    "significati": [
+      "Bartolo, Bartolomeo (dim.: _Mamoj{e}_)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 47,
+    "testo_libro": "Bart{e}lum{e}j{e} _n.pr._ (ebr. _bar Tolmai_) Bartolo, Bartolomeo (dim.: _Mamoj{e}_)."
+  },
+  {
+    "id": "bartoine",
+    "lemma": "bartoine",
+    "grafia": "bartoin{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "dim. di _berrett{e},_ arc. di _berrettoin{e}_",
+      "da_voci": [
+        "berrette",
+        "berrettoine"
+      ]
+    },
+    "significati": [
+      "Berrettino, copricapo per bambini (nei tempi passati indicava soltanto il berretto da notte, allungato e con fiocco)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 47,
+    "testo_libro": "bartoin{e} _s.m._ (dim. di _berrett{e},_ arc. di _berrettoin{e}_) Berrettino, copricapo per bambini (nei tempi passati indicava soltanto il berretto da notte, allungato e con fiocco)."
+  },
+  {
+    "id": "bartòleche",
+    "lemma": "Bartòleche",
+    "grafia": "Bartòl{e}ch{e}",
+    "omografo": null,
+    "categoria": "n.pr.",
+    "etimologia": {
+      "testo": "arc. di _Bartold{e}_",
+      "da_voci": [
+        "Bartolde"
+      ]
+    },
+    "significati": [
+      "Bertoldo"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 47,
+    "testo_libro": "Bartòl{e}ch{e} _n.pr._ (arc. di _Bartold{e}_) Bertoldo."
+  },
+  {
+    "id": "basalicchie",
+    "lemma": "basalicchie",
+    "grafia": "basalicchi{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": null,
+    "significati": [
+      "Basista di una banda di ladri (anche: _basist{e}_)"
+    ],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "variante",
+        "voce": "basiste",
+        "grafia": "basist{e}"
+      }
+    ],
+    "pagina": 47,
+    "testo_libro": "basalicchi{e} _s.m._ Basista di una banda di ladri (anche: _basist{e}_)."
+  },
+  {
+    "id": "basapoide",
+    "lemma": "basapoide",
+    "grafia": "basapoid{e}",
+    "omografo": null,
+    "categoria": "s.m. desueto",
+    "etimologia": {
+      "testo": "da _bois{e}_+_poid{e}_",
+      "da_voci": [
+        "boise",
+        "poide"
+      ]
+    },
+    "significati": [
+      "Attaccapanni, uomo morto"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 47,
+    "testo_libro": "basapoid{e} _s.m. desueto_ (da _bois{e}_+_poid{e}_) Attaccapanni, uomo morto."
+  },
+  {
+    "id": "basciulì",
+    "lemma": "basciulì",
+    "grafia": "basciulì",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "ar. _basciullì_",
+      "da_voci": []
+    },
+    "significati": [
+      "Essenza odorosa",
+      "Profumo orientale"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 47,
+    "testo_libro": "basciulì _s.m._ (ar. _basciullì_) Essenza odorosa; Profumo orientale."
+  },
+  {
+    "id": "basculle",
+    "lemma": "basculle",
+    "grafia": "bascull{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "fr. _bascule_",
+      "da_voci": []
+    },
+    "significati": [
+      "Bascula"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 47,
+    "testo_libro": "bascull{e} _s.f._ (fr. _bascule_) Bascula."
+  },
+  {
+    "id": "basette",
+    "lemma": "basette",
+    "grafia": "basett{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": null,
+    "significati": [
+      "Basetta"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 47,
+    "testo_libro": "basett{e} _s.f._ Basetta."
+  },
+  {
+    "id": "basettoune",
+    "lemma": "basettoune",
+    "grafia": "bas{e}ttoun{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "accr. di _basett{e}_",
+      "da_voci": [
+        "basette"
+      ]
+    },
+    "significati": [
+      "Basettone (v. anche: _fauroit{e}_)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 47,
+    "testo_libro": "bas{e}ttoun{e} _s.m._ (accr. di _basett{e}_) Basettone (v. anche: _fauroit{e}_)."
+  },
+  {
+    "id": "basiste",
+    "lemma": "basiste",
+    "grafia": "basist{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "it. _base_",
+      "da_voci": []
+    },
+    "significati": [
+      "Organizzatore, mente di colpo ladresco (anche: _basalicchi{e}_)"
+    ],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "variante",
+        "voce": "basalicchie",
+        "grafia": "basalicchi{e}"
+      }
+    ],
+    "pagina": 47,
+    "testo_libro": "basist{e} _s.m._ (it. _base_) Organizzatore, mente di colpo ladresco (anche: _basalicchi{e}_)."
+  },
+  {
+    "id": "bastande",
+    "lemma": "bastande",
+    "grafia": "bastand{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "lat. _bastum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Ciò che basta"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 47,
+    "testo_libro": "bastand{e} _s.f._ (lat. _bastum_) Ciò che basta."
+  },
+  {
+    "id": "bastemende",
+    "lemma": "bastemende",
+    "grafia": "bast{e}mend{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "fr. ant. _bastir_",
+      "da_voci": []
+    },
+    "significati": [
+      "Nave"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "proverbio",
+        "dialetto": "_Nu pil{e} d{e} fèm{e}n{e} t{e}ir{e} nu bast{e}mend{e}_",
+        "italiano": null
+      },
+      {
+        "tipo": "proverbio",
+        "dialetto": "_Patroun{e} d{e} bast{e}mend{e} vè p{e} barch{e} d’affitt{e}_",
+        "italiano": null
+      }
+    ],
+    "rimandi": [],
+    "pagina": 47,
+    "testo_libro": "bast{e}mend{e} _s.m._ (fr. ant. _bastir_) Nave || _prov.: Nu pil{e} d{e} fèm{e}n{e} t{e}ir{e} nu bast{e}mend{e}; Patroun{e} d{e} bast{e}mend{e} vè p{e} barch{e} d’affitt{e}_."
+  },
+  {
+    "id": "bastenoiche",
+    "lemma": "bastenoiche",
+    "grafia": "bast{e}noich{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _pastinacam_",
+      "da_voci": []
+    },
+    "significati": [
+      "Carota, pastinaca (mod.: _past{e}noich{e}_)"
+    ],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "forma_moderna",
+        "voce": "pastenoiche",
+        "grafia": "past{e}noich{e}"
+      }
+    ],
+    "pagina": 47,
+    "testo_libro": "bast{e}noich{e} _s.m._ (lat. _pastinacam_) Carota, pastinaca (mod.: _past{e}noich{e}_)."
+  },
+  {
+    "id": "bastoune",
+    "lemma": "bastoune",
+    "grafia": "bastoun{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _bastonem_",
+      "da_voci": []
+    },
+    "significati": [
+      "Bastone con impugnatura a pomo o ad uncino (spesso in legno pregiato e con impugnatura d’argento)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 47,
+    "testo_libro": "bastoun{e} _s.m._ (lat. _bastonem_) Bastone con impugnatura a pomo o ad uncino (spesso in legno pregiato e con impugnatura d’argento)."
+  },
+  {
+    "id": "bastungioine",
+    "lemma": "bastungioine",
+    "grafia": "bastungioin{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "dim. di _bastoun{e}_",
+      "da_voci": [
+        "bastoune"
+      ]
+    },
+    "significati": [
+      "Bastoncino (generalmente aveva funzione di eleganza e non di sostegno, per cui era di bambù o altro materiale flessibile, con impugnatura e puntale in osso)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 47,
+    "testo_libro": "bastungioin{e} _s.m._ (dim. di _bastoun{e}_) Bastoncino (generalmente aveva funzione di eleganza e non di sostegno, per cui era di bambù o altro materiale flessibile, con impugnatura e puntale in osso)."
+  },
+  {
+    "id": "battacule",
+    "lemma": "battacule",
+    "grafia": "battacul{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _batt{e}_+_cul{e}_",
+      "da_voci": [
+        "batte",
+        "cule"
+      ]
+    },
+    "significati": [
+      "Tarantella che si ballava nelle masserie, sull’aia, alla fine del raccolto (durante il ballo, l’uomo e la donna si scambiavano colpi di natiche)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 47,
+    "testo_libro": "battacul{e} _s.m._ (da _batt{e}_+_cul{e}_) Tarantella che si ballava nelle masserie, sull’aia, alla fine del raccolto (durante il ballo, l’uomo e la donna si scambiavano colpi di natiche)."
+  },
+  {
+    "id": "battarije",
+    "lemma": "battarije",
+    "grafia": "battarij{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "fr. _batterie_",
+      "da_voci": []
+    },
+    "significati": [
+      "Batteria (fuoco pirotecnico a spalliera)",
+      "Insieme delle pentole e degli utensili da cucina"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 47,
+    "testo_libro": "battarij{e} _s.f._ (fr. _batterie_) Batteria (fuoco pirotecnico a spalliera); Insieme delle pentole e degli utensili da cucina."
+  },
+  {
+    "id": "battemoine",
+    "lemma": "battemoine",
+    "grafia": "batt{e}moin{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _batt{e}_+_moin{e}_",
+      "da_voci": [
+        "batte",
+        "moine"
+      ]
+    },
+    "significati": [
+      "Applauso"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 47,
+    "testo_libro": "batt{e}moin{e} _s.m._ (da _batt{e}_+_moin{e}_) Applauso."
+  },
+  {
+    "id": "battepanne",
+    "lemma": "battepanne",
+    "grafia": "batt{e}pann{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _batt{e}_+_pann{e}_",
+      "da_voci": [
+        "batte",
+        "panne"
+      ]
+    },
+    "significati": [
+      "Battipanni in vimini per spolverare coperte e altro"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 47,
+    "testo_libro": "batt{e}pann{e} _s.m._ (da _batt{e}_+_pann{e}_) Battipanni in vimini per spolverare coperte e altro."
+  },
+  {
+    "id": "battepoile",
+    "lemma": "battepoile",
+    "grafia": "batt{e}poil{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _batt{e}_+_poil{e}_",
+      "da_voci": [
+        "batte",
+        "poile"
+      ]
+    },
+    "significati": [
+      "Macchina usata per piantare i pali"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 47,
+    "testo_libro": "batt{e}poil{e} _s.m._ (da _batt{e}_+_poil{e}_) Macchina usata per piantare i pali."
+  },
+  {
+    "id": "battezze",
+    "lemma": "battezze",
+    "grafia": "battezz{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. tardo _baptismum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Battesimo"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 47,
+    "testo_libro": "battezz{e} _s.m._ (lat. tardo _baptismum_) Battesimo."
+  },
+  {
+    "id": "battezzè",
+    "lemma": "battezzè",
+    "grafia": "batt{e}zzè",
+    "omografo": null,
+    "categoria": "v.",
+    "etimologia": {
+      "testo": "da _battezz{e}_",
+      "da_voci": [
+        "battezze"
+      ]
+    },
+    "significati": [
+      "Battezzare",
+      "Annacquare vino"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "proverbio",
+        "dialetto": "_A chi m{e} battezz{e} ’u chioim{e} cumboir{e}_",
+        "italiano": null
+      }
+    ],
+    "rimandi": [],
+    "pagina": 47,
+    "testo_libro": "batt{e}zzè _v._ (da _battezz{e}_) Battezzare; Annacquare vino || _prov.: A chi m{e} battezz{e} ’u chioim{e} cumboir{e}_."
+  },
+  {
+    "id": "battilocchie",
+    "lemma": "battilocchie",
+    "grafia": "battilocchi{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "dal copricapo in uso nel XVII secolo",
+      "da_voci": []
+    },
+    "significati": [
+      "Uomo grosso e sciocco"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 47,
+    "testo_libro": "battilocchi{e} _s.m._ (dal copricapo in uso nel XVII secolo) Uomo grosso e sciocco."
+  },
+  {
+    "id": "battiste",
+    "lemma": "Battiste",
+    "grafia": "Battist{e}",
+    "omografo": null,
+    "categoria": "n.pr.",
+    "etimologia": {
+      "testo": "gr. _baptises_",
+      "da_voci": []
+    },
+    "significati": [
+      "Battista (generalmente preceduto da “Giam”, per cui diventa _Giambattist{e}_ o _Giuann{e} Battist{e}_)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 47,
+    "testo_libro": "Battist{e} _n.pr._ (gr. _baptises_) Battista (generalmente preceduto da “Giam”, per cui diventa _Giambattist{e}_ o _Giuann{e} Battist{e}_)."
+  },
+  {
+    "id": "battiste-sm",
+    "lemma": "battiste",
+    "grafia": "battist{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "fr. _batiste_",
+      "da_voci": []
+    },
+    "significati": [
+      "Batista, stoffa di cotone leggerissima"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 47,
+    "testo_libro": "battist{e} _s.m._ (fr. _batiste_) Batista, stoffa di cotone leggerissima."
+  },
+  {
+    "id": "bàvere",
+    "lemma": "bàvere",
+    "grafia": "bàv{e}r{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": null,
+    "significati": [
+      "Colletto di giacca"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 47,
+    "testo_libro": "bàv{e}r{e} _s.m._ Colletto di giacca."
+  },
+  {
+    "id": "bavette",
+    "lemma": "bavette",
+    "grafia": "bavett{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "fr. _bavette_",
+      "da_voci": []
+    },
+    "significati": [
+      "Bavaglino (anche: _varvaredd{e}_)"
+    ],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "variante",
+        "voce": "varvaredde",
+        "grafia": "varvaredd{e}"
+      }
+    ],
+    "pagina": 47,
+    "testo_libro": "bavett{e} _s.f._ (fr. _bavette_) Bavaglino (anche: _varvaredd{e}_)."
+  },
+  {
+    "id": "bebbì",
+    "lemma": "bebbì",
+    "grafia": "b{e}bbì",
+    "omografo": null,
+    "categoria": "s.m. inf.",
+    "etimologia": null,
+    "significati": [
+      "Biberon, ciucciotto, tettarella"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 47,
+    "testo_libro": "b{e}bbì _s.m. inf._ Biberon, ciucciotto, tettarella."
+  },
+  {
+    "id": "bebbelle",
+    "lemma": "bebbelle",
+    "grafia": "bebbell{e}",
+    "omografo": null,
+    "categoria": "s.f. inf.",
+    "etimologia": null,
+    "significati": [
+      "Caramella, leccornia"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 47,
+    "testo_libro": "bebbell{e} _s.f. inf._ Caramella, leccornia."
+  },
+  {
+    "id": "becche",
+    "lemma": "becche",
+    "grafia": "becch{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _beccum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Mento pronunziato e sporgente",
+      "Pizzetto di barba",
+      "Becco di animale"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 47,
+    "testo_libro": "becch{e} _s.m._ (lat. _beccum_) Mento pronunziato e sporgente; Pizzetto di barba; Becco di animale."
+  },
+  {
+    "id": "becchenotte",
+    "lemma": "becchenotte",
+    "grafia": "b{e}cch{e}nott{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "fr. _bouchée_",
+      "da_voci": []
+    },
+    "significati": [
+      "Pasticcino ripieno"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 47,
+    "testo_libro": "b{e}cch{e}nott{e} _s.m._ (fr. _bouchée_) Pasticcino ripieno."
+  },
+  {
+    "id": "beccuzze",
+    "lemma": "beccuzze",
+    "grafia": "b{e}ccuzz{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "dim. di _becch{e}_",
+      "da_voci": [
+        "becche"
+      ]
+    },
+    "significati": [
+      "Pizzetto di barba, beccuccio"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 47,
+    "testo_libro": "b{e}ccuzz{e} _s.m._ (dim. di _becch{e}_) Pizzetto di barba, beccuccio."
+  },
+  {
+    "id": "bedè",
+    "lemma": "bedè",
+    "grafia": "b{e}dè",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "fr. _bidet_",
+      "da_voci": []
+    },
+    "significati": [
+      "Bidet"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 47,
+    "testo_libro": "b{e}dè _s.m._ (fr. _bidet_) Bidet."
+  },
+  {
+    "id": "beffoune",
+    "lemma": "beffoune",
+    "grafia": "b{e}ffoun{e}",
+    "omografo": null,
+    "categoria": "s.m. onom.",
+    "etimologia": null,
+    "significati": [
+      "Buffone, uomo da niente"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 47,
+    "testo_libro": "b{e}ffoun{e} _s.m. onom._ Buffone, uomo da niente."
+  },
+  {
+    "id": "befoune",
+    "lemma": "befoune",
+    "grafia": "b{e}foun{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _bufonem_",
+      "da_voci": []
+    },
+    "significati": [
+      "Bufone (insetto parassita del grano)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 47,
+    "testo_libro": "b{e}foun{e} _s.m._ (lat. _bufonem_) Bufone (insetto parassita del grano)."
+  },
+  {
+    "id": "begodeine",
+    "lemma": "begodeine",
+    "grafia": "b{e}god{e}in{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "fr. _bigoudi_",
+      "da_voci": []
+    },
+    "significati": [
+      "Bigodino"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 47,
+    "testo_libro": "b{e}god{e}in{e} _s.m._ (fr. _bigoudi_) Bigodino."
+  },
+  {
+    "id": "beine",
+    "lemma": "beine",
+    "grafia": "b{e}in{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _bene_",
+      "da_voci": []
+    },
+    "significati": [
+      "Affetto, amore, bene"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "proverbio",
+        "dialetto": "_Fè b{e}in{e} e scurd{e}, fè moil{e} e pinz{e}_",
+        "italiano": null
+      }
+    ],
+    "rimandi": [],
+    "pagina": 47,
+    "testo_libro": "b{e}in{e} _s.m._ (lat. _bene_) Affetto, amore, bene || _prov.: Fè b{e}in{e} e scurd{e}, fè moil{e} e pinz{e}_."
+  },
+  {
+    "id": "bellafèmene",
+    "lemma": "bellafèmene",
+    "grafia": "bellafèm{e}n{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "da _bell{e}_+_fèm{e}n{e}_",
+      "da_voci": [
+        "belle",
+        "fèmene"
+      ]
+    },
+    "significati": [
+      "Bella donna"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "espressione",
+        "dialetto": "_Bellafè!_",
+        "italiano": "Signora!"
+      }
+    ],
+    "rimandi": [],
+    "pagina": 47,
+    "testo_libro": "bellafèm{e}n{e} _s.f._ (da _bell{e}_+_fèm{e}n{e}_) Bella donna || _Bellafè!:_ Signora!"
+  },
+  {
+    "id": "bellavedute",
+    "lemma": "Bellavedute",
+    "grafia": "Bellav{e}dut{e}",
+    "omografo": null,
+    "categoria": "n.pr.",
+    "etimologia": null,
+    "significati": [
+      "Bellaveduta (masseria dell’agro di Cerignola)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 47,
+    "testo_libro": "Bellav{e}dut{e} _n.pr._ Bellaveduta (masseria dell’agro di Cerignola)."
+  },
+  {
+    "id": "bellavvedaje",
+    "lemma": "bellavvedaje",
+    "grafia": "bellavv{e}daj{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _bell{e}_+_a_+_v{e}daj{e}_",
+      "da_voci": [
+        "belle",
+        "a",
+        "vedaje"
+      ]
+    },
+    "significati": [
+      "Bellimbusto, bello solo all’apparenza"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 47,
+    "testo_libro": "bellavv{e}daj{e} _s.m._ (da _bell{e}_+_a_+_v{e}daj{e}_) Bellimbusto, bello solo all’apparenza."
+  },
+  {
+    "id": "belle-belle",
+    "lemma": "belle-belle",
+    "grafia": "bell{e}-bell{e}",
+    "omografo": null,
+    "categoria": "avv.",
+    "etimologia": null,
+    "significati": [
+      "Piano piano"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 47,
+    "testo_libro": "bell{e}-bell{e} _avv._ Piano piano."
+  },
+  {
+    "id": "bellebbune",
+    "lemma": "bellebbune",
+    "grafia": "bellebbun{e}",
+    "omografo": null,
+    "categoria": "avv.",
+    "etimologia": {
+      "testo": "da _bell{e}_+_bun{e}_",
+      "da_voci": [
+        "belle",
+        "bune"
+      ]
+    },
+    "significati": [
+      "Inopportunamente, quando meno te lo aspetti"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 47,
+    "testo_libro": "bellebbun{e} _avv._ (da _bell{e}_+_bun{e}_) Inopportunamente, quando meno te lo aspetti."
+  },
+  {
+    "id": "bellonie",
+    "lemma": "Bellonie",
+    "grafia": "B{e}lloni{e}",
+    "omografo": null,
+    "categoria": "n.pr.",
+    "etimologia": {
+      "testo": "da _Apollinem_",
+      "da_voci": [
+        "Apollinem"
+      ]
+    },
+    "significati": [
+      "Apollonia"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 47,
+    "testo_libro": "B{e}lloni{e} _n.pr._ (da _Apollinem_) Apollonia."
+  },
+  {
+    "id": "belloume",
+    "lemma": "belloume",
+    "grafia": "belloum{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _bell{e}_+_oum{e}_",
+      "da_voci": [
+        "belle",
+        "oume"
+      ]
+    },
+    "significati": [
+      "Bell’uomo"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "espressione",
+        "dialetto": "_Bellò!_",
+        "italiano": "Signore!"
+      }
+    ],
+    "rimandi": [],
+    "pagina": 47,
+    "testo_libro": "belloum{e} _s.m._ (da _bell{e}_+_oum{e}_) Bell’uomo || _Bellò!:_ Signore!"
+  },
+  {
+    "id": "belloute",
+    "lemma": "belloute",
+    "grafia": "b{e}llout{e}",
+    "omografo": null,
+    "categoria": "p.p. e agg.",
+    "etimologia": {
+      "testo": "da _boll{e}_",
+      "da_voci": [
+        "bolle"
+      ]
+    },
+    "significati": [
+      "Bollito"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 48,
+    "testo_libro": "b{e}llout{e} _p.p. e agg._ (da _boll{e}_) Bollito."
+  },
+  {
+    "id": "bembatte",
+    "lemma": "bembatte!",
+    "grafia": "bembatt{e}!",
+    "omografo": null,
+    "categoria": "escl.",
+    "etimologia": null,
+    "significati": [
+      "Ben fatto!, ti sta bene!"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 48,
+    "testo_libro": "bembatt{e}! _escl._ Ben fatto!, ti sta bene!"
+  },
+  {
+    "id": "bemberge",
+    "lemma": "bemberge",
+    "grafia": "bemberg{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "ted. _bemberg_",
+      "da_voci": []
+    },
+    "significati": [
+      "Tessuto di seta artificiale, molto simile alla seta naturale, per biancheria intima femminile"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 48,
+    "testo_libro": "bemberg{e} _s.m._ (ted. _bemberg_) Tessuto di seta artificiale, molto simile alla seta naturale, per biancheria intima femminile."
+  },
+  {
+    "id": "bemolle",
+    "lemma": "bemolle",
+    "grafia": "bemoll{e}",
+    "omografo": null,
+    "categoria": "s.m. mus.",
+    "etimologia": null,
+    "significati": [
+      "Bemolle"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "espressione",
+        "dialetto": "_Scij{e} ch’i bemoll{e}_",
+        "italiano": "andare adagio, senza fretta"
+      },
+      {
+        "tipo": "espressione",
+        "dialetto": "_Fè i bemoll{e}_",
+        "italiano": "far moine adulatorie"
+      }
+    ],
+    "rimandi": [],
+    "pagina": 48,
+    "testo_libro": "bemoll{e} _s.m. mus._ Bemolle || _Scij{e} ch’i bemoll{e}:_ andare adagio, senza fretta; _Fè i bemoll{e}:_ far moine adulatorie."
+  },
+  {
+    "id": "benbatte",
+    "lemma": "benbatte",
+    "grafia": "benbatt{e}",
+    "omografo": null,
+    "categoria": "loc.",
+    "etimologia": null,
+    "significati": [
+      "Ben gli sta!, ben fatto!"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 48,
+    "testo_libro": "benbatt{e} _loc._ Ben gli sta!, ben fatto!"
+  },
+  {
+    "id": "benedeice",
+    "lemma": "benedeice",
+    "grafia": "b{e}n{e}d{e}ic{e}",
+    "omografo": null,
+    "categoria": "v.",
+    "etimologia": {
+      "testo": "lat. _benedicere_",
+      "da_voci": []
+    },
+    "significati": [
+      "Benedire"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 48,
+    "testo_libro": "b{e}n{e}d{e}ic{e} _v._ (lat. _benedicere_) Benedire."
+  },
+  {
+    "id": "benedeiche",
+    "lemma": "benedeiche!",
+    "grafia": "b{e}n{e}d{e}ich{e}!",
+    "omografo": null,
+    "categoria": "escl.",
+    "etimologia": {
+      "testo": "lat. _benedicat_",
+      "da_voci": []
+    },
+    "significati": [
+      "Dio lo benedica! (compiacimento in genere, ma specialmente ammirando un neonato o un bambino, mentre gli si toccano braccine e gambette bene in carne)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 48,
+    "testo_libro": "b{e}n{e}d{e}ich{e}! _escl._ (lat. _benedicat_) Dio lo benedica! (compiacimento in genere, ma specialmente ammirando un neonato o un bambino, mentre gli si toccano braccine e gambette bene in carne)."
+  },
+  {
+    "id": "benedezzione",
+    "lemma": "benedezzione",
+    "grafia": "b{e}n{e}d{e}zzion{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "lat. _benedictionem_",
+      "da_voci": []
+    },
+    "significati": [
+      "Benedizione",
+      "Funzione religiosa serale che culminava con la benedizione eucaristica, quando nelle chiese non si celebrava la messa serotina"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 48,
+    "testo_libro": "b{e}n{e}d{e}zzion{e} _s.f._ (lat. _benedictionem_) Benedizione; Funzione religiosa serale che culminava con la benedizione eucaristica, quando nelle chiese non si celebrava la messa serotina."
+  },
+  {
+    "id": "beneditte",
+    "lemma": "Beneditte",
+    "grafia": "B{e}n{e}ditt{e}",
+    "omografo": null,
+    "categoria": "n.pr.",
+    "etimologia": {
+      "testo": "lat. _benedictum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Benedetto"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 48,
+    "testo_libro": "B{e}n{e}ditt{e} _n.pr._ (lat. _benedictum_) Benedetto."
+  },
+  {
+    "id": "beneditte-sm",
+    "lemma": "beneditte",
+    "grafia": "b{e}n{e}ditt{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _benedictum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Antipasto di salame, uova sode e arance (benedetto il giorno di Pasqua dal capofamiglia insieme a tutte le altre vivande del giorno, ben esposte su un mobile, con aspersione di acqua lustrale)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 48,
+    "testo_libro": "b{e}n{e}ditt{e} _s.m._ (lat. _benedictum_) Antipasto di salame, uova sode e arance (benedetto il giorno di Pasqua dal capofamiglia insieme a tutte le altre vivande del giorno, ben esposte su un mobile, con aspersione di acqua lustrale)."
+  },
+  {
+    "id": "bengiorne",
+    "lemma": "bengiorne!",
+    "grafia": "bengiorn{e}!",
+    "omografo": null,
+    "categoria": "escl.",
+    "etimologia": {
+      "testo": "fr. _bonjour_",
+      "da_voci": []
+    },
+    "significati": [
+      "Buon giorno! (mod.: _bongiorn{e}!_)"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "espressione",
+        "dialetto": "_Bengiorn{e} e bonnì_",
+        "italiano": "buon giorno e buon dì (ci salutiamo appena, ma non abbiamo rapporti di amicizia)"
+      }
+    ],
+    "rimandi": [
+      {
+        "tipo": "forma_moderna",
+        "voce": "bongiorne!",
+        "grafia": "bongiorn{e}!"
+      }
+    ],
+    "pagina": 48,
+    "testo_libro": "bengiorn{e}! _escl._ (fr. _bonjour_) Buon giorno! (mod.: _bongiorn{e}!_) || _Bengiorn{e} e bonnì:_ buon giorno e buon dì (ci salutiamo appena, ma non abbiamo rapporti di amicizia)."
+  },
+  {
+    "id": "benigne",
+    "lemma": "Benigne",
+    "grafia": "B{e}nign{e}",
+    "omografo": null,
+    "categoria": "n.pr.",
+    "etimologia": null,
+    "significati": [
+      "Benigno (dim.: _B{e}n{e}gnidd{e}_)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 48,
+    "testo_libro": "B{e}nign{e} _n.pr._ Benigno (dim.: _B{e}n{e}gnidd{e}_)."
+  },
+  {
+    "id": "benigne-agg",
+    "lemma": "benigne",
+    "grafia": "b{e}nign{e}",
+    "omografo": null,
+    "categoria": "agg.",
+    "etimologia": {
+      "testo": "lat. _benignum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Benevolo"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 48,
+    "testo_libro": "b{e}nign{e} _agg._ (lat. _benignum_) Benevolo."
+  },
+  {
+    "id": "berbande",
+    "lemma": "berbande",
+    "grafia": "b{e}rband{e}",
+    "omografo": null,
+    "categoria": "agg. e s.m.",
+    "etimologia": {
+      "testo": "fr. _bribe_",
+      "da_voci": []
+    },
+    "significati": [
+      "Birbante"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 48,
+    "testo_libro": "b{e}rband{e} _agg._ e _s.m._ (fr. _bribe_) Birbante."
+  },
+  {
+    "id": "berafatte",
+    "lemma": "berafatte",
+    "grafia": "berafatt{e}",
+    "omografo": null,
+    "categoria": "agg.",
+    "etimologia": {
+      "testo": "per _bellafatt{e}_",
+      "da_voci": []
+    },
+    "significati": [
+      "Bella, ben fatta"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 48,
+    "testo_libro": "berafatt{e} _agg._ (per _bellafatt{e}_) Bella, ben fatta."
+  },
+  {
+    "id": "berefatte",
+    "lemma": "berefatte",
+    "grafia": "ber{e}fatt{e}",
+    "omografo": null,
+    "categoria": "agg.",
+    "etimologia": {
+      "testo": "per _bell{e}fatt{e}_",
+      "da_voci": []
+    },
+    "significati": [
+      "Bello, ben fatto"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 48,
+    "testo_libro": "ber{e}fatt{e} _agg._ (per _bell{e}fatt{e}_) Bello, ben fatto."
+  },
+  {
+    "id": "berlune",
+    "lemma": "berlune",
+    "grafia": "b{e}rlun{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "lat. _burrulam_",
+      "da_voci": []
+    },
+    "significati": [
+      "Burla, scherzo"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 48,
+    "testo_libro": "b{e}rlun{e} _s.f._ (lat. _burrulam_) Burla, scherzo."
+  },
+  {
+    "id": "berrette-1",
+    "lemma": "berrette",
+    "grafia": "berrett{e}",
+    "omografo": 1,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "fr. _birrete_",
+      "da_voci": []
+    },
+    "significati": [
+      "Berretta da prete a croce, a tre spicchi, con fiocco centrale"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 48,
+    "testo_libro": "berrett{e}^1 _s.f._ (fr. _birrete_) Berretta da prete a croce, a tre spicchi, con fiocco centrale."
+  },
+  {
+    "id": "berrette-2",
+    "lemma": "berrette",
+    "grafia": "berrett{e}",
+    "omografo": 2,
+    "categoria": "s.m.",
+    "etimologia": null,
+    "significati": [
+      "Berretto (dim.: _bartoine_)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 48,
+    "testo_libro": "berrett{e}^2 _s.m._ Berretto (dim.: _bartoine_)."
+  },
+  {
+    "id": "besenisse",
+    "lemma": "besenisse",
+    "grafia": "b{e}s{e}niss{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "ingl. _business_",
+      "da_voci": []
+    },
+    "significati": [
+      "Affare danaroso"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 48,
+    "testo_libro": "b{e}s{e}niss{e} _s.m._ (ingl. _business_) Affare danaroso."
+  },
+  {
+    "id": "betuine",
+    "lemma": "betuine",
+    "grafia": "b{e}tuin{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _apotechinam_",
+      "da_voci": []
+    },
+    "significati": [
+      "Botteghino, specie quello del lotto",
+      "Rivendita di generi di monopolio (arc. di _p{e}tuin{e}_, sostituito a sua volta da _tabaccoin{e}_ per quanto riguarda la tabaccheria)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 48,
+    "testo_libro": "b{e}tuin{e} _s.m._ (lat. _apotechinam_) Botteghino, specie quello del lotto; Rivendita di generi di monopolio (arc. di _p{e}tuin{e}_, sostituito a sua volta da _tabaccoin{e}_ per quanto riguarda la tabaccheria)."
+  },
+  {
+    "id": "bezzoche",
+    "lemma": "bezzoche",
+    "grafia": "b{e}zzoch{e}",
+    "omografo": null,
+    "categoria": "f.",
+    "etimologia": null,
+    "significati": [],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "femminile",
+        "voce": "bezzuche",
+        "grafia": "b{e}zzuch{e}"
+      }
+    ],
+    "pagina": 48,
+    "testo_libro": "b{e}zzoch{e} _f._ di _b{e}zzuch{e}_."
+  },
+  {
+    "id": "bezzuche",
+    "lemma": "bezzuche",
+    "grafia": "b{e}zzuch{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. med. _bizochum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Bigotto"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 48,
+    "testo_libro": "b{e}zzuch{e} _s.m._ (lat. med. _bizochum_) Bigotto."
+  },
+  {
+    "id": "biaite",
+    "lemma": "biaite",
+    "grafia": "biait{e}",
+    "omografo": null,
+    "categoria": "f.",
+    "etimologia": null,
+    "significati": [],
+    "fraseologia": [
+      {
+        "tipo": "proverbio",
+        "dialetto": "_Biait{e} a quedda cois{e}, addò nu prèv{e}t{e}_ (oppure: _’na chìjr{e}ch{e}_) _trois{e}_",
+        "italiano": null
+      }
+    ],
+    "rimandi": [
+      {
+        "tipo": "femminile",
+        "voce": "bioite",
+        "grafia": "bioit{e}"
+      }
+    ],
+    "pagina": 48,
+    "testo_libro": "biait{e} _f._ di _bioit{e}_ || _prov.: Biait{e} a quedda cois{e}, addò nu prèv{e}t{e}_ (oppure: _’na chìjr{e}ch{e}_) _trois{e}_."
+  },
+  {
+    "id": "biangazze",
+    "lemma": "biangazze",
+    "grafia": "biangazz{e}",
+    "omografo": null,
+    "categoria": "agg.",
+    "etimologia": {
+      "testo": "da _biangh{e}_",
+      "da_voci": [
+        "bianghe"
+      ]
+    },
+    "significati": [
+      "Biancastro"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 48,
+    "testo_libro": "biangazz{e} _agg._ (da _biangh{e}_) Biancastro."
+  },
+  {
+    "id": "bianghe",
+    "lemma": "bianghe",
+    "grafia": "biangh{e}",
+    "omografo": null,
+    "categoria": "agg.",
+    "etimologia": {
+      "testo": "germ. _blank_",
+      "da_voci": []
+    },
+    "significati": [
+      "Bianco"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 48,
+    "testo_libro": "biangh{e} _agg._ (germ. _blank_) Bianco."
+  },
+  {
+    "id": "bianghescè",
+    "lemma": "bianghescè",
+    "grafia": "biangh{e}scè",
+    "omografo": null,
+    "categoria": "v.",
+    "etimologia": {
+      "testo": "da _biangh{e}_",
+      "da_voci": [
+        "bianghe"
+      ]
+    },
+    "significati": [
+      "Imbiancare la casa con la calcina"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 48,
+    "testo_libro": "biangh{e}scè _v._ (da _biangh{e}_) Imbiancare la casa con la calcina."
+  },
+  {
+    "id": "bianghesciaite",
+    "lemma": "bianghesciaite",
+    "grafia": "biangh{e}sciait{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "da _biangh{e}scè_",
+      "da_voci": [
+        "bianghescè"
+      ]
+    },
+    "significati": [
+      "Imbiancatura di parete (anche: _biangh{e}sciamind{e}_)"
+    ],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "variante",
+        "voce": "bianghesciaminde",
+        "grafia": "biangh{e}sciamind{e}"
+      }
+    ],
+    "pagina": 48,
+    "testo_libro": "biangh{e}sciait{e} _s.f._ (da _biangh{e}scè_) Imbiancatura di parete (anche: _biangh{e}sciamind{e}_)."
+  },
+  {
+    "id": "bianghesciatoure",
+    "lemma": "bianghesciatoure",
+    "grafia": "biangh{e}sciatour{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _biangh{e}scè_",
+      "da_voci": [
+        "bianghescè"
+      ]
+    },
+    "significati": [
+      "Imbianchino"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 48,
+    "testo_libro": "biangh{e}sciatour{e} _s.m._ (da _biangh{e}scè_) Imbianchino."
+  },
+  {
+    "id": "bianghescioite",
+    "lemma": "bianghescioite",
+    "grafia": "biangh{e}scioit{e}",
+    "omografo": null,
+    "categoria": "p.p. e agg.",
+    "etimologia": {
+      "testo": "da _biangh{e}scè_",
+      "da_voci": [
+        "bianghescè"
+      ]
+    },
+    "significati": [
+      "Imbianchito"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 48,
+    "testo_libro": "biangh{e}scioit{e} _p.p. e agg._ (da _biangh{e}scè_) Imbianchito."
+  },
+  {
+    "id": "bianghette-1",
+    "lemma": "bianghette",
+    "grafia": "bianghett{e}",
+    "omografo": 1,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _biangh{e}_",
+      "da_voci": [
+        "bianghe"
+      ]
+    },
+    "significati": [
+      "Bianchetto (varietà di grano)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 48,
+    "testo_libro": "bianghett{e}^1 _s.m._ (da _biangh{e}_) Bianchetto (varietà di grano)."
+  },
+  {
+    "id": "bianghette-2",
+    "lemma": "bianghette",
+    "grafia": "bianghett{e}",
+    "omografo": 2,
+    "categoria": "s.f.",
+    "etimologia": null,
+    "significati": [
+      "Polvere che, sciolta in acqua, serviva a pulire le scarpette di tela bianca"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 48,
+    "testo_libro": "bianghett{e}^2 _s.f._ Polvere che, sciolta in acqua, serviva a pulire le scarpette di tela bianca."
+  },
+  {
+    "id": "biatavìscele",
+    "lemma": "biatavìscele",
+    "grafia": "biatavìsc{e}l{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "letter.: beate viscere",
+      "da_voci": []
+    },
+    "significati": [
+      "Intestini umani (specialmente per indicare la pancia dopo un lauto pranzo. L’origine dell’espressione è duplice: viscere beate perché sazie, oppure dal brano biblico che inizia con “Beate quelle viscere che ti hanno generato ...”)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 48,
+    "testo_libro": "biatavìsc{e}l{e} _s.f._ (letter.: beate viscere) Intestini umani (specialmente per indicare la pancia dopo un lauto pranzo. L’origine dell’espressione è duplice: viscere beate perché sazie, oppure dal brano biblico che inizia con “Beate quelle viscere che ti hanno generato ...”)."
+  },
+  {
+    "id": "biatezze",
+    "lemma": "biatezze",
+    "grafia": "biatezz{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "lat. _beatum_ o _beatitudinem_",
+      "da_voci": []
+    },
+    "significati": [
+      "Beatitudine, stato di grazia"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 48,
+    "testo_libro": "biatezz{e} _s.f._ (lat. _beatum_ o _beatitudinem_) Beatitudine, stato di grazia."
+  },
+  {
+    "id": "bioise",
+    "lemma": "Bioise",
+    "grafia": "Biois{e}",
+    "omografo": null,
+    "categoria": "n.pr.",
+    "etimologia": {
+      "testo": "lat. _blasum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Biagio, Biase (dim.: _Biasudd{e}, Biaggin{e}_)"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "proverbio",
+        "dialetto": "_San Biois{e}, ’u sol{e} p’i cois{e}_",
+        "italiano": null
+      }
+    ],
+    "rimandi": [],
+    "pagina": 48,
+    "testo_libro": "Biois{e} _n.pr._ (lat. _blasum_) Biagio, Biase (dim.: _Biasudd{e}, Biaggin{e}_) || _prov.: San Biois{e}, ’u sol{e} p’i cois{e}_."
+  },
+  {
+    "id": "bioite",
+    "lemma": "bioite",
+    "grafia": "bioit{e}",
+    "omografo": null,
+    "categoria": "agg.",
+    "etimologia": {
+      "testo": "lat. _beatum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Beato"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "espressione",
+        "dialetto": "_Bioit{e} a chi t{e} void{e}!_",
+        "italiano": "beato chi ti vede! (detto a chi manchi da un luogo da lungo tempo, che risponde _“Bioit{e} a chi t{e} goud{e}!”:_ beato chi ti gode!)"
+      }
+    ],
+    "rimandi": [],
+    "pagina": 48,
+    "testo_libro": "bioit{e} _agg._ (lat. _beatum_) Beato || _Bioit{e} a chi t{e} void{e}!:_ beato chi ti vede! (detto a chi manchi da un luogo da lungo tempo, che risponde _“Bioit{e} a chi t{e} goud{e}!”:_ beato chi ti gode!)."
+  },
+  {
+    "id": "bisciù",
+    "lemma": "bisciù",
+    "grafia": "bisciù",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "fr. _bijou_",
+      "da_voci": []
+    },
+    "significati": [
+      "Gioiello, oggetto prezioso, bigiotteria"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 48,
+    "testo_libro": "bisciù _s.m._ (fr. _bijou_) Gioiello, oggetto prezioso, bigiotteria."
+  },
+  {
+    "id": "bluffe",
+    "lemma": "bluffe",
+    "grafia": "bluff{e}",
+    "omografo": null,
+    "categoria": "s.m. onom.",
+    "etimologia": null,
+    "significati": [
+      "Boccata d’acqua spruzzata a getto con le labbra (anche: _sbluff{e}_)"
+    ],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "variante",
+        "voce": "sbluffe",
+        "grafia": "sbluff{e}"
+      }
+    ],
+    "pagina": 48,
+    "testo_libro": "bluff{e} _s.m. onom._ Boccata d’acqua spruzzata a getto con le labbra (anche: _sbluff{e}_)."
+  },
+  {
+    "id": "bluse",
+    "lemma": "bluse",
+    "grafia": "blus{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "fr. _blouse_",
+      "da_voci": []
+    },
+    "significati": [
+      "Camicetta da donna in lana o seta"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 48,
+    "testo_libro": "blus{e} _s.f._ (fr. _blouse_) Camicetta da donna in lana o seta."
+  },
+  {
+    "id": "bobbò",
+    "lemma": "bobbò",
+    "grafia": "bobbò",
+    "omografo": null,
+    "categoria": "s.f. inf.",
+    "etimologia": null,
+    "significati": [
+      "Automobile"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 48,
+    "testo_libro": "bobbò _s.f. inf._ Automobile."
+  },
+  {
+    "id": "bocce",
+    "lemma": "bocce",
+    "grafia": "bocc{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "prov. _bocla_",
+      "da_voci": []
+    },
+    "significati": [
+      "Falera, borchia delle bardature"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 48,
+    "testo_libro": "bocc{e} _s.f._ (prov. _bocla_) Falera, borchia delle bardature."
+  },
+  {
+    "id": "boemme",
+    "lemma": "boemme",
+    "grafia": "boemm{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "fr. _Bohème_",
+      "da_voci": []
+    },
+    "significati": [
+      "Povertà, indigenza"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 48,
+    "testo_libro": "boemm{e} _s.f._ (fr. _Bohème_) Povertà, indigenza."
+  },
+  {
+    "id": "bòfele",
+    "lemma": "bòfele",
+    "grafia": "bòf{e}l{e}",
+    "omografo": null,
+    "categoria": "f.",
+    "etimologia": null,
+    "significati": [],
+    "fraseologia": [
+      {
+        "tipo": "espressione",
+        "dialetto": "_Pasta fresk{e} d{e} bòf{e}l{e}_",
+        "italiano": "mozzarella di latte di bufala"
+      }
+    ],
+    "rimandi": [
+      {
+        "tipo": "femminile",
+        "voce": "bùfele",
+        "grafia": "bùf{e}l{e}"
+      }
+    ],
+    "pagina": 48,
+    "testo_libro": "bòf{e}l{e} _f._ di _bùf{e}l{e}_ || _Pasta fresk{e} d{e} bòf{e}l{e}_: mozzarella di latte di bufala."
+  },
+  {
+    "id": "boiche",
+    "lemma": "boiche",
+    "grafia": "boich{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "lat. _bombycem_",
+      "da_voci": []
+    },
+    "significati": [
+      "Baco da seta"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 48,
+    "testo_libro": "boich{e} _s.f._ (lat. _bombycem_) Baco da seta."
+  },
+  {
+    "id": "boire",
+    "lemma": "Boire",
+    "grafia": "Boir{e}",
+    "omografo": null,
+    "categoria": "n.pr.",
+    "etimologia": null,
+    "significati": [
+      "Bari"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 48,
+    "testo_libro": "Boir{e} _n.pr._ Bari."
+  },
+  {
+    "id": "bolle",
+    "lemma": "bolle",
+    "grafia": "boll{e}",
+    "omografo": null,
+    "categoria": "v.",
+    "etimologia": {
+      "testo": "lat. _bullare_",
+      "da_voci": []
+    },
+    "significati": [
+      "Bollire"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 48,
+    "testo_libro": "boll{e} _v._ (lat. _bullare_) Bollire."
+  },
+  {
+    "id": "bombò",
+    "lemma": "bombò",
+    "grafia": "bombò",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "fr. _bonbon_",
+      "da_voci": []
+    },
+    "significati": [
+      "Caramella"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 49,
+    "testo_libro": "bombò _s.m._ (fr. _bonbon_) Caramella."
+  },
+  {
+    "id": "bomboise",
+    "lemma": "bomboise",
+    "grafia": "bombois{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "letter.: buon peso",
+      "da_voci": []
+    },
+    "significati": [
+      "Aggiunta sul peso già giusto per accontentare il cliente (anche: _calator{e}_)"
+    ],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "variante",
+        "voce": "calatore",
+        "grafia": "calator{e}"
+      }
+    ],
+    "pagina": 49,
+    "testo_libro": "bombois{e} _s.m._ (letter.: buon peso) Aggiunta sul peso già giusto per accontentare il cliente (anche: _calator{e}_)."
+  },
+  {
+    "id": "bombosce",
+    "lemma": "bombosce",
+    "grafia": "bombosc{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "fr. _pompon_",
+      "da_voci": []
+    },
+    "significati": [
+      "Nappa di lana, cotone o seta, usata come ornamento di berretto"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 49,
+    "testo_libro": "bombosc{e} _s.m._ (fr. _pompon_) Nappa di lana, cotone o seta, usata come ornamento di berretto."
+  },
+  {
+    "id": "bommespre",
+    "lemma": "bommespre",
+    "grafia": "bommespr{e}",
+    "omografo": null,
+    "categoria": "loc.",
+    "etimologia": {
+      "testo": "letter.: buon vespro",
+      "da_voci": []
+    },
+    "significati": [
+      "Buona sera"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 49,
+    "testo_libro": "bommespr{e} _loc._ (letter.: buon vespro) Buona sera."
+  },
+  {
+    "id": "bommine",
+    "lemma": "Bommine",
+    "grafia": "Bommin{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": null,
+    "significati": [
+      "Gesù bambino",
+      "Statuina del presepe (dim.: _Bomm{e}nidd{e}, Bomminill{e}_)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 49,
+    "testo_libro": "Bommin{e} _s.m._ Gesù bambino; Statuina del presepe (dim.: _Bomm{e}nidd{e}, Bomminill{e}_)."
+  },
+  {
+    "id": "bonafeciaite",
+    "lemma": "bonafeciaite",
+    "grafia": "bonaf{e}ciait{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "lat. _benefacio_",
+      "da_voci": []
+    },
+    "significati": [
+      "Gioco del lotto (letter.: beneficiata)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 49,
+    "testo_libro": "bonaf{e}ciait{e} _s.f._ (lat. _benefacio_) Gioco del lotto (letter.: beneficiata)."
+  },
+  {
+    "id": "bonalme",
+    "lemma": "bonalme",
+    "grafia": "bonalm{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "da _bon{e}_+_alm{e}_",
+      "da_voci": [
+        "bone",
+        "alme"
+      ]
+    },
+    "significati": [
+      "Buonanima, deceduto"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "espressione",
+        "dialetto": "_La bonalm{e}!_",
+        "italiano": "cosa vai ripescando!"
+      }
+    ],
+    "rimandi": [],
+    "pagina": 49,
+    "testo_libro": "bonalm{e} _s.f._ (da _bon{e}_+_alm{e}_) Buonanima, deceduto || _La bonalm{e}!:_ cosa vai ripescando!"
+  },
+  {
+    "id": "bonanotte",
+    "lemma": "bonanotte",
+    "grafia": "bonanott{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "da _bon{e}_+_nott{e}_",
+      "da_voci": [
+        "bone",
+        "notte"
+      ]
+    },
+    "significati": [
+      "Buona notte"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "espressione",
+        "dialetto": "_Bonanott{e} ai sunat{e}ur{e}_",
+        "italiano": "non c’è più niente da fare"
+      }
+    ],
+    "rimandi": [],
+    "pagina": 49,
+    "testo_libro": "bonanott{e} _s.f._ (da _bon{e}_+_nott{e}_) Buona notte || _Bonanott{e} ai sunat{e}ur{e}:_ non c’è più niente da fare."
+  },
+  {
+    "id": "bonassaise",
+    "lemma": "Bonassaise",
+    "grafia": "Bonassais{e}",
+    "omografo": null,
+    "categoria": "n.pr.",
+    "etimologia": null,
+    "significati": [
+      "Bonassisa (masseria dell’agro di Cerignola)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 49,
+    "testo_libro": "Bonassais{e} _n.pr._ Bonassisa (masseria dell’agro di Cerignola)."
+  },
+  {
+    "id": "boncunde",
+    "lemma": "boncunde",
+    "grafia": "boncund{e}",
+    "omografo": null,
+    "categoria": "loc.",
+    "etimologia": {
+      "testo": "da _bun{e}_+_cund{e}_",
+      "da_voci": [
+        "bune",
+        "cunde"
+      ]
+    },
+    "significati": [
+      "Infine, ad ogni buon conto, alla fine dei conti"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 49,
+    "testo_libro": "boncund{e} _loc._ (da _bun{e}_+_cund{e}_) Infine, ad ogni buon conto, alla fine dei conti."
+  },
+  {
+    "id": "bone",
+    "lemma": "bone",
+    "grafia": "bon{e}",
+    "omografo": null,
+    "categoria": "agg.",
+    "etimologia": {
+      "testo": "_f._ di _bun{e}_",
+      "da_voci": [
+        "f",
+        "bune"
+      ]
+    },
+    "significati": [
+      "Formosa, sexy"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 49,
+    "testo_libro": "bon{e} _agg._ (_f._ di _bun{e}_) Formosa, sexy."
+  },
+  {
+    "id": "bonnì",
+    "lemma": "bonnì",
+    "grafia": "bonnì",
+    "omografo": null,
+    "categoria": null,
+    "etimologia": {
+      "testo": "da _bun{e}_+_dij{e}_",
+      "da_voci": [
+        "bune",
+        "dije"
+      ]
+    },
+    "significati": [
+      "Buon dì, buon giorno"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 49,
+    "testo_libro": "bonnì (da _bun{e}_+_dij{e}_) Buon dì, buon giorno."
+  },
+  {
+    "id": "bonore",
+    "lemma": "bonore",
+    "grafia": "bonor{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "letter.: buon’ora",
+      "da_voci": []
+    },
+    "significati": [
+      "Termine più benevolo di “delinquente”, “farabutto”, usato specialmente da donna"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 49,
+    "testo_libro": "bonor{e} _s.m._ (letter.: buon’ora) Termine più benevolo di “delinquente”, “farabutto”, usato specialmente da donna."
+  },
+  {
+    "id": "bonvenoute",
+    "lemma": "Bonvenoute",
+    "grafia": "Bonv{e}nout{e}",
+    "omografo": null,
+    "categoria": "n.pr.",
+    "etimologia": null,
+    "significati": [
+      "Benvenuto (dim.: _Titin{e}_)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 49,
+    "testo_libro": "Bonv{e}nout{e} _n.pr._ Benvenuto (dim.: _Titin{e}_)."
+  },
+  {
+    "id": "bonvenoute-escl",
+    "lemma": "bonvenoute!",
+    "grafia": "bonv{e}nout{e}!",
+    "omografo": null,
+    "categoria": "escl.",
+    "etimologia": {
+      "testo": "da _bun{e}_+_v{e}nout{e}_",
+      "da_voci": [
+        "bune",
+        "venoute"
+      ]
+    },
+    "significati": [
+      "Benvenuto!"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "proverbio",
+        "dialetto": "_Quann{e} v{e}n{e} nu guè e v{e}n{e} sul{e}, dall{e} ’u bonv{e}nout{e}_",
+        "italiano": null
+      }
+    ],
+    "rimandi": [],
+    "pagina": 49,
+    "testo_libro": "bonv{e}nout{e}! _escl._ (da _bun{e}_+_v{e}nout{e}_) Benvenuto! || _prov.: Quann{e} v{e}n{e} nu guè e v{e}n{e} sul{e}, dall{e} ’u bonv{e}nout{e}_."
+  },
+  {
+    "id": "borie",
+    "lemma": "borie",
+    "grafia": "bori{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "lat. _boream_",
+      "da_voci": []
+    },
+    "significati": [
+      "Alterigia, superbia",
+      "Buriana (vento)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 49,
+    "testo_libro": "bori{e} _s.f._ (lat. _boream_) Alterigia, superbia; Buriana (vento)."
+  },
+  {
+    "id": "borze",
+    "lemma": "borze",
+    "grafia": "borz{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "lat. _bursam_",
+      "da_voci": []
+    },
+    "significati": [
+      "Borsa (arc.: _vors{e}_)"
+    ],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "forma_arcaica",
+        "voce": "vorse",
+        "grafia": "vors{e}"
+      }
+    ],
+    "pagina": 49,
+    "testo_libro": "borz{e} _s.f._ (lat. _bursam_) Borsa (arc.: _vors{e}_)."
+  },
+  {
+    "id": "borzette",
+    "lemma": "borzette",
+    "grafia": "borzett{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "dim. di _borz{e}_",
+      "da_voci": [
+        "borze"
+      ]
+    },
+    "significati": [
+      "Borsetta da donna"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 49,
+    "testo_libro": "borzett{e} _s.f._ (dim. di _borz{e}_) Borsetta da donna."
+  },
+  {
+    "id": "botte-1",
+    "lemma": "botte",
+    "grafia": "bott{e}",
+    "omografo": 1,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "fr. _bouter_",
+      "da_voci": []
+    },
+    "significati": [
+      "Botto, fuoco d’artificio"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 49,
+    "testo_libro": "bott{e}^1 _s.m._ (fr. _bouter_) Botto, fuoco d’artificio."
+  },
+  {
+    "id": "botte-2",
+    "lemma": "botte",
+    "grafia": "bott{e}",
+    "omografo": 2,
+    "categoria": "s.f.",
+    "etimologia": null,
+    "significati": [
+      "Botta, colpo",
+      "Coito"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "espressione",
+        "dialetto": "_Mou{e} gaj{e} la bott{e}_",
+        "italiano": "ora è il caso"
+      }
+    ],
+    "rimandi": [],
+    "pagina": 49,
+    "testo_libro": "bott{e}^2 _s.f._ Botta, colpo; Coito || _Mou{e} gaj{e} la bott{e}:_ ora è il caso."
+  },
+  {
+    "id": "boue",
+    "lemma": "boue",
+    "grafia": "bou{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _boiam_",
+      "da_voci": []
+    },
+    "significati": [
+      "Boia",
+      "Manigoldo"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 49,
+    "testo_libro": "bou{e} _s.m._(lat. _boiam_) Boia; Manigoldo."
+  },
+  {
+    "id": "braghessaine",
+    "lemma": "braghessaine",
+    "grafia": "bragh{e}ssain{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "dim. di _vraich{e}_",
+      "da_voci": [
+        "vraiche"
+      ]
+    },
+    "significati": [
+      "Mutandine"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 49,
+    "testo_libro": "bragh{e}ssain{e} _s.f._ (dim. di _vraich{e}_) Mutandine."
+  },
+  {
+    "id": "brambugghie",
+    "lemma": "brambugghie",
+    "grafia": "brambugghi{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": null,
+    "significati": [
+      "Frammenti di legna misti a paglia e foglie secche"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 49,
+    "testo_libro": "brambugghi{e} _s.m._ Frammenti di legna misti a paglia e foglie secche."
+  },
+  {
+    "id": "brasciole",
+    "lemma": "brasciole",
+    "grafia": "brasciol{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "fr. _bresoles_",
+      "da_voci": []
+    },
+    "significati": [
+      "Involtino di carne"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 49,
+    "testo_libro": "brasciol{e} _s.f._ (fr. _bresoles_) Involtino di carne."
+  },
+  {
+    "id": "brecche",
+    "lemma": "brecche",
+    "grafia": "brecch{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "ingl. _break_",
+      "da_voci": []
+    },
+    "significati": [
+      "Grande calesse a quattro ruote, con sedile alto per il cocchiere"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 49,
+    "testo_libro": "brecch{e} _s.m._ (ingl. _break_) Grande calesse a quattro ruote, con sedile alto per il cocchiere."
+  },
+  {
+    "id": "bregadijre",
+    "lemma": "bregadijre",
+    "grafia": "br{e}gadijr{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "fr. _brigadier_",
+      "da_voci": []
+    },
+    "significati": [
+      "Brigadiere, militare graduato"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 49,
+    "testo_libro": "br{e}gadijr{e} _s.m._ (fr. _brigadier_) Brigadiere, militare graduato."
+  },
+  {
+    "id": "bregande",
+    "lemma": "bregande",
+    "grafia": "br{e}gand{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. med. _briga_",
+      "da_voci": []
+    },
+    "significati": [
+      "Brigante (anche: _grassatour{e}_) (nella storia del brigantaggio meridionale pre e post-unitario eccelle la figura del cerignolano Nicola Morra, insieme a quella meno importante dell’amico Buchicchio. Il Morra, che aveva fama di togliere ai ricchi per dare ai poveri, durante la sua prima prigionia nel carcere di Lucera teneva alto il patriottismo “professando idee liberali”; durante la sua lunga latitanza, coperta dall’omertà popolare, fu spesso _trait d’union_ fra vari patrioti sia di Cerignola e della Capitanata, che dell’Italia Meridionale. Per tale motivo, ogni pena inflittagli per reati comuni subiva notevoli aggravanti, che avevano però il solo effetto di renderlo sempre più popolare e ben visto, e perciò aiutato nella latitanza)"
+    ],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "variante",
+        "voce": "grassatoure",
+        "grafia": "grassatour{e}"
+      }
+    ],
+    "pagina": 49,
+    "testo_libro": "br{e}gand{e} _s.m._ (lat. med. _briga_) Brigante (anche: _grassatour{e}_) (nella storia del brigantaggio meridionale pre e post-unitario eccelle la figura del cerignolano Nicola Morra, insieme a quella meno importante dell’amico Buchicchio. Il Morra, che aveva fama di togliere ai ricchi per dare ai poveri, durante la sua prima prigionia nel carcere di Lucera teneva alto il patriottismo “professando idee liberali”; durante la sua lunga latitanza, coperta dall’omertà popolare, fu spesso _trait d’union_ fra vari patrioti sia di Cerignola e della Capitanata, che dell’Italia Meridionale. Per tale motivo, ogni pena inflittagli per reati comuni subiva notevoli aggravanti, che avevano però il solo effetto di renderlo sempre più popolare e ben visto, e perciò aiutato nella latitanza)."
+  },
+  {
+    "id": "brezzoune",
+    "lemma": "brezzoune",
+    "grafia": "br{e}zzoun{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "prob. da _abbruzz{e}_",
+      "da_voci": []
+    },
+    "significati": [
+      "Pesante cappotto, una volta in pelle di ovini, indossato dai pastori abruzzesi durante la transumanza"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 49,
+    "testo_libro": "br{e}zzoun{e} _s.m._ (prob. da _abbruzz{e}_) Pesante cappotto, una volta in pelle di ovini, indossato dai pastori abruzzesi durante la transumanza."
+  },
+  {
+    "id": "brìggede",
+    "lemma": "Brìggede",
+    "grafia": "Brìgg{e}d{e}",
+    "omografo": null,
+    "categoria": "n.pr.",
+    "etimologia": {
+      "testo": "irl. _brig_",
+      "da_voci": []
+    },
+    "significati": [
+      "Brigida"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 49,
+    "testo_libro": "Brìgg{e}d{e} _n.pr._ (irl. _brig_) Brigida."
+  },
+  {
+    "id": "briosce",
+    "lemma": "briosce",
+    "grafia": "briosc{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "fr. _brioche_",
+      "da_voci": []
+    },
+    "significati": [
+      "Dolce a base di pasta lievitata"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 49,
+    "testo_libro": "briosc{e} _s.f._ (fr. _brioche_) Dolce a base di pasta lievitata."
+  },
+  {
+    "id": "brocche",
+    "lemma": "brocche",
+    "grafia": "brocch{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "lat. med. _broccus_",
+      "da_voci": []
+    },
+    "significati": [
+      "Vaso per acqua di cretaglia, porcellana, metallo o vetro"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 49,
+    "testo_libro": "brocch{e} _s.f._ (lat. med. _broccus_) Vaso per acqua di cretaglia, porcellana, metallo o vetro."
+  },
+  {
+    "id": "brosce",
+    "lemma": "brosce",
+    "grafia": "brosc{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "fr. _broche_",
+      "da_voci": []
+    },
+    "significati": [
+      "Spilla da petto, fermaglio ornato di brillanti"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 49,
+    "testo_libro": "brosc{e} _s.f._ (fr. _broche_) Spilla da petto, fermaglio ornato di brillanti."
+  },
+  {
+    "id": "broude",
+    "lemma": "broude",
+    "grafia": "broud{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _brodum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Brodo, brodaglia"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "proverbio",
+        "dialetto": "_Fall{e} a broud{e}, ca avast{e} ch{e} tutt{e}_",
+        "italiano": null
+      }
+    ],
+    "rimandi": [],
+    "pagina": 49,
+    "testo_libro": "broud{e} _s.m._ (lat. _brodum_) Brodo, brodaglia || _prov.: Fall{e} a broud{e}, ca avast{e} ch{e} tutt{e}_."
+  },
+  {
+    "id": "bruccoite",
+    "lemma": "bruccoite",
+    "grafia": "bruccoit{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _broccum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Broccato, broccatello"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 49,
+    "testo_libro": "bruccoit{e} _s.m._ (lat. _broccum_) Broccato, broccatello."
+  },
+  {
+    "id": "brudaire",
+    "lemma": "brudaire",
+    "grafia": "brudair{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "da _broud{e}_",
+      "da_voci": [
+        "broude"
+      ]
+    },
+    "significati": [
+      "Scodella, zuppiera da brodo, grossa ciotola"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 49,
+    "testo_libro": "brudair{e} _s.f._ (da _broud{e}_) Scodella, zuppiera da brodo, grossa ciotola."
+  },
+  {
+    "id": "brudette",
+    "lemma": "brudette",
+    "grafia": "brudett{e}",
+    "omografo": null,
+    "categoria": null,
+    "etimologia": null,
+    "significati": [],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "vedi",
+        "voce": "vrudette",
+        "grafia": "vrudett{e}"
+      }
+    ],
+    "pagina": 49,
+    "testo_libro": "brudett{e} v. _vrudett{e}_."
+  },
+  {
+    "id": "brunghe-branghe",
+    "lemma": "brunghe-branghe",
+    "grafia": "brungh{e}-brangh{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "prob. gergo zingaresco desueto",
+      "da_voci": []
+    },
+    "significati": [
+      "Dicevasi di chi aveva colpito altri"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 49,
+    "testo_libro": "brungh{e}-brangh{e} _s.m._ (prob. gergo zingaresco desueto) Dicevasi di chi aveva colpito altri."
+  },
+  {
+    "id": "bruschette",
+    "lemma": "bruschette",
+    "grafia": "bruschett{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "lat. _bruscum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Fetta di pane abbrustolito, strofinato con aglio e condito con sale e olio"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 49,
+    "testo_libro": "bruschett{e} _s.f._ (lat. _bruscum_) Fetta di pane abbrustolito, strofinato con aglio e condito con sale e olio."
+  },
+  {
+    "id": "bruske",
+    "lemma": "bruske",
+    "grafia": "brusk{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "lat tardo _bruscum_ dal ted. ant. _burst_",
+      "da_voci": []
+    },
+    "significati": [
+      "Brusca, spazzola per animali"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 49,
+    "testo_libro": "brusk{e} _s.f._ (lat tardo _bruscum_ dal ted. ant. _burst_) Brusca, spazzola per animali."
+  },
+  {
+    "id": "bruskoune",
+    "lemma": "bruskoune",
+    "grafia": "bruskoun{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "accr. di _brusk{e}_",
+      "da_voci": [
+        "bruske"
+      ]
+    },
+    "significati": [
+      "Bruscone",
+      "Pelo femminile"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 49,
+    "testo_libro": "bruskoun{e} _s.m._ (accr. di _brusk{e}_) Bruscone; Pelo femminile."
+  },
+  {
+    "id": "brustelatoure",
+    "lemma": "brustelatoure",
+    "grafia": "brust{e}latour{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _abbrust{e}lij{e}_",
+      "da_voci": [
+        "abbrustelije"
+      ]
+    },
+    "significati": [
+      "Arnese in ferro laminato di forma cilindrica, girevole mediante manovella intorno ad un asse, per abbrustolire caffé, orzo, ecc",
+      "Grande tostino"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 49,
+    "testo_libro": "brust{e}latour{e} _s.m._ (da _abbrust{e}lij{e}_) Arnese in ferro laminato di forma cilindrica, girevole mediante manovella intorno ad un asse, per abbrustolire caffé, orzo, ecc.; Grande tostino."
+  },
+  {
+    "id": "bruttabbestie",
+    "lemma": "bruttabbestie",
+    "grafia": "bruttabbesti{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _brutt{e}_+_besti{e}_",
+      "da_voci": [
+        "brutte",
+        "bestie"
+      ]
+    },
+    "significati": [
+      "Diavolo"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 50,
+    "testo_libro": "bruttabbesti{e} _s.m._ (da _brutt{e}_+_besti{e}_) Diavolo."
+  },
+  {
+    "id": "buatte",
+    "lemma": "buatte",
+    "grafia": "buatt{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "fr. _boite_",
+      "da_voci": []
+    },
+    "significati": [
+      "Barattolo di latta, specie per pomodori"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 50,
+    "testo_libro": "buatt{e} _s.m._ (fr. _boite_) Barattolo di latta, specie per pomodori."
+  },
+  {
+    "id": "buattelle",
+    "lemma": "buattelle",
+    "grafia": "buattell{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "dim. di _buatt{e}_",
+      "da_voci": [
+        "buatte"
+      ]
+    },
+    "significati": [
+      "Scatoletta metallica"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 50,
+    "testo_libro": "buattell{e} _s.f._ (dim. di _buatt{e}_) Scatoletta metallica."
+  },
+  {
+    "id": "buattidde",
+    "lemma": "buattidde",
+    "grafia": "buattidd{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "dim. di _buatt{e}_",
+      "da_voci": [
+        "buatte"
+      ]
+    },
+    "significati": [
+      "Barattolino"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 50,
+    "testo_libro": "buattidd{e} _s.m._ (dim. di _buatt{e}_) Barattolino."
+  },
+  {
+    "id": "bubbù-1",
+    "lemma": "bubbù",
+    "grafia": "bubbù",
+    "omografo": 1,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _upupulam_",
+      "da_voci": []
+    },
+    "significati": [
+      "Upupa",
+      "Verso del maschio di upupa"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 50,
+    "testo_libro": "bubbù^1 _s.m._ (lat. _upupulam_) Upupa; Verso del maschio di upupa."
+  },
+  {
+    "id": "bubbù-2",
+    "lemma": "bubbù",
+    "grafia": "bubbù",
+    "omografo": 2,
+    "categoria": "s.f. inf.",
+    "etimologia": null,
+    "significati": [
+      "Ferita, male, dolore, bua"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 50,
+    "testo_libro": "bubbù^2 _s.f. inf._ Ferita, male, dolore, bua."
+  },
+  {
+    "id": "bucaridde",
+    "lemma": "bucaridde",
+    "grafia": "bucaridd{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "dim. di _buch{e}_",
+      "da_voci": [
+        "buche"
+      ]
+    },
+    "significati": [
+      "Forellino"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 50,
+    "testo_libro": "bucaridd{e} _s.m._ (dim. di _buch{e}_) Forellino."
+  },
+  {
+    "id": "bucatoine",
+    "lemma": "bucatoine",
+    "grafia": "bucatoin{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _buch{e}_",
+      "da_voci": [
+        "buche"
+      ]
+    },
+    "significati": [
+      "Spaghetto bucato"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 50,
+    "testo_libro": "bucatoin{e} _s.m._ (da _buch{e}_) Spaghetto bucato."
+  },
+  {
+    "id": "buccacce",
+    "lemma": "buccacce",
+    "grafia": "buccacc{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "fr. _bouchage_",
+      "da_voci": []
+    },
+    "significati": [
+      "Barattolo di vetro con grosso tappo di sughero o vetro (in quest’ultimo caso a chiusura ermetica, a mezzo di gancetto in ferro e anello di gomma)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 50,
+    "testo_libro": "buccacc{e} _s.m._ (fr. _bouchage_) Barattolo di vetro con grosso tappo di sughero o vetro (in quest’ultimo caso a chiusura ermetica, a mezzo di gancetto in ferro e anello di gomma)."
+  },
+  {
+    "id": "buccaccette",
+    "lemma": "buccaccette",
+    "grafia": "buccaccett{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "dim. di _buccacc{e}_",
+      "da_voci": [
+        "buccacce"
+      ]
+    },
+    "significati": [
+      "Barattolino di vetro"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 50,
+    "testo_libro": "buccaccett{e} _s.m._ (dim. di _buccacc{e}_) Barattolino di vetro."
+  },
+  {
+    "id": "buccaite",
+    "lemma": "buccaite",
+    "grafia": "buccait{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "fr. _bouchée_",
+      "da_voci": []
+    },
+    "significati": [
+      "Boccata, sapore di vino"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 50,
+    "testo_libro": "buccait{e} _s.f._ (fr. _bouchée_) Boccata, sapore di vino."
+  },
+  {
+    "id": "buccature",
+    "lemma": "buccature",
+    "grafia": "buccatur{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "lat. _boclam_",
+      "da_voci": []
+    },
+    "significati": [
+      "Filetto (frontale, testiera e sottogola) usato per condurre il cavallo al passo o per addestrarlo"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 50,
+    "testo_libro": "buccatur{e} _s.f._ (lat. _boclam_) Filetto (frontale, testiera e sottogola) usato per condurre il cavallo al passo o per addestrarlo."
+  },
+  {
+    "id": "bùcchele",
+    "lemma": "bùcchele",
+    "grafia": "bùcch{e}l{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "fr. _boucle_",
+      "da_voci": []
+    },
+    "significati": [
+      "Boccolo, ciocca di capelli naturali o arricciati col ferro rovente"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 50,
+    "testo_libro": "bùcch{e}l{e} _s.m._ (fr. _boucle_) Boccolo, ciocca di capelli naturali o arricciati col ferro rovente."
+  },
+  {
+    "id": "buccheroine",
+    "lemma": "buccheroine",
+    "grafia": "bucch{e}roin{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "dim. di _bucchijr{e}_",
+      "da_voci": [
+        "bucchijre"
+      ]
+    },
+    "significati": [
+      "Bicchierino da liquore o da vermouth"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 50,
+    "testo_libro": "bucch{e}roin{e} _s.m._ (dim. di _bucchijr{e}_) Bicchierino da liquore o da vermouth."
+  },
+  {
+    "id": "buccheroune",
+    "lemma": "buccheroune",
+    "grafia": "bucch{e}roun{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "accr. di _bucchijr{e}_",
+      "da_voci": [
+        "bucchijre"
+      ]
+    },
+    "significati": [
+      "Bicchierone, bicchiere da birra con manico"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 50,
+    "testo_libro": "bucch{e}roun{e} _s.m._ (accr. di _bucchijr{e}_) Bicchierone, bicchiere da birra con manico."
+  },
+  {
+    "id": "bucchijre",
+    "lemma": "bucchijre",
+    "grafia": "bucchijr{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "gr. _bikos_",
+      "da_voci": []
+    },
+    "significati": [
+      "Bicchiere (mod.: _b{e}cchijr{e}_)"
+    ],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "forma_moderna",
+        "voce": "becchijre",
+        "grafia": "b{e}cchijr{e}"
+      }
+    ],
+    "pagina": 50,
+    "testo_libro": "bucchijr{e} _s.m._ (gr. _bikos_) Bicchiere (mod.: _b{e}cchijr{e}_)."
+  },
+  {
+    "id": "buccoine",
+    "lemma": "buccoine",
+    "grafia": "buccoin{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _buccam_",
+      "da_voci": []
+    },
+    "significati": [
+      "Bocchino per sigari o sigarette"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 50,
+    "testo_libro": "buccoin{e} _s.m._ (lat. _buccam_) Bocchino per sigari o sigarette."
+  },
+  {
+    "id": "buche",
+    "lemma": "buche",
+    "grafia": "buch{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. volg. _bucam_ per _buccam_",
+      "da_voci": []
+    },
+    "significati": [
+      "Buco, foro, pertugio (anche: _p{e}rtous{e}_)"
+    ],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "variante",
+        "voce": "pertouse",
+        "grafia": "p{e}rtous{e}"
+      }
+    ],
+    "pagina": 50,
+    "testo_libro": "buch{e} _s.m._ (lat. volg. _bucam_ per _buccam_) Buco, foro, pertugio (anche: _p{e}rtous{e}_)."
+  },
+  {
+    "id": "buchè-1",
+    "lemma": "buchè",
+    "grafia": "buchè",
+    "omografo": 1,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "fr. _bouquet_",
+      "da_voci": []
+    },
+    "significati": [
+      "Mazzo di fiori"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 50,
+    "testo_libro": "buchè^1 _s.m._ (fr. _bouquet_) Mazzo di fiori."
+  },
+  {
+    "id": "buchè-2",
+    "lemma": "buchè",
+    "grafia": "buchè",
+    "omografo": 2,
+    "categoria": null,
+    "etimologia": null,
+    "significati": [],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "vedi",
+        "voce": "sbuchè",
+        "grafia": "sbuchè"
+      }
+    ],
+    "pagina": 50,
+    "testo_libro": "buchè^2 v_. sbuchè_."
+  },
+  {
+    "id": "bufanije",
+    "lemma": "Bufanije",
+    "grafia": "Bufanij{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": null,
+    "significati": [
+      "Epifania (anche: _Pasquabbufanij{e}_)"
+    ],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "variante",
+        "voce": "Pasquabbufanije",
+        "grafia": "Pasquabbufanij{e}"
+      }
+    ],
+    "pagina": 50,
+    "testo_libro": "Bufanij{e} _s.f._ Epifania (anche: _Pasquabbufanij{e}_)."
+  },
+  {
+    "id": "bùfele",
+    "lemma": "bùfele",
+    "grafia": "bùf{e}l{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. tardo _bufalum_ dal gr. _boubalos_",
+      "da_voci": []
+    },
+    "significati": [
+      "Bufalo"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 50,
+    "testo_libro": "bùf{e}l{e} _s.m._ (lat. tardo _bufalum_ dal gr. _boubalos_) Bufalo."
+  },
+  {
+    "id": "buffe",
+    "lemma": "buffe",
+    "grafia": "buff{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. med. _buffam_",
+      "da_voci": []
+    },
+    "significati": [
+      "Pugno"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 50,
+    "testo_libro": "buff{e} _s.m._ (lat. med. _buffam_) Pugno."
+  },
+  {
+    "id": "buffè",
+    "lemma": "buffè",
+    "grafia": "buffè",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "fr. _buffet_",
+      "da_voci": []
+    },
+    "significati": [
+      "Mobile cristalliera per sala da pranzo"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 50,
+    "testo_libro": "buffè _s.m._ (fr. _buffet_) Mobile cristalliera per sala da pranzo."
+  },
+  {
+    "id": "buffette",
+    "lemma": "buffette",
+    "grafia": "buffett{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "fr. _bouffe_",
+      "da_voci": []
+    },
+    "significati": [
+      "Piccolo tavolo rettangolare con tiretto centrale (mod.: _tavuloin{e}, tavul{e}nett{e}_) intorno al quale si riuniva tutta la famiglia per consumare il pranzo, prelevando il cibo da un unico grande piatto di terracotta"
+    ],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "forma_moderna",
+        "voce": "tavuloine, tavulenette",
+        "grafia": "tavuloin{e}, tavul{e}nett{e}"
+      }
+    ],
+    "pagina": 50,
+    "testo_libro": "buffett{e} _s.f._ (fr. _bouffe_) Piccolo tavolo rettangolare con tiretto centrale (mod.: _tavuloin{e}, tavul{e}nett{e}_) intorno al quale si riuniva tutta la famiglia per consumare il pranzo, prelevando il cibo da un unico grande piatto di terracotta."
+  },
+  {
+    "id": "buffettoune",
+    "lemma": "buffettoune",
+    "grafia": "buff{e}ttoun{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "accr. di _buff{e}_",
+      "da_voci": [
+        "buffe"
+      ]
+    },
+    "significati": [
+      "Cazzottone"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 50,
+    "testo_libro": "buff{e}ttoun{e} _s.m._ (accr. di _buff{e}_) Cazzottone."
+  },
+  {
+    "id": "buggije",
+    "lemma": "buggije",
+    "grafia": "buggij{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "da Bugia, città dell’Africa Settentrionale",
+      "da_voci": []
+    },
+    "significati": [
+      "Portacandela con piattino munito di manico"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 50,
+    "testo_libro": "buggij{e} _s.f._ (da Bugia, città dell’Africa Settentrionale) Portacandela con piattino munito di manico."
+  },
+  {
+    "id": "bugliazze",
+    "lemma": "bugliazze",
+    "grafia": "bugliazz{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "accr. di _bugli{e}_",
+      "da_voci": [
+        "buglie"
+      ]
+    },
+    "significati": [
+      "Donnaccia"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 50,
+    "testo_libro": "bugliazz{e} _s.f._ (accr. di _bugli{e}_) Donnaccia."
+  },
+  {
+    "id": "buglie-1",
+    "lemma": "buglie",
+    "grafia": "bugli{e}",
+    "omografo": 1,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "lat. _bugliam_",
+      "da_voci": []
+    },
+    "significati": [
+      "Prostituta"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 50,
+    "testo_libro": "bugli{e}^1 _s.f._ (lat. _bugliam_) Prostituta."
+  },
+  {
+    "id": "buglie-2",
+    "lemma": "buglie",
+    "grafia": "bugli{e}",
+    "omografo": 2,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "sp. _bulla_",
+      "da_voci": []
+    },
+    "significati": [
+      "Contesa fra donne",
+      "Trambusto fra prostitute"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 50,
+    "testo_libro": "bugli{e}^2 _s.f._ (sp. _bulla_) Contesa fra donne; Trambusto fra prostitute."
+  },
+  {
+    "id": "bulle-1",
+    "lemma": "bulle",
+    "grafia": "bull{e}",
+    "omografo": 1,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _bullire_",
+      "da_voci": []
+    },
+    "significati": [
+      "Bollitura"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 50,
+    "testo_libro": "bull{e}^1 _s.m._ (lat. _bullire_) Bollitura."
+  },
+  {
+    "id": "bulle-2",
+    "lemma": "bulle",
+    "grafia": "bull{e}",
+    "omografo": 2,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _bullare_",
+      "da_voci": []
+    },
+    "significati": [
+      "Bollo, timbro, sigillo"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 50,
+    "testo_libro": "bull{e}^2 _s.m._ (lat. _bullare_) Bollo, timbro, sigillo."
+  },
+  {
+    "id": "bullette",
+    "lemma": "bullette",
+    "grafia": "bullett{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "lat. _bullam_",
+      "da_voci": []
+    },
+    "significati": [
+      "Modulo di versamento di una somma",
+      "Ricevuta staccata da blocchetto a madre e figlia o a ricalco"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 50,
+    "testo_libro": "bullett{e} _s.f._ (lat. _bullam_) Modulo di versamento di una somma; Ricevuta staccata da blocchetto a madre e figlia o a ricalco."
+  },
+  {
+    "id": "bullije",
+    "lemma": "bullije",
+    "grafia": "bullij{e}",
+    "omografo": null,
+    "categoria": "v.",
+    "etimologia": {
+      "testo": "lat. _bullire_",
+      "da_voci": []
+    },
+    "significati": [
+      "Bollire"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 50,
+    "testo_libro": "bullij{e} _v._ (lat. _bullire_) Bollire."
+  },
+  {
+    "id": "bumbardoine",
+    "lemma": "bumbardoine",
+    "grafia": "bumbardoin{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "fr. _bombarde_",
+      "da_voci": []
+    },
+    "significati": [
+      "Bombardino"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 50,
+    "testo_libro": "bumbardoin{e} _s.m._ (fr. _bombarde_) Bombardino."
+  },
+  {
+    "id": "bumbardoune",
+    "lemma": "bumbardoune",
+    "grafia": "bumbardoun{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": null,
+    "significati": [
+      "Bombardone"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 50,
+    "testo_libro": "bumbardoun{e} _s.m._ Bombardone."
+  },
+  {
+    "id": "bumbesce",
+    "lemma": "bumbesce",
+    "grafia": "bumbesc{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "fr. _bombeche_",
+      "da_voci": []
+    },
+    "significati": [
+      "Piattello di candeliere dove gocciola la cera"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 50,
+    "testo_libro": "bumbesc{e} _s.m._ (fr. _bombeche_) Piattello di candeliere dove gocciola la cera."
+  },
+  {
+    "id": "bunaredde",
+    "lemma": "bunaredde",
+    "grafia": "bunaredd{e}",
+    "omografo": null,
+    "categoria": "f.",
+    "etimologia": null,
+    "significati": [],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "femminile",
+        "voce": "bunaridde",
+        "grafia": "bunaridd{e}"
+      }
+    ],
+    "pagina": 50,
+    "testo_libro": "bunaredd{e} _f._ di _bunaridd{e}_."
+  },
+  {
+    "id": "bunaridde",
+    "lemma": "bunaridde",
+    "grafia": "bunaridd{e}",
+    "omografo": null,
+    "categoria": "agg.",
+    "etimologia": {
+      "testo": "da _bun{e}_",
+      "da_voci": [
+        "bune"
+      ]
+    },
+    "significati": [
+      "Buonino, benino",
+      "Un po’ di tempo"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "espressione",
+        "dialetto": "_Da quann’{e}j{e} ca no ’u v{e}id{e}? Da bunaridd{e}_",
+        "italiano": null
+      }
+    ],
+    "rimandi": [],
+    "pagina": 50,
+    "testo_libro": "bunaridd{e} _agg._ (da _bun{e}_) Buonino, benino; Un po’ di tempo || _Da quann’{e}j{e} ca no ’u v{e}id{e}? Da bunaridd{e}_."
+  },
+  {
+    "id": "bunazze",
+    "lemma": "bunazze",
+    "grafia": "bunazz{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "accr. di _bon{e}_",
+      "da_voci": [
+        "bone"
+      ]
+    },
+    "significati": [
+      "Donna formosa e attraente, maggiorata fisica"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 50,
+    "testo_libro": "bunazz{e} _s.f._ (accr. di _bon{e}_) Donna formosa e attraente, maggiorata fisica."
+  },
+  {
+    "id": "bune",
+    "lemma": "bune",
+    "grafia": "bun{e}",
+    "omografo": null,
+    "categoria": "agg.",
+    "etimologia": {
+      "testo": "lat. _bonum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Buono, efficace, adatto"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 50,
+    "testo_libro": "bun{e} _agg._ (lat. _bonum_) Buono, efficace, adatto."
+  },
+  {
+    "id": "bune-escl",
+    "lemma": "bune!",
+    "grafia": "bun{e}!",
+    "omografo": null,
+    "categoria": "escl.",
+    "etimologia": null,
+    "significati": [
+      "Bene!, ben fatto!"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 50,
+    "testo_libro": "bun{e}! _escl._ Bene!, ben fatto!"
+  },
+  {
+    "id": "bune-a-ninde",
+    "lemma": "bune a ninde",
+    "grafia": "bun{e} a nind{e}",
+    "omografo": null,
+    "categoria": "loc.",
+    "etimologia": null,
+    "significati": [
+      "Inetto, buono a nulla"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 50,
+    "testo_libro": "bun{e} a nind{e} _loc._ Inetto, buono a nulla."
+  },
+  {
+    "id": "bunefechè",
+    "lemma": "bunefechè",
+    "grafia": "bun{e}f{e}chè",
+    "omografo": null,
+    "categoria": "v.",
+    "etimologia": {
+      "testo": "lat. _bonum_+_facere_",
+      "da_voci": []
+    },
+    "significati": [
+      "Bonificare il terreno"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 50,
+    "testo_libro": "bun{e}f{e}chè _v._ (lat. _bonum_+_facere_) Bonificare il terreno."
+  },
+  {
+    "id": "bunefecoite",
+    "lemma": "bunefecoite",
+    "grafia": "bun{e}f{e}coit{e}",
+    "omografo": null,
+    "categoria": "agg.",
+    "etimologia": {
+      "testo": "da _bun{e}f{e}chè_",
+      "da_voci": [
+        "bunefechè"
+      ]
+    },
+    "significati": [
+      "Bonificato"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 50,
+    "testo_libro": "bun{e}f{e}coit{e} _agg._ (da _bun{e}f{e}chè_) Bonificato."
+  },
+  {
+    "id": "bune-pòpele",
+    "lemma": "bune pòpele",
+    "grafia": "bun{e} pòp{e}l{e}",
+    "omografo": null,
+    "categoria": "loc.",
+    "etimologia": {
+      "testo": "letter.: buon popolo",
+      "da_voci": []
+    },
+    "significati": [
+      "Buona nomea, stima di cui si gode, apprezzamento"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 50,
+    "testo_libro": "bun{e} pòp{e}l{e} _loc._ (letter.: buon popolo) Buona nomea, stima di cui si gode, apprezzamento."
+  },
+  {
+    "id": "burdelle",
+    "lemma": "burdelle",
+    "grafia": "burdell{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "afr. _bordel_",
+      "da_voci": []
+    },
+    "significati": [
+      "Postribolo",
+      "Caos"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 50,
+    "testo_libro": "burdell{e} _s.m._ (afr. _bordel_) Postribolo; Caos."
+  },
+  {
+    "id": "burette",
+    "lemma": "burette",
+    "grafia": "burett{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "fr. _burette_",
+      "da_voci": []
+    },
+    "significati": [
+      "Bottiglia di vetro da cinque litri, a volte impagliata"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 50,
+    "testo_libro": "burett{e} _s.m._ (fr. _burette_) Bottiglia di vetro da cinque litri, a volte impagliata."
+  },
+  {
+    "id": "burracce",
+    "lemma": "burracce",
+    "grafia": "burracc{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "sp. _borracha_",
+      "da_voci": []
+    },
+    "significati": [
+      "Borraccia, fiaschetta militare in alluminio"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 50,
+    "testo_libro": "burracc{e} _s.f._ (sp. _borracha_) Borraccia, fiaschetta militare in alluminio."
+  },
+  {
+    "id": "burrazze",
+    "lemma": "burrazze",
+    "grafia": "burrazz{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "sp. _borron_",
+      "da_voci": []
+    },
+    "significati": [
+      "Asfodelo (pianta graminacea perenne)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 50,
+    "testo_libro": "burrazz{e} _s.f._ (sp. _borron_) Asfodelo (pianta graminacea perenne)."
+  },
+  {
+    "id": "busciarde",
+    "lemma": "busciarde",
+    "grafia": "busciard{e}",
+    "omografo": null,
+    "categoria": "agg. e s.m.",
+    "etimologia": {
+      "testo": "da _buscij{e}_",
+      "da_voci": [
+        "buscije"
+      ]
+    },
+    "significati": [
+      "Bugiardo, menzognero"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "proverbio",
+        "dialetto": "_’U busciard{e} ò t{e}n{e}j{e} bona m{e}mori{e}_",
+        "italiano": null
+      },
+      {
+        "tipo": "proverbio",
+        "dialetto": "_’U busciard{e}, pour{e} quann{e} d{e}ic{e} la v{e}r{e}tà, n{e}scioun{e} ’u cr{e}d{e}_",
+        "italiano": null
+      }
+    ],
+    "rimandi": [],
+    "pagina": 50,
+    "testo_libro": "busciard{e} _agg._ e _s.m._ (da _buscij{e}_) Bugiardo, menzognero || _prov.: ’U busciard{e} ò t{e}n{e}j{e} bona m{e}mori{e}; ’U busciard{e}, pour{e} quann{e} d{e}ic{e} la v{e}r{e}tà, n{e}scioun{e} ’u cr{e}d{e}_."
+  },
+  {
+    "id": "buscije",
+    "lemma": "buscije",
+    "grafia": "buscij{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "prov. _bauzia_",
+      "da_voci": []
+    },
+    "significati": [
+      "Bugia, menzogna"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "espressione",
+        "dialetto": "_Di’ buscij{e}!_",
+        "italiano": "non ci credi?, di’ “bugia” e ti faccio vedere cosa son capace di fare"
+      },
+      {
+        "tipo": "proverbio",
+        "dialetto": "_La buscij{e} vè ’nnand{e} e la v{e}r{e}tà li ve appirs{e}_",
+        "italiano": null
+      }
+    ],
+    "rimandi": [],
+    "pagina": 51,
+    "testo_libro": "buscij{e} _s.f._ (prov. _bauzia_) Bugia, menzogna || _Di’ buscij{e}!_: non ci credi?, di’ “bugia” e ti faccio vedere cosa son capace di fare || _prov.: La buscij{e} vè ’nnand{e} e la v{e}r{e}tà li ve appirs{e}_."
+  },
+  {
+    "id": "busille",
+    "lemma": "busille",
+    "grafia": "busill{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _busillis_",
+      "da_voci": []
+    },
+    "significati": [
+      "Difficoltà"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 51,
+    "testo_libro": "busill{e} _s.m._ (lat. _busillis_) Difficoltà."
+  },
+  {
+    "id": "busse",
+    "lemma": "busse",
+    "grafia": "buss{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "nap. _busso_",
+      "da_voci": []
+    },
+    "significati": [
+      "Il tre oppure il due, delle carte napoletane, nel gioco del tressette"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "espressione",
+        "dialetto": "_Chi cerch{e} ’u buss{e}, vol{e} la megghi{e}_",
+        "italiano": "chi “bussa” a tressette (se possiede il tre) chiede che il compagno gli passi l’asso, il due, e comunque la carta migliore nella speranza che – in caso negativo – sia l’avversario a “calare” tale carta per liberargli il gioco"
+      }
+    ],
+    "rimandi": [],
+    "pagina": 51,
+    "testo_libro": "buss{e} _s.m._ (nap. _busso_) Il tre oppure il due, delle carte napoletane, nel gioco del tressette || _Chi cerch{e} ’u buss{e}, vol{e} la megghi{e}:_ chi “bussa” a tressette (se possiede il tre) chiede che il compagno gli passi l’asso, il due, e comunque la carta migliore nella speranza che – in caso negativo – sia l’avversario a “calare” tale carta per liberargli il gioco."
+  },
+  {
+    "id": "butte",
+    "lemma": "butte",
+    "grafia": "butt{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "fr. _bouter_",
+      "da_voci": []
+    },
+    "significati": [
+      "Sbocco, getto (quasi sempre di sangue), emottisi",
+      "Spinta, urtone",
+      "Asse della ruota di un veicolo"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 51,
+    "testo_libro": "butt{e} _s.m._ (fr. _bouter_) Sbocco, getto (quasi sempre di sangue), emottisi; Spinta, urtone; Asse della ruota di un veicolo."
+  },
+  {
+    "id": "butteglioune",
+    "lemma": "butteglioune",
+    "grafia": "butt{e}glioun{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "accr. di _buttigli{e}_",
+      "da_voci": [
+        "buttiglie"
+      ]
+    },
+    "significati": [
+      "Bottiglione"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 51,
+    "testo_libro": "butt{e}glioun{e} _s.m._ (accr. di _buttigli{e}_) Bottiglione."
+  },
+  {
+    "id": "buttegliozze",
+    "lemma": "buttegliozze",
+    "grafia": "butt{e}gliozz{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "dim. di _buttigli{e}_",
+      "da_voci": [
+        "buttiglie"
+      ]
+    },
+    "significati": [
+      "Bottiglina"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 51,
+    "testo_libro": "butt{e}gliozz{e} _s.f._ (dim. di _buttigli{e}_) Bottiglina."
+  },
+  {
+    "id": "buttiglie",
+    "lemma": "buttiglie",
+    "grafia": "buttigli{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "sp. _botilla_",
+      "da_voci": []
+    },
+    "significati": [
+      "Bottiglia"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 51,
+    "testo_libro": "buttigli{e} _s.f._ (sp. _botilla_) Bottiglia."
+  },
+  {
+    "id": "buve-dandune",
+    "lemma": "Buve d’Andune",
+    "grafia": "Buv{e} d’Andun{e}",
+    "omografo": null,
+    "categoria": "n.pr.",
+    "etimologia": null,
+    "significati": [
+      "Buovo d’Antona (personaggio de _I Reali di Francia_ di Andrea da Barberino, da cui venivano tratti i testi per il teatro delle marionette)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 51,
+    "testo_libro": "Buv{e} d’Andun{e} _n.pr._ Buovo d’Antona (personaggio de _I Reali di Francia_ di Andrea da Barberino, da cui venivano tratti i testi per il teatro delle marionette)."
+  },
+  {
+    "id": "buvenoise",
+    "lemma": "buvenoise",
+    "grafia": "buv{e}nois{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _Buvoin{e}_",
+      "da_voci": [
+        "Buvoine"
+      ]
+    },
+    "significati": [
+      "Bovinese"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 51,
+    "testo_libro": "buv{e}nois{e} _s.m._ (da _Buvoin{e}_) Bovinese."
+  },
+  {
+    "id": "buvescioute",
+    "lemma": "’buvescioute",
+    "grafia": "’buv{e}sciout{e}",
+    "omografo": null,
+    "categoria": null,
+    "etimologia": null,
+    "significati": [],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "vedi",
+        "voce": "abbuvescioute",
+        "grafia": "abbuv{e}sciout{e}"
+      }
+    ],
+    "pagina": 51,
+    "testo_libro": "’buv{e}sciout{e} v. _abbuv{e}sciout{e}_."
+  },
+  {
+    "id": "buvoine",
+    "lemma": "Buvoine",
+    "grafia": "Buvoin{e}",
+    "omografo": null,
+    "categoria": "n.pr.",
+    "etimologia": null,
+    "significati": [
+      "Bovino"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 51,
+    "testo_libro": "Buvoin{e} _n.pr._ Bovino."
+  },
+  {
+    "id": "buzzarà",
+    "lemma": "buzzarà!",
+    "grafia": "buzzarà!",
+    "omografo": null,
+    "categoria": "escl.",
+    "etimologia": {
+      "testo": "ar. _busra_",
+      "da_voci": []
+    },
+    "significati": [
+      "Va’ a farti benedire!"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 51,
+    "testo_libro": "buzzarà! _escl._ (ar. _busra_) Va’ a farti benedire!"
+  },
+  {
+    "id": "buzzararde",
+    "lemma": "buzzararde!",
+    "grafia": "buzzarard{e}!",
+    "omografo": null,
+    "categoria": "escl.",
+    "etimologia": {
+      "testo": "da _puzza_+_gard{e}_",
+      "da_voci": [
+        "puzza",
+        "garde"
+      ]
+    },
+    "significati": [
+      "Che tu possa ardere all’inferno!"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 51,
+    "testo_libro": "buzzarard{e}! _escl._ (da _puzza_+_gard{e}_) Che tu possa ardere all’inferno!"
+  },
+  {
+    "id": "buzzarè",
+    "lemma": "buzzarè",
+    "grafia": "buzzarè",
+    "omografo": null,
+    "categoria": "v.",
+    "etimologia": null,
+    "significati": [
+      "Imbrogliare, truffare"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 51,
+    "testo_libro": "buzzarè _v._ Imbrogliare, truffare."
+  },
+  {
+    "id": "buzzaroite",
+    "lemma": "buzzaroite",
+    "grafia": "buzzaroit{e}",
+    "omografo": null,
+    "categoria": "agg.",
+    "etimologia": {
+      "testo": "da _buzzarrè_",
+      "da_voci": [
+        "buzzarrè"
+      ]
+    },
+    "significati": [
+      "Imbrogliato"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 51,
+    "testo_libro": "buzzaroit{e} _agg._ (da _buzzarrè_) Imbrogliato."
+  }
+]

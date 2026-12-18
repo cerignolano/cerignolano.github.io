@@ -1,0 +1,1777 @@
+[
+  {
+    "id": "quaderno",
+    "lemma": "quaderno",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Quadern{e}",
+        "voce": "Quaderne",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "quaderne"
+        ]
+      },
+      {
+        "grafia": "quatern{e}",
+        "voce": "quaterne",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "quaterne"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 356,
+    "testo_libro": "quaderno _Quadern{e}, quatern{e}_."
+  },
+  {
+    "id": "quadrare",
+    "lemma": "quadrare",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Quadrè",
+        "voce": "Quadrè",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "quadre-1",
+          "quadre-2",
+          "quadrè"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 356,
+    "testo_libro": "quadrare _Quadrè_."
+  },
+  {
+    "id": "quadrato",
+    "lemma": "quadrato",
+    "nota": "agg.",
+    "traduzioni": [
+      {
+        "grafia": "Quadr{e}",
+        "voce": "Quadre",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "quadre-1",
+          "quadre-2",
+          "quadrè"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 356,
+    "testo_libro": "quadrato (agg.) _Quadr{e}_."
+  },
+  {
+    "id": "quadrella-di-imposta",
+    "lemma": "quadrella di imposta",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Tumbagn{e}",
+        "voce": "Tumbagne",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "tumbagne"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 356,
+    "testo_libro": "quadrella di imposta _Tumbagn{e}_."
+  },
+  {
+    "id": "quadretto",
+    "lemma": "quadretto",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Quadrett{e}",
+        "voce": "Quadrette",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "quadrette"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 356,
+    "testo_libro": "quadretto _Quadrett{e}_."
+  },
+  {
+    "id": "quadriglia",
+    "lemma": "quadriglia",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Quadrigli{e}",
+        "voce": "Quadriglie",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "quadriglie"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 356,
+    "testo_libro": "quadriglia _Quadrigli{e}_."
+  },
+  {
+    "id": "quadrivio",
+    "lemma": "quadrivio",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Cruc{e}vij{e}",
+        "voce": "Crucevije",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "crucevije"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 356,
+    "testo_libro": "quadrivio _Cruc{e}vij{e}_."
+  },
+  {
+    "id": "quadro",
+    "lemma": "quadro",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Quadr{e}",
+        "voce": "Quadre",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "quadre-1",
+          "quadre-2",
+          "quadrè"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 356,
+    "testo_libro": "quadro _Quadr{e}_."
+  },
+  {
+    "id": "quaggiù",
+    "lemma": "quaggiù",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Quebbasc{e}",
+        "voce": "Quebbasce",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "quebbasce"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 356,
+    "testo_libro": "quaggiù _Quebbasc{e}_."
+  },
+  {
+    "id": "quaglia",
+    "lemma": "quaglia",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Quagghi{e}",
+        "voce": "Quagghie",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "quagghie-1",
+          "quagghie-2",
+          "quagghiè-1",
+          "quagghiè-2",
+          "quagghiè-3"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 356,
+    "testo_libro": "quaglia _Quagghi{e}_."
+  },
+  {
+    "id": "quagliare",
+    "lemma": "quagliare",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Quagghiè",
+        "voce": "Quagghiè",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "quagghie-1",
+          "quagghie-2",
+          "quagghiè-1",
+          "quagghiè-2",
+          "quagghiè-3"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 356,
+    "testo_libro": "quagliare _Quagghiè_."
+  },
+  {
+    "id": "qualche",
+    "lemma": "qualche",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Cocche",
+        "voce": "Cocche",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "cocche-1",
+          "cocche-2"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 356,
+    "testo_libro": "qualche _Cocche_."
+  },
+  {
+    "id": "qualche-altro",
+    "lemma": "qualche altro",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Coccheout{e}",
+        "voce": "Coccheoute",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "coccheoute"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 356,
+    "testo_libro": "qualche altro _Coccheout{e}_."
+  },
+  {
+    "id": "qualcosa",
+    "lemma": "qualcosa",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Coccheccous{e}",
+        "voce": "Coccheccouse",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "coccheccouse"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 356,
+    "testo_libro": "qualcosa _Coccheccous{e}_."
+  },
+  {
+    "id": "qualcuno",
+    "lemma": "qualcuno",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Cocchegoun{e}",
+        "voce": "Cocchegoune",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "cocchegoune"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 356,
+    "testo_libro": "qualcuno _Cocchegoun{e}_."
+  },
+  {
+    "id": "quale",
+    "lemma": "quale",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Che",
+        "voce": "Che",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "che",
+          "che-pron-interr"
+        ]
+      },
+      {
+        "grafia": "quoil{e}",
+        "voce": "quoile",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "quoile"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 356,
+    "testo_libro": "quale _Che, quoil{e}_."
+  },
+  {
+    "id": "quale-sia",
+    "lemma": "quale sia",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Chessij{e}",
+        "voce": "Chessije",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "chessije"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 356,
+    "testo_libro": "quale sia _Chessij{e}_."
+  },
+  {
+    "id": "qualità",
+    "lemma": "qualità",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Pregg{e}",
+        "voce": "Pregge",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "pregge"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 356,
+    "testo_libro": "qualità _Pregg{e}_."
+  },
+  {
+    "id": "qualora",
+    "lemma": "qualora",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Pout{e} ca",
+        "voce": "Poute ca",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "poute-ca"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 356,
+    "testo_libro": "qualora _Pout{e} ca._"
+  },
+  {
+    "id": "qualsiasi",
+    "lemma": "qualsiasi",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Qualsij{e}",
+        "voce": "Qualsije",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "qualsije"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 356,
+    "testo_libro": "qualsiasi _Qualsij{e}_."
+  },
+  {
+    "id": "qualunque-sia",
+    "lemma": "qualunque sia",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Chess{e}r{e}sij{e}",
+        "voce": "Chesseresije",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "chesseresije"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 356,
+    "testo_libro": "qualunque sia _Chess{e}r{e}sij{e}_."
+  },
+  {
+    "id": "quandè",
+    "lemma": "quand’è",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Quannaj{e}",
+        "voce": "Quannaje",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "quannaje"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 356,
+    "testo_libro": "quand’è _Quannaj{e}_."
+  },
+  {
+    "id": "quando",
+    "lemma": "quando",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Moca",
+        "voce": "Moca",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "moca"
+        ]
+      },
+      {
+        "grafia": "quann{e}",
+        "voce": "quanne",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "quanne"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 356,
+    "testo_libro": "quando _Moca, quann{e}_."
+  },
+  {
+    "id": "quantità-di-cibo-per-uccelli-o-polli",
+    "lemma": "quantità di cibo per uccelli o polli",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "C{e}vatur{e}",
+        "voce": "Cevature",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "cevature"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 356,
+    "testo_libro": "quantità di cibo per uccelli o polli _C{e}vatur{e}_."
+  },
+  {
+    "id": "quantità-di-paglia",
+    "lemma": "quantità di paglia",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "P{e}nnait{e}",
+        "voce": "Pennaite",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "pennaite"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 356,
+    "testo_libro": "quantità di paglia _P{e}nnait{e}_."
+  },
+  {
+    "id": "quantità-enorme",
+    "lemma": "quantità enorme",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Cùf{e}n{e}",
+        "voce": "Cùfene",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "cùfene"
+        ]
+      },
+      {
+        "grafia": "v{e}t{e}peri{e}",
+        "voce": "veteperie",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "veteperie"
+        ]
+      },
+      {
+        "grafia": "zamm{e}in{e}",
+        "voce": "zammeine",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "zammeine"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 356,
+    "testo_libro": "quantità enorme _Cùf{e}n{e}, v{e}t{e}peri{e}, zamm{e}in{e}_."
+  },
+  {
+    "id": "quanto",
+    "lemma": "quanto",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Quand{e}",
+        "voce": "Quande",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "quande"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 356,
+    "testo_libro": "quanto _Quand{e}_."
+  },
+  {
+    "id": "quaranta",
+    "lemma": "quaranta",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Quarand{e}",
+        "voce": "Quarande",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "quarande"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 356,
+    "testo_libro": "quaranta _Quarand{e}_."
+  },
+  {
+    "id": "quarantena",
+    "lemma": "quarantena",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Quarandain{e}",
+        "voce": "Quarandaine",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "quarandaine"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 356,
+    "testo_libro": "quarantena _Quarandain{e}_."
+  },
+  {
+    "id": "quarantore",
+    "lemma": "Quarantore",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Quarandour{e}",
+        "voce": "Quarandoure",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "quarandoure"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 356,
+    "testo_libro": "Quarantore _Quarandour{e}_."
+  },
+  {
+    "id": "quaresima",
+    "lemma": "Quaresima",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Quarandain{e}",
+        "voce": "Quarandaine",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "quarandaine"
+        ]
+      },
+      {
+        "grafia": "Quarès{e}m{e}",
+        "voce": "Quarèseme",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "quarèseme"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 356,
+    "testo_libro": "Quaresima _Quarandain{e}, Quarès{e}m{e}_."
+  },
+  {
+    "id": "quarta-parte",
+    "lemma": "quarta parte",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Quart{e}",
+        "voce": "Quarte",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "quarte",
+          "quarte-1",
+          "quarte-2",
+          "quarte-3"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 356,
+    "testo_libro": "quarta parte _Quart{e}_."
+  },
+  {
+    "id": "quartiere",
+    "lemma": "quartiere",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Quartijr{e}",
+        "voce": "Quartijre",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "quartijre"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 356,
+    "testo_libro": "quartiere _Quartijr{e}_."
+  },
+  {
+    "id": "quarto",
+    "lemma": "quarto",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Quart{e}",
+        "voce": "Quarte",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "quarte",
+          "quarte-1",
+          "quarte-2",
+          "quarte-3"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 356,
+    "testo_libro": "quarto _Quart{e}_."
+  },
+  {
+    "id": "quarto-di-abito",
+    "lemma": "quarto di abito",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Quart{e}",
+        "voce": "Quarte",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "quarte",
+          "quarte-1",
+          "quarte-2",
+          "quarte-3"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 356,
+    "testo_libro": "quarto di abito _Quart{e}_."
+  },
+  {
+    "id": "quarto-di-chilo",
+    "lemma": "quarto di chilo",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Quart{e}",
+        "voce": "Quarte",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "quarte",
+          "quarte-1",
+          "quarte-2",
+          "quarte-3"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 356,
+    "testo_libro": "quarto di chilo _Quart{e}_."
+  },
+  {
+    "id": "quarto-ducale",
+    "lemma": "Quarto Ducale",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "’U Quart{e}",
+        "voce": "’U Quarte",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": []
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 356,
+    "testo_libro": "Quarto Ducale _’U Quart{e}_."
+  },
+  {
+    "id": "quasi",
+    "lemma": "quasi",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Quois{e}",
+        "voce": "Quoise",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "quoise"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 356,
+    "testo_libro": "quasi _Quois{e}_."
+  },
+  {
+    "id": "quasi-quasi",
+    "lemma": "quasi quasi",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Quois{e}-quois{e}",
+        "voce": "Quoise-quoise",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "quoise-quoise"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 356,
+    "testo_libro": "quasi quasi _Quois{e}-quois{e}_."
+  },
+  {
+    "id": "quassù",
+    "lemma": "quassù",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Quessop{e}",
+        "voce": "Quessope",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "quessope"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 356,
+    "testo_libro": "quassù _Quessop{e}_."
+  },
+  {
+    "id": "quaterna",
+    "lemma": "quaterna",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Quatern{e}",
+        "voce": "Quaterne",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "quaterne"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 356,
+    "testo_libro": "quaterna _Quatern{e}_."
+  },
+  {
+    "id": "quatto-quatto",
+    "lemma": "quatto quatto",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Uatt{e}-uatt{e}",
+        "voce": "Uatte-uatte",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "uatte-uatte"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 356,
+    "testo_libro": "quatto quatto _Uatt{e}-uatt{e}_."
+  },
+  {
+    "id": "quattordici",
+    "lemma": "quattordici",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Quattòd{e}c{e}",
+        "voce": "Quattòdece",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "quattòdece"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 356,
+    "testo_libro": "quattordici _Quattòd{e}c{e}_."
+  },
+  {
+    "id": "quattrini",
+    "lemma": "quattrini",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Argiann{e}",
+        "voce": "Argianne",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "argianne"
+        ]
+      },
+      {
+        "grafia": "i sold{e}",
+        "voce": "i solde",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": []
+      },
+      {
+        "grafia": "sc{e}nesk{e}",
+        "voce": "sceneske",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "sceneske"
+        ]
+      },
+      {
+        "grafia": "ternois{e}",
+        "voce": "ternoise",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "ternoise"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 356,
+    "testo_libro": "quattrini _Argiann{e}, i sold{e}, sc{e}nesk{e}, ternois{e}_."
+  },
+  {
+    "id": "quattrino",
+    "lemma": "quattrino",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Quatroin{e}",
+        "voce": "Quatroine",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "quatroine"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 356,
+    "testo_libro": "quattrino _Quatroin{e}_."
+  },
+  {
+    "id": "quattro",
+    "lemma": "quattro",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Quatt{e}",
+        "voce": "Quatte",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "quatte"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 356,
+    "testo_libro": "quattro _Quatt{e}_."
+  },
+  {
+    "id": "quattro-tempora",
+    "lemma": "Quattro Tempora",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Quatt{e}temb{e}",
+        "voce": "Quattetembe",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "quattetembe"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 356,
+    "testo_libro": "Quattro Tempora _Quatt{e}temb{e}_."
+  },
+  {
+    "id": "quelle-i",
+    "lemma": "quelle/i",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Chidd{e}",
+        "voce": "Chidde",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "chidde"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 356,
+    "testo_libro": "quelle/i _Chidd{e}_."
+  },
+  {
+    "id": "quello",
+    "lemma": "quello",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Quidd{e}",
+        "voce": "Quidde",
+        "omografo": null,
+        "nota": "f.: _quedd{e}_",
+        "forme": [
+          {
+            "tipo": "femminile",
+            "grafia": "quedd{e}",
+            "voce": "quedde"
+          }
+        ],
+        "id_voci": [
+          "quidde"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 356,
+    "testo_libro": "quello _Quidd{e}_ (f.: _quedd{e}_)."
+  },
+  {
+    "id": "querela",
+    "lemma": "querela",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Quarail{e}",
+        "voce": "Quaraile",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "quaraile"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 356,
+    "testo_libro": "querela _Quarail{e}_."
+  },
+  {
+    "id": "questanno",
+    "lemma": "quest’anno",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Aguann{e}",
+        "voce": "Aguanne",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "aguanne"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 356,
+    "testo_libro": "quest’anno _Aguann{e}_."
+  },
+  {
+    "id": "questione",
+    "lemma": "questione",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "L{e}it{e}",
+        "voce": "Leite",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "leite"
+        ]
+      },
+      {
+        "grafia": "opr{e}",
+        "voce": "opre",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "opre"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 356,
+    "testo_libro": "questione _L{e}it{e}, opr{e}_."
+  },
+  {
+    "id": "questo",
+    "lemma": "questo",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Quiss{e}",
+        "voce": "Quisse",
+        "omografo": null,
+        "nota": "f.: _quess{e}_",
+        "forme": [
+          {
+            "tipo": "femminile",
+            "grafia": "quess{e}",
+            "voce": "quesse"
+          }
+        ],
+        "id_voci": [
+          "quisse"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 356,
+    "testo_libro": "questo _Quiss{e}_ (f.: _quess{e}_)."
+  },
+  {
+    "id": "questo-e-quello",
+    "lemma": "questo e quello",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Chell{e} e chell{e}",
+        "voce": "Chelle e chelle",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "chelle-e-chelle"
+        ]
+      },
+      {
+        "grafia": "quiss{e} e quidd{e}",
+        "voce": "quisse e quidde",
+        "omografo": null,
+        "nota": "f.: _quess{e} e quedd{e}_",
+        "forme": [
+          {
+            "tipo": "femminile",
+            "grafia": "quess{e} e quedd{e}",
+            "voce": "quesse e quedde"
+          }
+        ],
+        "id_voci": []
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 356,
+    "testo_libro": "questo e quello _Chell{e} e chell{e}, quiss{e} e quidd{e}_ (f.: _quess{e} e quedd{e}_)."
+  },
+  {
+    "id": "questo-qui",
+    "lemma": "questo qui",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Quiss{e}què",
+        "voce": "Quissequè",
+        "omografo": null,
+        "nota": "f.: _quessaquè_",
+        "forme": [
+          {
+            "tipo": "femminile",
+            "grafia": "quessaquè",
+            "voce": "quessaquè"
+          }
+        ],
+        "id_voci": [
+          "quissequè"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 356,
+    "testo_libro": "questo qui _Quiss{e}què_ (f.: _quessaquè_)."
+  },
+  {
+    "id": "questua",
+    "lemma": "questua",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "L{e}mòs{e}n{e}",
+        "voce": "Lemòsene",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "lemòsene"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 356,
+    "testo_libro": "questua _L{e}mòs{e}n{e}_."
+  },
+  {
+    "id": "questua-per-una-messa-per-grazia-richiesta-o-ricevuta",
+    "lemma": "questua per una messa per grazia richiesta o ricevuta",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Messa pezzende",
+        "voce": "Messa pezzende",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "messa-pezzende"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 356,
+    "testo_libro": "questua per una messa per grazia richiesta o ricevuta _Messa pezzende_."
+  },
+  {
+    "id": "qui",
+    "lemma": "qui",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Què",
+        "voce": "Què",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "què"
+        ]
+      }
+    ],
+    "fraseologia": [
+      {
+        "italiano": "Di qui",
+        "dialetto": "_da què, da quessa vann{e}_"
+      },
+      {
+        "italiano": "Di qui e di là",
+        "dialetto": "_da què e daddè_"
+      },
+      {
+        "italiano": "Qui avanti",
+        "dialetto": "_quennand{e}_"
+      },
+      {
+        "italiano": "Qui dentro",
+        "dialetto": "_queghind{e}, queghindr{e}_"
+      },
+      {
+        "italiano": "Qui dietro",
+        "dialetto": "_querroit{e}_"
+      },
+      {
+        "italiano": "Qui in mezzo",
+        "dialetto": "_quemmizz{e}_"
+      },
+      {
+        "italiano": "Qui intorno",
+        "dialetto": "_quetturn{e}_"
+      },
+      {
+        "italiano": "Qui sopra",
+        "dialetto": "_quessop{e}_"
+      },
+      {
+        "italiano": "Qui sotto",
+        "dialetto": "_quessott{e}_"
+      }
+    ],
+    "rimandi": [],
+    "pagina": 356,
+    "testo_libro": "qui _Què_ || Di qui: _da què, da quessa vann{e};_ Di qui e di là: _da què e daddè;_ Qui avanti: _quennand{e};_ Qui dentro: _queghind{e}, queghindr{e};_ Qui dietro: _querroit{e};_ Qui in mezzo: _quemmizz{e};_ Qui intorno: _quetturn{e};_ Qui sopra: _quessop{e};_ Qui sotto: _quessott{e}_."
+  },
+  {
+    "id": "quietare",
+    "lemma": "quietare",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Accalamè",
+        "voce": "Accalamè",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "accalamè"
+        ]
+      },
+      {
+        "grafia": "acquiatè",
+        "voce": "acquiatè",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "acquiatè"
+        ]
+      },
+      {
+        "grafia": "calamè",
+        "voce": "calamè",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "calamè"
+        ]
+      },
+      {
+        "grafia": "quiatè",
+        "voce": "quiatè",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "quiatè"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 356,
+    "testo_libro": "quietare _Accalamè, acquiatè, calamè, quiatè_."
+  },
+  {
+    "id": "quiete",
+    "lemma": "quiete",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Quiait{e}",
+        "voce": "Quiaite",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "quiaite-1",
+          "quiaite-2"
+        ]
+      },
+      {
+        "grafia": "r{e}pus{e}",
+        "voce": "repuse",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "repuse",
+          "repuse-sm",
+          "repusè"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 356,
+    "testo_libro": "quiete _Quiait{e}, r{e}pus{e}_."
+  },
+  {
+    "id": "quieto",
+    "lemma": "quieto",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Quioit{e}",
+        "voce": "Quioite",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "quioite"
+        ]
+      },
+      {
+        "grafia": "sout{e}",
+        "voce": "soute",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "soute"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 356,
+    "testo_libro": "quieto _Quioit{e}, sout{e}_."
+  },
+  {
+    "id": "quindici",
+    "lemma": "quindici",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Quìn{e}c{e}",
+        "voce": "Quìnece",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "quìnece"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 357,
+    "testo_libro": "quindici _Quìn{e}c{e}_."
+  },
+  {
+    "id": "quindicina",
+    "lemma": "quindicina",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Qu{e}n{e}ciain{e}",
+        "voce": "Queneciaine",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": []
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 357,
+    "testo_libro": "quindicina _Qu{e}n{e}ciain{e}_."
+  },
+  {
+    "id": "quindicinalmente",
+    "lemma": "quindicinalmente",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Ogne quìn{e}c{e} jurn{e}",
+        "voce": "Ogne quìnece jurne",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": []
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 357,
+    "testo_libro": "quindicinalmente _Ogne quìn{e}c{e} jurn{e}_."
+  },
+  {
+    "id": "quintalaggio",
+    "lemma": "quintalaggio",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Qu{e}ndalagg{e}",
+        "voce": "Quendalagge",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "quendalagge"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 357,
+    "testo_libro": "quintalaggio _Qu{e}ndalagg{e}_."
+  },
+  {
+    "id": "quintale",
+    "lemma": "quintale",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Qu{e}ndoil{e}",
+        "voce": "Quendoile",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "quendoile"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 357,
+    "testo_libro": "quintale _Qu{e}ndoil{e}_."
+  },
+  {
+    "id": "quintiglio",
+    "lemma": "quintiglio",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Qu{e}ndigli{e}",
+        "voce": "Quendiglie",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "quendiglie"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 357,
+    "testo_libro": "quintiglio _Qu{e}ndigli{e}._"
+  },
+  {
+    "id": "quinto",
+    "lemma": "quinto",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Quind{e}",
+        "voce": "Quinde",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "quinde-1",
+          "quinde-2"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 357,
+    "testo_libro": "quinto _Quind{e}_."
+  },
+  {
+    "id": "quinto-di-chilo",
+    "lemma": "quinto di chilo",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Quind{e}",
+        "voce": "Quinde",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "quinde-1",
+          "quinde-2"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 357,
+    "testo_libro": "quinto di chilo _Quind{e}_."
+  },
+  {
+    "id": "quota-di-eredità",
+    "lemma": "quota di eredità",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "L{e}ggìtt{e}m{e}",
+        "voce": "Leggìtteme",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "leggìtteme-1",
+          "leggìtteme-2"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 357,
+    "testo_libro": "quota di eredità _L{e}ggìtt{e}m{e}_."
+  },
+  {
+    "id": "quotalizio",
+    "lemma": "quotalizio",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Quatalizzi{e}",
+        "voce": "Quatalizzie",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "quatalizzie"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 357,
+    "testo_libro": "quotalizio _Quatalizzi{e}_."
+  },
+  {
+    "id": "quotidianamente",
+    "lemma": "quotidianamente",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Jurn{e}-jurn{e}",
+        "voce": "Jurne-jurne",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "jurne-jurne"
+        ]
+      },
+      {
+        "grafia": "jurn{e} p{e} jurn{e}",
+        "voce": "jurne pe jurne",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": []
+      },
+      {
+        "grafia": "ogne jurn{e}",
+        "voce": "ogne jurne",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "ogne-jurne"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 357,
+    "testo_libro": "quotidianamente _Jurn{e}-jurn{e}, jurn{e} p{e} jurn{e}, ogne jurn{e}._"
+  }
+]

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% block titolo %}{{ NOME_SITO }}{% endblock %}</title>
+<meta name="description" content="{% block descrizione %}Il dizionario dialettale cerignolano di Luciano Antonellis: oltre 9.800 voci dialetto–italiano, la parte italiano–dialetto, proverbi e modi di dire.{% endblock %}">
+<script>
+  /* tema scelto dal visitatore (se c'è), applicato prima di disegnare la pagina */
+  try { var t = localStorage.getItem("tema"); if (t) document.documentElement.setAttribute("data-tema", t); } catch (e) {}
+</script>
+<link rel="stylesheet" href="{{ r }}statico/stile.css">
+<link rel="icon" href="{{ r }}statico/icona.svg" type="image/svg+xml">
+<script src="{{ r }}statico/sito.js" defer></script>
+</head>
+<body data-radice="{{ r }}">
+<a class="salta" href="#contenuto">Vai al contenuto</a>
+<header class="testata">
+  <div class="testata-riga">
+    <a class="marchio" href="{{ r or './' }}">Dizionario <span>dialettale cerignolano</span></a>
+    <button type="button" class="cambia-tema" id="cambia-tema" hidden></button>
+  </div>
+  <form class="cerca" action="{{ r }}cerca/" method="get" role="search">
+    <label for="q" class="nascosto">Cerca una parola, in dialetto o in italiano</label>
+    <div class="cerca-campo">
+      <input id="q" name="q" type="search" autocomplete="off" spellcheck="false"
+             placeholder="Cerca una parola…" role="combobox" aria-autocomplete="list"
+             aria-expanded="false" aria-controls="suggerimenti">
+      <button type="submit">Cerca</button>
+      <ul id="suggerimenti" class="suggerimenti" role="listbox" aria-label="Suggerimenti" hidden></ul>
+    </div>
+  </form>
+  <nav class="menu" aria-label="Sezioni">
+    <a href="{{ r }}dialetto/a/"{% if percorso.startswith('dialetto/') or percorso.startswith('voce/') %} aria-current="page"{% endif %}>Dialetto → italiano</a>
+    <a href="{{ r }}italiano/a/"{% if percorso.startswith('italiano/') %} aria-current="page"{% endif %}>Italiano → dialetto</a>
+    <a href="{{ r }}proverbi/"{% if percorso == 'proverbi/' %} aria-current="page"{% endif %}>Proverbi</a>
+    <a href="{{ r }}modi-di-dire/"{% if percorso == 'modi-di-dire/' %} aria-current="page"{% endif %}>Modi di dire</a>
+    <a href="{{ r }}argomenti/"{% if percorso.startswith('argomenti/') %} aria-current="page"{% endif %}>Per argomento</a>
+    <a href="{{ r }}come-si-legge/"{% if percorso == 'come-si-legge/' %} aria-current="page"{% endif %}>Come si legge</a>
+  </nav>
+</header>
+
+<main id="contenuto">
+{% block contenuto %}{% endblock %}
+</main>
+
+<footer class="piede">
+  <p class="legenda">Nelle parole dialettali la <span class="em">e</span> scritta più piccola è <b>muta</b>: non si pronuncia. <a href="{{ r }}come-si-legge/">Come si legge</a></p>
+  <p>Da: {{ OPERA }}.</p>
+  <nav aria-label="Il libro">
+    <a href="{{ r }}avvertenze/">Avvertenze</a> ·
+    <a href="{{ r }}abbreviazioni/">Abbreviazioni</a> ·
+    <a href="{{ r }}bibliografia/">Bibliografia</a> ·
+    <a href="{{ r }}crediti/">Crediti</a>
+  </nav>
+</footer>
+</body>
+</html>

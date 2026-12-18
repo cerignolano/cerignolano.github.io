@@ -1,0 +1,59 @@
+{% extends "base.html" %}
+{% block contenuto %}
+<section class="benvenuto">
+  <h1>Dizionario dialettale cerignolano</h1>
+  <p class="sottotitolo">etimologico e fraseologico · di Luciano Antonellis · 2ª edizione, 2010</p>
+  <p>{{ "{:,}".format(conteggi.voci).replace(",", ".") }} parole del dialetto di Cerignola con il loro significato,
+     l’origine e {{ "{:,}".format(conteggi.proverbi).replace(",", ".") }} proverbi; e la parte italiano → dialetto con
+     {{ "{:,}".format(conteggi.italiano).replace(",", ".") }} voci. Scrivi una parola nella casella in alto:
+     non servono accenti né apostrofi.</p>
+</section>
+
+<div class="del-giorno">
+{% if parola %}
+<section class="riquadro parola" aria-labelledby="titolo-parola">
+  <h2 id="titolo-parola">La parola del giorno</h2>
+  <div id="parola-del-giorno" aria-live="polite">
+    <p class="parola-grafia"><a href="{{ r }}{{ u_voce(parola.v.id) }}"><b>{{ parola.grafia }}</b>{% if parola.v.omografo %}<sup>{{ parola.v.omografo }}</sup>{% endif %}</a>
+      <span class="categoria">{{ parola.categoria }}</span></p>
+    <p class="parola-significato">{{ parola.breve }}</p>
+  </div>
+  <button type="button" class="altro" id="altra-parola" hidden>Un’altra parola</button>
+</section>
+{% endif %}
+
+{% if proverbio %}
+<section class="riquadro proverbio" aria-labelledby="titolo-proverbio">
+  <h2 id="titolo-proverbio">Il proverbio del giorno</h2>
+  <blockquote id="proverbio-del-giorno" aria-live="polite">
+    <p>{{ proverbio.testo }}</p>
+    <footer>dalla voce <a href="{{ r }}{{ u_voce(proverbio.voce.id) }}"><i>{{ base_html(proverbio.voce.grafia) }}</i></a></footer>
+  </blockquote>
+  <button type="button" class="altro" id="altro-proverbio" hidden>Un altro proverbio</button>
+</section>
+{% endif %}
+</div>
+
+<section aria-labelledby="titolo-dialetto">
+  <h2 id="titolo-dialetto">Dialetto → italiano</h2>
+  <nav class="alfabeto" aria-label="Lettere, dialetto → italiano">
+  {% for l in lettere_dialetto %}<a href="{{ r }}{{ u_lettera(l) }}">{{ l|upper }}</a>{% endfor %}
+  </nav>
+</section>
+
+<section aria-labelledby="titolo-italiano">
+  <h2 id="titolo-italiano">Italiano → dialetto</h2>
+  <nav class="alfabeto" aria-label="Lettere, italiano → dialetto">
+  {% for l in lettere_italiano %}<a href="{{ r }}{{ u_lettera_ita(l) }}">{{ l|upper }}</a>{% endfor %}
+  </nav>
+</section>
+
+<section class="schede">
+  <a class="scheda" href="{{ r }}proverbi/"><b>Proverbi</b><span>{{ conteggi.proverbi }} proverbi, con indovinelli, cantilene e scioglilingua</span></a>
+  <a class="scheda" href="{{ r }}modi-di-dire/"><b>Modi di dire</b><span>{{ "{:,}".format(conteggi.espressioni).replace(",", ".") }} espressioni con la loro spiegazione</span></a>
+  <a class="scheda" href="{{ r }}argomenti/"><b>Parole per argomento</b><span>{{ conteggi.temi }} gruppi: abbigliamento, mestieri, cucina…</span></a>
+  <a class="scheda" href="{{ r }}poesia/"><b>U matremonie alla ceregnulaine</b><span>la poesia di Rocco Nardiello, con la traduzione a fronte</span></a>
+  <a class="scheda" href="{{ r }}illustrazioni/"><b>Antichi mestieri</b><span>le illustrazioni di Pasquale Bufano</span></a>
+  <a class="scheda" href="{{ r }}come-si-legge/"><b>Come si legge</b><span>la grafia del dialetto e la <span class="em">e</span> muta</span></a>
+</section>
+{% endblock %}

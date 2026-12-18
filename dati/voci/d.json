@@ -1,0 +1,4248 @@
+[
+  {
+    "id": "da",
+    "lemma": "da",
+    "grafia": "da",
+    "omografo": null,
+    "categoria": "prep.",
+    "etimologia": null,
+    "significati": [
+      "A, da (pur esprimendo allontanamento, separazione, origine, provenienza, dipendenza, ecc., assume talvolta funzione contraria: termine, moto a luogo, fine, confacenza)"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "espressione",
+        "dialetto": "_Vè da quidd{e}_",
+        "italiano": "va’ da quello"
+      },
+      {
+        "tipo": "espressione",
+        "dialetto": "_S’ò v{e}stout{e} da fèm{e}n{e}_",
+        "italiano": "si è vestito come una donna"
+      }
+    ],
+    "rimandi": [],
+    "pagina": 88,
+    "testo_libro": "da _prep._ A, da (pur esprimendo allontanamento, separazione, origine, provenienza, dipendenza, ecc., assume talvolta funzione contraria: termine, moto a luogo, fine, confacenza) || _Vè da quidd{e}:_ va’ da quello; _S’ò v{e}stout{e} da fèm{e}n{e}:_ si è vestito come una donna."
+  },
+  {
+    "id": "dabbiffe-e-dabbaffe",
+    "lemma": "dabbiffe e dabbaffe",
+    "grafia": "dabbiff{e} e dabbaff{e}",
+    "omografo": null,
+    "categoria": "loc.",
+    "etimologia": {
+      "testo": "var. di _tabbicch{e} e tabbacch{e}_",
+      "da_voci": []
+    },
+    "significati": [
+      "Doppio gioco"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 88,
+    "testo_libro": "dabbiff{e} e dabbaff{e} _loc._ (var. di _tabbicch{e} e tabbacch{e}_) Doppio gioco."
+  },
+  {
+    "id": "daccè",
+    "lemma": "daccè",
+    "grafia": "daccè",
+    "omografo": null,
+    "categoria": null,
+    "etimologia": null,
+    "significati": [],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "vedi",
+        "voce": "adaccè",
+        "grafia": "adaccè"
+      }
+    ],
+    "pagina": 88,
+    "testo_libro": "daccè v. _adaccè._"
+  },
+  {
+    "id": "dacchè",
+    "lemma": "dacchè",
+    "grafia": "dacchè",
+    "omografo": null,
+    "categoria": "cong.",
+    "etimologia": null,
+    "significati": [
+      "Dal momento che"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 88,
+    "testo_libro": "dacchè _cong._ Dal momento che."
+  },
+  {
+    "id": "daccialarde",
+    "lemma": "daccialarde",
+    "grafia": "daccialard{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _daccè_+_lard{e}_",
+      "da_voci": [
+        "daccè",
+        "larde"
+      ]
+    },
+    "significati": [
+      "Tagliere, piano di legno per battere il lardo"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 88,
+    "testo_libro": "daccialard{e} _s.m._ (da _daccè_+_lard{e}_) Tagliere, piano di legno per battere il lardo."
+  },
+  {
+    "id": "da-coipe",
+    "lemma": "da coipe",
+    "grafia": "da coip{e}",
+    "omografo": null,
+    "categoria": "loc.",
+    "etimologia": null,
+    "significati": [
+      "Dalla parte del capo (specie riferito al letto)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 88,
+    "testo_libro": "da coip{e} _loc._ Dalla parte del capo (specie riferito al letto)."
+  },
+  {
+    "id": "daddè",
+    "lemma": "daddè",
+    "grafia": "daddè",
+    "omografo": null,
+    "categoria": "avv.",
+    "etimologia": null,
+    "significati": [
+      "Di là"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 88,
+    "testo_libro": "daddè _avv._ Di là."
+  },
+  {
+    "id": "daddò",
+    "lemma": "daddò",
+    "grafia": "daddò",
+    "omografo": null,
+    "categoria": "avv.",
+    "etimologia": null,
+    "significati": [
+      "Donde, da dove"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "espressione",
+        "dialetto": "_Daddò vijn{e}, sò c{e}podd{e}_",
+        "italiano": "dare o ricevere botte da orbi"
+      }
+    ],
+    "rimandi": [],
+    "pagina": 88,
+    "testo_libro": "daddò _avv._ Donde, da dove || _Daddò vijn{e}, sò c{e}podd{e}:_ dare o ricevere botte da orbi."
+  },
+  {
+    "id": "daddoue",
+    "lemma": "daddoue",
+    "grafia": "daddou{e}",
+    "omografo": null,
+    "categoria": "avv.",
+    "etimologia": null,
+    "significati": [
+      "Donde, da dove"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 88,
+    "testo_libro": "daddou{e} _avv._ Donde, da dove."
+  },
+  {
+    "id": "da-foure",
+    "lemma": "da foure",
+    "grafia": "da four{e}",
+    "omografo": null,
+    "categoria": "loc.",
+    "etimologia": null,
+    "significati": [
+      "Esternamente, di fuori, in fuori"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "proverbio",
+        "dialetto": "_Sold{e} e ucchi{e} ’na volt{e} assout{e} da four{e}, non tràs{e}n{e} chiù_",
+        "italiano": null
+      }
+    ],
+    "rimandi": [],
+    "pagina": 88,
+    "testo_libro": "da four{e} _loc._ Esternamente, di fuori, in fuori || _prov.: Sold{e} e ucchi{e} ’na volt{e} assout{e} da four{e}, non tràs{e}n{e} chiù._"
+  },
+  {
+    "id": "da-ghinde",
+    "lemma": "da ghinde",
+    "grafia": "da ghind{e}",
+    "omografo": null,
+    "categoria": "avv. e loc.",
+    "etimologia": null,
+    "significati": [
+      "Internamente, da dentro"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 88,
+    "testo_libro": "da ghind{e} _avv. e loc._ Internamente, da dentro."
+  },
+  {
+    "id": "da-ghinde-e-da-foure",
+    "lemma": "da ghinde e da foure",
+    "grafia": "da ghind{e} e da four{e}",
+    "omografo": null,
+    "categoria": "loc.",
+    "etimologia": null,
+    "significati": [
+      "Da dentro e da fuori, internamente ed esternamente"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 88,
+    "testo_libro": "da ghind{e} e da four{e} _loc._ Da dentro e da fuori, internamente ed esternamente"
+  },
+  {
+    "id": "da-ghindre",
+    "lemma": "da ghindre",
+    "grafia": "da ghindr{e}",
+    "omografo": null,
+    "categoria": null,
+    "etimologia": null,
+    "significati": [],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "vedi",
+        "voce": "da ghinde",
+        "grafia": "da ghind{e}"
+      }
+    ],
+    "pagina": 88,
+    "testo_libro": "da ghindr{e} v. _da ghind{e}._"
+  },
+  {
+    "id": "da-i",
+    "lemma": "da i",
+    "grafia": "da i",
+    "omografo": null,
+    "categoria": "prep. art.",
+    "etimologia": null,
+    "significati": [
+      "Dagli, dai, dalle"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 88,
+    "testo_libro": "da i _prep. art._ Dagli, dai, dalle."
+  },
+  {
+    "id": "da-la",
+    "lemma": "da la",
+    "grafia": "da la",
+    "omografo": null,
+    "categoria": "prep. art.",
+    "etimologia": null,
+    "significati": [
+      "Dalla"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 88,
+    "testo_libro": "da la _prep. art._ Dalla."
+  },
+  {
+    "id": "dalle",
+    "lemma": "dalle!",
+    "grafia": "dall{e}!",
+    "omografo": null,
+    "categoria": "v.",
+    "etimologia": {
+      "testo": "voce del _v. dè_",
+      "da_voci": []
+    },
+    "significati": [
+      "Dagli! (interiezione rivolta a chi insiste con una stessa richiesta)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 88,
+    "testo_libro": "dall{e}! _v._ (voce del _v. dè_) Dagli! (interiezione rivolta a chi insiste con una stessa richiesta)."
+  },
+  {
+    "id": "dameggiaine",
+    "lemma": "dameggiaine",
+    "grafia": "dam{e}ggiain{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "fr. _damejanne_",
+      "da_voci": []
+    },
+    "significati": [
+      "Damigiana, grosso fiasco di vetro dal collo corto, rivestito di vimini, per conservare e trasportare liquidi (dim.: _dam{e}ggianedd{e}_)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 88,
+    "testo_libro": "dam{e}ggiain{e} _s.f._ (fr. _damejanne_) Damigiana, grosso fiasco di vetro dal collo corto, rivestito di vimini, per conservare e trasportare liquidi (dim.: _dam{e}ggianedd{e}_)."
+  },
+  {
+    "id": "dammagge",
+    "lemma": "dammagge",
+    "grafia": "dammagg{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "fr. ant. _damage_",
+      "da_voci": []
+    },
+    "significati": [
+      "Danno, rovina"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "proverbio",
+        "dialetto": "_Cunzigli{e} d{e} vulp{e}, dammagg{e} d{e} gadd{e}in{e}_",
+        "italiano": null
+      }
+    ],
+    "rimandi": [],
+    "pagina": 88,
+    "testo_libro": "dammagg{e} _s.m._ (fr. ant. _damage_) Danno, rovina || _prov.: Cunzigli{e} d{e} vulp{e}, dammagg{e} d{e} gadd{e}in{e}_."
+  },
+  {
+    "id": "da-nnande",
+    "lemma": "da ’nnande",
+    "grafia": "da ’nnand{e}",
+    "omografo": null,
+    "categoria": "avv.",
+    "etimologia": null,
+    "significati": [
+      "Davanti, avanti"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "proverbio",
+        "dialetto": "_Da ’nnand{e} t’allìsc{e}n{e} e da roit{e} t{e} pìsc{e}n{e}_",
+        "italiano": null
+      }
+    ],
+    "rimandi": [],
+    "pagina": 88,
+    "testo_libro": "da ’nnand{e} _avv._ Davanti, avanti || _prov.: Da ’nnand{e} t’allìsc{e}n{e} e da roit{e} t{e} pìsc{e}n{e}._"
+  },
+  {
+    "id": "da-nnande-e-da-roite",
+    "lemma": "da ’nnande e da roite",
+    "grafia": "da ’nnand{e} e da roit{e}",
+    "omografo": null,
+    "categoria": "loc.",
+    "etimologia": null,
+    "significati": [
+      "Davanti e da dietro",
+      "Doppio gioco"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 88,
+    "testo_libro": "da ’nnand{e} e da roit{e} _loc._ Davanti e da dietro; Doppio gioco."
+  },
+  {
+    "id": "dannè",
+    "lemma": "dannè",
+    "grafia": "dannè",
+    "omografo": null,
+    "categoria": "v.",
+    "etimologia": {
+      "testo": "lat. _damnare_",
+      "da_voci": []
+    },
+    "significati": [
+      "Dannare, dannarsi"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 88,
+    "testo_libro": "dannè _v._ (lat. _damnare_) Dannare, dannarsi."
+  },
+  {
+    "id": "dannoite",
+    "lemma": "dannoite",
+    "grafia": "dannoit{e}",
+    "omografo": null,
+    "categoria": "agg.",
+    "etimologia": {
+      "testo": "da _dannè_",
+      "da_voci": [
+        "dannè"
+      ]
+    },
+    "significati": [
+      "Dannato"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 88,
+    "testo_libro": "dannoit{e} _agg._ (da _dannè_) Dannato."
+  },
+  {
+    "id": "da-pide",
+    "lemma": "da pide",
+    "grafia": "da pid{e}",
+    "omografo": null,
+    "categoria": "loc.",
+    "etimologia": null,
+    "significati": [
+      "Dalla parte dei piedi (specie riferito al letto)"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "espressione",
+        "dialetto": "_Culcars{e} da pid{e}_",
+        "italiano": "fingere di non sapere"
+      }
+    ],
+    "rimandi": [],
+    "pagina": 88,
+    "testo_libro": "da pid{e} _loc._ Dalla parte dei piedi (specie riferito al letto) || _Culcars{e} da pid{e}:_ fingere di non sapere."
+  },
+  {
+    "id": "da-què",
+    "lemma": "da què",
+    "grafia": "da què",
+    "omografo": null,
+    "categoria": "avv.",
+    "etimologia": null,
+    "significati": [
+      "Di qua"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 88,
+    "testo_libro": "da què _avv._ Di qua."
+  },
+  {
+    "id": "da-què-e-da-dè",
+    "lemma": "da què e da dè",
+    "grafia": "da què e da dè",
+    "omografo": null,
+    "categoria": "loc.",
+    "etimologia": null,
+    "significati": [
+      "Di qua e di là, attorno (anche: _cialoun{e}_)"
+    ],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "variante",
+        "voce": "cialoune",
+        "grafia": "cialoun{e}"
+      }
+    ],
+    "pagina": 88,
+    "testo_libro": "da què e da dè _loc._ Di qua e di là, attorno (anche: _cialoun{e}_)."
+  },
+  {
+    "id": "darè",
+    "lemma": "darè",
+    "grafia": "darè",
+    "omografo": null,
+    "categoria": "v.",
+    "etimologia": {
+      "testo": "lat. _arare_",
+      "da_voci": []
+    },
+    "significati": [
+      "Arare, dissodare"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "espressione",
+        "dialetto": "_Darè la negghi{e}_",
+        "italiano": "fare un lavoro inutile, temporeggiare, tergiversare (letter.: arare la nebbia)"
+      },
+      {
+        "tipo": "espressione",
+        "dialetto": "_Ghij{e} d{e}ich{e} “daroim{e}” e tou{e} capisc{e} “spruoim{e}”_",
+        "italiano": null
+      }
+    ],
+    "rimandi": [],
+    "pagina": 88,
+    "testo_libro": "darè _v._ (lat. _arare_) Arare, dissodare || _Darè la negghi{e}:_ fare un lavoro inutile, temporeggiare, tergiversare (letter.: arare la nebbia) || _Ghij{e} d{e}ich{e} “daroim{e}” e tou{e} capisc{e} “spruoim{e}”_."
+  },
+  {
+    "id": "daroite",
+    "lemma": "daroite",
+    "grafia": "daroit{e}",
+    "omografo": null,
+    "categoria": "agg.",
+    "etimologia": {
+      "testo": "da _darè_",
+      "da_voci": [
+        "darè"
+      ]
+    },
+    "significati": [
+      "Arato"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 88,
+    "testo_libro": "daroit{e} _agg._ (da _darè_) Arato."
+  },
+  {
+    "id": "da-roite",
+    "lemma": "da roite",
+    "grafia": "da roit{e}",
+    "omografo": null,
+    "categoria": "avv.",
+    "etimologia": {
+      "testo": "da _da_+_roit{e}_",
+      "da_voci": [
+        "da",
+        "roite"
+      ]
+    },
+    "significati": [
+      "Di dietro, di nuovo, daccapo"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "proverbio",
+        "dialetto": "_A chi parl{e} da roit{e}, li r{e}sponn{e} ’u cul{e}_",
+        "italiano": null
+      }
+    ],
+    "rimandi": [],
+    "pagina": 88,
+    "testo_libro": "da roit{e} _avv._ (da _da_+_roit{e}_) Di dietro, di nuovo, daccapo || _prov.: A chi parl{e} da roit{e}, li r{e}sponn{e} ’u cul{e}_."
+  },
+  {
+    "id": "darrasse",
+    "lemma": "darrasse",
+    "grafia": "darrass{e}",
+    "omografo": null,
+    "categoria": "avv.",
+    "etimologia": {
+      "testo": "da _arrassè_",
+      "da_voci": [
+        "arrassè"
+      ]
+    },
+    "significati": [
+      "Lontano, distante"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "proverbio",
+        "dialetto": "_Darrass{e} da m{e}j{e}, s{e} froich{e} chi vol{e}_",
+        "italiano": null
+      }
+    ],
+    "rimandi": [],
+    "pagina": 88,
+    "testo_libro": "darrass{e} _avv._ (da _arrassè_) Lontano, distante || _prov.: Darrass{e} da m{e}j{e}, s{e} froich{e} chi vol{e}_."
+  },
+  {
+    "id": "darse",
+    "lemma": "darse",
+    "grafia": "dars{e}",
+    "omografo": null,
+    "categoria": "v.",
+    "etimologia": null,
+    "significati": [
+      "Arrendersi, cedere"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 88,
+    "testo_libro": "dars{e} _v._ Arrendersi, cedere."
+  },
+  {
+    "id": "da-sope",
+    "lemma": "da sope",
+    "grafia": "da sop{e}",
+    "omografo": null,
+    "categoria": "loc.",
+    "etimologia": null,
+    "significati": [
+      "Di sopra"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "espressione",
+        "dialetto": "_Acchiars{e} da sop{e}_",
+        "italiano": null
+      },
+      {
+        "tipo": "espressione",
+        "dialetto": "_Truars{e} da sop{e}_",
+        "italiano": "aver ragione quando invece si è nel torto"
+      },
+      {
+        "tipo": "espressione",
+        "dialetto": "_P{e}nzè da sop{e}_",
+        "italiano": "ripensarci"
+      }
+    ],
+    "rimandi": [],
+    "pagina": 88,
+    "testo_libro": "da sop{e} _loc._ Di sopra || _Acchiars{e} da sop{e}; Truars{e} da sop{e}:_ aver ragione quando invece si è nel torto; _P{e}nzè da sop{e}:_ ripensarci."
+  },
+  {
+    "id": "da-sope-e-da-sotte",
+    "lemma": "da sope e da sotte",
+    "grafia": "da sop{e} e da sott{e}",
+    "omografo": null,
+    "categoria": "loc.",
+    "etimologia": null,
+    "significati": [
+      "Da sopra e da sotto, sopra e sotto"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 88,
+    "testo_libro": "da sop{e} e da sott{e} _loc._ Da sopra e da sotto, sopra e sotto."
+  },
+  {
+    "id": "da-sotte",
+    "lemma": "da sotte",
+    "grafia": "da sott{e}",
+    "omografo": null,
+    "categoria": "loc.",
+    "etimologia": null,
+    "significati": [
+      "Da sotto"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 88,
+    "testo_libro": "da sott{e} _loc._ Da sotto."
+  },
+  {
+    "id": "dastre",
+    "lemma": "dastre",
+    "grafia": "dastr{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _haedastream_",
+      "da_voci": []
+    },
+    "significati": [
+      "Capretto di un anno"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 88,
+    "testo_libro": "dastr{e} _s.m._ (lat. _haedastream_) Capretto di un anno."
+  },
+  {
+    "id": "dàttele",
+    "lemma": "dàttele",
+    "grafia": "dàtt{e}l{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "gr. _dactulos_",
+      "da_voci": []
+    },
+    "significati": [
+      "Dattero (sia di palma che di mare)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 88,
+    "testo_libro": "dàtt{e}l{e} _s.m._ (gr. _dactulos_) Dattero (sia di palma che di mare)."
+  },
+  {
+    "id": "da-u",
+    "lemma": "da ’u",
+    "grafia": "da ’u",
+    "omografo": null,
+    "categoria": "prep. art.",
+    "etimologia": null,
+    "significati": [
+      "Dal, dallo"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 89,
+    "testo_libro": "da ’u _prep. art._ Dal, dallo."
+  },
+  {
+    "id": "de",
+    "lemma": "de",
+    "grafia": "d{e}",
+    "omografo": null,
+    "categoria": "prep.",
+    "etimologia": null,
+    "significati": [
+      "Di"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 89,
+    "testo_libro": "d{e} _prep._ Di."
+  },
+  {
+    "id": "dè-1",
+    "lemma": "dè",
+    "grafia": "dè",
+    "omografo": 1,
+    "categoria": "agg.",
+    "etimologia": {
+      "testo": "lat. _duas_",
+      "da_voci": []
+    },
+    "significati": [
+      "Due, paio, coppia"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "espressione",
+        "dialetto": "_A dè vann{e}_",
+        "italiano": null
+      },
+      {
+        "tipo": "espressione",
+        "dialetto": "_A dè moin{e}_",
+        "italiano": null
+      }
+    ],
+    "rimandi": [],
+    "pagina": 89,
+    "testo_libro": "dè^1 _agg._ (lat. _duas_) Due, paio, coppia || _A dè vann{e}; A dè moin{e}_."
+  },
+  {
+    "id": "dè-2",
+    "lemma": "dè",
+    "grafia": "dè",
+    "omografo": 2,
+    "categoria": "v.",
+    "etimologia": {
+      "testo": "lat. _dare_",
+      "da_voci": []
+    },
+    "significati": [
+      "Dare, consegnare, porgere"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "espressione",
+        "dialetto": "_Dè ’ndroit{e}_",
+        "italiano": "restituire"
+      },
+      {
+        "tipo": "espressione",
+        "dialetto": "_Dè d{e} muss{e}_",
+        "italiano": "essere costretto a mangiare o a fare qualche cosa di poco gradito"
+      },
+      {
+        "tipo": "espressione",
+        "dialetto": "_Dè ’ngoip{e}_",
+        "italiano": "rimproverare"
+      }
+    ],
+    "rimandi": [],
+    "pagina": 89,
+    "testo_libro": "dè^2 _v._ (lat. _dare_) Dare, consegnare, porgere || _Dè ’ndroit{e}:_ restituire; _Dè d{e} muss{e}_: essere costretto a mangiare o a fare qualche cosa di poco gradito; _Dè ’ngoip{e}:_ rimproverare."
+  },
+  {
+    "id": "dè-3",
+    "lemma": "dè",
+    "grafia": "dè",
+    "omografo": 3,
+    "categoria": "avv.",
+    "etimologia": null,
+    "significati": [
+      "Là, colà, in quel luogo"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 89,
+    "testo_libro": "dè^3 _avv._ Là, colà, in quel luogo."
+  },
+  {
+    "id": "debbasce",
+    "lemma": "debbasce",
+    "grafia": "debbasc{e}",
+    "omografo": null,
+    "categoria": "avv.",
+    "etimologia": {
+      "testo": "da _dè_+_abbasc{e}_",
+      "da_voci": [
+        "dè",
+        "abbasce"
+      ]
+    },
+    "significati": [
+      "Laggiù"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 89,
+    "testo_libro": "debbasc{e} _avv._ (da _dè_+_abbasc{e}_) Laggiù."
+  },
+  {
+    "id": "dèbbete",
+    "lemma": "dèbbete",
+    "grafia": "dèbb{e}t{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _debitum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Debito"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "proverbio",
+        "dialetto": "_Dèbb{e}t{e} luoit{e}, fantasia passoit{e}_",
+        "italiano": null
+      },
+      {
+        "tipo": "proverbio",
+        "dialetto": "_La prumess{e} gaj{e} dèbb{e}t{e}_",
+        "italiano": null
+      }
+    ],
+    "rimandi": [],
+    "pagina": 89,
+    "testo_libro": "dèbb{e}t{e} _s.m._ (lat. _debitum_) Debito || _prov.: Dèbb{e}t{e} luoit{e}, fantasia passoit{e}; La prumess{e} gaj{e} dèbb{e}t{e}_."
+  },
+  {
+    "id": "debbotte",
+    "lemma": "debbotte",
+    "grafia": "debbott{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "letter.: due botte",
+      "da_voci": []
+    },
+    "significati": [
+      "Fucile a due canne, doppietta"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 89,
+    "testo_libro": "debbott{e} _s.m._ (letter.: due botte) Fucile a due canne, doppietta."
+  },
+  {
+    "id": "dèbbule",
+    "lemma": "dèbbule",
+    "grafia": "dèbbul{e}",
+    "omografo": null,
+    "categoria": "agg.",
+    "etimologia": {
+      "testo": "lat. _debolem_",
+      "da_voci": []
+    },
+    "significati": [
+      "Debole"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 89,
+    "testo_libro": "dèbbul{e} _agg._ (lat. _debolem_) Debole."
+  },
+  {
+    "id": "dèbbule-dèbbule",
+    "lemma": "dèbbule-dèbbule",
+    "grafia": "dèbbul{e}-dèbbul{e}",
+    "omografo": null,
+    "categoria": "agg. superl. e avv.",
+    "etimologia": null,
+    "significati": [
+      "Debolissimo",
+      "Debolmente"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 89,
+    "testo_libro": "dèbbul{e}-dèbbul{e} _agg. superl._ e _avv._ Debolissimo; Debolmente"
+  },
+  {
+    "id": "debbulezze",
+    "lemma": "debbulezze",
+    "grafia": "d{e}bbulezz{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "da _dèbbul{e}_",
+      "da_voci": [
+        "dèbbule"
+      ]
+    },
+    "significati": [
+      "Debolezza, stanchezza"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 89,
+    "testo_libro": "d{e}bbulezz{e} _s.f._ (da _dèbbul{e}_) Debolezza, stanchezza."
+  },
+  {
+    "id": "de-belle-genie",
+    "lemma": "de belle genie",
+    "grafia": "d{e} bell{e} geni{e}",
+    "omografo": null,
+    "categoria": "loc.",
+    "etimologia": null,
+    "significati": [
+      "Improvvisamente, di proposito, inopportunamente"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 89,
+    "testo_libro": "d{e} bell{e} geni{e} _loc._ Improvvisamente, di proposito, inopportunamente."
+  },
+  {
+    "id": "decchiù",
+    "lemma": "decchiù",
+    "grafia": "d{e}cchiù",
+    "omografo": null,
+    "categoria": "avv.",
+    "etimologia": null,
+    "significati": [
+      "Più, di più"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 89,
+    "testo_libro": "d{e}cchiù _avv._ Più, di più."
+  },
+  {
+    "id": "decembre",
+    "lemma": "decembre",
+    "grafia": "d{e}cembr{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _decembrem_",
+      "da_voci": []
+    },
+    "significati": [
+      "Dicembre"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 89,
+    "testo_libro": "d{e}cembr{e} _s.m._ (lat. _decembrem_) Dicembre."
+  },
+  {
+    "id": "decende",
+    "lemma": "decende",
+    "grafia": "d{e}cend{e}",
+    "omografo": null,
+    "categoria": "agg. e s.m.",
+    "etimologia": {
+      "testo": "da _deic{e}_",
+      "da_voci": [
+        "deice"
+      ]
+    },
+    "significati": [
+      "Che sa dire, che sa parlare, intelligente (specialmente di bambino precoce nel parlare)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 89,
+    "testo_libro": "d{e}cend{e} _agg._ e _s.m._ (da _deic{e}_) Che sa dire, che sa parlare, intelligente (specialmente di bambino precoce nel parlare)."
+  },
+  {
+    "id": "decenne-decenne",
+    "lemma": "decenne-decenne",
+    "grafia": "d{e}cenn{e}-d{e}cenn{e}",
+    "omografo": null,
+    "categoria": "avv.",
+    "etimologia": null,
+    "significati": [
+      "Contemporaneamente, mentre si sta parlando"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 89,
+    "testo_libro": "d{e}cenn{e}-d{e}cenn{e} _avv._ Contemporaneamente, mentre si sta parlando."
+  },
+  {
+    "id": "dechiaraminde",
+    "lemma": "dechiaraminde",
+    "grafia": "d{e}chiaramind{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _declarare_",
+      "da_voci": []
+    },
+    "significati": [
+      "Chiarimento, sfida a duello rusticano"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 89,
+    "testo_libro": "d{e}chiaramind{e} _s.m._ (lat. _declarare_) Chiarimento, sfida a duello rusticano."
+  },
+  {
+    "id": "deciassette",
+    "lemma": "deciassette",
+    "grafia": "d{e}ciassett{e}",
+    "omografo": null,
+    "categoria": "agg. num. e s.m.",
+    "etimologia": null,
+    "significati": [
+      "Diciassette",
+      "Disgrazia"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "proverbio",
+        "dialetto": "_’Mmaculaita Cungett{e}: a Natoil{e} d{e}ciassett{e}_",
+        "italiano": null
+      }
+    ],
+    "rimandi": [],
+    "pagina": 89,
+    "testo_libro": "d{e}ciassett{e} _agg. num._ e _s.m._ Diciassette; Disgrazia || _prov.: ’Mmaculaita Cungett{e}: a Natoil{e} d{e}ciassett{e}_."
+  },
+  {
+    "id": "decriè-arse",
+    "lemma": "decriè/-arse",
+    "grafia": "d{e}criè/-ars{e}",
+    "omografo": null,
+    "categoria": "v.",
+    "etimologia": {
+      "testo": "lat. _ricreare_",
+      "da_voci": []
+    },
+    "significati": [
+      "Divertire, ricreare, ristorare (anche: _add{e}criè_)"
+    ],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "variante",
+        "voce": "addecriè",
+        "grafia": "add{e}criè"
+      }
+    ],
+    "pagina": 89,
+    "testo_libro": "d{e}criè/-ars{e} _v._ (lat. _ricreare_) Divertire, ricreare, ristorare (anche: _add{e}criè_)."
+  },
+  {
+    "id": "de-cule",
+    "lemma": "de cule",
+    "grafia": "d{e} cul{e}",
+    "omografo": null,
+    "categoria": "loc.",
+    "etimologia": null,
+    "significati": [
+      "Di spalle, alle spalle"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 89,
+    "testo_libro": "d{e} cul{e} _loc._ Di spalle, alle spalle."
+  },
+  {
+    "id": "de-facce",
+    "lemma": "de facce",
+    "grafia": "d{e} facc{e}",
+    "omografo": null,
+    "categoria": "loc.",
+    "etimologia": null,
+    "significati": [
+      "Di fronte, dirimpetto (anche: _facc{e}frond{e}_)"
+    ],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "variante",
+        "voce": "faccefronde",
+        "grafia": "facc{e}frond{e}"
+      }
+    ],
+    "pagina": 89,
+    "testo_libro": "d{e} facc{e} _loc._ Di fronte, dirimpetto (anche: _facc{e}frond{e}_)."
+  },
+  {
+    "id": "defenne",
+    "lemma": "defenne",
+    "grafia": "d{e}fenn{e}",
+    "omografo": null,
+    "categoria": "v.",
+    "etimologia": {
+      "testo": "lat. _defendere_",
+      "da_voci": []
+    },
+    "significati": [
+      "Difendere"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 89,
+    "testo_libro": "d{e}fenn{e} _v._ (lat. _defendere_) Difendere."
+  },
+  {
+    "id": "defette",
+    "lemma": "defette",
+    "grafia": "d{e}fett{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _defectum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Difetto, magagna"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 89,
+    "testo_libro": "d{e}fett{e} _s.m._ (lat. _defectum_) Difetto, magagna."
+  },
+  {
+    "id": "defettose",
+    "lemma": "defettose",
+    "grafia": "d{e}f{e}ttos{e}",
+    "omografo": null,
+    "categoria": "f.",
+    "etimologia": null,
+    "significati": [],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "femminile",
+        "voce": "defettouse",
+        "grafia": "d{e}f{e}ttous{e}"
+      }
+    ],
+    "pagina": 89,
+    "testo_libro": "d{e}f{e}ttos{e} _f._ di _d{e}f{e}ttous{e}._"
+  },
+  {
+    "id": "defettouse",
+    "lemma": "defettouse",
+    "grafia": "d{e}f{e}ttous{e}",
+    "omografo": null,
+    "categoria": "agg.",
+    "etimologia": {
+      "testo": "da _d{e}fett{e}_",
+      "da_voci": [
+        "defette"
+      ]
+    },
+    "significati": [
+      "Difettoso",
+      "Esigente"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 89,
+    "testo_libro": "d{e}f{e}ttous{e} _agg._ (da _d{e}fett{e}_) Difettoso; Esigente."
+  },
+  {
+    "id": "defitte",
+    "lemma": "defitte",
+    "grafia": "d{e}fitt{e}",
+    "omografo": null,
+    "categoria": "pl.",
+    "etimologia": null,
+    "significati": [],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "plurale",
+        "voce": "defette",
+        "grafia": "d{e}fett{e}"
+      }
+    ],
+    "pagina": 89,
+    "testo_libro": "d{e}fitt{e} _pl._ di _d{e}fett{e}._"
+  },
+  {
+    "id": "deffoure",
+    "lemma": "deffoure",
+    "grafia": "deffour{e}",
+    "omografo": null,
+    "categoria": "loc.",
+    "etimologia": {
+      "testo": "da _dè_+_four{e}_",
+      "da_voci": [
+        "dè",
+        "foure"
+      ]
+    },
+    "significati": [
+      "Lì fuori"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 89,
+    "testo_libro": "deffour{e} _loc._ (da _dè_+_four{e}_) Lì fuori."
+  },
+  {
+    "id": "de-fodde",
+    "lemma": "de fodde",
+    "grafia": "d{e} fodd{e}",
+    "omografo": null,
+    "categoria": "loc.",
+    "etimologia": null,
+    "significati": [
+      "Di fretta, in fretta"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "proverbio",
+        "dialetto": "_Chiù d{e} fodd{e} vè, e chiù ’u diàv{e}l{e} t{e} voin{e} p{e} ’nnand{e}_",
+        "italiano": null
+      }
+    ],
+    "rimandi": [],
+    "pagina": 89,
+    "testo_libro": "d{e} fodd{e} _loc._ Di fretta, in fretta || _prov.: Chiù d{e} fodd{e} vè, e chiù ’u diàv{e}l{e} t{e} voin{e} p{e} ’nnand{e}_."
+  },
+  {
+    "id": "defreskaite",
+    "lemma": "defreskaite",
+    "grafia": "d{e}fr{e}skait{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "da _d{e}fr{e}skè_",
+      "da_voci": [
+        "defreskè"
+      ]
+    },
+    "significati": [
+      "Tardo pomeriggio",
+      "Tempo in cui l’aria comincia ad essere fresca"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 89,
+    "testo_libro": "d{e}fr{e}skait{e} _s.f._ (da _d{e}fr{e}skè_) Tardo pomeriggio; Tempo in cui l’aria comincia ad essere fresca."
+  },
+  {
+    "id": "defreskè-arse",
+    "lemma": "defreskè/-arse",
+    "grafia": "d{e}fr{e}skè/-ars{e}",
+    "omografo": null,
+    "categoria": "v.",
+    "etimologia": {
+      "testo": "da _d{e}frisk{e}_",
+      "da_voci": [
+        "defriske"
+      ]
+    },
+    "significati": [
+      "Rinfrescare, dare sollievo",
+      "Dare suffragio"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 89,
+    "testo_libro": "d{e}fr{e}skè/-ars{e} _v._ (da _d{e}frisk{e}_) Rinfrescare, dare sollievo; Dare suffragio."
+  },
+  {
+    "id": "defriske",
+    "lemma": "defriske",
+    "grafia": "d{e}frisk{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "germ. _frisk_",
+      "da_voci": []
+    },
+    "significati": [
+      "Sollievo",
+      "Suffragio",
+      "Sosta sul lavoro"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 89,
+    "testo_libro": "d{e}frisk{e} _s.m._ (germ. _frisk_) Sollievo; Suffragio; Sosta sul lavoro."
+  },
+  {
+    "id": "deice",
+    "lemma": "deice",
+    "grafia": "d{e}ic{e}",
+    "omografo": null,
+    "categoria": "v.",
+    "etimologia": {
+      "testo": "lat. _dicere_",
+      "da_voci": []
+    },
+    "significati": [
+      "Dire, parlare, raccontare, narrare, esprimere/-rsi"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 89,
+    "testo_libro": "d{e}ic{e} _v._ (lat. _dicere_) Dire, parlare, raccontare, narrare, esprimere/-rsi."
+  },
+  {
+    "id": "de-la",
+    "lemma": "de la",
+    "grafia": "d{e} la",
+    "omografo": null,
+    "categoria": "prep. art.",
+    "etimologia": null,
+    "significati": [
+      "Della"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 89,
+    "testo_libro": "d{e} la _prep. art._ Della."
+  },
+  {
+    "id": "dè-la-menecaine",
+    "lemma": "dè la menecaine",
+    "grafia": "dè la m{e}n{e}cain{e}",
+    "omografo": null,
+    "categoria": "loc.",
+    "etimologia": {
+      "testo": "prob. lat. _mendicum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Far invelenire poco a poco"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 89,
+    "testo_libro": "dè la m{e}n{e}cain{e} _loc._ (prob. lat. _mendicum_) Far invelenire poco a poco."
+  },
+  {
+    "id": "delecaite",
+    "lemma": "delecaite",
+    "grafia": "d{e}l{e}cait{e}",
+    "omografo": null,
+    "categoria": "f.",
+    "etimologia": null,
+    "significati": [],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "femminile",
+        "voce": "delecoite",
+        "grafia": "d{e}l{e}coit{e}"
+      }
+    ],
+    "pagina": 89,
+    "testo_libro": "d{e}l{e}cait{e} _f._ di _d{e}l{e}coit{e}._"
+  },
+  {
+    "id": "delecoite",
+    "lemma": "delecoite",
+    "grafia": "d{e}l{e}coit{e}",
+    "omografo": null,
+    "categoria": "agg.",
+    "etimologia": {
+      "testo": "lat. _delicatum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Delicato, mingherlino, soggetto ad ammalarsi"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 89,
+    "testo_libro": "d{e}l{e}coit{e} _agg._ (lat. _delicatum_) Delicato, mingherlino, soggetto ad ammalarsi."
+  },
+  {
+    "id": "delegoite",
+    "lemma": "delegoite",
+    "grafia": "d{e}l{e}goit{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _delegatum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Delegato",
+      "Commissario di polizia"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 89,
+    "testo_libro": "d{e}l{e}goit{e} _s.m._ (lat. _delegatum_) Delegato; Commissario di polizia."
+  },
+  {
+    "id": "delinguende",
+    "lemma": "delinguende",
+    "grafia": "delinguend{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _delinquentis_",
+      "da_voci": []
+    },
+    "significati": [
+      "Delinquente"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 89,
+    "testo_libro": "delinguend{e} _s.m._ (lat. _delinquentis_) Delinquente."
+  },
+  {
+    "id": "delleriè",
+    "lemma": "delleriè",
+    "grafia": "d{e}ll{e}riè",
+    "omografo": null,
+    "categoria": "v.",
+    "etimologia": {
+      "testo": "da _d{e}lliri{e}_",
+      "da_voci": [
+        "dellirie"
+      ]
+    },
+    "significati": [
+      "Delirare, farneticare"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 89,
+    "testo_libro": "d{e}ll{e}riè _v._ (da _d{e}lliri{e}_) Delirare, farneticare."
+  },
+  {
+    "id": "dellirie",
+    "lemma": "dellirie",
+    "grafia": "d{e}lliri{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _delirium_",
+      "da_voci": []
+    },
+    "significati": [
+      "Delirio, capriccio delirante",
+      "Sragionamento da febbre altissima"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 89,
+    "testo_libro": "d{e}lliri{e} _s.m._ (lat. _delirium_) Delirio, capriccio delirante; Sragionamento da febbre altissima."
+  },
+  {
+    "id": "delluvie",
+    "lemma": "delluvie",
+    "grafia": "d{e}lluvi{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": null,
+    "significati": [
+      "Diluvio"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 89,
+    "testo_libro": "d{e}lluvi{e} _s.m._ Diluvio."
+  },
+  {
+    "id": "deloure",
+    "lemma": "deloure",
+    "grafia": "d{e}lour{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _dolorem_",
+      "da_voci": []
+    },
+    "significati": [
+      "Dolore, sofferenza"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "espressione",
+        "dialetto": "_D{e}lour{e} d{e} panz{e}_",
+        "italiano": "mal di pancia"
+      },
+      {
+        "tipo": "espressione",
+        "dialetto": "_’U d{e}lour{e} d{e} la s{e}rough{e}_",
+        "italiano": "dolore che si prova nel battere il gomito"
+      },
+      {
+        "tipo": "proverbio",
+        "dialetto": "_’U d{e}lour{e} gaj{e} d{e} chi ’u send{e}, noun{e} d{e} chi pass{e} e toin{e} mend{e}_",
+        "italiano": null
+      }
+    ],
+    "rimandi": [],
+    "pagina": 89,
+    "testo_libro": "d{e}lour{e} _s.m._ (lat. _dolorem_) Dolore, sofferenza || _D{e}lour{e} d{e} panz{e}:_ mal di pancia; _’U d{e}lour{e} d{e} la s{e}rough{e}:_ dolore che si prova nel battere il gomito || _prov.: ’U d{e}lour{e} gaj{e} d{e} chi ’u send{e}, noun{e} d{e} chi pass{e} e toin{e} mend{e}_."
+  },
+  {
+    "id": "de-lusse",
+    "lemma": "de lusse",
+    "grafia": "d{e} luss{e}",
+    "omografo": null,
+    "categoria": "loc.",
+    "etimologia": null,
+    "significati": [
+      "Pregiato, lussuoso"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 89,
+    "testo_libro": "d{e} luss{e} _loc._ Pregiato, lussuoso."
+  },
+  {
+    "id": "demirte-1",
+    "lemma": "demirte",
+    "grafia": "d{e}mirt{e}",
+    "omografo": 1,
+    "categoria": "agg.",
+    "etimologia": {
+      "testo": "lat. _demeretum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Ramingo"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 89,
+    "testo_libro": "d{e}mirt{e}^1 _agg._ (lat. _demeretum_) Ramingo."
+  },
+  {
+    "id": "demirte-2",
+    "lemma": "demirte",
+    "grafia": "d{e}mirt{e}",
+    "omografo": 2,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _demersum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Uomo stanco e demoralizzato"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 89,
+    "testo_libro": "d{e}mirt{e}^2 _s.m._ (lat. _demersum_) Uomo stanco e demoralizzato."
+  },
+  {
+    "id": "demmizze",
+    "lemma": "demmizze",
+    "grafia": "demmizz{e}",
+    "omografo": null,
+    "categoria": "loc.",
+    "etimologia": {
+      "testo": "da _dè_+_’mmizz{e}_",
+      "da_voci": [
+        "dè",
+        "’mmizze"
+      ]
+    },
+    "significati": [
+      "Là in mezzo"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 89,
+    "testo_libro": "demmizz{e} _loc._ (da _dè_+_’mmizz{e}_) Là in mezzo."
+  },
+  {
+    "id": "de-morte",
+    "lemma": "de morte",
+    "grafia": "d{e} mort{e}",
+    "omografo": null,
+    "categoria": "loc.",
+    "etimologia": null,
+    "significati": [
+      "Mortalmente, che causa morte"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 89,
+    "testo_libro": "d{e} mort{e} _loc._ Mortalmente, che causa morte."
+  },
+  {
+    "id": "dende",
+    "lemma": "dende",
+    "grafia": "dend{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _dentem_",
+      "da_voci": []
+    },
+    "significati": [
+      "Dente"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "espressione",
+        "dialetto": "_Dend{e} d{e} ’nnand{e}_",
+        "italiano": "dente incisivo"
+      },
+      {
+        "tipo": "espressione",
+        "dialetto": "_Dend{e} d{e} cavadd{e}_",
+        "italiano": "dentone"
+      },
+      {
+        "tipo": "espressione",
+        "dialetto": "_Dend{e} gangoil{e}_ (o solo: _gangoil{e}_)",
+        "italiano": "molare"
+      },
+      {
+        "tipo": "espressione",
+        "dialetto": "_Dend{e} d{e} latt{e}_",
+        "italiano": "dente da latte, caduco"
+      }
+    ],
+    "rimandi": [],
+    "pagina": 89,
+    "testo_libro": "dend{e} _s.m._ (lat. _dentem_) Dente || _Dend{e} d{e} ’nnand{e}:_ dente incisivo; _Dend{e} d{e} cavadd{e}:_ dentone; _Dend{e} gangoil{e}_ (o solo: _gangoil{e}_): molare; _Dend{e} d{e} latt{e}:_ dente da latte, caduco."
+  },
+  {
+    "id": "dendijre",
+    "lemma": "dendijre",
+    "grafia": "d{e}ndijr{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "da _dend{e}_",
+      "da_voci": [
+        "dende"
+      ]
+    },
+    "significati": [
+      "Dentiera"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 89,
+    "testo_libro": "d{e}ndijr{e} _s.f._ (da _dend{e}_) Dentiera."
+  },
+  {
+    "id": "denduzze",
+    "lemma": "denduzze",
+    "grafia": "d{e}nduzz{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "dim. di _dend{e}_",
+      "da_voci": [
+        "dende"
+      ]
+    },
+    "significati": [
+      "Dentino"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 89,
+    "testo_libro": "d{e}nduzz{e} _s.m._ (dim. di _dend{e}_) Dentino."
+  },
+  {
+    "id": "denze-1",
+    "lemma": "denze",
+    "grafia": "denz{e}",
+    "omografo": 1,
+    "categoria": "agg.",
+    "etimologia": {
+      "testo": "lat. _densum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Denso"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 89,
+    "testo_libro": "denz{e}^1 _agg._ (lat. _densum_) Denso."
+  },
+  {
+    "id": "denze-2",
+    "lemma": "denze",
+    "grafia": "denz{e}",
+    "omografo": 2,
+    "categoria": null,
+    "etimologia": null,
+    "significati": [],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "vedi",
+        "voce": "adenze",
+        "grafia": "adenz{e}"
+      }
+    ],
+    "pagina": 89,
+    "testo_libro": "denz{e}^2 v. _adenz{e}._"
+  },
+  {
+    "id": "deoure",
+    "lemma": "deoure",
+    "grafia": "deour{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": null,
+    "significati": [
+      "Due ore (suono di campane, ora abolito, annunziante le prime due ore di notte, quando la giornata cominciava con il “Mattutino”)"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "proverbio",
+        "dialetto": "_Deour{e} sunann{e}, Paccott{e} passann{e}_",
+        "italiano": null
+      }
+    ],
+    "rimandi": [],
+    "pagina": 89,
+    "testo_libro": "deour{e} _s.f._ Due ore (suono di campane, ora abolito, annunziante le prime due ore di notte, quando la giornata cominciava con il “Mattutino”) || _prov.: Deour{e} sunann{e}, Paccott{e} passann{e}_."
+  },
+  {
+    "id": "dè-paroule",
+    "lemma": "dè paroule",
+    "grafia": "dè paroul{e}",
+    "omografo": null,
+    "categoria": "v.",
+    "etimologia": null,
+    "significati": [
+      "Fare promessa di matrimonio"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 90,
+    "testo_libro": "dè paroul{e} _v._ Fare promessa di matrimonio."
+  },
+  {
+    "id": "derezzione",
+    "lemma": "derezzione",
+    "grafia": "d{e}rezzion{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "letter.: direzione",
+      "da_voci": []
+    },
+    "significati": [
+      "Indirizzo, destinatario, destinazione"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 90,
+    "testo_libro": "d{e}rezzion{e} _s.f._ (letter.: direzione) Indirizzo, destinatario, destinazione."
+  },
+  {
+    "id": "dermoute",
+    "lemma": "dermoute",
+    "grafia": "d{e}rmout{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "da _dorm{e}_",
+      "da_voci": [
+        "dorme"
+      ]
+    },
+    "significati": [
+      "Dormita"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 90,
+    "testo_libro": "d{e}rmout{e} _s.f._ (da _dorm{e}_) Dormita."
+  },
+  {
+    "id": "derrupè",
+    "lemma": "derrupè",
+    "grafia": "d{e}rrupè",
+    "omografo": null,
+    "categoria": "v.",
+    "etimologia": {
+      "testo": "lat. med. _dirrupare_",
+      "da_voci": []
+    },
+    "significati": [
+      "Precipitare"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 90,
+    "testo_libro": "d{e}rrupè _v._ (lat. med. _dirrupare_) Precipitare."
+  },
+  {
+    "id": "derrutte",
+    "lemma": "derrutte",
+    "grafia": "d{e}rrutt{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _de_+_ructum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Rutto (anche il più arc.: _sd{e}rrutt{e}_)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 90,
+    "testo_libro": "d{e}rrutt{e} _s.m._ (lat. _de_+_ructum_) Rutto (anche il più arc.: _sd{e}rrutt{e}_)."
+  },
+  {
+    "id": "desabbigliè",
+    "lemma": "desabbigliè",
+    "grafia": "d{e}sabbigliè",
+    "omografo": null,
+    "categoria": "agg. e s.f.",
+    "etimologia": {
+      "testo": "fr. _deshabillè_",
+      "da_voci": []
+    },
+    "significati": [
+      "Discinto",
+      "Veste femminile da casa, aperta sul davanti e fermata da cintura"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 90,
+    "testo_libro": "d{e}sabbigliè _agg._ e _s.f._ (fr. _deshabillè_) Discinto; Veste femminile da casa, aperta sul davanti e fermata da cintura."
+  },
+  {
+    "id": "descanosce",
+    "lemma": "descanosce",
+    "grafia": "d{e}scanosc{e}",
+    "omografo": null,
+    "categoria": "v.",
+    "etimologia": {
+      "testo": "lat. _de_+_ex_+_cognoscere_",
+      "da_voci": []
+    },
+    "significati": [
+      "Disconoscere, ripudiare"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 90,
+    "testo_libro": "d{e}scanosc{e} _v._ (lat. _de_+_ex_+_cognoscere_) Disconoscere, ripudiare."
+  },
+  {
+    "id": "descèpule",
+    "lemma": "descèpule",
+    "grafia": "d{e}scèpul{e}",
+    "omografo": null,
+    "categoria": "s.",
+    "etimologia": {
+      "testo": "lat. _discipulum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Allievo, apprendista di bottega in genere",
+      "Apprendista di sarta o modista"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 90,
+    "testo_libro": "d{e}scèpul{e} _s._ (lat. _discipulum_) Allievo, apprendista di bottega in genere; Apprendista di sarta o modista."
+  },
+  {
+    "id": "descetaite",
+    "lemma": "descetaite",
+    "grafia": "d{e}sc{e}tait{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "da _dìsc{e}t{e}_",
+      "da_voci": [
+        "dìscete"
+      ]
+    },
+    "significati": [
+      "Ditata, colpo inferto con un dito solo"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 90,
+    "testo_libro": "d{e}sc{e}tait{e} _s.f._ (da _dìsc{e}t{e}_) Ditata, colpo inferto con un dito solo."
+  },
+  {
+    "id": "dèscete",
+    "lemma": "dèscete",
+    "grafia": "dèsc{e}t{e}",
+    "omografo": null,
+    "categoria": "pl.",
+    "etimologia": null,
+    "significati": [],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "plurale",
+        "voce": "dìscete",
+        "grafia": "dìsc{e}t{e}"
+      }
+    ],
+    "pagina": 90,
+    "testo_libro": "dèsc{e}t{e} _pl._ di _dìsc{e}t{e}._"
+  },
+  {
+    "id": "descetè-arse",
+    "lemma": "descetè/-arse",
+    "grafia": "d{e}sc{e}tè/-ars{e}",
+    "omografo": null,
+    "categoria": "v.",
+    "etimologia": {
+      "testo": "lat. _excitare_",
+      "da_voci": []
+    },
+    "significati": [
+      "Svegliare"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 90,
+    "testo_libro": "d{e}sc{e}tè/-ars{e} _v._ (lat. _excitare_) Svegliare."
+  },
+  {
+    "id": "descetoile",
+    "lemma": "descetoile",
+    "grafia": "d{e}sc{e}toil{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _dìsc{e}t{e}_",
+      "da_voci": [
+        "dìscete"
+      ]
+    },
+    "significati": [
+      "Ditale"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 90,
+    "testo_libro": "d{e}sc{e}toil{e} _s.m._ (da _dìsc{e}t{e}_) Ditale."
+  },
+  {
+    "id": "descetoune",
+    "lemma": "descetoune",
+    "grafia": "d{e}sc{e}toun{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "accr. di _dìsc{e}t{e}_",
+      "da_voci": [
+        "dìscete"
+      ]
+    },
+    "significati": [
+      "Pollice, alluce"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 90,
+    "testo_libro": "d{e}sc{e}toun{e} _s.m._ (accr. di _dìsc{e}t{e}_) Pollice, alluce."
+  },
+  {
+    "id": "descetudde",
+    "lemma": "descetudde",
+    "grafia": "d{e}sc{e}tudd{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "dim. di _dìsc{e}t{e}_",
+      "da_voci": [
+        "dìscete"
+      ]
+    },
+    "significati": [
+      "Mignolo"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 90,
+    "testo_libro": "d{e}sc{e}tudd{e} _s.m._ (dim. di _dìsc{e}t{e}_) Mignolo."
+  },
+  {
+    "id": "descioune",
+    "lemma": "descioune",
+    "grafia": "d{e}scioun{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _ieiunum_",
+      "da_voci": []
+    },
+    "significati": [],
+    "fraseologia": [
+      {
+        "tipo": "proverbio",
+        "dialetto": "_Tou{e} à stè d{e}scioun{e}, ma mè ’u coin{e} du patroun{e}_",
+        "italiano": null
+      },
+      {
+        "tipo": "proverbio",
+        "dialetto": "_Chi spuzz{e}lioisc{e} non stè mè d{e}scioun{e}_",
+        "italiano": null
+      }
+    ],
+    "rimandi": [],
+    "pagina": 90,
+    "testo_libro": "d{e}scioun{e} _s.m._ (lat. _ieiunum_) || _prov.: Tou{e} à stè d{e}scioun{e}, ma mè ’u coin{e} du patroun{e}; Chi spuzz{e}lioisc{e} non stè mè d{e}scioun{e}_."
+  },
+  {
+    "id": "desciupe",
+    "lemma": "desciupe",
+    "grafia": "d{e}sciup{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _dissipare_",
+      "da_voci": []
+    },
+    "significati": [
+      "Sciupio"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 90,
+    "testo_libro": "d{e}sciup{e} _s.m._ (lat. _dissipare_) Sciupio."
+  },
+  {
+    "id": "desdette-1",
+    "lemma": "desdette",
+    "grafia": "d{e}sdett{e}",
+    "omografo": 1,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "sp. _desdicha_",
+      "da_voci": []
+    },
+    "significati": [
+      "Disgrazia, sventura"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 90,
+    "testo_libro": "d{e}sdett{e}^1 _s.f._ (sp. _desdicha_) Disgrazia, sventura."
+  },
+  {
+    "id": "desdette-2",
+    "lemma": "desdette",
+    "grafia": "d{e}sdett{e}",
+    "omografo": 2,
+    "categoria": "s.f.",
+    "etimologia": null,
+    "significati": [
+      "Risoluzione di un contratto"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 90,
+    "testo_libro": "d{e}sdett{e}^2 _s.f._ Risoluzione di un contratto."
+  },
+  {
+    "id": "de-seconda-moine",
+    "lemma": "de seconda moine",
+    "grafia": "d{e} s{e}conda moin{e}",
+    "omografo": null,
+    "categoria": "loc.",
+    "etimologia": null,
+    "significati": [
+      "Usato"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 90,
+    "testo_libro": "d{e} s{e}conda moin{e} _loc._ Usato."
+  },
+  {
+    "id": "desembegne",
+    "lemma": "desembegne",
+    "grafia": "d{e}s{e}mbegn{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _d{e}s{e}mb{e}gnè_",
+      "da_voci": [
+        "desembegnè"
+      ]
+    },
+    "significati": [
+      "Chiarimento"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 90,
+    "testo_libro": "d{e}s{e}mbegn{e} _s.m._ (da _d{e}s{e}mb{e}gnè_) Chiarimento."
+  },
+  {
+    "id": "desembegnè-arse",
+    "lemma": "desembegnè/-arse",
+    "grafia": "d{e}s{e}mb{e}gnè/-ars{e}",
+    "omografo": null,
+    "categoria": "v.",
+    "etimologia": {
+      "testo": "da _’mb{e}gnè_",
+      "da_voci": [
+        "’mbegnè"
+      ]
+    },
+    "significati": [
+      "Venire ad un chiarimento fra due persone",
+      "Disimpegnare, spignorare",
+      "Saper esprimersi"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 90,
+    "testo_libro": "d{e}s{e}mb{e}gnè/-ars{e} _v._ (da _’mb{e}gnè_) Venire ad un chiarimento fra due persone; Disimpegnare, spignorare; Saper esprimersi."
+  },
+  {
+    "id": "desgrazziaite",
+    "lemma": "desgrazziaite",
+    "grafia": "d{e}sgrazziait{e}",
+    "omografo": null,
+    "categoria": "f.",
+    "etimologia": null,
+    "significati": [],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "femminile",
+        "voce": "desgrazzioite",
+        "grafia": "d{e}sgrazzioit{e}"
+      }
+    ],
+    "pagina": 90,
+    "testo_libro": "d{e}sgrazziait{e} _f._ di _d{e}sgrazzioit{e}._"
+  },
+  {
+    "id": "desgrazzie",
+    "lemma": "desgrazzie",
+    "grafia": "d{e}sgrazzi{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "lat. _de gratia_",
+      "da_voci": []
+    },
+    "significati": [
+      "Disgrazia, sventura"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 90,
+    "testo_libro": "d{e}sgrazzi{e} _s.f._ (lat. _de gratia_) Disgrazia, sventura."
+  },
+  {
+    "id": "desgrazzioite",
+    "lemma": "desgrazzioite",
+    "grafia": "d{e}sgrazzioit{e}",
+    "omografo": null,
+    "categoria": "agg. e s.m.",
+    "etimologia": {
+      "testo": "da _d{e}sgrazzi{e}_",
+      "da_voci": [
+        "desgrazzie"
+      ]
+    },
+    "significati": [
+      "Disgraziato, povero minorato"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 90,
+    "testo_libro": "d{e}sgrazzioit{e} _agg._ e _s.m._ (da _d{e}sgrazzi{e}_) Disgraziato, povero minorato."
+  },
+  {
+    "id": "de-sguinge",
+    "lemma": "de sguinge",
+    "grafia": "d{e} sguing{e}",
+    "omografo": null,
+    "categoria": "avv.",
+    "etimologia": null,
+    "significati": [
+      "Di traverso"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 90,
+    "testo_libro": "d{e} sguing{e} _avv._ Di traverso."
+  },
+  {
+    "id": "designe",
+    "lemma": "designe",
+    "grafia": "d{e}sign{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _designare_",
+      "da_voci": []
+    },
+    "significati": [
+      "Mira, progetto, affare, piano"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 90,
+    "testo_libro": "d{e}sign{e} _s.m._ (lat. _designare_) Mira, progetto, affare, piano."
+  },
+  {
+    "id": "deskoure",
+    "lemma": "deskoure",
+    "grafia": "d{e}skour{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _duskè_",
+      "da_voci": [
+        "duskè"
+      ]
+    },
+    "significati": [
+      "Bruciore (anche: _duskoir{e}_)"
+    ],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "variante",
+        "voce": "duskoire",
+        "grafia": "duskoir{e}"
+      }
+    ],
+    "pagina": 90,
+    "testo_libro": "d{e}skour{e} _s.m._ (da _duskè_) Bruciore (anche: _duskoir{e}_)."
+  },
+  {
+    "id": "desolaite",
+    "lemma": "Desolaite",
+    "grafia": "Desolait{e}",
+    "omografo": null,
+    "categoria": "n.pr.",
+    "etimologia": null,
+    "significati": [
+      "Maria Desolata (statua raffigurante la Madonna Addolorata, venerata nella chiesa di S. Agostino. Viene portata in processione la sera del Venerdì Santo)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 90,
+    "testo_libro": "Desolait{e} _n.pr._ Maria Desolata (statua raffigurante la Madonna Addolorata, venerata nella chiesa di S. Agostino. Viene portata in processione la sera del Venerdì Santo)."
+  },
+  {
+    "id": "desperaite",
+    "lemma": "desperaite",
+    "grafia": "d{e}sp{e}rait{e}",
+    "omografo": null,
+    "categoria": "f.",
+    "etimologia": null,
+    "significati": [],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "femminile",
+        "voce": "desperoite",
+        "grafia": "d{e}sp{e}roit{e}"
+      }
+    ],
+    "pagina": 90,
+    "testo_libro": "d{e}sp{e}rait{e} _f._ di _d{e}sp{e}roit{e}._"
+  },
+  {
+    "id": "desperarse",
+    "lemma": "desperarse",
+    "grafia": "d{e}sp{e}rars{e}",
+    "omografo": null,
+    "categoria": "v.",
+    "etimologia": {
+      "testo": "lat. _desperare_",
+      "da_voci": []
+    },
+    "significati": [
+      "Disperarsi"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 90,
+    "testo_libro": "d{e}sp{e}rars{e} _v._ (lat. _desperare_) Disperarsi."
+  },
+  {
+    "id": "desperoite",
+    "lemma": "desperoite",
+    "grafia": "d{e}sp{e}roit{e}",
+    "omografo": null,
+    "categoria": "agg.",
+    "etimologia": null,
+    "significati": [
+      "Disperato",
+      "Senza soldi"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 90,
+    "testo_libro": "d{e}sp{e}roit{e} _agg._ Disperato; Senza soldi."
+  },
+  {
+    "id": "despettouse",
+    "lemma": "despettouse",
+    "grafia": "d{e}sp{e}ttous{e}",
+    "omografo": null,
+    "categoria": "agg.",
+    "etimologia": {
+      "testo": "da _d{e}spitt{e}_",
+      "da_voci": [
+        "despitte"
+      ]
+    },
+    "significati": [
+      "Dispettoso"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 90,
+    "testo_libro": "d{e}sp{e}ttous{e} _agg._ (da _d{e}spitt{e}_) Dispettoso."
+  },
+  {
+    "id": "despitte",
+    "lemma": "despitte",
+    "grafia": "d{e}spitt{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _despectum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Dispetto"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "proverbio",
+        "dialetto": "_Quann{e} ’u diàv{e}l{e} out{e} dispitt{e} non t{e} pot{e} fè, roit{e} a la port{e} t{e} voin{e} a cachè_",
+        "italiano": null
+      }
+    ],
+    "rimandi": [],
+    "pagina": 90,
+    "testo_libro": "d{e}spitt{e} _s.m._ (lat. _despectum_) Dispetto || _prov.: Quann{e} ’u diàv{e}l{e} out{e} dispitt{e} non t{e} pot{e} fè, roit{e} a la port{e} t{e} voin{e} a cachè_."
+  },
+  {
+    "id": "dessope",
+    "lemma": "dessope",
+    "grafia": "dessop{e}",
+    "omografo": null,
+    "categoria": "avv.",
+    "etimologia": {
+      "testo": "da _dè_+_sop{e}_",
+      "da_voci": [
+        "dè",
+        "sope"
+      ]
+    },
+    "significati": [
+      "Lassù"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 90,
+    "testo_libro": "dessop{e} _avv._ (da _dè_+_sop{e}_) Lassù."
+  },
+  {
+    "id": "dessotte",
+    "lemma": "dessotte",
+    "grafia": "dessott{e}",
+    "omografo": null,
+    "categoria": "loc.",
+    "etimologia": {
+      "testo": "da _dè_+_sott{e}_",
+      "da_voci": [
+        "dè",
+        "sotte"
+      ]
+    },
+    "significati": [
+      "Laggiù, là sotto"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 90,
+    "testo_libro": "dessott{e} _loc._ (da _dè_+_sott{e}_) Laggiù, là sotto."
+  },
+  {
+    "id": "destamende",
+    "lemma": "destamende",
+    "grafia": "d{e}stamend{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _testamentum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Testamento"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 90,
+    "testo_libro": "d{e}stamend{e} _s.m._ (lat. _testamentum_) Testamento."
+  },
+  {
+    "id": "destemonie",
+    "lemma": "destemonie",
+    "grafia": "d{e}st{e}moni{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _testimonium_",
+      "da_voci": []
+    },
+    "significati": [
+      "Testimone"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 90,
+    "testo_libro": "d{e}st{e}moni{e} _s.m._ (lat. _testimonium_) Testimone."
+  },
+  {
+    "id": "detaloine",
+    "lemma": "detaloine",
+    "grafia": "d{e}taloin{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _d{e}toil{e}_",
+      "da_voci": [
+        "detoile"
+      ]
+    },
+    "significati": [
+      "Ditalino, maccherone corto di medio diametro"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 90,
+    "testo_libro": "d{e}taloin{e} _s.m._ (da _d{e}toil{e}_) Ditalino, maccherone corto di medio diametro."
+  },
+  {
+    "id": "detenoute",
+    "lemma": "detenoute",
+    "grafia": "d{e}t{e}nout{e}",
+    "omografo": null,
+    "categoria": "agg.",
+    "etimologia": {
+      "testo": "da _t{e}n{e}j{e}_",
+      "da_voci": [
+        "teneje"
+      ]
+    },
+    "significati": [
+      "Uomo di polso, duro"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 90,
+    "testo_libro": "d{e}t{e}nout{e} _agg._ (da _t{e}n{e}j{e}_) Uomo di polso, duro."
+  },
+  {
+    "id": "dettè",
+    "lemma": "dettè",
+    "grafia": "d{e}ttè",
+    "omografo": null,
+    "categoria": "v.",
+    "etimologia": {
+      "testo": "lat. _dictare_",
+      "da_voci": []
+    },
+    "significati": [
+      "Dettare"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 90,
+    "testo_libro": "d{e}ttè _v._ (lat. _dictare_) Dettare."
+  },
+  {
+    "id": "dettè-legge",
+    "lemma": "dettè legge",
+    "grafia": "d{e}ttè legg{e}",
+    "omografo": null,
+    "categoria": "loc.",
+    "etimologia": null,
+    "significati": [
+      "Mettere condizioni, imporre richieste, comandare"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 90,
+    "testo_libro": "d{e}ttè legg{e} _loc._ Mettere condizioni, imporre richieste, comandare."
+  },
+  {
+    "id": "detturne",
+    "lemma": "detturne",
+    "grafia": "detturn{e}",
+    "omografo": null,
+    "categoria": "loc.",
+    "etimologia": {
+      "testo": "da _dè_+_atturn{e}_",
+      "da_voci": [
+        "dè",
+        "atturne"
+      ]
+    },
+    "significati": [
+      "Là intorno"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 90,
+    "testo_libro": "detturn{e} _loc._ (da _dè_+_atturn{e}_) Là intorno."
+  },
+  {
+    "id": "devoute",
+    "lemma": "devoute",
+    "grafia": "d{e}vout{e}",
+    "omografo": null,
+    "categoria": "agg. e s.",
+    "etimologia": {
+      "testo": "lat. _devotum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Devota/o"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 90,
+    "testo_libro": "d{e}vout{e} _agg._ e _s._ (lat. _devotum_) Devota/o."
+  },
+  {
+    "id": "devuzzione",
+    "lemma": "devuzzione",
+    "grafia": "d{e}vuzzion{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "lat. _devotionem_",
+      "da_voci": []
+    },
+    "significati": [
+      "Devozione (verso la Madonna, i santi, o verso persona influente, per gratitudine in seguito a favore ricevuto)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 90,
+    "testo_libro": "d{e}vuzzion{e} _s.f._ (lat. _devotionem_) Devozione (verso la Madonna, i santi, o verso persona influente, per gratitudine in seguito a favore ricevuto)."
+  },
+  {
+    "id": "di",
+    "lemma": "di’",
+    "grafia": "di’",
+    "omografo": null,
+    "categoria": "v.",
+    "etimologia": {
+      "testo": "_imper._ di _d{e}ic{e}_ dal lat. _dic_",
+      "da_voci": []
+    },
+    "significati": [
+      "Di’, dici"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 90,
+    "testo_libro": "di’ _v._ (_imper._ di _d{e}ic{e}_ dal lat. _dic_) Di’, dici."
+  },
+  {
+    "id": "dì",
+    "lemma": "dì",
+    "grafia": "dì",
+    "omografo": null,
+    "categoria": "agg. num.",
+    "etimologia": null,
+    "significati": [
+      "Due, paio, coppia"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "espressione",
+        "dialetto": "_A dì patroun{e}_",
+        "italiano": null
+      },
+      {
+        "tipo": "espressione",
+        "dialetto": "_A dì pid{e}_",
+        "italiano": null
+      }
+    ],
+    "rimandi": [],
+    "pagina": 90,
+    "testo_libro": "dì _agg. num._ Due, paio, coppia || _A dì patroun{e}; A dì pid{e}_."
+  },
+  {
+    "id": "di-prep-art",
+    "lemma": "d’i",
+    "grafia": "d’i",
+    "omografo": null,
+    "categoria": "prep. art.",
+    "etimologia": null,
+    "significati": [
+      "Degli, dei, delle"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 90,
+    "testo_libro": "d’i _prep. art._ Degli, dei, delle."
+  },
+  {
+    "id": "diadoite",
+    "lemma": "Diadoite",
+    "grafia": "Diadoit{e}",
+    "omografo": null,
+    "categoria": "n.pr.",
+    "etimologia": {
+      "testo": "sassone _theod_",
+      "da_voci": []
+    },
+    "significati": [
+      "Teodato (dim.: _Tatill{e}_)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 90,
+    "testo_libro": "Diadoit{e} _n.pr._ (sassone _theod_) Teodato (dim.: _Tatill{e}_)."
+  },
+  {
+    "id": "diasille",
+    "lemma": "diasille",
+    "grafia": "diasill{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _dies illa_",
+      "da_voci": []
+    },
+    "significati": [
+      "Lamento, lamentela (letter.: sequenza dell’ufficio dei morti iniziante con il verso “_Dies irae, dies illa”_)"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "proverbio",
+        "dialetto": "_Sop’au murt{e} s{e} cant{e} ’u diasill{e}_",
+        "italiano": null
+      }
+    ],
+    "rimandi": [],
+    "pagina": 90,
+    "testo_libro": "diasill{e} _s.m._ (lat. _dies illa_) Lamento, lamentela (letter.: sequenza dell’ufficio dei morti iniziante con il verso “_Dies irae, dies illa”_) || _prov.: Sop’au murt{e} s{e} cant{e} ’u diasill{e}_."
+  },
+  {
+    "id": "diàvele",
+    "lemma": "diàvele",
+    "grafia": "diàv{e}l{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. tardo _diabolum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Diavolo, demonio"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "proverbio",
+        "dialetto": "_Quann{e} ’u diàv{e}l{e} add{e}v{e}ndè vecchi{e}, s{e} facij{e} mòn{e}ch{e}_",
+        "italiano": null
+      },
+      {
+        "tipo": "proverbio",
+        "dialetto": "_La fèm{e}n{e} gabbè pour{e} au diàv{e}l{e}_",
+        "italiano": null
+      }
+    ],
+    "rimandi": [],
+    "pagina": 90,
+    "testo_libro": "diàv{e}l{e} _s.m._ (lat. tardo _diabolum_) Diavolo, demonio || _prov.: Quann{e} ’u diàv{e}l{e} add{e}v{e}ndè vecchi{e}, s{e} facij{e} mòn{e}ch{e}; La fèm{e}n{e} gabbè pour{e} au diàv{e}l{e}_."
+  },
+  {
+    "id": "diavelicchie",
+    "lemma": "diavelicchie",
+    "grafia": "diav{e}licchi{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _diàv{e}l{e}_",
+      "da_voci": [
+        "diàvele"
+      ]
+    },
+    "significati": [
+      "Peperoncino verde o rosso da conservare secco"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 90,
+    "testo_libro": "diav{e}licchi{e} _s.m._ (da _diàv{e}l{e}_) Peperoncino verde o rosso da conservare secco."
+  },
+  {
+    "id": "dìbbete",
+    "lemma": "dìbbete",
+    "grafia": "dìbb{e}t{e}",
+    "omografo": null,
+    "categoria": "pl.",
+    "etimologia": null,
+    "significati": [],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "plurale",
+        "voce": "dèbbete",
+        "grafia": "dèbb{e}t{e}"
+      }
+    ],
+    "pagina": 90,
+    "testo_libro": "dìbb{e}t{e} _pl._ di _dèbb{e}t{e}._"
+  },
+  {
+    "id": "dice",
+    "lemma": "dice",
+    "grafia": "dic{e}",
+    "omografo": null,
+    "categoria": "agg. num.",
+    "etimologia": {
+      "testo": "lat. _decem_",
+      "da_voci": []
+    },
+    "significati": [
+      "Dieci"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 90,
+    "testo_libro": "dic{e} _agg. num._ (lat. _decem_) Dieci."
+  },
+  {
+    "id": "diceleire",
+    "lemma": "diceleire",
+    "grafia": "dic{e}l{e}ir{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "da _dic{e}_+_l{e}ir{e}_",
+      "da_voci": [
+        "dice",
+        "leire"
+      ]
+    },
+    "significati": [
+      "Moneta da dieci lire"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 90,
+    "testo_libro": "dic{e}l{e}ir{e} _s.f._ (da _dic{e}_+_l{e}ir{e}_) Moneta da dieci lire."
+  },
+  {
+    "id": "dicinde",
+    "lemma": "dicinde",
+    "grafia": "dicind{e}",
+    "omografo": null,
+    "categoria": "agg. num.",
+    "etimologia": {
+      "testo": "da _dì_+_cind{e}_",
+      "da_voci": [
+        "dì",
+        "cinde"
+      ]
+    },
+    "significati": [
+      "Duecento"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 91,
+    "testo_libro": "dicind{e} _agg. num._ (da _dì_+_cind{e}_) Duecento."
+  },
+  {
+    "id": "dietaite",
+    "lemma": "dietaite",
+    "grafia": "dietait{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "lat. _de_+_aetatem_",
+      "da_voci": []
+    },
+    "significati": [
+      "Età"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 91,
+    "testo_libro": "dietait{e} _s.f._ (lat. _de_+_aetatem_) Età."
+  },
+  {
+    "id": "dije",
+    "lemma": "Dije",
+    "grafia": "Dij{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _deum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Dio, Iddio"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "espressione",
+        "dialetto": "_Cum{e} vol{e} Dij{e}_",
+        "italiano": "secondo la volontà di Dio"
+      },
+      {
+        "tipo": "espressione",
+        "dialetto": "_Piacenn{e} a Dij{e}_",
+        "italiano": "si verificherà se piacerà a Dio"
+      },
+      {
+        "tipo": "proverbio",
+        "dialetto": "_Aiùt{e}t{e}, ca Dij{e} t’aiut{e}_",
+        "italiano": null
+      },
+      {
+        "tipo": "proverbio",
+        "dialetto": "_Cum{e} Dij{e} t{e} la mann{e}, t{e} l’à p{e}gghiall{e}_",
+        "italiano": null
+      }
+    ],
+    "rimandi": [],
+    "pagina": 91,
+    "testo_libro": "Dij{e} _s.m._ (lat. _deum_) Dio, Iddio || _Cum{e} vol{e} Dij{e}:_ secondo la volontà di Dio; _Piacenn{e} a Dij{e}:_ si verificherà se piacerà a Dio || _prov.: Aiùt{e}t{e}, ca Dij{e} t’aiut{e}; Cum{e} Dij{e} t{e} la mann{e}, t{e} l’à p{e}gghiall{e}_."
+  },
+  {
+    "id": "dije-sf",
+    "lemma": "dije",
+    "grafia": "dij{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "lat. _diem_",
+      "da_voci": []
+    },
+    "significati": [
+      "Giorno, giornata (anche: _jurn{e}_ e _sciurnait{e}_)"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "proverbio",
+        "dialetto": "_Sand{e} Matt{e}j{e}: tand{e} la nott{e} e tand{e} la dij{e}_",
+        "italiano": null
+      }
+    ],
+    "rimandi": [
+      {
+        "tipo": "variante",
+        "voce": "jurne",
+        "grafia": "jurn{e}"
+      },
+      {
+        "tipo": "variante",
+        "voce": "sciurnaite",
+        "grafia": "sciurnait{e}"
+      }
+    ],
+    "pagina": 91,
+    "testo_libro": "dij{e} _s.f._ (lat. _diem_) Giorno, giornata (anche: _jurn{e}_ e _sciurnait{e}_) || _prov.: Sand{e} Matt{e}j{e}: tand{e} la nott{e} e tand{e} la dij{e}_."
+  },
+  {
+    "id": "dinde",
+    "lemma": "dinde",
+    "grafia": "dind{e}",
+    "omografo": null,
+    "categoria": "pl.",
+    "etimologia": null,
+    "significati": [],
+    "fraseologia": [
+      {
+        "tipo": "espressione",
+        "dialetto": "_Dinde da four{e}_",
+        "italiano": "denti prominenti"
+      },
+      {
+        "tipo": "espressione",
+        "dialetto": "_Dind{e} scritt{e}_",
+        "italiano": "denti segnati"
+      },
+      {
+        "tipo": "proverbio",
+        "dialetto": "_Assout{e} dai dind{e}, ’u sàp{e}n{e} mill{e} e cind{e}_",
+        "italiano": null
+      },
+      {
+        "tipo": "proverbio",
+        "dialetto": "_Crist{e} dè i b{e}scott{e} a chi non t{e}n{e} dind{e}_",
+        "italiano": null
+      },
+      {
+        "tipo": "proverbio",
+        "dialetto": "_Capidd{e} e dind{e}, non foic{e} nind{e}_",
+        "italiano": null
+      }
+    ],
+    "rimandi": [
+      {
+        "tipo": "plurale",
+        "voce": "dende",
+        "grafia": "dend{e}"
+      }
+    ],
+    "pagina": 91,
+    "testo_libro": "dind{e} _pl._ di _dend{e}_ || _Dinde da four{e}:_ denti prominenti; _Dind{e} scritt{e}:_ denti segnati || _prov.: Assout{e} dai dind{e}, ’u sàp{e}n{e} mill{e} e cind{e}; Crist{e} dè i b{e}scott{e} a chi non t{e}n{e} dind{e}; Capidd{e} e dind{e}, non foic{e} nind{e}_"
+  },
+  {
+    "id": "dirte",
+    "lemma": "dirte",
+    "grafia": "dirt{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "lat. _ad erectum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Trave per muratori"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 91,
+    "testo_libro": "dirt{e} _s.f._ (lat. _ad erectum_) Trave per muratori."
+  },
+  {
+    "id": "dìsceche",
+    "lemma": "dìsceche",
+    "grafia": "dìsc{e}ch{e}",
+    "omografo": null,
+    "categoria": "agg.",
+    "etimologia": {
+      "testo": "lat. _de_+_scandere_",
+      "da_voci": []
+    },
+    "significati": [
+      "Argilloso"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 91,
+    "testo_libro": "dìsc{e}ch{e} _agg._ (lat. _de_+_scandere_) Argilloso."
+  },
+  {
+    "id": "dìscete",
+    "lemma": "dìscete",
+    "grafia": "dìsc{e}t{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _digitum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Dito"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "proverbio",
+        "dialetto": "_S{e} n’ò cadout{e} l’anidd{e}, ma stè semb{e} ’u dìsc{e}t{e}_",
+        "italiano": null
+      }
+    ],
+    "rimandi": [],
+    "pagina": 91,
+    "testo_libro": "dìsc{e}t{e} _s.m._ (lat. _digitum_) Dito || _prov.: S{e} n’ò cadout{e} l’anidd{e}, ma stè semb{e} ’u dìsc{e}t{e}_."
+  },
+  {
+    "id": "dìspere",
+    "lemma": "dìspere",
+    "grafia": "dìsp{e}r{e}",
+    "omografo": null,
+    "categoria": "agg.",
+    "etimologia": {
+      "testo": "lat. _disparem_",
+      "da_voci": []
+    },
+    "significati": [
+      "Dispari (anche: _spoir{e}_)"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "espressione",
+        "dialetto": "_Fè ’u poir{e} e ’u dìsp{e}r{e}_",
+        "italiano": "ponderare bene una decisione"
+      }
+    ],
+    "rimandi": [
+      {
+        "tipo": "variante",
+        "voce": "spoire",
+        "grafia": "spoir{e}"
+      }
+    ],
+    "pagina": 91,
+    "testo_libro": "dìsp{e}r{e} _agg._ (lat. _disparem_) Dispari (anche: _spoir{e}_) || _Fè ’u poir{e} e ’u dìsp{e}r{e}:_ ponderare bene una decisione."
+  },
+  {
+    "id": "ditre",
+    "lemma": "ditre",
+    "grafia": "ditr{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _de retro_",
+      "da_voci": []
+    },
+    "significati": [
+      "Parte posteriore del vestito"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 91,
+    "testo_libro": "ditr{e} _s.m._ (lat. _de retro_) Parte posteriore del vestito."
+  },
+  {
+    "id": "ditte-1",
+    "lemma": "ditte",
+    "grafia": "ditt{e}",
+    "omografo": 1,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _dictum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Detto, proverbio o massima di due versi"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "espressione",
+        "dialetto": "_Ditt{e} d{e} ditt{e}_",
+        "italiano": "notizia divulgata di bocca in bocca"
+      },
+      {
+        "tipo": "espressione",
+        "dialetto": "_Ditt{e} p{e} ditt{e}_",
+        "italiano": "giacchè lo si è detto"
+      },
+      {
+        "tipo": "espressione",
+        "dialetto": "_Non sij{e} p{e} ditt{e}_",
+        "italiano": "non per rinfacciare"
+      }
+    ],
+    "rimandi": [],
+    "pagina": 91,
+    "testo_libro": "ditt{e}^1 _s.m._ (lat. _dictum_) Detto, proverbio o massima di due versi || _Ditt{e} d{e} ditt{e}:_ notizia divulgata di bocca in bocca; _Ditt{e} p{e} ditt{e}:_ giacchè lo si è detto; _Non sij{e} p{e} ditt{e}:_ non per rinfacciare."
+  },
+  {
+    "id": "ditte-2",
+    "lemma": "ditte",
+    "grafia": "ditt{e}",
+    "omografo": 2,
+    "categoria": "s.f.",
+    "etimologia": null,
+    "significati": [
+      "Diceria, critica"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "espressione",
+        "dialetto": "_La ditt{e} du munn{e}_",
+        "italiano": "il giudizio della gente"
+      }
+    ],
+    "rimandi": [],
+    "pagina": 91,
+    "testo_libro": "ditt{e}^2 _s.f._ Diceria, critica || _La ditt{e} du munn{e}:_ il giudizio della gente."
+  },
+  {
+    "id": "ditte-fatte",
+    "lemma": "ditte, fatte",
+    "grafia": "ditt{e}, fatt{e}",
+    "omografo": null,
+    "categoria": "loc.",
+    "etimologia": null,
+    "significati": [
+      "Lì per lì"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 91,
+    "testo_libro": "ditt{e}, fatt{e} _loc._ Lì per lì."
+  },
+  {
+    "id": "dogghie",
+    "lemma": "dogghie",
+    "grafia": "dogghi{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "lat. _doliam_",
+      "da_voci": []
+    },
+    "significati": [
+      "Doglia, dolore"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "proverbio",
+        "dialetto": "_Carn{e}voil{e} mij{e} sò chi{e}in{e} d{e} dogghi{e}: gousc{e} maccaroun{e} e carn{e}, e crè fogghi{e}_",
+        "italiano": null
+      }
+    ],
+    "rimandi": [],
+    "pagina": 91,
+    "testo_libro": "dogghi{e} _s.f._ (lat. _doliam_) Doglia, dolore || _prov.: Carn{e}voil{e} mij{e} sò chi{e}in{e} d{e} dogghi{e}: gousc{e} maccaroun{e} e carn{e}, e crè fogghi{e}_."
+  },
+  {
+    "id": "doide",
+    "lemma": "doide",
+    "grafia": "doid{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _datum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Dado (arc.: _doil{e}_)"
+    ],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "forma_arcaica",
+        "voce": "doile",
+        "grafia": "doil{e}"
+      }
+    ],
+    "pagina": 91,
+    "testo_libro": "doid{e} _s.m._ (lat. _datum_) Dado (arc.: _doil{e}_)."
+  },
+  {
+    "id": "don",
+    "lemma": "don",
+    "grafia": "don",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _dominum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Don (spagnolismo per signori alto-borghesi e sacerdoti, sempre usato in forma proclitica davanti al nome)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 91,
+    "testo_libro": "don _s.m._ (lat. _dominum_) Don (spagnolismo per signori alto-borghesi e sacerdoti, sempre usato in forma proclitica davanti al nome)."
+  },
+  {
+    "id": "donna",
+    "lemma": "donna",
+    "grafia": "donna",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "lat. _dominam_",
+      "da_voci": []
+    },
+    "significati": [
+      "Donna (titolo reverenziale)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 91,
+    "testo_libro": "donna _s.f._ (lat. _dominam_) Donna (titolo reverenziale)."
+  },
+  {
+    "id": "donbeppe",
+    "lemma": "donbeppe",
+    "grafia": "donbepp{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _don_+_Pepp{e}_",
+      "da_voci": [
+        "don",
+        "Peppe"
+      ]
+    },
+    "significati": [
+      "Vaso per defecare (anche: _cànd{e}r{e}, ch{e}moun{e}, monz{e}gnour{e}, pr{e}is{e}, z{e}pepp{e}_)"
+    ],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "variante",
+        "voce": "càndere, chemoune, monzegnoure, preise, zepeppe",
+        "grafia": "cànd{e}r{e}, ch{e}moun{e}, monz{e}gnour{e}, pr{e}is{e}, z{e}pepp{e}"
+      }
+    ],
+    "pagina": 91,
+    "testo_libro": "donbepp{e} _s.m._ (da _don_+_Pepp{e}_) Vaso per defecare (anche: _cànd{e}r{e}, ch{e}moun{e}, monz{e}gnour{e}, pr{e}is{e}, z{e}pepp{e}_)."
+  },
+  {
+    "id": "doppiacasce",
+    "lemma": "doppiacasce",
+    "grafia": "doppiacasc{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _doppi{e}_+_casc{e}_",
+      "da_voci": [
+        "doppie",
+        "casce"
+      ]
+    },
+    "significati": [
+      "Doppia cassa (di orologio)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 91,
+    "testo_libro": "doppiacasc{e} _s.m._ (da _doppi{e}_+_casc{e}_) Doppia cassa (di orologio)."
+  },
+  {
+    "id": "doppiafacce",
+    "lemma": "doppiafacce",
+    "grafia": "doppiafacc{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _doppi{e}_+_facc{e}_",
+      "da_voci": [
+        "doppie",
+        "facce"
+      ]
+    },
+    "significati": [
+      "Ipocrita, traditore",
+      "Stoffa a due facce senza rovescio"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 91,
+    "testo_libro": "doppiafacc{e} _s.m._ (da _doppi{e}_+_facc{e}_) Ipocrita, traditore; Stoffa a due facce senza rovescio."
+  },
+  {
+    "id": "doppiamende",
+    "lemma": "doppiamende",
+    "grafia": "doppiamend{e}",
+    "omografo": null,
+    "categoria": "avv.",
+    "etimologia": {
+      "testo": "da _doppi{e}_",
+      "da_voci": [
+        "doppie"
+      ]
+    },
+    "significati": [
+      "Il doppio"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 91,
+    "testo_libro": "doppiamend{e} _avv._ (da _doppi{e}_) Il doppio."
+  },
+  {
+    "id": "doppie",
+    "lemma": "doppie",
+    "grafia": "doppi{e}",
+    "omografo": null,
+    "categoria": "agg. e s.m.",
+    "etimologia": {
+      "testo": "lat. _duplum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Grosso, spesso (anche: _fattizz{e}_)",
+      "Il doppio"
+    ],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "variante",
+        "voce": "fattizze",
+        "grafia": "fattizz{e}"
+      }
+    ],
+    "pagina": 91,
+    "testo_libro": "doppi{e} _agg._ e _s.m._ (lat. _duplum_) Grosso, spesso (anche: _fattizz{e}_); Il doppio."
+  },
+  {
+    "id": "doppiemetre",
+    "lemma": "doppiemetre",
+    "grafia": "doppi{e}metr{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": null,
+    "significati": [
+      "Doppio metro, righello pieghevole della lunghezza di 2 metri"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 91,
+    "testo_libro": "doppi{e}metr{e} _s.m._ Doppio metro, righello pieghevole della lunghezza di 2 metri."
+  },
+  {
+    "id": "dorine",
+    "lemma": "Dorine",
+    "grafia": "Dorin{e}",
+    "omografo": null,
+    "categoria": "n.pr.",
+    "etimologia": {
+      "testo": "dim. di Dorotea dal gr. _doro_ e _theo_",
+      "da_voci": [
+        "doro",
+        "theo"
+      ]
+    },
+    "significati": [
+      "Dora"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 91,
+    "testo_libro": "Dorin{e} _n.pr._ (dim. di Dorotea dal gr. _doro_ e _theo_) Dora."
+  },
+  {
+    "id": "dorme",
+    "lemma": "dorme",
+    "grafia": "dorm{e}",
+    "omografo": null,
+    "categoria": "v.",
+    "etimologia": {
+      "testo": "lat. _dormire_",
+      "da_voci": []
+    },
+    "significati": [
+      "Dormire"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 91,
+    "testo_libro": "dorm{e} _v._ (lat. _dormire_) Dormire."
+  },
+  {
+    "id": "dormose",
+    "lemma": "dormose",
+    "grafia": "dormos{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "fr. _dormeuse_",
+      "da_voci": []
+    },
+    "significati": [
+      "Divano a sdraio che può servire per dormire"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 91,
+    "testo_libro": "dormos{e} _s.f._ (fr. _dormeuse_) Divano a sdraio che può servire per dormire."
+  },
+  {
+    "id": "doue",
+    "lemma": "doue",
+    "grafia": "dou{e}",
+    "omografo": null,
+    "categoria": "agg. num.",
+    "etimologia": {
+      "testo": "lat. _duos_",
+      "da_voci": []
+    },
+    "significati": [
+      "Due, paio, coppia"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "espressione",
+        "dialetto": "_Ghij{e} e tou{e} sim{e} dou{e}_",
+        "italiano": null
+      },
+      {
+        "tipo": "proverbio",
+        "dialetto": "_S{e} dou{e} s{e} vòl{e}n{e}, cind{e} non pòt{e}n{e}_",
+        "italiano": null
+      }
+    ],
+    "rimandi": [],
+    "pagina": 91,
+    "testo_libro": "dou{e} _agg. num._ (lat. _duos_) Due, paio, coppia || _Ghij{e} e tou{e} sim{e} dou{e}_ || _prov.: S{e} dou{e} s{e} vòl{e}n{e}, cind{e} non pòt{e}n{e}_."
+  },
+  {
+    "id": "doune",
+    "lemma": "doune",
+    "grafia": "doun{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _donum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Dono, regalo"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "espressione",
+        "dialetto": "_Doun{e} e patroun{e}_",
+        "italiano": "cessione di proprietà con riserva di usufrutto"
+      }
+    ],
+    "rimandi": [],
+    "pagina": 91,
+    "testo_libro": "doun{e} _s.m._ (lat. _donum_) Dono, regalo || _Doun{e} e patroun{e}:_ cessione di proprietà con riserva di usufrutto."
+  },
+  {
+    "id": "doupe",
+    "lemma": "doupe",
+    "grafia": "doup{e}",
+    "omografo": null,
+    "categoria": "avv.",
+    "etimologia": {
+      "testo": "lat. _de post_",
+      "da_voci": []
+    },
+    "significati": [
+      "Dopo, poi, appresso"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "espressione",
+        "dialetto": "_Pr{e}im{e} e doup{e} la cur{e}_",
+        "italiano": "due persone che vanno insieme, una magra e l’altra grossa"
+      },
+      {
+        "tipo": "proverbio",
+        "dialetto": "_Doup{e} fatt{e}, a la salouta nost{e}_",
+        "italiano": null
+      }
+    ],
+    "rimandi": [],
+    "pagina": 91,
+    "testo_libro": "doup{e} _avv._ (lat. _de post_) Dopo, poi, appresso || _Pr{e}im{e} e doup{e} la cur{e}:_ due persone che vanno insieme, una magra e l’altra grossa || _prov.: Doup{e} fatt{e}, a la salouta nost{e}_."
+  },
+  {
+    "id": "doupe-ca",
+    "lemma": "doupe ca",
+    "grafia": "doup{e} ca",
+    "omografo": null,
+    "categoria": "loc.",
+    "etimologia": null,
+    "significati": [
+      "Anche se, ammesso che"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 91,
+    "testo_libro": "doup{e} ca _loc._ Anche se, ammesso che."
+  },
+  {
+    "id": "doupe-mangioite",
+    "lemma": "doupe mangioite",
+    "grafia": "doup{e} mangioit{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "letter.: dopo aver mangiato",
+      "da_voci": []
+    },
+    "significati": [
+      "Pomeriggio"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 91,
+    "testo_libro": "doup{e} mangioit{e} _s.m._ (letter.: dopo aver mangiato) Pomeriggio."
+  },
+  {
+    "id": "doute",
+    "lemma": "doute",
+    "grafia": "dout{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "lat. _dotem_",
+      "da_voci": []
+    },
+    "significati": [
+      "Dote"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "espressione",
+        "dialetto": "_Scritt{e} e sopa scritt{e}, s’ò spusoit{e} Maria Giuditt{e}; la dout{e} c’ò purtoit{e}: tre r{e}zzul{e} e ’na p{e}gnait{e}_",
+        "italiano": null
+      }
+    ],
+    "rimandi": [],
+    "pagina": 91,
+    "testo_libro": "dout{e} _s.f._ (lat. _dotem_) Dote || _Scritt{e} e sopa scritt{e}, s’ò spusoit{e} Maria Giuditt{e}; la dout{e} c’ò purtoit{e}: tre r{e}zzul{e} e ’na p{e}gnait{e}_."
+  },
+  {
+    "id": "drette-1",
+    "lemma": "drette",
+    "grafia": "drett{e}",
+    "omografo": 1,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "lat. _directum_",
+      "da_voci": []
+    },
+    "significati": [
+      "La parte dritta, la destra (anche: _rett{e}_)",
+      "Soluzione, rimedio"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "proverbio",
+        "dialetto": "_Skitt{e} a la mort{e} non s{e} trov{e} la drett{e}_",
+        "italiano": null
+      }
+    ],
+    "rimandi": [
+      {
+        "tipo": "variante",
+        "voce": "rette",
+        "grafia": "rett{e}"
+      }
+    ],
+    "pagina": 91,
+    "testo_libro": "drett{e}^1 _s.f._ (lat. _directum_) La parte dritta, la destra (anche: _rett{e}_); Soluzione, rimedio || _prov.: Skitt{e} a la mort{e} non s{e} trov{e} la drett{e}_."
+  },
+  {
+    "id": "drette-2",
+    "lemma": "drette",
+    "grafia": "drett{e}",
+    "omografo": 2,
+    "categoria": "f.",
+    "etimologia": null,
+    "significati": [],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "femminile",
+        "voce": "dritte",
+        "grafia": "dritt{e}"
+      }
+    ],
+    "pagina": 91,
+    "testo_libro": "drett{e}^2 _f._ di _dritt{e}._"
+  },
+  {
+    "id": "drettezze",
+    "lemma": "drettezze",
+    "grafia": "dr{e}ttezz{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "da _dritt{e}_",
+      "da_voci": [
+        "dritte"
+      ]
+    },
+    "significati": [
+      "Furbizia, scaltrezza"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 91,
+    "testo_libro": "dr{e}ttezz{e} _s.f._ (da _dritt{e}_) Furbizia, scaltrezza."
+  },
+  {
+    "id": "dritte",
+    "lemma": "dritte",
+    "grafia": "dritt{e}",
+    "omografo": null,
+    "categoria": "agg.",
+    "etimologia": {
+      "testo": "lat. _directum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Astuto, abile, in gamba (anche: _ritt{e}_)"
+    ],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "variante",
+        "voce": "ritte",
+        "grafia": "ritt{e}"
+      }
+    ],
+    "pagina": 91,
+    "testo_libro": "dritt{e} _agg._ (lat. _directum_) Astuto, abile, in gamba (anche: _ritt{e}_)."
+  },
+  {
+    "id": "dròppese",
+    "lemma": "dròppese",
+    "grafia": "dròpp{e}s{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "ingl. _drops_",
+      "da_voci": []
+    },
+    "significati": [
+      "Caramella colorata"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 91,
+    "testo_libro": "dròpp{e}s{e} _s.m._ (ingl. _drops_) Caramella colorata."
+  },
+  {
+    "id": "drupesije",
+    "lemma": "drupesije",
+    "grafia": "drup{e}sij{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "lat. _hydropem_",
+      "da_voci": []
+    },
+    "significati": [
+      "Idropisia, accumulo di siero nella pancia"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 91,
+    "testo_libro": "drup{e}sij{e} _s.f._ (lat. _hydropem_) Idropisia, accumulo di siero nella pancia."
+  },
+  {
+    "id": "du",
+    "lemma": "du",
+    "grafia": "du",
+    "omografo": null,
+    "categoria": "prep. art.",
+    "etimologia": {
+      "testo": "fr. _du_",
+      "da_voci": []
+    },
+    "significati": [
+      "Del, dello"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 91,
+    "testo_libro": "du _prep. art._ (fr. _du_) Del, dello."
+  },
+  {
+    "id": "ducatoune",
+    "lemma": "ducatoune",
+    "grafia": "ducatoun{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _ducoit{e}_",
+      "da_voci": [
+        "ducoite"
+      ]
+    },
+    "significati": [
+      "Ducatone (moneta d’argento introdotta in Italia da Carlo V)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 91,
+    "testo_libro": "ducatoun{e} _s.m._ (da _ducoit{e}_) Ducatone (moneta d’argento introdotta in Italia da Carlo V)."
+  },
+  {
+    "id": "duche",
+    "lemma": "duche",
+    "grafia": "duch{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "gr. tardo _douka_",
+      "da_voci": []
+    },
+    "significati": [
+      "Duca"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "espressione",
+        "dialetto": "_La ville du Duch{e}_",
+        "italiano": "la Villa Ducale (complesso sportivo e scolastico su via Napoli, già proprietà del duca de la Rochefoucauld, successivamente acquistato dal Comune)"
+      }
+    ],
+    "rimandi": [],
+    "pagina": 91,
+    "testo_libro": "duch{e} _s.m._ (gr. tardo _douka_) Duca || _La ville du Duch{e}:_ la Villa Ducale (complesso sportivo e scolastico su via Napoli, già proprietà del duca de la Rochefoucauld, successivamente acquistato dal Comune)."
+  },
+  {
+    "id": "ducoite",
+    "lemma": "ducoite",
+    "grafia": "ducoit{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _ducatum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Ducato (dignità del duca)",
+      "Ducato (moneta del Regno di Napoli pari a 4,25 lire)"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "proverbio",
+        "dialetto": "_Voil{e} chiù n’am{e}ich{e} ca cind{e} ducoit{e}_",
+        "italiano": null
+      }
+    ],
+    "rimandi": [],
+    "pagina": 92,
+    "testo_libro": "ducoit{e} _s.m._ (lat. _ducatum_) Ducato (dignità del duca); Ducato (moneta del Regno di Napoli pari a 4,25 lire) || _prov.: Voil{e} chiù n’am{e}ich{e} ca cind{e} ducoit{e}_."
+  },
+  {
+    "id": "dùdece",
+    "lemma": "dùdece",
+    "grafia": "dùd{e}c{e}",
+    "omografo": null,
+    "categoria": "agg. num.",
+    "etimologia": {
+      "testo": "lat. _duodecim_",
+      "da_voci": []
+    },
+    "significati": [
+      "Dodici"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "proverbio",
+        "dialetto": "_Dùd{e}c{e} sò i mais{e} e trìd{e}c{e} sò i loun{e}; la nuttait{e} chiù longh{e} è quann{e} stè d{e}scioun{e}_",
+        "italiano": null
+      }
+    ],
+    "rimandi": [],
+    "pagina": 92,
+    "testo_libro": "dùd{e}c{e} _agg. num._ (lat. _duodecim_) Dodici || _prov.: Dùd{e}c{e} sò i mais{e} e trìd{e}c{e} sò i loun{e}; la nuttait{e} chiù longh{e} è quann{e} stè d{e}scioun{e}_."
+  },
+  {
+    "id": "dulciazze",
+    "lemma": "dulciazze",
+    "grafia": "dulciazz{e}",
+    "omografo": null,
+    "categoria": "agg.",
+    "etimologia": {
+      "testo": "da _dolc{e}_",
+      "da_voci": [
+        "dolce"
+      ]
+    },
+    "significati": [
+      "Dolciastro"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 92,
+    "testo_libro": "dulciazz{e} _agg._ (da _dolc{e}_) Dolciastro."
+  },
+  {
+    "id": "duloie",
+    "lemma": "duloie",
+    "grafia": "duloi{e}",
+    "omografo": null,
+    "categoria": "v.",
+    "etimologia": {
+      "testo": "lat. _dolere_",
+      "da_voci": []
+    },
+    "significati": [
+      "Far male, dolere"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 92,
+    "testo_libro": "duloi{e} _v._ (lat. _dolere_) Far male, dolere."
+  },
+  {
+    "id": "dùmene",
+    "lemma": "dùmene",
+    "grafia": "dùm{e}n{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _domum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Duomo, cattedrale"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 92,
+    "testo_libro": "dùm{e}n{e} _s.m._ (lat. _domum_) Duomo, cattedrale."
+  },
+  {
+    "id": "dumèneche",
+    "lemma": "Dumèneche",
+    "grafia": "Dumèn{e}ch{e}",
+    "omografo": null,
+    "categoria": "f.",
+    "etimologia": {
+      "testo": "dim.: _Mèn{e}ch{e}, M{e}n{e}chell{e}, Mimì_",
+      "da_voci": []
+    },
+    "significati": [],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "femminile",
+        "voce": "Dumìneche",
+        "grafia": "Dumìn{e}ch{e}"
+      }
+    ],
+    "pagina": 92,
+    "testo_libro": "Dumèn{e}ch{e} _f._ di _Dumìn{e}ch{e}_ (dim.: _Mèn{e}ch{e}, M{e}n{e}chell{e}, Mimì_)."
+  },
+  {
+    "id": "dumèneche-sf",
+    "lemma": "dumèneche",
+    "grafia": "dumèn{e}ch{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "lat. _diem dominicam_",
+      "da_voci": []
+    },
+    "significati": [
+      "Domenica"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 92,
+    "testo_libro": "dumèn{e}ch{e} _s.f._ (lat. _diem dominicam_) Domenica."
+  },
+  {
+    "id": "dumìneche",
+    "lemma": "Dumìneche",
+    "grafia": "Dumìn{e}ch{e}",
+    "omografo": null,
+    "categoria": "n.pr.",
+    "etimologia": null,
+    "significati": [
+      "Domenico (dim.: _Mingh{e}, M{e}ngucc{e}, M{e}nguccill{e}_)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 92,
+    "testo_libro": "Dumìn{e}ch{e} _n.pr._ Domenico (dim.: _Mingh{e}, M{e}ngucc{e}, M{e}nguccill{e}_)."
+  },
+  {
+    "id": "dunaite",
+    "lemma": "Dunaite",
+    "grafia": "Dunait{e}",
+    "omografo": null,
+    "categoria": "n.pr.",
+    "etimologia": null,
+    "significati": [
+      "Donata (dim.: _Dunatell{e}, Tatell{e}_)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 92,
+    "testo_libro": "Dunait{e} _n.pr._ Donata (dim.: _Dunatell{e}, Tatell{e}_)."
+  },
+  {
+    "id": "dunghe",
+    "lemma": "dunghe",
+    "grafia": "dungh{e}",
+    "omografo": null,
+    "categoria": "avv.",
+    "etimologia": {
+      "testo": "lat. _dunc_",
+      "da_voci": []
+    },
+    "significati": [
+      "Dunque"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 92,
+    "testo_libro": "dungh{e} _avv._ (lat. _dunc_) Dunque."
+  },
+  {
+    "id": "dunoite",
+    "lemma": "Dunoite",
+    "grafia": "Dunoit{e}",
+    "omografo": null,
+    "categoria": "n.pr.",
+    "etimologia": {
+      "testo": "lat. _Donatum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Donato (dim.: _Dunatucc{e}_)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 92,
+    "testo_libro": "Dunoit{e} _n.pr._ (lat. _Donatum_) Donato (dim.: _Dunatucc{e}_)."
+  },
+  {
+    "id": "dunzelle",
+    "lemma": "dunzelle",
+    "grafia": "dunzell{e}",
+    "omografo": null,
+    "categoria": "s.f. pl.",
+    "etimologia": {
+      "testo": "lat. _tonsillas_",
+      "da_voci": []
+    },
+    "significati": [
+      "Tonsille"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 92,
+    "testo_libro": "dunzell{e} _s.f. pl._ (lat. _tonsillas_) Tonsille."
+  },
+  {
+    "id": "duppiette",
+    "lemma": "duppiette",
+    "grafia": "duppiett{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "da _doppi{e}_",
+      "da_voci": [
+        "doppie"
+      ]
+    },
+    "significati": [
+      "Fucile a due canne"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 92,
+    "testo_libro": "duppiett{e} _s.f._ (da _doppi{e}_) Fucile a due canne."
+  },
+  {
+    "id": "duppiezze",
+    "lemma": "duppiezze",
+    "grafia": "duppiezz{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "da _doppi{e}_",
+      "da_voci": [
+        "doppie"
+      ]
+    },
+    "significati": [
+      "Spessore",
+      "Ipocrisia"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 92,
+    "testo_libro": "duppiezz{e} _s.f._ (da _doppi{e}_) Spessore; Ipocrisia."
+  },
+  {
+    "id": "duraite",
+    "lemma": "duraite",
+    "grafia": "durait{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "da _durè_",
+      "da_voci": [
+        "durè"
+      ]
+    },
+    "significati": [
+      "Durata"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 92,
+    "testo_libro": "durait{e} _s.f._ (da _durè_) Durata."
+  },
+  {
+    "id": "durè-1",
+    "lemma": "durè",
+    "grafia": "durè",
+    "omografo": 1,
+    "categoria": "v.",
+    "etimologia": {
+      "testo": "lat. _durare_",
+      "da_voci": []
+    },
+    "significati": [
+      "Durare"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "proverbio",
+        "dialetto": "_D{e}lour{e} d{e} m{e}gghi{e}ra mort{e} dur{e} fin’a la port{e}_",
+        "italiano": null
+      }
+    ],
+    "rimandi": [],
+    "pagina": 92,
+    "testo_libro": "durè^1 _v._ (lat. _durare_) Durare || _prov.: D{e}lour{e} d{e} m{e}gghi{e}ra mort{e} dur{e} fin’a la port{e}_."
+  },
+  {
+    "id": "durè-2",
+    "lemma": "durè",
+    "grafia": "durè",
+    "omografo": 2,
+    "categoria": "v.",
+    "etimologia": {
+      "testo": "lat. _deaurare_",
+      "da_voci": []
+    },
+    "significati": [
+      "Dorare"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 92,
+    "testo_libro": "durè^2 _v._ (lat. _deaurare_) Dorare."
+  },
+  {
+    "id": "durme-durme",
+    "lemma": "durme-durme",
+    "grafia": "durm{e}-durm{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _dorm{e}_",
+      "da_voci": [
+        "dorme"
+      ]
+    },
+    "significati": [
+      "Dormiglione; persona imbambolata, quasi dormiente"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 92,
+    "testo_libro": "durm{e}-durm{e} _s.m._ (da _dorm{e}_) Dormiglione; persona imbambolata, quasi dormiente."
+  },
+  {
+    "id": "durmesce",
+    "lemma": "durmesce",
+    "grafia": "durmesc{e}",
+    "omografo": null,
+    "categoria": "v. desueto",
+    "etimologia": {
+      "testo": "da _dorm{e}_",
+      "da_voci": [
+        "dorme"
+      ]
+    },
+    "significati": [
+      "Addormentare"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 92,
+    "testo_libro": "durmesc{e} _v. desueto_ (da _dorm{e}_) Addormentare."
+  },
+  {
+    "id": "duroite",
+    "lemma": "duroite",
+    "grafia": "duroit{e}",
+    "omografo": null,
+    "categoria": "agg.",
+    "etimologia": {
+      "testo": "da _durè_",
+      "da_voci": [
+        "durè"
+      ]
+    },
+    "significati": [
+      "Dorato"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 92,
+    "testo_libro": "duroit{e} _agg._ (da _durè_) Dorato."
+  },
+  {
+    "id": "duskè",
+    "lemma": "duskè",
+    "grafia": "duskè",
+    "omografo": null,
+    "categoria": "v.",
+    "etimologia": {
+      "testo": "lat. _de_+_ustulare_",
+      "da_voci": []
+    },
+    "significati": [
+      "Bruciare, sentir dolore da ferita"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "proverbio",
+        "dialetto": "_La gadd{e}in{e} foic{e} l’uv{e} e au gadd{e} li dusk{e} ’u cul{e}_",
+        "italiano": null
+      },
+      {
+        "tipo": "proverbio",
+        "dialetto": "_La v{e}r{e}tà dusk{e} a tutt{e}_",
+        "italiano": null
+      }
+    ],
+    "rimandi": [],
+    "pagina": 92,
+    "testo_libro": "duskè _v._ (lat. _de_+_ustulare_) Bruciare, sentir dolore da ferita || _prov.: La gadd{e}in{e} foic{e} l’uv{e} e au gadd{e} li dusk{e} ’u cul{e}; La v{e}r{e}tà dusk{e} a tutt{e}_."
+  },
+  {
+    "id": "duskoure",
+    "lemma": "duskoure",
+    "grafia": "duskour{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _duskè_",
+      "da_voci": [
+        "duskè"
+      ]
+    },
+    "significati": [
+      "Bruciore, dolore da ferita"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 92,
+    "testo_libro": "duskour{e} _s.m._ (da _duskè_) Bruciore, dolore da ferita."
+  },
+  {
+    "id": "duveje",
+    "lemma": "duveje",
+    "grafia": "duv{e}j{e}",
+    "omografo": null,
+    "categoria": "v.",
+    "etimologia": {
+      "testo": "lat. _debere_",
+      "da_voci": []
+    },
+    "significati": [
+      "Dovere (viene quasi sempre usato al suo posto il verbo _avere_)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 92,
+    "testo_libro": "duv{e}j{e} _v._ (lat. _debere_) Dovere (viene quasi sempre usato al suo posto il verbo _avere_)."
+  },
+  {
+    "id": "duvenidde",
+    "lemma": "duvenidde",
+    "grafia": "duv{e}nidd{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _divinare_",
+      "da_voci": []
+    },
+    "significati": [
+      "Indovinello (anche: _’nduv{e}nidd{e}_)"
+    ],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "variante",
+        "voce": "’nduvenidde",
+        "grafia": "’nduv{e}nidd{e}"
+      }
+    ],
+    "pagina": 92,
+    "testo_libro": "duv{e}nidd{e} _s.m._ (lat. _divinare_) Indovinello (anche: _’nduv{e}nidd{e}_)."
+  },
+  {
+    "id": "duzzaine",
+    "lemma": "duzzaine",
+    "grafia": "duzzain{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "lat. _dodicinam_",
+      "da_voci": []
+    },
+    "significati": [
+      "Dozzina, dodici"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "espressione",
+        "dialetto": "_Mezza duzzain{e}_",
+        "italiano": "sei"
+      }
+    ],
+    "rimandi": [],
+    "pagina": 92,
+    "testo_libro": "duzzain{e} _s.f._ (lat. _dodicinam_) Dozzina, dodici || _Mezza duzzain{e}:_ sei."
+  },
+  {
+    "id": "duzzenaile",
+    "lemma": "duzzenaile",
+    "grafia": "duzz{e}nail{e}",
+    "omografo": null,
+    "categoria": "f.",
+    "etimologia": null,
+    "significati": [],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "femminile",
+        "voce": "duzzenoile",
+        "grafia": "duzz{e}noil{e}"
+      }
+    ],
+    "pagina": 92,
+    "testo_libro": "duzz{e}nail{e} _f._ di _duzz{e}noil{e}._"
+  },
+  {
+    "id": "duzzenoile",
+    "lemma": "duzzenoile",
+    "grafia": "duzz{e}noil{e}",
+    "omografo": null,
+    "categoria": "agg.",
+    "etimologia": {
+      "testo": "da _duzzain{e}_",
+      "da_voci": [
+        "duzzaine"
+      ]
+    },
+    "significati": [
+      "Dozzinale, di poco valore, tanto da vendersi a dozzina. [Diversi vocaboli dialettali i cui corrispondenti italiani cominciano con la lettera “e”, mutano l’iniziale in altra vocale o la perdono totalmente insieme alla prima consonante che la segue, oppure assumono altra consonante al loro inizio. Es.: ebreo: _abbroj{e};_ effervescente: _fervescent{e}_",
+      "Erode: _Roud{e};_ eccome: _’ccoum{e}_.]"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 92,
+    "testo_libro": "duzz{e}noil{e} _agg._ (da _duzzain{e}_) Dozzinale, di poco valore, tanto da vendersi a dozzina. [Diversi vocaboli dialettali i cui corrispondenti italiani cominciano con la lettera “e”, mutano l’iniziale in altra vocale o la perdono totalmente insieme alla prima consonante che la segue, oppure assumono altra consonante al loro inizio. Es.: ebreo: _abbroj{e};_ effervescente: _fervescent{e};_ Erode: _Roud{e};_ eccome: _’ccoum{e}_.]"
+  }
+]

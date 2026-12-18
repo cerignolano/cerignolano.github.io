@@ -1,0 +1,69 @@
+{% extends "base.html" %}
+{% block titolo %}{{ v.lemma }}{% if v.omografo %} ({{ v.omografo }}){% endif %} — {{ NOME_SITO }}{% endblock %}
+{% block descrizione %}{{ v.lemma }}: {{ breve }}{% endblock %}
+{% block contenuto %}
+<nav class="briciole" aria-label="Percorso">
+  <a href="{{ r }}{{ u_lettera(lettera) }}">Dialetto → italiano, lettera {{ lettera|upper }}</a>
+</nav>
+<article class="voce">
+  <header>
+    <h1>{{ h.grafia }}{% if h.omografo %}<sup>{{ h.omografo }}</sup>{% endif %}</h1>
+    <p class="intestazione">
+      {% if h.categoria %}<span class="categoria">{{ h.categoria }}</span>{% endif %}
+      {% if h.etimologia %}<span class="etimologia">({{ h.etimologia }})</span>{% endif %}
+    </p>
+  </header>
+
+  {% if h.significati %}
+  {% if h.significati|length > 1 %}
+  <ol class="significati">{% for s in h.significati %}<li>{{ s }}</li>{% endfor %}</ol>
+  {% else %}
+  <p class="significati">{{ h.significati[0] }}</p>
+  {% endif %}
+  {% endif %}
+  {% for riga in h.rimandi %}<p class="rimando">{{ riga }}</p>{% endfor %}
+
+  {% if h.frasi %}
+  <section class="frasi">
+    <h2>Modi di dire e proverbi</h2>
+    <ul>
+    {% for f in h.frasi %}
+      <li class="frase {{ f.tipo }}">{% if f.etichetta %}<span class="etichetta">{{ f.etichetta }}</span> {% endif %}<span>{{ f.dialetto }}</span>{% if f.italiano %}: <span class="spiegazione">{{ f.italiano }}</span>{% endif %}</li>
+    {% endfor %}
+    </ul>
+  </section>
+  {% endif %}
+
+  {% for img in immagini %}
+  <figure class="illustrazione">
+    <img src="{{ r }}immagini/{{ img.file }}" alt="{{ img.descrizione }}" width="{{ img.larghezza }}" height="{{ img.altezza }}" loading="lazy">
+    <figcaption><i>{{ base_html(img.titolo) }}</i> — illustrazione di Pasquale Bufano</figcaption>
+  </figure>
+  {% endfor %}
+
+  <p class="nel-libro">Nel libro: {{ link_pdf(v.pagina) }}</p>
+
+  {% if omografi or italiane or temi %}
+  <section class="collegate">
+    {% if omografi %}
+    <p><b>Altre voci scritte allo stesso modo:</b>
+      {% for o in omografi %}<a href="{{ r }}{{ u_voce(o.id) }}"><i>{{ base_html(o.grafia) }}</i>{% if o.omografo %}<sup>{{ o.omografo }}</sup>{% endif %}</a> ({{ o.categoria or "" }}{% if o.significati %}{{ ", " if o.categoria }}{{ semplice(o.significati[0])|truncate(40) }}{% endif %}){{ ", " if not loop.last }}{% endfor %}</p>
+    {% endif %}
+    {% if italiane %}
+    <p><b>Nella parte italiano → dialetto:</b>
+      {% for i in italiane %}<a href="{{ r }}{{ u_ita(i) }}">{{ i.lemma }}</a>{{ ", " if not loop.last }}{% endfor %}</p>
+    {% endif %}
+    {% if temi %}
+    <p><b>Parole per argomento:</b>
+      {% for t in temi %}<a href="{{ r }}{{ u_tema(t.id) }}">{{ t.titolo }}</a>{{ ", " if not loop.last }}{% endfor %}</p>
+    {% endif %}
+  </section>
+  {% endif %}
+
+</article>
+
+<nav class="scorri" aria-label="Voci vicine">
+  {% if prec %}<a rel="prev" href="{{ r }}{{ u_voce(prec.id) }}">← <i>{{ base_html(prec.grafia) }}</i>{% if prec.omografo %}<sup>{{ prec.omografo }}</sup>{% endif %}</a>{% else %}<span></span>{% endif %}
+  {% if succ %}<a rel="next" href="{{ r }}{{ u_voce(succ.id) }}"><i>{{ base_html(succ.grafia) }}</i>{% if succ.omografo %}<sup>{{ succ.omografo }}</sup>{% endif %} →</a>{% endif %}
+</nav>
+{% endblock %}

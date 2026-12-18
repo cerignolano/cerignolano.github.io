@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+{% block titolo %}Lettera {{ lettera|upper }} (italiano → dialetto) — {{ NOME_SITO }}{% endblock %}
+{% block descrizione %}Come si dicono in dialetto cerignolano le parole italiane che iniziano con la lettera {{ lettera|upper }}.{% endblock %}
+{% block contenuto %}
+<h1>Italiano → dialetto: {{ lettera|upper }}</h1>
+<nav class="alfabeto" aria-label="Lettere">
+{% for l in lettere_italiano %}<a href="{{ r }}{{ u_lettera_ita(l) }}"{% if l == lettera %} aria-current="page"{% endif %}>{{ l|upper }}</a>{% endfor %}
+</nav>
+<p class="nota-elenco">{{ voci|length }} voci. Le parole dialettali sottolineate portano alla loro scheda.</p>
+<dl class="elenco-italiano">
+{% for x in voci %}
+  <div id="{{ x.v.id }}" class="voce-ita"><dt>{{ x.v.lemma }}</dt><dd>{{ x.html }} <span class="pag">{{ link_pdf(x.v.pagina, testo="pag. " ~ x.v.pagina) }}</span></dd></div>
+{% endfor %}
+</dl>
+{% endblock %}

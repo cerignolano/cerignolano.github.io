@@ -1,0 +1,1332 @@
+[
+  {
+    "id": "è",
+    "lemma": "è",
+    "grafia": "è",
+    "omografo": null,
+    "categoria": "v.",
+    "etimologia": null,
+    "significati": [
+      "Devo"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "espressione",
+        "dialetto": "_È scij{e}_",
+        "italiano": "devo andare"
+      },
+      {
+        "tipo": "espressione",
+        "dialetto": "_È v{e}nij{e}_",
+        "italiano": "devo venire"
+      }
+    ],
+    "rimandi": [],
+    "pagina": 93,
+    "testo_libro": "è _v._ Devo || _È scij{e}:_ devo andare; _È v{e}nij{e}:_ devo venire."
+  },
+  {
+    "id": "ebbaniste",
+    "lemma": "ebbaniste",
+    "grafia": "ebbanist{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _èbb{e}n{e}_",
+      "da_voci": [
+        "èbbene"
+      ]
+    },
+    "significati": [
+      "Falegname mobi liere"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 93,
+    "testo_libro": "ebbanist{e} _s.m._ (da _èbb{e}n{e}_) Falegname mobi liere."
+  },
+  {
+    "id": "èbbene",
+    "lemma": "èbbene",
+    "grafia": "èbb{e}n{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _ebenum_",
+      "da_voci": [
+        "ebenum"
+      ]
+    },
+    "significati": [
+      "Ebano"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 93,
+    "testo_libro": "èbb{e}n{e} _s.m._ (da _ebenum_) Ebano."
+  },
+  {
+    "id": "ebbive",
+    "lemma": "ebbive!",
+    "grafia": "ebbiv{e}!",
+    "omografo": null,
+    "categoria": "escl.",
+    "etimologia": {
+      "testo": "lat. _et vivat_",
+      "da_voci": []
+    },
+    "significati": [
+      "Evviva!"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "espressione",
+        "dialetto": "_Ebbiv{e} a taj{e}!_",
+        "italiano": "E bravo te!, hai saputo farci!"
+      }
+    ],
+    "rimandi": [],
+    "pagina": 93,
+    "testo_libro": "ebbiv{e}! _escl._ (lat. _et vivat_) Evviva! || _Ebbiv{e} a taj{e}!:_ E bravo te!, hai saputo farci!"
+  },
+  {
+    "id": "ebbroje",
+    "lemma": "ebbroje",
+    "grafia": "ebbroj{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "gr. tardo _ebraios_",
+      "da_voci": []
+    },
+    "significati": [
+      "Ebreo",
+      "Usuraio e avaro (arc.: _abbroj{e}_)"
+    ],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "forma_arcaica",
+        "voce": "abbroje",
+        "grafia": "abbroj{e}"
+      }
+    ],
+    "pagina": 93,
+    "testo_libro": "ebbroj{e} _s.m._ (gr. tardo _ebraios_) Ebreo; Usuraio e avaro (arc.: _abbroj{e}_)."
+  },
+  {
+    "id": "è-bune",
+    "lemma": "è bune!",
+    "grafia": "è bun{e}!",
+    "omografo": null,
+    "categoria": "escl.",
+    "etimologia": null,
+    "significati": [
+      "Magari!"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 93,
+    "testo_libro": "è bun{e}! _escl._ Magari!"
+  },
+  {
+    "id": "ecceteste",
+    "lemma": "ecceteste",
+    "grafia": "eccetest{e}",
+    "omografo": null,
+    "categoria": "loc.",
+    "etimologia": {
+      "testo": "lat. _eccum istud_",
+      "da_voci": []
+    },
+    "significati": [
+      "È evidente, è lampante"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 93,
+    "testo_libro": "eccetest{e} _loc._ (lat. _eccum istud_) È evidente, è lampante."
+  },
+  {
+    "id": "ecchecequè",
+    "lemma": "ecchecequè",
+    "grafia": "ecch{e}c{e}què",
+    "omografo": null,
+    "categoria": "avv.",
+    "etimologia": null,
+    "significati": [
+      "Eccoci qui, siamo qui"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 93,
+    "testo_libro": "ecch{e}c{e}què _avv._ Eccoci qui, siamo qui."
+  },
+  {
+    "id": "ecchequè",
+    "lemma": "ecchequè",
+    "grafia": "ecch{e}què",
+    "omografo": null,
+    "categoria": "avv.",
+    "etimologia": {
+      "testo": "lat. _eccum hic_",
+      "da_voci": []
+    },
+    "significati": [
+      "Ecco qua"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 93,
+    "testo_libro": "ecch{e}què _avv._ (lat. _eccum hic_) Ecco qua."
+  },
+  {
+    "id": "ècchete",
+    "lemma": "ècchete",
+    "grafia": "ècch{e}t{e}",
+    "omografo": null,
+    "categoria": "avv.",
+    "etimologia": {
+      "testo": "lat. _eccum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Ecco, eccoti"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 93,
+    "testo_libro": "ècch{e}t{e} _avv._ (lat. _eccum_) Ecco, eccoti."
+  },
+  {
+    "id": "ècchetequè",
+    "lemma": "ècchetequè",
+    "grafia": "ècch{e}t{e}què",
+    "omografo": null,
+    "categoria": "avv.",
+    "etimologia": null,
+    "significati": [
+      "Eccoti qui"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 93,
+    "testo_libro": "ècch{e}t{e}què _avv._ Eccoti qui."
+  },
+  {
+    "id": "ecciaoume",
+    "lemma": "ecciaoume",
+    "grafia": "ecciaoum{e}",
+    "omografo": null,
+    "categoria": "loc.",
+    "etimologia": {
+      "testo": "lat. _ecce homo_",
+      "da_voci": []
+    },
+    "significati": [
+      "Uomo crivellato di colpi o pluripiagato"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 93,
+    "testo_libro": "ecciaoum{e} _loc._ (lat. _ecce homo_) Uomo crivellato di colpi o pluripiagato."
+  },
+  {
+    "id": "edaje",
+    "lemma": "edaje!",
+    "grafia": "edaj{e}!",
+    "omografo": null,
+    "categoria": "escl.",
+    "etimologia": null,
+    "significati": [
+      "Se è così!, giacché è così!"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 93,
+    "testo_libro": "edaj{e}! _escl._ Se è così!, giacché è così!"
+  },
+  {
+    "id": "e-dalle",
+    "lemma": "e dalle!",
+    "grafia": "e dall{e}!",
+    "omografo": null,
+    "categoria": "escl.",
+    "etimologia": null,
+    "significati": [
+      "E dagli!"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 93,
+    "testo_libro": "e dall{e}! _escl._ E dagli!"
+  },
+  {
+    "id": "edifizzie",
+    "lemma": "edifizzie",
+    "grafia": "edifizzi{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _aedificium_",
+      "da_voci": []
+    },
+    "significati": [
+      "Edificio scolastico"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 93,
+    "testo_libro": "edifizzi{e} _s.m._ (lat. _aedificium_) Edificio scolastico."
+  },
+  {
+    "id": "efesse",
+    "lemma": "efesse!",
+    "grafia": "efess{e}!",
+    "omografo": null,
+    "categoria": "escl.",
+    "etimologia": null,
+    "significati": [
+      "Accipicchia!, accidenti!"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 93,
+    "testo_libro": "efess{e}! _escl._ Accipicchia!, accidenti!"
+  },
+  {
+    "id": "effette",
+    "lemma": "effette",
+    "grafia": "effett{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _effectum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Risultato di un purgante (anche: _ès{e}t{e}_)"
+    ],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "variante",
+        "voce": "èsete",
+        "grafia": "ès{e}t{e}"
+      }
+    ],
+    "pagina": 93,
+    "testo_libro": "effett{e} _s.m._ (lat. _effectum_) Risultato di un purgante (anche: _ès{e}t{e}_)."
+  },
+  {
+    "id": "eggidie",
+    "lemma": "Eggidie",
+    "grafia": "Eggidi{e}",
+    "omografo": null,
+    "categoria": "n.pr.",
+    "etimologia": null,
+    "significati": [
+      "Egidio"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 93,
+    "testo_libro": "Eggidi{e} _n.pr._ Egidio."
+  },
+  {
+    "id": "eggitte",
+    "lemma": "Eggitte",
+    "grafia": "Eggitt{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _Aegyptum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Egitto"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 93,
+    "testo_libro": "Eggitt{e} _s.m._ (lat. _Aegyptum_) Egitto."
+  },
+  {
+    "id": "egne",
+    "lemma": "egne",
+    "grafia": "egn{e}",
+    "omografo": null,
+    "categoria": "v.",
+    "etimologia": {
+      "testo": "lat. _emplere_ per _implere_",
+      "da_voci": []
+    },
+    "significati": [
+      "Riempire, empire (anche: _anghij{e}_ e _ghegn{e}_)"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "espressione",
+        "dialetto": "_S’ò ’nghiout{e} la panz{e}_",
+        "italiano": "si è saziato"
+      }
+    ],
+    "rimandi": [
+      {
+        "tipo": "variante",
+        "voce": "anghije",
+        "grafia": "anghij{e}"
+      },
+      {
+        "tipo": "variante",
+        "voce": "ghegne",
+        "grafia": "ghegn{e}"
+      }
+    ],
+    "pagina": 93,
+    "testo_libro": "egn{e} _v._ (lat. _emplere_ per _implere_) Riempire, empire (anche: _anghij{e}_ e _ghegn{e}_) || _S’ò ’nghiout{e} la panz{e}:_ si è saziato."
+  },
+  {
+    "id": "egnetoure",
+    "lemma": "egnetoure",
+    "grafia": "egn{e}tour{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _egn{e}_",
+      "da_voci": [
+        "egne"
+      ]
+    },
+    "significati": [
+      "Riempimento"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 93,
+    "testo_libro": "egn{e}tour{e} _s.m._ (da _egn{e}_) Riempimento."
+  },
+  {
+    "id": "eine",
+    "lemma": "eine!",
+    "grafia": "ein{e}!",
+    "omografo": null,
+    "categoria": "escl.",
+    "etimologia": {
+      "testo": "afer. di _s{e}in{e}_",
+      "da_voci": [
+        "seine"
+      ]
+    },
+    "significati": [
+      "Sì!, va bene!"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 93,
+    "testo_libro": "ein{e}! _escl._ (afer. di _s{e}in{e}_) Sì!, va bene!"
+  },
+  {
+    "id": "ejoppe",
+    "lemma": "ejoppe!",
+    "grafia": "ejopp{e}!",
+    "omografo": null,
+    "categoria": "escl.",
+    "etimologia": null,
+    "significati": [
+      "Hop! (voce per esortare il cavallo ad accelerare il passo)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 93,
+    "testo_libro": "ejopp{e}! _escl._ Hop! (voce per esortare il cavallo ad accelerare il passo)."
+  },
+  {
+    "id": "èlece",
+    "lemma": "èlece",
+    "grafia": "èl{e}c{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _elicem_",
+      "da_voci": []
+    },
+    "significati": [
+      "Leccio, elce"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 93,
+    "testo_libro": "èl{e}c{e} _s.m._ (lat. _elicem_) Leccio, elce."
+  },
+  {
+    "id": "èleche",
+    "lemma": "èleche",
+    "grafia": "èl{e}ch{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "da _helicem_",
+      "da_voci": [
+        "helicem"
+      ]
+    },
+    "significati": [
+      "Elica"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 93,
+    "testo_libro": "èl{e}ch{e} _s.f._ (da _helicem_) Elica."
+  },
+  {
+    "id": "elije",
+    "lemma": "Elije",
+    "grafia": "Elij{e}",
+    "omografo": null,
+    "categoria": "n.pr.",
+    "etimologia": {
+      "testo": "ebr. _El-i-jah_",
+      "da_voci": []
+    },
+    "significati": [
+      "Elia (dim.: _Liucc{e}_)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 93,
+    "testo_libro": "Elij{e} _n.pr._ (ebr. _El-i-jah_) Elia (dim.: _Liucc{e}_)."
+  },
+  {
+    "id": "elme",
+    "lemma": "elme",
+    "grafia": "elm{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "ted. _helm_",
+      "da_voci": []
+    },
+    "significati": [
+      "Elmo"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 93,
+    "testo_libro": "elm{e} _s.m._ (ted. _helm_) Elmo."
+  },
+  {
+    "id": "e-mbè",
+    "lemma": "e ’mbè?",
+    "grafia": "e ’mbè?",
+    "omografo": null,
+    "categoria": "int.",
+    "etimologia": null,
+    "significati": [
+      "E allora?, ebbene?"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 93,
+    "testo_libro": "e ’mbè? _int._ E allora?, ebbene?"
+  },
+  {
+    "id": "embloime",
+    "lemma": "embloime",
+    "grafia": "embloim{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _emblemam_",
+      "da_voci": []
+    },
+    "significati": [
+      "Emblema"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 93,
+    "testo_libro": "embloim{e} _s.m._ (lat. _emblemam_) Emblema."
+  },
+  {
+    "id": "emilie",
+    "lemma": "Emilie",
+    "grafia": "Emili{e}",
+    "omografo": null,
+    "categoria": null,
+    "etimologia": null,
+    "significati": [],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "vedi",
+        "voce": "’Milie",
+        "grafia": "’Mili{e}"
+      }
+    ],
+    "pagina": 93,
+    "testo_libro": "Emili{e} v. _’Mili{e}._"
+  },
+  {
+    "id": "empide",
+    "lemma": "empide",
+    "grafia": "empid{e}",
+    "omografo": null,
+    "categoria": "avv.",
+    "etimologia": {
+      "testo": "alter. di _impid{e}_",
+      "da_voci": [
+        "impide"
+      ]
+    },
+    "significati": [
+      "Alzato, in piedi"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "proverbio",
+        "dialetto": "_Finghè l’arv{e} stè empid{e} non s{e} soip{e} addò coid{e}_",
+        "italiano": null
+      }
+    ],
+    "rimandi": [],
+    "pagina": 93,
+    "testo_libro": "empid{e} _avv._ (alter. di _impid{e}_) Alzato, in piedi || _prov.: Finghè l’arv{e} stè empid{e} non s{e} soip{e} addò coid{e}_."
+  },
+  {
+    "id": "endragne",
+    "lemma": "endragne",
+    "grafia": "endragn{e}",
+    "omografo": null,
+    "categoria": "s.m. arc.",
+    "etimologia": {
+      "testo": "prob. lat. _intra_ o gr. _en trion_",
+      "da_voci": []
+    },
+    "significati": [
+      "Intestino (anche nella forma: _’ndragn{e}_)"
+    ],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "variante",
+        "voce": "’ndragne",
+        "grafia": "’ndragn{e}"
+      }
+    ],
+    "pagina": 93,
+    "testo_libro": "endragn{e} _s.m. arc._ (prob. lat. _intra_ o gr. _en trion_) Intestino (anche nella forma: _’ndragn{e}_)."
+  },
+  {
+    "id": "ènece",
+    "lemma": "ènece",
+    "grafia": "èn{e}c{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _indicem_",
+      "da_voci": []
+    },
+    "significati": [
+      "Rimasuglio, avanzo, endice",
+      "Uovo finto o vero che si lascia nel nido di volatili per invogliarli a tornare per deporre altre uova"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "espressione",
+        "dialetto": "_Lassè l’èn{e}c{e}_",
+        "italiano": "lasciare l’ultimo boccone nel piatto"
+      }
+    ],
+    "rimandi": [],
+    "pagina": 93,
+    "testo_libro": "èn{e}c{e} _s.m._ (lat. _indicem_) Rimasuglio, avanzo, endice; Uovo finto o vero che si lascia nel nido di volatili per invogliarli a tornare per deporre altre uova || _Lassè l’èn{e}c{e}:_ lasciare l’ultimo boccone nel piatto."
+  },
+  {
+    "id": "ènfrece",
+    "lemma": "ènfrece",
+    "grafia": "ènfr{e}c{e}",
+    "omografo": null,
+    "categoria": "avv. arc.",
+    "etimologia": {
+      "testo": "lat. _ad invicem_",
+      "da_voci": []
+    },
+    "significati": [
+      "Recipro camente"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 93,
+    "testo_libro": "ènfr{e}c{e} _avv. arc._ (lat. _ad invicem_) Recipro camente."
+  },
+  {
+    "id": "eppoure",
+    "lemma": "eppoure",
+    "grafia": "eppour{e}",
+    "omografo": null,
+    "categoria": "avv.",
+    "etimologia": null,
+    "significati": [
+      "Eppure"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 93,
+    "testo_libro": "eppour{e} _avv._ Eppure."
+  },
+  {
+    "id": "èpuche",
+    "lemma": "èpuche",
+    "grafia": "èpuch{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "gr. _epochè_",
+      "da_voci": []
+    },
+    "significati": [
+      "Epoca, tempo"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 93,
+    "testo_libro": "èpuch{e} _s.f._ (gr. _epochè_) Epoca, tempo."
+  },
+  {
+    "id": "erculoine",
+    "lemma": "Erculoine",
+    "grafia": "Erculoin{e}",
+    "omografo": null,
+    "categoria": "n.pr.",
+    "etimologia": {
+      "testo": "dim. di Ercole",
+      "da_voci": []
+    },
+    "significati": [
+      "Ercolino"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 93,
+    "testo_libro": "Erculoin{e} _n.pr._ (dim. di Ercole) Ercolino."
+  },
+  {
+    "id": "erghià",
+    "lemma": "erghià!",
+    "grafia": "erghià!",
+    "omografo": null,
+    "categoria": "escl.",
+    "etimologia": null,
+    "significati": [
+      "Arretra! (voce per far indietreggiare cavallo, asino o mulo)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 93,
+    "testo_libro": "erghià! _escl._ Arretra! (voce per far indietreggiare cavallo, asino o mulo)."
+  },
+  {
+    "id": "èrmece",
+    "lemma": "èrmece",
+    "grafia": "èrm{e}c{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _imbricem_",
+      "da_voci": []
+    },
+    "significati": [
+      "Embrice, tegola"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 93,
+    "testo_libro": "èrm{e}c{e} _s.m._ (lat. _imbricem_) Embrice, tegola."
+  },
+  {
+    "id": "ermesoine",
+    "lemma": "ermesoine",
+    "grafia": "erm{e}soin{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "dalla città di Harmuza o di Ormus",
+      "da_voci": []
+    },
+    "significati": [
+      "Tessuto di seta (arc.: _orm{e}soin{e}_)"
+    ],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "forma_arcaica",
+        "voce": "ormesoine",
+        "grafia": "orm{e}soin{e}"
+      }
+    ],
+    "pagina": 94,
+    "testo_libro": "erm{e}soin{e} _s.m._ (dalla città di Harmuza o di Ormus) Tessuto di seta (arc.: _orm{e}soin{e}_)."
+  },
+  {
+    "id": "eroide",
+    "lemma": "eroide",
+    "grafia": "eroid{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _heredem_",
+      "da_voci": []
+    },
+    "significati": [
+      "Erede"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 94,
+    "testo_libro": "eroid{e} _s.m._ (lat. _heredem_) Erede."
+  },
+  {
+    "id": "eroude",
+    "lemma": "Eroude",
+    "grafia": "Eroud{e}",
+    "omografo": null,
+    "categoria": null,
+    "etimologia": null,
+    "significati": [],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "vedi",
+        "voce": "Roude",
+        "grafia": "Roud{e}"
+      }
+    ],
+    "pagina": 94,
+    "testo_libro": "Eroud{e} v. _Roud{e}_."
+  },
+  {
+    "id": "èrpece",
+    "lemma": "èrpece",
+    "grafia": "èrp{e}c{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _hirpicem_",
+      "da_voci": []
+    },
+    "significati": [
+      "Erpice"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 94,
+    "testo_libro": "èrp{e}c{e} _s.m._ (lat. _hirpicem_) Erpice."
+  },
+  {
+    "id": "erpecioine",
+    "lemma": "erpecioine",
+    "grafia": "erp{e}cioin{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "dim. di _èrp{e}c{e}_",
+      "da_voci": [
+        "èrpece"
+      ]
+    },
+    "significati": [
+      "Erpicino"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 94,
+    "testo_libro": "erp{e}cioin{e} _s.m._ (dim. di _èrp{e}c{e}_) Erpicino."
+  },
+  {
+    "id": "erpecoune",
+    "lemma": "erpecoune",
+    "grafia": "erp{e}coun{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "accr. di _èrp{e}c{e}_",
+      "da_voci": [
+        "èrpece"
+      ]
+    },
+    "significati": [
+      "Erpicone"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 94,
+    "testo_libro": "erp{e}coun{e} _s.m._ (accr. di _èrp{e}c{e}_) Erpicone."
+  },
+  {
+    "id": "e-rùzzele",
+    "lemma": "e rùzzele!",
+    "grafia": "e rùzz{e}l{e}!",
+    "omografo": null,
+    "categoria": "escl.",
+    "etimologia": null,
+    "significati": [
+      "E dalli!, ancora?, daccapo?"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 94,
+    "testo_libro": "e rùzz{e}l{e}! _escl._ E dalli!, ancora?, daccapo?"
+  },
+  {
+    "id": "ervajule",
+    "lemma": "ervajule",
+    "grafia": "ervajul{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _erv{e}_",
+      "da_voci": [
+        "erve"
+      ]
+    },
+    "significati": [
+      "Erbaiolo"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 94,
+    "testo_libro": "ervajul{e} _s.m._ (da _erv{e}_) Erbaiolo."
+  },
+  {
+    "id": "erve",
+    "lemma": "erve",
+    "grafia": "erv{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _herbam_",
+      "da_voci": []
+    },
+    "significati": [
+      "Erba (anche: _gherv{e}_)"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "proverbio",
+        "dialetto": "_S{e} g{e}nnoir{e} mett{e} erv{e} stìp{e}t{e} ’u groin{e}_",
+        "italiano": null
+      },
+      {
+        "tipo": "proverbio",
+        "dialetto": "_’U ciucc{e} v{e}d{e} l’erv{e} e r{e}ir{e}_",
+        "italiano": null
+      }
+    ],
+    "rimandi": [
+      {
+        "tipo": "variante",
+        "voce": "gherve",
+        "grafia": "gherv{e}"
+      }
+    ],
+    "pagina": 94,
+    "testo_libro": "erv{e} _s.m._ (lat. _herbam_) Erba (anche: _gherv{e}_) || _prov.: S{e} g{e}nnoir{e} mett{e} erv{e} stìp{e}t{e} ’u groin{e}; ’U ciucc{e} v{e}d{e} l’erv{e} e r{e}ir{e}_."
+  },
+  {
+    "id": "ervuliè",
+    "lemma": "ervuliè",
+    "grafia": "ervuliè",
+    "omografo": null,
+    "categoria": "v.",
+    "etimologia": {
+      "testo": "da _erv{e}_",
+      "da_voci": [
+        "erve"
+      ]
+    },
+    "significati": [
+      "Piluccare l’erba"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 94,
+    "testo_libro": "ervuliè _v._ (da _erv{e}_) Piluccare l’erba."
+  },
+  {
+    "id": "ervuzze",
+    "lemma": "ervuzze",
+    "grafia": "ervuzz{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "da _erv{e}_",
+      "da_voci": [
+        "erve"
+      ]
+    },
+    "significati": [
+      "Asfodelo, erbetta"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 94,
+    "testo_libro": "ervuzz{e} _s.f._ (da _erv{e}_) Asfodelo, erbetta."
+  },
+  {
+    "id": "èseche-1",
+    "lemma": "èseche",
+    "grafia": "ès{e}ch{e}",
+    "omografo": 1,
+    "categoria": "agg.",
+    "etimologia": null,
+    "significati": [
+      "Asciutto"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 94,
+    "testo_libro": "ès{e}ch{e}^1 _agg._ Asciutto."
+  },
+  {
+    "id": "èseche-2",
+    "lemma": "èseche",
+    "grafia": "ès{e}ch{e}",
+    "omografo": 2,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "lat. _escam_",
+      "da_voci": []
+    },
+    "significati": [
+      "Esca"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 94,
+    "testo_libro": "ès{e}ch{e}^2 _s.f._ (lat. _escam_) Esca."
+  },
+  {
+    "id": "esembie",
+    "lemma": "esembie",
+    "grafia": "esembi{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _exemplum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Esempio"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "espressione",
+        "dialetto": "_’Mbresembi{e}_",
+        "italiano": "per esempio"
+      },
+      {
+        "tipo": "espressione",
+        "dialetto": "_Moil{e} esembi{e}_",
+        "italiano": "cattivo esempio"
+      }
+    ],
+    "rimandi": [],
+    "pagina": 94,
+    "testo_libro": "esembi{e} _s.m._ (lat. _exemplum_) Esempio || _’Mbresembi{e}:_ per esempio; _Moil{e} esembi{e}:_ cattivo esempio."
+  },
+  {
+    "id": "èsete",
+    "lemma": "èsete",
+    "grafia": "ès{e}t{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _exitum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Esito",
+      "Risultato di purgante (anche: _effett{e}_)"
+    ],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "variante",
+        "voce": "effette",
+        "grafia": "effett{e}"
+      }
+    ],
+    "pagina": 94,
+    "testo_libro": "ès{e}t{e} _s.m._ (lat. _exitum_) Esito; Risultato di purgante (anche: _effett{e}_)."
+  },
+  {
+    "id": "esiste",
+    "lemma": "esiste",
+    "grafia": "esist{e}",
+    "omografo": null,
+    "categoria": "v.",
+    "etimologia": {
+      "testo": "lat. _exsistere_",
+      "da_voci": []
+    },
+    "significati": [
+      "Esistere, essere"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 94,
+    "testo_libro": "esist{e} _v._ (lat. _exsistere_) Esistere, essere."
+  },
+  {
+    "id": "esmesse",
+    "lemma": "esmesse!",
+    "grafia": "esmess{e}!",
+    "omografo": null,
+    "categoria": "escl.",
+    "etimologia": {
+      "testo": "lat. _ex_+_missum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Basta! (comando che il maestro di sala dava alle coppie danzanti, per indicare la fine del turno di ballo)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 94,
+    "testo_libro": "esmess{e}! _escl._ (lat. _ex_+_missum_) Basta! (comando che il maestro di sala dava alle coppie danzanti, per indicare la fine del turno di ballo)."
+  },
+  {
+    "id": "espressamende",
+    "lemma": "espressamende",
+    "grafia": "espressamend{e}",
+    "omografo": null,
+    "categoria": "avv.",
+    "etimologia": {
+      "testo": "lat. _expressum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Appositamente (anche: _appost{e}-appost{e}_ e _pos{e}t{e}vamend{e}_)"
+    ],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "variante",
+        "voce": "apposte-apposte",
+        "grafia": "appost{e}-appost{e}"
+      },
+      {
+        "tipo": "variante",
+        "voce": "posetevamende",
+        "grafia": "pos{e}t{e}vamend{e}"
+      }
+    ],
+    "pagina": 94,
+    "testo_libro": "espressamend{e} _avv._ (lat. _expressum_) Appositamente (anche: _appost{e}-appost{e}_ e _pos{e}t{e}vamend{e}_)."
+  },
+  {
+    "id": "espresse",
+    "lemma": "espresse",
+    "grafia": "espress{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _expressum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Caffè del bar"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 94,
+    "testo_libro": "espress{e} _s.m._ (lat. _expressum_) Caffè del bar."
+  },
+  {
+    "id": "essende",
+    "lemma": "essende",
+    "grafia": "essend{e}",
+    "omografo": null,
+    "categoria": "v.",
+    "etimologia": {
+      "testo": "gerundio di _ghess{e}_",
+      "da_voci": []
+    },
+    "significati": [
+      "Essendo"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "espressione",
+        "dialetto": "_Essend{e} ca_",
+        "italiano": "mentre, frattanto"
+      }
+    ],
+    "rimandi": [],
+    "pagina": 94,
+    "testo_libro": "essend{e} _v._ (gerundio di _ghess{e}_) Essendo || _Essend{e} ca:_ mentre, frattanto."
+  },
+  {
+    "id": "essenzioile",
+    "lemma": "essenzioile",
+    "grafia": "essenzioil{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _essentialem_",
+      "da_voci": []
+    },
+    "significati": [
+      "Il necessario, l’indispensabile"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 94,
+    "testo_libro": "essenzioil{e} _s.m._ (lat. _essentialem_) Il necessario, l’indispensabile."
+  },
+  {
+    "id": "està",
+    "lemma": "està",
+    "grafia": "està",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "lat. _aestatem_",
+      "da_voci": []
+    },
+    "significati": [
+      "Estate, bella stagione"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 94,
+    "testo_libro": "està _s.f._ (lat. _aestatem_) Estate, bella stagione."
+  },
+  {
+    "id": "e-stàmece",
+    "lemma": "e stàmece!",
+    "grafia": "e stàm{e}c{e}!",
+    "omografo": null,
+    "categoria": "escl.",
+    "etimologia": null,
+    "significati": [
+      "Cosa aspettiamo?"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 94,
+    "testo_libro": "e stàm{e}c{e}! _escl._ Cosa aspettiamo?"
+  },
+  {
+    "id": "èstere",
+    "lemma": "èstere",
+    "grafia": "èst{e}r{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _exterum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Straniero, estero"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 94,
+    "testo_libro": "èst{e}r{e} _s.m._ (lat. _exterum_) Straniero, estero."
+  },
+  {
+    "id": "estratte",
+    "lemma": "estratte",
+    "grafia": "estratt{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _estractum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Candeggina",
+      "Concentrato di liquore da diluire"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 94,
+    "testo_libro": "estratt{e} _s.m._ (lat. _estractum_) Candeggina; Concentrato di liquore da diluire."
+  },
+  {
+    "id": "etascerre",
+    "lemma": "etascerre",
+    "grafia": "etascerr{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "fr. _étagèr{e}_",
+      "da_voci": []
+    },
+    "significati": [
+      "Libreria, mobile elegante a ripiani per libri e monili"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 94,
+    "testo_libro": "etascerr{e} _s.m._ (fr. _étagèr{e}_) Libreria, mobile elegante a ripiani per libri e monili."
+  },
+  {
+    "id": "èttere",
+    "lemma": "èttere",
+    "grafia": "ètt{e}r{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "fr. _hectare_",
+      "da_voci": []
+    },
+    "significati": [
+      "Ettaro (estensione pari a 10.000 mq)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 94,
+    "testo_libro": "ètt{e}r{e} _s.m._ (fr. _hectare_) Ettaro (estensione pari a 10.000 mq)."
+  },
+  {
+    "id": "etteriucce",
+    "lemma": "Etteriucce",
+    "grafia": "Ett{e}riucc{e}",
+    "omografo": null,
+    "categoria": "n.pr.",
+    "etimologia": {
+      "testo": "dim. di Ettore dal gr. _ektor_",
+      "da_voci": [
+        "ektor"
+      ]
+    },
+    "significati": [
+      "Ettoruccio"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 94,
+    "testo_libro": "Ett{e}riucc{e} _n.pr._ (dim. di Ettore dal gr. _ektor_) Ettoruccio."
+  },
+  {
+    "id": "evangeliste",
+    "lemma": "evangeliste",
+    "grafia": "evang{e}list{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "gr. _euaggheliste_",
+      "da_voci": []
+    },
+    "significati": [
+      "Evangelista, di religione evangelica"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 94,
+    "testo_libro": "evang{e}list{e} _s.m._ (gr. _euaggheliste_) Evangelista, di religione evangelica."
+  }
+]

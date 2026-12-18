@@ -1,0 +1,28 @@
+{% extends "base.html" %}
+{% block titolo %}{{ titolo }} — {{ NOME_SITO }}{% endblock %}
+{% block descrizione %}{{ titolo }} del dialetto cerignolano, dal dizionario di Luciano Antonellis.{% endblock %}
+{% block contenuto %}
+<h1>{{ titolo }}</h1>
+<p>{{ frasi|length }} {{ "proverbi" if tipo == "proverbi" else "espressioni" }}, nell’ordine del dizionario.
+Ciascuno porta alla voce in cui si trova e alla pagina del libro.</p>
+<div class="filtro">
+  <label for="filtra">Filtra:</label>
+  <input id="filtra" type="search" autocomplete="off" placeholder="scrivi una parola…" data-filtra="#elenco-frasi">
+  <span id="conta-filtro" aria-live="polite"></span>
+</div>
+<ul id="elenco-frasi" class="elenco-frasi">
+{% for f in frasi %}
+  <li><span class="dialetto">{{ f.dialetto }}</span>{% if f.italiano %}: <span class="spiegazione">{{ f.italiano }}</span>{% endif %}
+    <span class="da-voce"><a href="{{ r }}{{ u_voce(f.v.id) }}">→ <i>{{ base_html(f.v.grafia) }}</i>{% if f.v.omografo %}<sup>{{ f.v.omografo }}</sup>{% endif %}</a> · {{ link_pdf(f.v.pagina, testo="pag. " ~ f.v.pagina) }}</span></li>
+{% endfor %}
+</ul>
+{% if altre %}
+<h2>Indovinelli, cantilene, filastrocche, scioglilingua</h2>
+<ul class="elenco-frasi">
+{% for f in altre %}
+  <li><span class="etichetta">{{ f.tipo|capitalize }}</span> <span class="dialetto">{{ f.dialetto }}</span>{% if f.italiano %}: <span class="spiegazione">{{ f.italiano }}</span>{% endif %}
+    <span class="da-voce"><a href="{{ r }}{{ u_voce(f.v.id) }}">→ <i>{{ base_html(f.v.grafia) }}</i></a> · {{ link_pdf(f.v.pagina, testo="pag. " ~ f.v.pagina) }}</span></li>
+{% endfor %}
+</ul>
+{% endif %}
+{% endblock %}

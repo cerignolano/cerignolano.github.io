@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+{% block titolo %}{{ tema.titolo|capitalize }} — Parole per argomento — {{ NOME_SITO }}{% endblock %}
+{% block descrizione %}Le parole del dialetto cerignolano per l’argomento «{{ tema.titolo }}».{% endblock %}
+{% block contenuto %}
+<nav class="briciole" aria-label="Percorso"><a href="{{ r }}argomenti/">Parole per argomento</a></nav>
+<h1>{{ tema.titolo|capitalize }}</h1>
+{% for g in gruppi %}
+<section class="gruppo">
+  {% if g.titolo %}<h2>{{ g.titolo|capitalize }}</h2>{% endif %}
+  <ul class="parole">{% for p in g.parole %}<li>{{ p }}</li>{% endfor %}</ul>
+</section>
+{% endfor %}
+<p class="nota-elenco">Dal riquadro a {{ link_pdf(tema.pagina) }}.</p>
+{% endblock %}

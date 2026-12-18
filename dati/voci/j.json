@@ -1,0 +1,634 @@
+[
+  {
+    "id": "jà",
+    "lemma": "jà!",
+    "grafia": "jà!",
+    "omografo": null,
+    "categoria": "escl.",
+    "etimologia": null,
+    "significati": [
+      "Sù!, orsù!, dai! (anche: _jamm{e}_)"
+    ],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "variante",
+        "voce": "jamme",
+        "grafia": "jamm{e}"
+      }
+    ],
+    "pagina": 116,
+    "testo_libro": "jà! _escl._ Sù!, orsù!, dai! (anche: _jamm{e}_)."
+  },
+  {
+    "id": "jacce",
+    "lemma": "jacce",
+    "grafia": "jacc{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _glaciem_",
+      "da_voci": []
+    },
+    "significati": [
+      "Ghiaccio"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 116,
+    "testo_libro": "jacc{e} _s.m._ (lat. _glaciem_) Ghiaccio."
+  },
+  {
+    "id": "jaccè-arse",
+    "lemma": "jaccè/-arse",
+    "grafia": "jaccè/-ars{e}",
+    "omografo": null,
+    "categoria": "v.",
+    "etimologia": {
+      "testo": "lat. _glaciare_",
+      "da_voci": []
+    },
+    "significati": [
+      "Ghiacciare/-arsi"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 116,
+    "testo_libro": "jaccè/-ars{e} _v._ (lat. _glaciare_) Ghiacciare/-arsi."
+  },
+  {
+    "id": "jacche",
+    "lemma": "jacche",
+    "grafia": "jacch{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "fr. _jacasse_",
+      "da_voci": []
+    },
+    "significati": [
+      "Caccia all’allodola con lume e campana"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 116,
+    "testo_libro": "jacch{e} _s.f._ (fr. _jacasse_) Caccia all’allodola con lume e campana."
+  },
+  {
+    "id": "jacciaite",
+    "lemma": "jacciaite",
+    "grafia": "jacciait{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "da _jacc{e}_",
+      "da_voci": [
+        "jacce"
+      ]
+    },
+    "significati": [
+      "Ghiacciata, gelato di ghiaccio (anche: _grattamariann{e}_)"
+    ],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "variante",
+        "voce": "grattamarianne",
+        "grafia": "grattamariann{e}"
+      }
+    ],
+    "pagina": 116,
+    "testo_libro": "jacciait{e} _s.f._ (da _jacc{e}_) Ghiacciata, gelato di ghiaccio (anche: _grattamariann{e}_)."
+  },
+  {
+    "id": "jaccioite",
+    "lemma": "jaccioite",
+    "grafia": "jaccioit{e}",
+    "omografo": null,
+    "categoria": "agg.",
+    "etimologia": {
+      "testo": "da _jaccè_",
+      "da_voci": [
+        "jaccè"
+      ]
+    },
+    "significati": [
+      "Ghiacciato"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 116,
+    "testo_libro": "jaccioit{e} _agg._ (da _jaccè_) Ghiacciato."
+  },
+  {
+    "id": "jamme",
+    "lemma": "jamme!",
+    "grafia": "jamm{e}!",
+    "omografo": null,
+    "categoria": "escl.",
+    "etimologia": {
+      "testo": "nap. _iammo_",
+      "da_voci": []
+    },
+    "significati": [
+      "Andiamo!, fa’ presto!, dai!"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 116,
+    "testo_libro": "jamm{e}! _escl._ (nap. _iammo_) Andiamo!, fa’ presto!, dai!"
+  },
+  {
+    "id": "jangariè",
+    "lemma": "jangariè",
+    "grafia": "jangariè",
+    "omografo": null,
+    "categoria": "v.",
+    "etimologia": {
+      "testo": "lat. med. _bianchizare_",
+      "da_voci": []
+    },
+    "significati": [
+      "Imbiancare"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 116,
+    "testo_libro": "jangariè _v._ (lat. med. _bianchizare_) Imbiancare."
+  },
+  {
+    "id": "jangarioite",
+    "lemma": "jangarioite",
+    "grafia": "jangarioit{e}",
+    "omografo": null,
+    "categoria": "p.p.",
+    "etimologia": {
+      "testo": "da _jangariè_",
+      "da_voci": [
+        "jangariè"
+      ]
+    },
+    "significati": [
+      "Biancheggiato"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 116,
+    "testo_libro": "jangarioit{e} _p.p._ (da _jangariè_) Biancheggiato."
+  },
+  {
+    "id": "jàppeca-jàppeche",
+    "lemma": "jàppeca-jàppeche",
+    "grafia": "jàpp{e}ca-jàpp{e}ch{e}",
+    "omografo": null,
+    "categoria": "loc.",
+    "etimologia": null,
+    "significati": [
+      "Lentamente"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 116,
+    "testo_libro": "jàpp{e}ca-jàpp{e}ch{e} _loc._ Lentamente."
+  },
+  {
+    "id": "jàppeche",
+    "lemma": "jàppeche",
+    "grafia": "jàpp{e}ch{e}",
+    "omografo": null,
+    "categoria": "avv.",
+    "etimologia": {
+      "testo": "prob. da _app{e}d{e}chè_",
+      "da_voci": []
+    },
+    "significati": [
+      "Piano"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 116,
+    "testo_libro": "jàpp{e}ch{e} _avv._ (prob. da _app{e}d{e}chè_) Piano."
+  },
+  {
+    "id": "jàquele",
+    "lemma": "jàquele",
+    "grafia": "jàqu{e}l{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "lat. _iaculum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Pezzo di fune della lunghezza di 50 cm che, bagnato, serviva a colpire l’avversario in una lotta"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 116,
+    "testo_libro": "jàqu{e}l{e} _s.f._ (lat. _iaculum_) Pezzo di fune della lunghezza di 50 cm che, bagnato, serviva a colpire l’avversario in una lotta."
+  },
+  {
+    "id": "jatatoure",
+    "lemma": "jatatoure",
+    "grafia": "jatatour{e}",
+    "omografo": null,
+    "categoria": "s.m. arc.",
+    "etimologia": {
+      "testo": "da _jatè_",
+      "da_voci": [
+        "jatè"
+      ]
+    },
+    "significati": [
+      "Fazzoletto"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 116,
+    "testo_libro": "jatatour{e} _s.m. arc._ (da _jatè_) Fazzoletto."
+  },
+  {
+    "id": "jatature",
+    "lemma": "jatature",
+    "grafia": "jatatur{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "da _jatè_",
+      "da_voci": [
+        "jatè"
+      ]
+    },
+    "significati": [
+      "Soffiata di naso"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 116,
+    "testo_libro": "jatatur{e} _s.f._ (da _jatè_) Soffiata di naso."
+  },
+  {
+    "id": "jatè-arse",
+    "lemma": "jatè/-arse",
+    "grafia": "jatè/-ars{e}",
+    "omografo": null,
+    "categoria": "v.",
+    "etimologia": {
+      "testo": "fr. _hater_",
+      "da_voci": []
+    },
+    "significati": [
+      "Soffiare con forza sul fuoco",
+      "Soffiarsi il naso"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 116,
+    "testo_libro": "jatè/-ars{e} _v._ (fr. _hater_) Soffiare con forza sul fuoco; Soffiarsi il naso."
+  },
+  {
+    "id": "jazze",
+    "lemma": "jazze",
+    "grafia": "jazz{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _jacium_",
+      "da_voci": []
+    },
+    "significati": [
+      "Giaciglio"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "proverbio",
+        "dialetto": "_S{e} gaj{e} d{e} razz{e}, torn{e} au jazz{e}_",
+        "italiano": null
+      }
+    ],
+    "rimandi": [],
+    "pagina": 116,
+    "testo_libro": "jazz{e} _s.m._ (lat. _jacium_) Giaciglio || _prov.: S{e} gaj{e} d{e} razz{e}, torn{e} au jazz{e}._"
+  },
+  {
+    "id": "jazzelaisce",
+    "lemma": "jazzelaisce",
+    "grafia": "jazz{e}laisc{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "da _jazz{e}_+_sceisc{e}_",
+      "da_voci": [
+        "jazze",
+        "sceisce"
+      ]
+    },
+    "significati": [
+      "Impronta lasciata sull’erba da un animale che vi è giaciuto a lungo"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 116,
+    "testo_libro": "jazz{e}laisc{e} _s.f._ (da _jazz{e}_+_sceisc{e}_) Impronta lasciata sull’erba da un animale che vi è giaciuto a lungo."
+  },
+  {
+    "id": "jemme",
+    "lemma": "Jemme",
+    "grafia": "Jemm{e}",
+    "omografo": null,
+    "categoria": "n.pr.",
+    "etimologia": null,
+    "significati": [
+      "Jemma (contrada e masseria dell’agro di Cerignola)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 116,
+    "testo_libro": "Jemm{e} _n.pr._ Jemma (contrada e masseria dell’agro di Cerignola)."
+  },
+  {
+    "id": "jennoire",
+    "lemma": "Jennoire",
+    "grafia": "J{e}nnoir{e}",
+    "omografo": null,
+    "categoria": "n.pr.",
+    "etimologia": {
+      "testo": "arc. di _G{e}nnoir{e}_ dal lat. _Ianuarium_",
+      "da_voci": [
+        "Gennoire",
+        "Ianuarium"
+      ]
+    },
+    "significati": [
+      "Gennaro"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 116,
+    "testo_libro": "J{e}nnoir{e} _n.pr._ (arc. di _G{e}nnoir{e}_ dal lat. _Ianuarium_) Gennaro."
+  },
+  {
+    "id": "jete",
+    "lemma": "jete",
+    "grafia": "j{e}t{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "lat. _bletam_",
+      "da_voci": []
+    },
+    "significati": [
+      "Bietola"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 116,
+    "testo_libro": "j{e}t{e} _s.f._ (lat. _bletam_) Bietola."
+  },
+  {
+    "id": "jettatoure-1",
+    "lemma": "jettatoure",
+    "grafia": "j{e}ttatour{e}",
+    "omografo": 1,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _erectator_",
+      "da_voci": []
+    },
+    "significati": [
+      "Iettatore, uomo malefico"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 116,
+    "testo_libro": "j{e}ttatour{e}^1 _s.m._ (lat. _erectator_) Iettatore, uomo malefico."
+  },
+  {
+    "id": "jettatoure-2",
+    "lemma": "jettatoure",
+    "grafia": "j{e}ttatour{e}",
+    "omografo": 2,
+    "categoria": "s.f.",
+    "etimologia": null,
+    "significati": [
+      "Vaschetta per far scorrere l’acqua sporca della rigovernatura"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 116,
+    "testo_libro": "j{e}ttatour{e}^2 _s.f._ Vaschetta per far scorrere l’acqua sporca della rigovernatura."
+  },
+  {
+    "id": "jettature",
+    "lemma": "jettature",
+    "grafia": "j{e}ttatur{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "da _j{e}ttatour{e}_",
+      "da_voci": [
+        "jettatoure"
+      ]
+    },
+    "significati": [
+      "Malaugurio"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 116,
+    "testo_libro": "j{e}ttatur{e} _s.f._ (da _j{e}ttatour{e}_) Malaugurio."
+  },
+  {
+    "id": "jette",
+    "lemma": "jette",
+    "grafia": "jett{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "fr. _jeter_",
+      "da_voci": []
+    },
+    "significati": [
+      "Pezzo di legno unito in coppia ad altro da una cordicella, cui venivano infilati i fichi per disseccarli al sole"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 116,
+    "testo_libro": "jett{e} _s.m._ (fr. _jeter_) Pezzo di legno unito in coppia ad altro da una cordicella, cui venivano infilati i fichi per disseccarli al sole."
+  },
+  {
+    "id": "jètteche",
+    "lemma": "jètteche",
+    "grafia": "jètt{e}ch{e}",
+    "omografo": null,
+    "categoria": "agg.",
+    "etimologia": {
+      "testo": "gr. _ektikos_",
+      "da_voci": []
+    },
+    "significati": [
+      "Tisico, tubercolotico"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 116,
+    "testo_libro": "jètt{e}ch{e} _agg. (_gr. _ektikos_) Tisico, tubercolotico."
+  },
+  {
+    "id": "jòchele",
+    "lemma": "jòchele",
+    "grafia": "jòch{e}l{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "lat. _jaculi_",
+      "da_voci": []
+    },
+    "significati": [
+      "Euforia nel gioco collettivo, specie di ragazzi"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 117,
+    "testo_libro": "jòch{e}l{e} _s.f._ (lat. _jaculi_) Euforia nel gioco collettivo, specie di ragazzi."
+  },
+  {
+    "id": "joile",
+    "lemma": "joile",
+    "grafia": "joil{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _halitum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Sbadiglio, fiato"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 117,
+    "testo_libro": "joil{e} _s.m._ (lat. _halitum_) Sbadiglio, fiato."
+  },
+  {
+    "id": "jo-jo",
+    "lemma": "jo-jo",
+    "grafia": "jo-jo",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "fr. _jeu-jeu_",
+      "da_voci": []
+    },
+    "significati": [
+      "Jo jo"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 117,
+    "testo_libro": "jo-jo _s.m._ (fr. _jeu-jeu_) Jo jo."
+  },
+  {
+    "id": "jolle",
+    "lemma": "jolle",
+    "grafia": "joll{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "norv. _jolle_",
+      "da_voci": []
+    },
+    "significati": [
+      "Fionda ad archetto, lanciasassi"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 117,
+    "testo_libro": "joll{e} _s.f._ (norv. _jolle_) Fionda ad archetto, lanciasassi."
+  },
+  {
+    "id": "joule",
+    "lemma": "joule!",
+    "grafia": "joul{e}!",
+    "omografo": null,
+    "categoria": "escl.",
+    "etimologia": {
+      "testo": "gergo zing.",
+      "da_voci": []
+    },
+    "significati": [
+      "Va bene!"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 117,
+    "testo_libro": "joul{e}! _escl._ (gergo zing.) Va bene!"
+  },
+  {
+    "id": "jurne",
+    "lemma": "jurne",
+    "grafia": "jurn{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _diurnum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Giorno"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "espressione",
+        "dialetto": "_Trè jurn{e} d{e} tàv{e}l{e}_",
+        "italiano": "banchettare per tre giorni"
+      },
+      {
+        "tipo": "espressione",
+        "dialetto": "_Caff{e}ttijr{e}, ch’è jurn{e}!_",
+        "italiano": "grido del caffettiere ambulante"
+      },
+      {
+        "tipo": "espressione",
+        "dialetto": "_A jurn{e} foic{e} jurn{e}_",
+        "italiano": "domani si penserà"
+      }
+    ],
+    "rimandi": [],
+    "pagina": 117,
+    "testo_libro": "jurn{e} _s.m._ (lat. _diurnum_) Giorno || _Trè jurn{e} d{e} tàv{e}l{e}:_ banchettare per tre giorni; _Caff{e}ttijr{e}, ch’è jurn{e}!:_ grido del caffettiere ambulante; _A jurn{e} foic{e} jurn{e}:_ domani si penserà."
+  },
+  {
+    "id": "jurne-jurne",
+    "lemma": "jurne-jurne",
+    "grafia": "jurn{e}-jurn{e}",
+    "omografo": null,
+    "categoria": "avv.",
+    "etimologia": null,
+    "significati": [
+      "Quotidianamente"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 117,
+    "testo_libro": "jurn{e}-jurn{e} _avv._ Quotidianamente."
+  },
+  {
+    "id": "juse",
+    "lemma": "juse",
+    "grafia": "jus{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _jusum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Sotterraneo, locale sotto il livello stradale"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 117,
+    "testo_libro": "jus{e} _s.m._ (lat. _jusum_) Sotterraneo, locale sotto il livello stradale."
+  }
+]

@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+{% block titolo %}{{ p.titolo_italiano }} — Rocco Nardiello — {{ NOME_SITO }}{% endblock %}
+{% block descrizione %}«{{ semplice(p.titolo_dialetto) }}», poesia in dialetto cerignolano di Rocco Nardiello, con la traduzione italiana a fronte.{% endblock %}
+{% block contenuto %}
+<article class="poesia">
+<h1><i>{{ titolo_dialetto }}</i></h1>
+<p class="sottotitolo">{{ p.titolo_italiano }} · di {{ p.autore }}{% if p.traduttore %} · traduzione di {{ p.traduttore }}{% endif %}</p>
+{% if p.versi %}<p class="nel-libro">Nel libro: {{ link_pdf(p.versi[0].pagina, p.versi[-1].pagina) }}</p>{% endif %}
+<div class="versi">
+  <div class="intestazione-versi" aria-hidden="true"><span>Dialetto</span><span>Italiano</span></div>
+{% for dia, ita in versi %}
+  <p class="verso"><span class="dia">{{ dia }}</span><span class="ita">{{ ita }}</span></p>
+{% endfor %}
+</div>
+</article>
+{% endblock %}

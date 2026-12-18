@@ -1,0 +1,245 @@
+/* Dizionario dialettale cerignolano — stile del sito.
+   Pensato per essere leggibile anche da persone anziane: caratteri grandi, forte contrasto,
+   zone da toccare ampie. I colori sono definiti qui sotto, in un posto solo. */
+
+:root {
+  --carta: #fbf8f2;
+  --carta-2: #f2ece0;
+  --inchiostro: #1c1a17;
+  --tenue: #5b5349;
+  --accento: #8c3510;        /* terracotta scuro: contrasto 7:1 sulla carta */
+  --accento-chiaro: #f6e3d4;
+  --bordo: #ddd3c2;
+  --em: #9a7f68;             /* colore della «e» muta */
+  --campo: #fff;             /* sfondo della casella di ricerca */
+  --larghezza: 46rem;
+  color-scheme: light;
+}
+/* Tema scuro: segue l'impostazione del telefono/computer, a meno che il visitatore non
+   abbia scelto con il pulsante in alto (data-tema="chiaro" o "scuro" su <html>). */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-tema="chiaro"]) {
+    --carta: #1b1916; --carta-2: #26231f; --inchiostro: #efe9df; --tenue: #b9ae9f;
+    --accento: #f0a274; --accento-chiaro: #3a2a20; --bordo: #433d35; --em: #a8957f;
+    --campo: #2c2925; color-scheme: dark;
+  }
+}
+:root[data-tema="scuro"] {
+  --carta: #1b1916; --carta-2: #26231f; --inchiostro: #efe9df; --tenue: #b9ae9f;
+  --accento: #f0a274; --accento-chiaro: #3a2a20; --bordo: #433d35; --em: #a8957f;
+  --campo: #2c2925; color-scheme: dark;
+}
+
+* { box-sizing: border-box; }
+html { font-size: 112.5%; -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--carta);
+  color: var(--inchiostro);
+  font-family: Georgia, "Times New Roman", serif;
+  line-height: 1.6;
+}
+main, .testata, .piede { max-width: var(--larghezza); margin: 0 auto; padding: 0 1rem; }
+main { padding-bottom: 2rem; min-height: 60vh; }
+
+a { color: var(--accento); text-underline-offset: .15em; }
+a:hover { text-decoration-thickness: 2px; }
+:focus-visible { outline: 3px solid var(--accento); outline-offset: 2px; border-radius: 2px; }
+
+h1 { font-size: 1.9rem; line-height: 1.2; margin: 1.2rem 0 .6rem; }
+h2 { font-size: 1.3rem; margin: 1.8rem 0 .6rem; }
+.sottotitolo { color: var(--tenue); margin-top: -.3rem; }
+.nascosto { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.salta { position: absolute; left: -999px; }
+.salta:focus { left: 1rem; top: 1rem; background: var(--carta); padding: .5rem 1rem; z-index: 100; }
+
+/* «e» muta: più piccola e più chiara, come nel libro */
+.em { font-size: .72em; color: var(--em); }
+h1 .em { font-size: .66em; }
+sup { font-size: .65em; line-height: 0; }
+
+/* abbreviazioni: spiegazione al passaggio del mouse (title) o al tocco (focus) */
+abbr[title] { text-decoration: underline dotted; text-underline-offset: .2em; cursor: help; position: relative; }
+abbr[title]:focus::after {
+  content: attr(title);
+  position: absolute; left: 0; bottom: 130%;
+  background: var(--inchiostro); color: var(--carta);
+  font: .85rem/1.3 system-ui, sans-serif; font-style: normal;
+  padding: .35em .6em; border-radius: 6px; white-space: nowrap; z-index: 20;
+}
+
+/* ---------------------------------------------------------------- testata */
+.testata { padding-top: .8rem; padding-bottom: .4rem; }
+.testata-riga { display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+.cambia-tema {
+  display: inline-flex; align-items: center; gap: .4rem; flex-shrink: 0;
+  font: .9rem system-ui, sans-serif; padding: .4rem .7rem; cursor: pointer;
+  border: 2px solid var(--bordo); border-radius: 999px; background: var(--carta-2); color: var(--inchiostro);
+}
+.cambia-tema:hover { border-color: var(--accento); }
+.cambia-tema svg { width: 1.2rem; height: 1.2rem; }
+@media (max-width: 34rem) { .cambia-tema .testo-tema { display: none; } }
+.marchio { font-size: 1.25rem; font-weight: bold; color: var(--inchiostro); text-decoration: none; }
+.marchio span { font-weight: normal; color: var(--accento); }
+.cerca { margin: .6rem 0; }
+.cerca-campo { position: relative; display: flex; gap: .4rem; }
+.cerca input {
+  flex: 1; min-width: 0;
+  font: inherit; font-size: 1.1rem;
+  padding: .6rem .8rem;
+  border: 2px solid var(--tenue); border-radius: 8px;
+  background: var(--campo); color: var(--inchiostro);
+}
+.cerca button {
+  font: inherit; font-size: 1rem; padding: .6rem 1rem;
+  border: 0; border-radius: 8px; background: var(--accento); color: var(--carta); cursor: pointer;
+}
+.suggerimenti {
+  position: absolute; top: 100%; left: 0; right: 0; z-index: 30;
+  margin: .25rem 0 0; padding: 0; list-style: none;
+  background: var(--carta); border: 2px solid var(--tenue); border-radius: 8px;
+  box-shadow: 0 6px 20px rgba(0,0,0,.18); max-height: 70vh; overflow-y: auto;
+}
+.suggerimenti li a { display: block; padding: .5rem .8rem; color: var(--inchiostro); text-decoration: none; border-bottom: 1px solid var(--bordo); }
+.suggerimenti li:last-child a { border-bottom: 0; }
+.suggerimenti li[aria-selected="true"] a, .suggerimenti li a:hover { background: var(--accento-chiaro); }
+.suggerimenti .sez { float: right; font: .75rem system-ui, sans-serif; color: var(--tenue); margin-left: .5rem; }
+.suggerimenti .sig, .risultato .sig { display: block; color: var(--tenue); font-size: .9rem; }
+.suggerimenti .tutti a { color: var(--accento); font-size: .95rem; }
+
+.menu { display: flex; flex-wrap: wrap; gap: .3rem .9rem; font-size: .95rem; padding: .3rem 0; border-bottom: 2px solid var(--bordo); }
+.menu a { text-decoration: none; padding: .2rem 0; }
+.menu a[aria-current] { color: var(--inchiostro); font-weight: bold; border-bottom: 3px solid var(--accento); }
+
+/* ---------------------------------------------------------------- home */
+.benvenuto h1 { margin-bottom: .2rem; }
+.riquadro { background: var(--carta-2); border-left: 5px solid var(--accento); padding: .8rem 1.1rem; border-radius: 4px; margin: 1.2rem 0; }
+.riquadro h2 { margin-top: .2rem; font-size: 1.1rem; }
+.del-giorno { display: grid; gap: 0; }
+.del-giorno .riquadro { margin: 1rem 0 .4rem; }
+.parola-grafia { font-size: 1.5rem; margin: .2rem 0; }
+.parola-grafia a { text-decoration: none; }
+.parola-significato { margin: .2rem 0 .4rem; }
+button.altro {
+  font: inherit; font-size: .95rem; margin-top: .3rem; padding: .45rem .9rem; cursor: pointer;
+  border: 2px solid var(--accento); border-radius: 8px; background: transparent; color: var(--accento);
+}
+button.altro:hover { background: var(--accento-chiaro); }
+.proverbio blockquote { margin: 0; font-size: 1.2rem; font-style: italic; }
+.proverbio blockquote p { margin: .3rem 0; }
+.proverbio footer { font-size: .9rem; font-style: normal; color: var(--tenue); }
+.alfabeto { display: flex; flex-wrap: wrap; gap: .35rem; margin: .6rem 0 1rem; }
+.alfabeto a {
+  min-width: 2.6rem; padding: .45rem 0; text-align: center; text-decoration: none; font-weight: bold;
+  border: 1px solid var(--bordo); border-radius: 6px; background: var(--carta-2);
+}
+.alfabeto a[aria-current] { background: var(--accento); color: var(--carta); border-color: var(--accento); }
+.schede { display: grid; grid-template-columns: repeat(auto-fill, minmax(13rem, 1fr)); gap: .8rem; margin: 2rem 0; }
+.scheda { display: block; padding: .9rem 1rem; border: 1px solid var(--bordo); border-radius: 8px; text-decoration: none; background: var(--carta-2); }
+.scheda b { display: block; font-size: 1.05rem; }
+.scheda span { color: var(--tenue); font-size: .9rem; }
+
+/* ---------------------------------------------------------------- elenchi */
+.nota-elenco { color: var(--tenue); font-size: .95rem; }
+.elenco-voci { list-style: none; padding: 0; }
+.elenco-voci li { padding: .45rem 0; border-bottom: 1px solid var(--bordo); }
+.elenco-voci li > a { font-size: 1.1rem; }
+.categoria { color: var(--tenue); font-style: italic; margin: 0 .3rem; }
+.breve { color: var(--inchiostro); }
+.elenco-voci .breve { display: block; font-size: .95rem; color: var(--tenue); }
+
+.elenco-italiano { margin: 0; }
+.voce-ita { padding: .5rem .4rem; border-bottom: 1px solid var(--bordo); scroll-margin-top: 1rem; }
+.voce-ita:target { background: var(--accento-chiaro); border-radius: 4px; }
+.voce-ita dt { font-weight: bold; display: inline; }
+.voce-ita dd { display: inline; margin: 0 0 0 .4rem; }
+.voce-ita .nota, .frase-ita { color: var(--tenue); }
+.frase-ita::before { content: "‖ "; }
+a.omo { text-decoration: none; margin-left: .05rem; padding: 0 .2em; }
+a.omo + a.omo::before { content: ","; color: var(--tenue); font-size: .65em; vertical-align: super; }
+
+.elenco-temi li { margin: .4rem 0; }
+.elenco-temi .breve { display: block; color: var(--tenue); font-size: .9rem; }
+.parole { columns: 14rem; padding-left: 1.2rem; }
+.parole li { break-inside: avoid; margin: .15rem 0; }
+
+.filtro { display: flex; align-items: center; gap: .5rem; flex-wrap: wrap; margin: 1rem 0; }
+.filtro input { font: inherit; padding: .4rem .6rem; border: 2px solid var(--tenue); border-radius: 6px; flex: 1; min-width: 12rem; }
+#conta-filtro { color: var(--tenue); font-size: .9rem; }
+.elenco-frasi { list-style: none; padding: 0; }
+.elenco-frasi li { padding: .6rem 0; border-bottom: 1px solid var(--bordo); }
+.elenco-frasi .dialetto { font-size: 1.05rem; }
+.elenco-frasi .da-voce { display: block; font-size: .9rem; }
+.elenco-frasi .da-voce a { text-decoration: none; }
+.etichetta { font: .75rem system-ui, sans-serif; text-transform: uppercase; letter-spacing: .04em; background: var(--accento-chiaro); color: var(--accento); padding: .1em .45em; border-radius: 4px; }
+
+/* ---------------------------------------------------------------- voce */
+.briciole { font-size: .9rem; margin-top: 1rem; }
+.voce h1 { font-size: 2.3rem; margin: .6rem 0 .1rem; }
+.voce .intestazione { margin: .2rem 0 1rem; font-size: 1.05rem; }
+.voce .intestazione .categoria { margin-left: 0; }
+.etimologia { color: var(--tenue); }
+.significati { font-size: 1.2rem; }
+ol.significati { padding-left: 1.6rem; }
+ol.significati li { margin: .3rem 0; }
+.rimando { font-size: 1.2rem; }
+.frasi h2 { font-size: 1.15rem; }
+.frasi ul { list-style: none; padding: 0; }
+.frase { padding: .5rem 0 .5rem .9rem; border-left: 3px solid var(--bordo); margin: .5rem 0; }
+.frase.proverbio { border-left-color: var(--accento); }
+.collegate { margin-top: 1.8rem; padding-top: .6rem; border-top: 1px solid var(--bordo); font-size: .95rem; }
+.collegate p { margin: .4rem 0; }
+.illustrazione { margin: 1.5rem 0; }
+.illustrazione img, .galleria img { max-width: 100%; height: auto; background: #fff; border: 1px solid var(--bordo); }
+.illustrazione figcaption { font-size: .9rem; color: var(--tenue); }
+.scorri { display: flex; justify-content: space-between; gap: 1rem; margin: 2rem 0 1rem; font-size: 1.05rem; }
+.scorri a { text-decoration: none; padding: .5rem .8rem; border: 1px solid var(--bordo); border-radius: 8px; background: var(--carta-2); }
+
+/* collegamenti alla pagina del libro (PDF) */
+.nel-libro { font-size: .95rem; color: var(--tenue); margin: 1.2rem 0 .4rem; }
+.pag { font-size: .85rem; white-space: nowrap; }
+a.pdf { white-space: nowrap; }
+
+/* ---------------------------------------------------------------- testi */
+.testo h2.sezione { border-bottom: 1px solid var(--bordo); padding-bottom: .2rem; }
+.sc { font-variant: small-caps; }
+.testo-bibliografia li { margin: .35rem 0; }
+table.abbreviazioni { border-collapse: collapse; width: 100%; }
+table.abbreviazioni td, table.abbreviazioni th { text-align: left; padding: .35rem .5rem; border-bottom: 1px solid var(--bordo); vertical-align: top; }
+.aggiunta { font: .72rem system-ui, sans-serif; background: var(--carta-2); border: 1px solid var(--bordo); padding: .05em .4em; border-radius: 4px; color: var(--tenue); white-space: nowrap; }
+
+.versi { margin-top: 1.2rem; }
+.verso { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; margin: 0; padding: .1rem 0; }
+.verso .dia { font-style: italic; }
+.verso .ita { color: var(--tenue); }
+.intestazione-versi { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; font: .8rem system-ui, sans-serif; text-transform: uppercase; color: var(--tenue); border-bottom: 1px solid var(--bordo); margin-bottom: .4rem; }
+@media (max-width: 34rem) {
+  .verso { grid-template-columns: 1fr; gap: 0; padding: .35rem 0; border-bottom: 1px dotted var(--bordo); }
+  .verso .ita { font-size: .92rem; }
+  .intestazione-versi { display: none; }
+}
+.galleria { display: grid; grid-template-columns: repeat(auto-fill, minmax(16rem, 1fr)); gap: 1.2rem; }
+.galleria figure { margin: 0; }
+.galleria figcaption { font-size: .92rem; }
+
+/* ---------------------------------------------------------------- ricerca */
+.gruppo-risultati h2 { font-size: 1.1rem; }
+.gruppo-risultati ul { list-style: none; padding: 0; }
+.risultato { padding: .45rem 0; border-bottom: 1px solid var(--bordo); }
+.risultato a { text-decoration: none; }
+.risultato a b { text-decoration: underline; text-underline-offset: .15em; }
+.risultato .sez { font: .75rem system-ui, sans-serif; color: var(--tenue); margin-left: .4rem; }
+
+/* ---------------------------------------------------------------- piede */
+.piede { border-top: 2px solid var(--bordo); margin-top: 2rem; padding-top: .8rem; padding-bottom: 2rem; font-size: .88rem; color: var(--tenue); }
+.piede .legenda { color: var(--inchiostro); }
+
+@media (max-width: 34rem) {
+  html { font-size: 106.25%; }
+  h1 { font-size: 1.6rem; }
+  .voce h1 { font-size: 2rem; }
+  .cerca button { padding: .6rem .7rem; }
+}
+@media print {
+  .testata .cerca, .menu, .scorri, .piede nav { display: none; }
+}

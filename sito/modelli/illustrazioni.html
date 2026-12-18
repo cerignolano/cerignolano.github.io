@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+{% block titolo %}Antichi mestieri — Illustrazioni — {{ NOME_SITO }}{% endblock %}
+{% block contenuto %}
+<h1>Antichi mestieri</h1>
+<p>Le illustrazioni del libro, disegnate da Pasquale Bufano.</p>
+<div class="galleria">
+{% for i in immagini %}
+  <figure>
+    <a href="{{ r }}immagini/{{ i.file }}"><img src="{{ r }}immagini/{{ i.file }}" alt="{{ i.descrizione }}" width="{{ i.larghezza }}" height="{{ i.altezza }}" loading="lazy"></a>
+    <figcaption><b><i>{{ base_html(i.titolo) }}</i></b> ({{ link_pdf(i.pagina, testo="pag. " ~ i.pagina) }})<br>{{ i.descrizione }}
+    {% if i.voci_obj %}<br>Voci: {% for v in i.voci_obj %}<a href="{{ r }}{{ u_voce(v.id) }}"><i>{{ base_html(v.grafia) }}</i></a>{{ ", " if not loop.last }}{% endfor %}{% endif %}</figcaption>
+  </figure>
+{% endfor %}
+</div>
+{% endblock %}

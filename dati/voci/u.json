@@ -1,0 +1,1376 @@
+[
+  {
+    "id": "u",
+    "lemma": "’u",
+    "grafia": "’u",
+    "omografo": null,
+    "categoria": "art.",
+    "etimologia": {
+      "testo": "afer. di _lu_, lat. _illum_",
+      "da_voci": [
+        "lu",
+        "illum"
+      ]
+    },
+    "significati": [
+      "Il, lo"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 245,
+    "testo_libro": "’u _art._ (afer. di _lu_, lat. _illum_) Il, lo."
+  },
+  {
+    "id": "uagnoune",
+    "lemma": "uagnoune",
+    "grafia": "uagnoun{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _ganeonem_",
+      "da_voci": []
+    },
+    "significati": [
+      "Ragazzo (anche: _guagnoun{e}_)"
+    ],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "variante",
+        "voce": "guagnoune",
+        "grafia": "guagnoun{e}"
+      }
+    ],
+    "pagina": 245,
+    "testo_libro": "uagnoun{e} _s.m._ (lat. _ganeonem_) Ragazzo (anche: _guagnoun{e}_)."
+  },
+  {
+    "id": "uagnunaime",
+    "lemma": "uagnunaime",
+    "grafia": "uagnunaim{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "da _uagnoun{e}_",
+      "da_voci": [
+        "uagnoune"
+      ]
+    },
+    "significati": [
+      "Comitiva di ragazzi, ragazzaglia (anche: _guagnunaim{e}_)"
+    ],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "variante",
+        "voce": "guagnunaime",
+        "grafia": "guagnunaim{e}"
+      }
+    ],
+    "pagina": 245,
+    "testo_libro": "uagnunaim{e} _s.f._ (da _uagnoun{e}_) Comitiva di ragazzi, ragazzaglia (anche: _guagnunaim{e}_)."
+  },
+  {
+    "id": "uagnunaite",
+    "lemma": "uagnunaite",
+    "grafia": "uagnunait{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "da _uagnoun{e}_",
+      "da_voci": [
+        "uagnoune"
+      ]
+    },
+    "significati": [
+      "Ragazzata (anche: _guagnunait{e}_)"
+    ],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "variante",
+        "voce": "guagnunaite",
+        "grafia": "guagnunait{e}"
+      }
+    ],
+    "pagina": 245,
+    "testo_libro": "uagnunait{e} _s.f._ (da _uagnoun{e}_) Ragazzata (anche: _guagnunait{e}_)."
+  },
+  {
+    "id": "uagnunastre",
+    "lemma": "uagnunastre",
+    "grafia": "uagnunastr{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _uagnoun{e}_",
+      "da_voci": [
+        "uagnoune"
+      ]
+    },
+    "significati": [
+      "Ragazzaccio (anche: _guagnunastr{e}_)"
+    ],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "variante",
+        "voce": "guagnunastre",
+        "grafia": "guagnunastr{e}"
+      }
+    ],
+    "pagina": 245,
+    "testo_libro": "uagnunastr{e} _s.m._ (da _uagnoun{e}_) Ragazzaccio (anche: _guagnunastr{e}_)."
+  },
+  {
+    "id": "ualande",
+    "lemma": "ualande",
+    "grafia": "ualand{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "sp. _avalentado_",
+      "da_voci": []
+    },
+    "significati": [
+      "Superiorità di forza (a parole) sull’avversario, disprezzo per la forza altrui"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 245,
+    "testo_libro": "ualand{e} _s.f._ (sp. _avalentado_) Superiorità di forza (a parole) sull’avversario, disprezzo per la forza altrui."
+  },
+  {
+    "id": "ualle",
+    "lemma": "ualle",
+    "grafia": "uall{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "nap. _gualla_",
+      "da_voci": []
+    },
+    "significati": [
+      "Ernia"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 245,
+    "testo_libro": "uall{e} _s.f._ (nap. _gualla_) Ernia."
+  },
+  {
+    "id": "uappe",
+    "lemma": "uappe",
+    "grafia": "uapp{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "sp. _guapo_",
+      "da_voci": []
+    },
+    "significati": [
+      "Guappo, smargiasso"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 245,
+    "testo_libro": "uapp{e} _s.m._ (sp. _guapo_) Guappo, smargiasso."
+  },
+  {
+    "id": "uascezze",
+    "lemma": "uascezze",
+    "grafia": "uascezz{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "alter. di _gausc{e}_",
+      "da_voci": [
+        "gausce"
+      ]
+    },
+    "significati": [
+      "Allegro trattenimento fra amici con mangiate e bevute"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 245,
+    "testo_libro": "uascezz{e} _s.f._ (alter. di _gausc{e}_) Allegro trattenimento fra amici con mangiate e bevute."
+  },
+  {
+    "id": "uatte-uatte",
+    "lemma": "uatte-uatte",
+    "grafia": "uatt{e}-uatt{e}",
+    "omografo": null,
+    "categoria": "loc.",
+    "etimologia": {
+      "testo": "lat. _coactum-coactum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Quatto quatto"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 245,
+    "testo_libro": "uatt{e}-uatt{e} _loc._ (lat. _coactum-coactum_) Quatto quatto."
+  },
+  {
+    "id": "ubblegazzione",
+    "lemma": "ubblegazzione",
+    "grafia": "ubbl{e}gazzion{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "lat. _obligationem_",
+      "da_voci": []
+    },
+    "significati": [
+      "Obbligo, gratitudine per favore ricevuto"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 245,
+    "testo_libro": "ubbl{e}gazzion{e} _s.f._ (lat. _obligationem_) Obbligo, gratitudine per favore ricevuto."
+  },
+  {
+    "id": "ubbleghè",
+    "lemma": "ubbleghè",
+    "grafia": "ubbl{e}ghè",
+    "omografo": null,
+    "categoria": "v.",
+    "etimologia": {
+      "testo": "lat. _obligare_",
+      "da_voci": []
+    },
+    "significati": [
+      "Obbligare, costringere"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 245,
+    "testo_libro": "ubbl{e}ghè _v._ (lat. _obligare_) Obbligare, costringere."
+  },
+  {
+    "id": "ubblegoite",
+    "lemma": "ubblegoite",
+    "grafia": "ubbl{e}goit{e}",
+    "omografo": null,
+    "categoria": "agg.",
+    "etimologia": {
+      "testo": "da _ubbl{e}ghè_",
+      "da_voci": [
+        "ubbleghè"
+      ]
+    },
+    "significati": [
+      "Obbligato"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 245,
+    "testo_libro": "ubbl{e}goit{e} _agg._ (da _ubbl{e}ghè_) Obbligato."
+  },
+  {
+    "id": "ucchiature",
+    "lemma": "ucchiature",
+    "grafia": "ucchiatur{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "da _ucchi{e}_",
+      "da_voci": [
+        "ucchie"
+      ]
+    },
+    "significati": [
+      "Sguardo",
+      "Malocchio",
+      "Rimedio popolare contro il mal di capo"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 245,
+    "testo_libro": "ucchiatur{e} _s.f._ (da _ucchi{e}_) Sguardo; Malocchio; Rimedio popolare contro il mal di capo."
+  },
+  {
+    "id": "ucchie",
+    "lemma": "ucchie",
+    "grafia": "ucchi{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _oculum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Occhio",
+      "Gemma",
+      "Pezzo di salsiccia",
+      "Sguardo invidioso che, nella credenza popolare, può causare disgrazia"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "espressione",
+        "dialetto": "_Ucchi{e} d{e} fr{e}cagnoul{e}_",
+        "italiano": "sguardo maliardo"
+      }
+    ],
+    "rimandi": [],
+    "pagina": 245,
+    "testo_libro": "ucchi{e} _s.m._ (lat. _oculum_) Occhio; Gemma; Pezzo di salsiccia; Sguardo invidioso che, nella credenza popolare, può causare disgrazia || _Ucchi{e} d{e} fr{e}cagnoul{e}:_ sguardo maliardo."
+  },
+  {
+    "id": "udiè",
+    "lemma": "udiè",
+    "grafia": "udiè",
+    "omografo": null,
+    "categoria": "v.",
+    "etimologia": {
+      "testo": "lat. _odiare_",
+      "da_voci": []
+    },
+    "significati": [
+      "Odiare, avere in odio (anche: _annudiè_ e _gudiè_)"
+    ],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "variante",
+        "voce": "annudiè",
+        "grafia": "annudiè"
+      },
+      {
+        "tipo": "variante",
+        "voce": "gudiè",
+        "grafia": "gudiè"
+      }
+    ],
+    "pagina": 245,
+    "testo_libro": "udiè _v._ (lat. _odiare_) Odiare, avere in odio (anche: _annudiè_ e _gudiè_)."
+  },
+  {
+    "id": "udioite",
+    "lemma": "udioite",
+    "grafia": "udioit{e}",
+    "omografo": null,
+    "categoria": "agg.",
+    "etimologia": {
+      "testo": "da _udiè_",
+      "da_voci": [
+        "udiè"
+      ]
+    },
+    "significati": [
+      "Odiato"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 245,
+    "testo_libro": "udioit{e} _agg._ (da _udiè_) Odiato."
+  },
+  {
+    "id": "uè",
+    "lemma": "uè!",
+    "grafia": "uè!",
+    "omografo": null,
+    "categoria": "escl.",
+    "etimologia": {
+      "testo": "gr. _uaì_",
+      "da_voci": []
+    },
+    "significati": [
+      "Ehi!"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 245,
+    "testo_libro": "uè! _escl._ (gr. _uaì_) Ehi!"
+  },
+  {
+    "id": "uffa",
+    "lemma": "uffa!",
+    "grafia": "uffa!",
+    "omografo": null,
+    "categoria": "escl.",
+    "etimologia": null,
+    "significati": [
+      "Uffa!"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 245,
+    "testo_libro": "uffa! _escl._ Uffa!"
+  },
+  {
+    "id": "uffe-1",
+    "lemma": "uffe",
+    "grafia": "uff{e}",
+    "omografo": 1,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _A.U.F., ad usum fabricae_",
+      "da_voci": []
+    },
+    "significati": [
+      "Sbafo, profitto (dalla sigla indicante che i materiali erano esenti da gabella perché servivano per la fabbrica di S. Pietro)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 245,
+    "testo_libro": "uff{e}^1 _s.m._ (lat. _A.U.F., ad usum fabricae_) Sbafo, profitto (dalla sigla indicante che i materiali erano esenti da gabella perché servivano per la fabbrica di S. Pietro)."
+  },
+  {
+    "id": "uffe-2",
+    "lemma": "uffe",
+    "grafia": "uff{e}",
+    "omografo": 2,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "long. _huff_",
+      "da_voci": []
+    },
+    "significati": [
+      "Osso dell’anca, femore (da cui: _sluffoit{e}_)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 245,
+    "testo_libro": "uff{e}^2 _s.m._ (long. _huff_) Osso dell’anca, femore (da cui: _sluffoit{e}_)."
+  },
+  {
+    "id": "ugghiarole",
+    "lemma": "ugghiarole",
+    "grafia": "ugghiarol{e}",
+    "omografo": null,
+    "categoria": "f.",
+    "etimologia": null,
+    "significati": [],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "femminile",
+        "voce": "ugghiaroule",
+        "grafia": "ugghiaroul{e}"
+      }
+    ],
+    "pagina": 245,
+    "testo_libro": "ugghiarol{e} _f._ di _ugghiaroul{e}_."
+  },
+  {
+    "id": "ugghiaroule",
+    "lemma": "ugghiaroule",
+    "grafia": "ugghiaroul{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _ugghi{e}_",
+      "da_voci": [
+        "ugghie"
+      ]
+    },
+    "significati": [
+      "Venditore di olio"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 245,
+    "testo_libro": "ugghiaroul{e} _s.m._ (da _ugghi{e}_) Venditore di olio."
+  },
+  {
+    "id": "ugghiatoure",
+    "lemma": "ugghiatoure",
+    "grafia": "ugghiatour{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _ugghi{e}_",
+      "da_voci": [
+        "ugghie"
+      ]
+    },
+    "significati": [
+      "Oliatore"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 245,
+    "testo_libro": "ugghiatour{e} _s.m._ (da _ugghi{e}_) Oliatore."
+  },
+  {
+    "id": "ugghie",
+    "lemma": "ugghie",
+    "grafia": "ugghi{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _oleum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Olio"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 245,
+    "testo_libro": "ugghi{e} _s.m._ (lat. _oleum_) Olio."
+  },
+  {
+    "id": "ugghie-de-loine",
+    "lemma": "ugghie de loine",
+    "grafia": "ugghi{e} d{e} loin{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": null,
+    "significati": [
+      "Olio di lino"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 245,
+    "testo_libro": "ugghi{e} d{e} loin{e} _s.m._ Olio di lino."
+  },
+  {
+    "id": "ugghie-de-mènele",
+    "lemma": "ugghie de mènele",
+    "grafia": "ugghi{e} d{e} mèn{e}l{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": null,
+    "significati": [
+      "Olio di mandorle"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 245,
+    "testo_libro": "ugghi{e} d{e} mèn{e}l{e} _s.m._ Olio di mandorle."
+  },
+  {
+    "id": "ugghie-de-nùzzele",
+    "lemma": "ugghie de nùzzele",
+    "grafia": "ugghi{e} d{e} nùzz{e}l{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": null,
+    "significati": [
+      "Olio di semi"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 245,
+    "testo_libro": "ugghi{e} d{e} nùzz{e}l{e} _s.m._ Olio di semi."
+  },
+  {
+    "id": "ugghie-de-rìcene",
+    "lemma": "ugghie de rìcene",
+    "grafia": "ugghi{e} d{e} rìc{e}n{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": null,
+    "significati": [
+      "Olio di ricino"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 245,
+    "testo_libro": "ugghi{e} d{e} rìc{e}n{e} _s.m._ Olio di ricino."
+  },
+  {
+    "id": "ugghie-russe",
+    "lemma": "ugghie russe",
+    "grafia": "ugghi{e} russ{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": null,
+    "significati": [
+      "Olio paglierino per la lucidatura di mobili in legno"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 245,
+    "testo_libro": "ugghi{e} russ{e} _s.m._ Olio paglierino per la lucidatura di mobili in legno."
+  },
+  {
+    "id": "ugghie-sande",
+    "lemma": "ugghie sande",
+    "grafia": "ugghi{e} sand{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _ugghi{e}_+_sand{e}_",
+      "da_voci": [
+        "ugghie",
+        "sande"
+      ]
+    },
+    "significati": [
+      "Estrema unzione"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 245,
+    "testo_libro": "ugghi{e} sand{e} _s.m._ (da _ugghi{e}_+_sand{e}_) Estrema unzione."
+  },
+  {
+    "id": "ugnaite",
+    "lemma": "ugnaite",
+    "grafia": "ugnait{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "da _ugn{e}_",
+      "da_voci": [
+        "ugne"
+      ]
+    },
+    "significati": [
+      "Unghiata"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 245,
+    "testo_libro": "ugnait{e} _s.f._ (da _ugn{e}_) Unghiata."
+  },
+  {
+    "id": "ugnazze",
+    "lemma": "ugnazze",
+    "grafia": "ugnazz{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "accr. dispr. di _ugn{e}_",
+      "da_voci": []
+    },
+    "significati": [
+      "Unghiaccia, artiglio"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 245,
+    "testo_libro": "ugnazz{e} _s.f._ (accr. dispr. di _ugn{e}_) Unghiaccia, artiglio."
+  },
+  {
+    "id": "ugne",
+    "lemma": "ugne",
+    "grafia": "ugn{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "lat. _unculam_",
+      "da_voci": []
+    },
+    "significati": [
+      "Unghia"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "espressione",
+        "dialetto": "_Avaj{e} all’ugn{e}_",
+        "italiano": "avere a tiro, riuscire ad afferrare"
+      }
+    ],
+    "rimandi": [],
+    "pagina": 245,
+    "testo_libro": "ugn{e} _s.f._ (lat. _unculam_) Unghia || _Avaj{e} all’ugn{e}:_ avere a tiro, riuscire ad afferrare."
+  },
+  {
+    "id": "ulme",
+    "lemma": "Ulme",
+    "grafia": "Ulm{e}",
+    "omografo": null,
+    "categoria": "n.pr.",
+    "etimologia": null,
+    "significati": [
+      "Olmo (masseria dell’agro di Cerignola)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 245,
+    "testo_libro": "Ulm{e} _n.pr._ Olmo (masseria dell’agro di Cerignola)."
+  },
+  {
+    "id": "ulme-1",
+    "lemma": "ulme",
+    "grafia": "ulm{e}",
+    "omografo": 1,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _ulmum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Olmo"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 245,
+    "testo_libro": "ulm{e}^1 _s.m._ (lat. _ulmum_) Olmo."
+  },
+  {
+    "id": "ulme-2",
+    "lemma": "ulme",
+    "grafia": "ulm{e}",
+    "omografo": 2,
+    "categoria": "agg.",
+    "etimologia": {
+      "testo": "lat. _ultimum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Ultimo (anche: _ùt{e}m{e}_)"
+    ],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "variante",
+        "voce": "ùteme",
+        "grafia": "ùt{e}m{e}"
+      }
+    ],
+    "pagina": 245,
+    "testo_libro": "ulm{e}^2 _agg._ (lat. _ultimum_) Ultimo (anche: _ùt{e}m{e}_)."
+  },
+  {
+    "id": "ùmene",
+    "lemma": "ùmene",
+    "grafia": "ùm{e}n{e}",
+    "omografo": null,
+    "categoria": "pl.",
+    "etimologia": null,
+    "significati": [],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "plurale",
+        "voce": "goume",
+        "grafia": "goum{e}"
+      },
+      {
+        "tipo": "plurale",
+        "voce": "oume",
+        "grafia": "oum{e}"
+      }
+    ],
+    "pagina": 245,
+    "testo_libro": "ùm{e}n{e} _pl._ di _goum{e}_ e _oum{e}_."
+  },
+  {
+    "id": "uppie",
+    "lemma": "uppie",
+    "grafia": "uppi{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _opium_",
+      "da_voci": []
+    },
+    "significati": [
+      "Oppio"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 245,
+    "testo_libro": "uppi{e} _s.m._ (lat. _opium_) Oppio."
+  },
+  {
+    "id": "urche",
+    "lemma": "urche",
+    "grafia": "urch{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _orcus_",
+      "da_voci": []
+    },
+    "significati": [
+      "Orco",
+      "Uomo molto peloso e scontroso"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 245,
+    "testo_libro": "urch{e} _s.m._ (lat. _orcus_) Orco; Uomo molto peloso e scontroso."
+  },
+  {
+    "id": "urdenarie",
+    "lemma": "urdenarie",
+    "grafia": "urd{e}nari{e}",
+    "omografo": null,
+    "categoria": "agg.",
+    "etimologia": {
+      "testo": "lat. _ordinarium_",
+      "da_voci": []
+    },
+    "significati": [
+      "Grezzo, materiale, non fine"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 245,
+    "testo_libro": "urd{e}nari{e} _agg._ (lat. _ordinarium_) Grezzo, materiale, non fine."
+  },
+  {
+    "id": "urdenazzione",
+    "lemma": "urdenazzione",
+    "grafia": "urd{e}nazzion{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "da _òrd{e}n{e}_",
+      "da_voci": [
+        "òrdene"
+      ]
+    },
+    "significati": [
+      "Commissione, richiesta di merce"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 246,
+    "testo_libro": "urd{e}nazzion{e} _s.f._ (da _òrd{e}n{e}_) Commissione, richiesta di merce."
+  },
+  {
+    "id": "urge",
+    "lemma": "urge",
+    "grafia": "urg{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _hordeum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Orzo"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "espressione",
+        "dialetto": "_Che t{e} mangh{e}, l’urg{e}?_",
+        "italiano": "non ti manca niente"
+      }
+    ],
+    "rimandi": [],
+    "pagina": 246,
+    "testo_libro": "urg{e} _s.m._ (lat. _hordeum_) Orzo || _Che t{e} mangh{e}, l’urg{e}?:_ non ti manca niente."
+  },
+  {
+    "id": "urie",
+    "lemma": "urie",
+    "grafia": "uri{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _augurium_",
+      "da_voci": []
+    },
+    "significati": [
+      "Augurio, auspicio (v. anche: _auri{e}_)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 246,
+    "testo_libro": "uri{e} _s.m._ (lat. _augurium_) Augurio, auspicio (v. anche: _auri{e}_)."
+  },
+  {
+    "id": "urnè",
+    "lemma": "urnè",
+    "grafia": "urnè",
+    "omografo": null,
+    "categoria": "v.",
+    "etimologia": {
+      "testo": "lat. _ornare_",
+      "da_voci": []
+    },
+    "significati": [
+      "Ornare, adornare"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 246,
+    "testo_libro": "urnè _v._ (lat. _ornare_) Ornare, adornare."
+  },
+  {
+    "id": "urnoite",
+    "lemma": "urnoite",
+    "grafia": "urnoit{e}",
+    "omografo": null,
+    "categoria": "agg.",
+    "etimologia": {
+      "testo": "da _urnè_",
+      "da_voci": [
+        "urnè"
+      ]
+    },
+    "significati": [
+      "Ornato"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 246,
+    "testo_libro": "urnoit{e} _agg._ (da _urnè_) Ornato."
+  },
+  {
+    "id": "urse",
+    "lemma": "urse",
+    "grafia": "urs{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _ursum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Misantropo",
+      "Orso"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 246,
+    "testo_libro": "urs{e} _s.m._ (lat. _ursum_) Misantropo; Orso."
+  },
+  {
+    "id": "urtalizzie",
+    "lemma": "urtalizzie",
+    "grafia": "urtalizzi{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _urt{e}_",
+      "da_voci": [
+        "urte"
+      ]
+    },
+    "significati": [
+      "Ortaggio"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 246,
+    "testo_libro": "urtalizzi{e} _s.m._ (da _urt{e}_) Ortaggio."
+  },
+  {
+    "id": "urte",
+    "lemma": "urte",
+    "grafia": "urt{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _ortum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Orto"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "proverbio",
+        "dialetto": "_L’acqu{e} foic{e} l’urt{e}_",
+        "italiano": null
+      },
+      {
+        "tipo": "proverbio",
+        "dialetto": "_L’arv{e} ca non vu, all’urt{e} nasc{e}_",
+        "italiano": null
+      }
+    ],
+    "rimandi": [],
+    "pagina": 246,
+    "testo_libro": "urt{e} _s.m._ (lat. _ortum_) Orto || _prov.: L’acqu{e} foic{e} l’urt{e}; L’arv{e} ca non vu, all’urt{e} nasc{e}_."
+  },
+  {
+    "id": "urtecidde",
+    "lemma": "urtecidde",
+    "grafia": "urt{e}cidd{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "dim. di _urt{e}_",
+      "da_voci": [
+        "urte"
+      ]
+    },
+    "significati": [
+      "Orticello"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 246,
+    "testo_libro": "urt{e}cidd{e} _s.m._ (dim. di _urt{e}_) Orticello."
+  },
+  {
+    "id": "urteloine",
+    "lemma": "urteloine",
+    "grafia": "urt{e}loin{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _urt{e}_",
+      "da_voci": [
+        "urte"
+      ]
+    },
+    "significati": [
+      "Ortolano"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "proverbio",
+        "dialetto": "_L’urt{e}loin{e} d{e} fridd{e} s{e} mour{e}, ma noun{e} d{e} faim{e}_",
+        "italiano": null
+      },
+      {
+        "tipo": "proverbio",
+        "dialetto": "_Nonn’aj{e} bun{e} urt{e}loin{e} chi non t{e}n{e} la m{e}sur{e} ai moin{e}_",
+        "italiano": null
+      }
+    ],
+    "rimandi": [],
+    "pagina": 246,
+    "testo_libro": "urt{e}loin{e} _s.m._ (da _urt{e}_) Ortolano || _prov.: L’urt{e}loin{e} d{e} fridd{e} s{e} mour{e}, ma noun{e} d{e} faim{e}; Nonn’aj{e} bun{e} urt{e}loin{e} chi non t{e}n{e} la m{e}sur{e} ai moin{e}_."
+  },
+  {
+    "id": "urtoise",
+    "lemma": "urtoise",
+    "grafia": "urtois{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": null,
+    "significati": [
+      "Ortese, di Orta Nova"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 246,
+    "testo_libro": "urtois{e} _s.m._ Ortese, di Orta Nova."
+  },
+  {
+    "id": "use",
+    "lemma": "use",
+    "grafia": "us{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _usum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Usanza, maniera"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 246,
+    "testo_libro": "us{e} _s.m._ (lat. _usum_) Usanza, maniera."
+  },
+  {
+    "id": "u-sì",
+    "lemma": "’u sì?",
+    "grafia": "’u sì?",
+    "omografo": null,
+    "categoria": "interr.",
+    "etimologia": null,
+    "significati": [
+      "Lo senti? (minaccia ai bambini dell’arrivo di uno spauracchio)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 246,
+    "testo_libro": "’u sì? _interr._ Lo senti? (minaccia ai bambini dell’arrivo di uno spauracchio)."
+  },
+  {
+    "id": "usme",
+    "lemma": "usme",
+    "grafia": "usm{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "gr. _osmè_",
+      "da_voci": []
+    },
+    "significati": [
+      "Fiuto, odore (specie quello che emana da lepri, conigli selvatici, ecc., avvertito dai cani da caccia)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 246,
+    "testo_libro": "usm{e} _s.m._ (gr. _osmè_) Fiuto, odore (specie quello che emana da lepri, conigli selvatici, ecc., avvertito dai cani da caccia)."
+  },
+  {
+    "id": "ussaroute",
+    "lemma": "ussaroute",
+    "grafia": "ussarout{e}",
+    "omografo": null,
+    "categoria": "agg.",
+    "etimologia": {
+      "testo": "da _ossum_",
+      "da_voci": [
+        "ossum"
+      ]
+    },
+    "significati": [
+      "Ossuto, molto magro"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 246,
+    "testo_libro": "ussarout{e} _agg._ (da _ossum_) Ossuto, molto magro."
+  },
+  {
+    "id": "usse",
+    "lemma": "usse",
+    "grafia": "uss{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. tardo _ossum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Osso"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "proverbio",
+        "dialetto": "_La carna cott{e} s{e} n{e} coid{e} dall’uss{e}_",
+        "italiano": null
+      }
+    ],
+    "rimandi": [],
+    "pagina": 246,
+    "testo_libro": "uss{e} _s.m._ (lat. tardo _ossum_) Osso || _prov.: La carna cott{e} s{e} n{e} coid{e} dall’uss{e}_."
+  },
+  {
+    "id": "ustacchie",
+    "lemma": "Ustacchie",
+    "grafia": "Ustacchi{e}",
+    "omografo": null,
+    "categoria": "n.pr.",
+    "etimologia": null,
+    "significati": [
+      "Eustachio"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 246,
+    "testo_libro": "Ustacchi{e} _n.pr._ Eustachio."
+  },
+  {
+    "id": "ustenoite",
+    "lemma": "ustenoite",
+    "grafia": "ust{e}noit{e}",
+    "omografo": null,
+    "categoria": "agg.",
+    "etimologia": {
+      "testo": "lat. _hostem_",
+      "da_voci": []
+    },
+    "significati": [
+      "Ostinato, irremovibile"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 246,
+    "testo_libro": "ust{e}noit{e} _agg._ (lat. _hostem_) Ostinato, irremovibile."
+  },
+  {
+    "id": "ùteme",
+    "lemma": "ùteme",
+    "grafia": "ùt{e}m{e}",
+    "omografo": null,
+    "categoria": "agg.",
+    "etimologia": {
+      "testo": "lat. _ultimum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Ultimo (anche: _ulm{e}^2_)"
+    ],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "variante",
+        "voce": "ulme",
+        "grafia": "ulm{e}^2"
+      }
+    ],
+    "pagina": 246,
+    "testo_libro": "ùt{e}m{e} _agg._ (lat. _ultimum_) Ultimo (anche: _ulm{e}^2_)."
+  },
+  {
+    "id": "uttaive",
+    "lemma": "uttaive",
+    "grafia": "uttaiv{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "lat. _octavam_",
+      "da_voci": []
+    },
+    "significati": [
+      "Otto giorni dopo"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "espressione",
+        "dialetto": "_L’uttoiv{e} d{e} Pasqu{e}_",
+        "italiano": "ottava di Pasqua"
+      }
+    ],
+    "rimandi": [],
+    "pagina": 246,
+    "testo_libro": "uttaiv{e} _s.f._ (lat. _octavam_) Otto giorni dopo || _L’uttoiv{e} d{e} Pasqu{e}:_ ottava di Pasqua."
+  },
+  {
+    "id": "uttande",
+    "lemma": "uttande",
+    "grafia": "uttand{e}",
+    "omografo": null,
+    "categoria": "agg. num.",
+    "etimologia": {
+      "testo": "lat. _octaginta_",
+      "da_voci": []
+    },
+    "significati": [
+      "Ottanta"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "espressione",
+        "dialetto": "_Mur{e} da uttand{e}_",
+        "italiano": "muri perimetrali da 80 cm di spessore"
+      }
+    ],
+    "rimandi": [],
+    "pagina": 246,
+    "testo_libro": "uttand{e} _agg. num._ (lat. _octaginta_) Ottanta || _Mur{e} da uttand{e}:_ muri perimetrali da 80 cm di spessore."
+  },
+  {
+    "id": "uttoive",
+    "lemma": "uttoive",
+    "grafia": "uttoiv{e}",
+    "omografo": null,
+    "categoria": "agg. num.",
+    "etimologia": {
+      "testo": "lat. _octavum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Ottavo (anche: _uttoiv{e}_)"
+    ],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "variante",
+        "voce": "uttoive",
+        "grafia": "uttoiv{e}"
+      }
+    ],
+    "pagina": 246,
+    "testo_libro": "uttoiv{e} _agg. num._ (lat. _octavum_) Ottavo (anche: _uttoiv{e}_)."
+  },
+  {
+    "id": "uvarole",
+    "lemma": "uvarole",
+    "grafia": "uvarol{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "da _uv{e}_",
+      "da_voci": [
+        "uve"
+      ]
+    },
+    "significati": [
+      "Ovaia"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 246,
+    "testo_libro": "uvarol{e} _s.f._ (da _uv{e}_) Ovaia."
+  },
+  {
+    "id": "uve-1",
+    "lemma": "uve",
+    "grafia": "uv{e}",
+    "omografo": 1,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "lat. _uvam_",
+      "da_voci": []
+    },
+    "significati": [
+      "Uva"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 246,
+    "testo_libro": "uv{e}^1 _s.f._ (lat. _uvam_) Uva."
+  },
+  {
+    "id": "uve-2",
+    "lemma": "uve",
+    "grafia": "uv{e}",
+    "omografo": 2,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _ovum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Uovo"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 246,
+    "testo_libro": "uv{e}^2 _s.m._ (lat. _ovum_) Uovo."
+  },
+  {
+    "id": "u-vì",
+    "lemma": "’u vì?",
+    "grafia": "’u vì?",
+    "omografo": null,
+    "categoria": "escl. e interr.",
+    "etimologia": null,
+    "significati": [
+      "Ma insomma!",
+      "Lo vedi?"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 246,
+    "testo_libro": "’u vì? _escl._ e _interr._ Ma insomma!; Lo vedi?"
+  },
+  {
+    "id": "u-vù",
+    "lemma": "’u vù?",
+    "grafia": "’u vù?",
+    "omografo": null,
+    "categoria": "interr.",
+    "etimologia": null,
+    "significati": [
+      "Lo vuoi? (non c’è altro)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 246,
+    "testo_libro": "’u vù? _interr._ Lo vuoi? (non c’è altro)."
+  },
+  {
+    "id": "uzze",
+    "lemma": "uzze!",
+    "grafia": "uzz{e}!",
+    "omografo": null,
+    "categoria": "escl.",
+    "etimologia": {
+      "testo": "afer. di _puzz{e}_",
+      "da_voci": [
+        "puzze"
+      ]
+    },
+    "significati": [
+      "Che tu possa!"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 246,
+    "testo_libro": "uzz{e}! _escl._ (afer. di _puzz{e}_) Che tu possa!"
+  }
+]

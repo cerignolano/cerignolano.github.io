@@ -1,0 +1,76 @@
+[
+  {
+    "file": "copertina.png",
+    "pagina": 1,
+    "titolo": null,
+    "descrizione": "Copertina del libro: su fondo blu e azzurro, il nome Luciano Antonellis e il titolo «Dizionario dialettale cerignolano», seconda edizione riveduta e ampliata, Cerignola 2010.",
+    "voci": [],
+    "larghezza": 666,
+    "altezza": 941
+  },
+  {
+    "file": "illustrazione-p102.png",
+    "pagina": 102,
+    "titolo": "’U firracavadde",
+    "descrizione": "Il maniscalco: i suoi attrezzi (tenaglie, pinze, martello, incudine su un ceppo, ferro di cavallo) e, sotto, il maniscalco che ferra lo zoccolo di un cavallo tenuto da un aiutante.",
+    "voci": [
+      "firracavadde"
+    ],
+    "larghezza": 999,
+    "altezza": 1412
+  },
+  {
+    "file": "illustrazione-p135.png",
+    "pagina": 135,
+    "titolo": "’U maste carrijre",
+    "descrizione": "Il carradore: i suoi attrezzi e un artigiano al lavoro su una grande ruota di legno da carro.",
+    "voci": [
+      "maste"
+    ],
+    "larghezza": 999,
+    "altezza": 1412
+  },
+  {
+    "file": "illustrazione-p166.png",
+    "pagina": 166,
+    "titolo": "’U panareddoire",
+    "descrizione": "Il panieraio: un salice, i rami da intrecciare e alcuni cesti finiti; sotto, il panieraio seduto per terra che intreccia un cesto.",
+    "voci": [
+      "panareddoire"
+    ],
+    "larghezza": 999,
+    "altezza": 1412
+  },
+  {
+    "file": "illustrazione-p214.png",
+    "pagina": 214,
+    "titolo": "’U seddoire",
+    "descrizione": "Il sellaio: una pelle di vacca, gli attrezzi del mestiere (lesina, spago, pinze) e, sotto, il sellaio seduto al suo banco che lavora a una sella.",
+    "voci": [
+      "seddoire"
+    ],
+    "larghezza": 999,
+    "altezza": 1412
+  },
+  {
+    "file": "illustrazione-p219.png",
+    "pagina": 219,
+    "titolo": "I firre du sfussatoure",
+    "descrizione": "Gli attrezzi dello sfossatore, addetto alle fosse da grano: una lunga asta, zappone, pala e scopa; sotto, la sezione di una fossa con i recipienti.",
+    "voci": [
+      "sfussatoure",
+      "firre-1"
+    ],
+    "larghezza": 999,
+    "altezza": 1412
+  },
+  {
+    "file": "quarta-di-copertina.png",
+    "pagina": 434,
+    "titolo": null,
+    "descrizione": "Quarta di copertina: fondo blu e azzurro, senza testo.",
+    "voci": [],
+    "larghezza": 666,
+    "altezza": 941
+  }
+]

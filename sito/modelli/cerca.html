@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+{% block titolo %}Cerca — {{ NOME_SITO }}{% endblock %}
+{% block contenuto %}
+<h1 id="titolo-ricerca">Cerca</h1>
+<div id="risultati" aria-live="polite">
+  <noscript><p>Per la ricerca serve JavaScript attivo nel browser. In alternativa sfoglia il dizionario
+  <a href="{{ r }}dialetto/a/">per lettera</a>.</p></noscript>
+  <p>Scrivi una parola nella casella in alto, in dialetto o in italiano.</p>
+</div>
+{% endblock %}

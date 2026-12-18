@@ -1,0 +1,5 @@
+# Librerie Python che servono per generare il sito (usate anche da GitHub per pubblicarlo).
+# Per rifare l'estrazione dal PDF servono in più: pymupdf, pytest.
+Jinja2==3.1.6
+Markdown==3.11.4
+MarkupSafe==3.0.4

@@ -1,0 +1,2803 @@
+[
+  {
+    "id": "zà",
+    "lemma": "zà!",
+    "grafia": "zà!",
+    "omografo": null,
+    "categoria": "escl.",
+    "etimologia": {
+      "testo": "abbr. di _uzza!_",
+      "da_voci": [
+        "uzza!"
+      ]
+    },
+    "significati": [
+      "Va via! (voce per allontanare un cane)"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "proverbio",
+        "dialetto": "_Ghij{e} d{e}ich{e} zà, e quidd{e} corr{e} a la v{e}zazz{e}_",
+        "italiano": null
+      }
+    ],
+    "rimandi": [],
+    "pagina": 255,
+    "testo_libro": "zà! _escl._ (abbr. di _uzza!_) Va via! (voce per allontanare un cane) || _prov.: Ghij{e} d{e}ich{e} zà, e quidd{e} corr{e} a la v{e}zazz{e}_."
+  },
+  {
+    "id": "zabbaglioune",
+    "lemma": "zabbaglioune",
+    "grafia": "zabbaglioun{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _zabaiam_",
+      "da_voci": []
+    },
+    "significati": [
+      "Zabaione (uovo sbattuto con zucchero e liquore)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 255,
+    "testo_libro": "zabbaglioun{e} _s.m._ (lat. _zabaiam_) Zabaione (uovo sbattuto con zucchero e liquore)."
+  },
+  {
+    "id": "zacchille",
+    "lemma": "Zacchille",
+    "grafia": "Zacchill{e}",
+    "omografo": null,
+    "categoria": "n.pr.",
+    "etimologia": null,
+    "significati": [
+      "Ezechiele"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 255,
+    "testo_libro": "Zacchill{e} _n.pr_. Ezechiele."
+  },
+  {
+    "id": "zaccuoire",
+    "lemma": "zaccuoire",
+    "grafia": "zaccuoir{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "nap. _zacchera_",
+      "da_voci": []
+    },
+    "significati": [
+      "Zoticone, cafone"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 255,
+    "testo_libro": "zaccuoir{e} _s.m._ (nap. _zacchera_) Zoticone, cafone."
+  },
+  {
+    "id": "zacummaire",
+    "lemma": "zacummaire",
+    "grafia": "zacummair{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "da _zè_+_cummair{e}_",
+      "da_voci": [
+        "zè",
+        "cummaire"
+      ]
+    },
+    "significati": [
+      "Zia e madrina",
+      "Madrina molto anziana"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 255,
+    "testo_libro": "zacummair{e} _s.f._ (da _zè_+_cummair{e}_) Zia e madrina; Madrina molto anziana."
+  },
+  {
+    "id": "zagagghie",
+    "lemma": "zagagghie",
+    "grafia": "zagagghi{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "berb. _zagaja_",
+      "da_voci": []
+    },
+    "significati": [
+      "Cordoncino che si arrotola intorno alla trottolina di legno per poi tirarla con forza e far girare l’oggetto"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "espressione",
+        "dialetto": "_A tre zagagghi{e}_",
+        "italiano": "trottola tirata con forza dall’alto in basso"
+      }
+    ],
+    "rimandi": [],
+    "pagina": 255,
+    "testo_libro": "zagagghi{e} _s.f._ (berb. _zagaja_) Cordoncino che si arrotola intorno alla trottolina di legno per poi tirarla con forza e far girare l’oggetto || _A tre zagagghi{e}:_ trottola tirata con forza dall’alto in basso."
+  },
+  {
+    "id": "zagaredde",
+    "lemma": "zagaredde",
+    "grafia": "zagaredd{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "cal. _zagaredda_",
+      "da_voci": []
+    },
+    "significati": [
+      "Fettuccia, nastrino (mod.: _zagarell{e}_)"
+    ],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "forma_moderna",
+        "voce": "zagarelle",
+        "grafia": "zagarell{e}"
+      }
+    ],
+    "pagina": 255,
+    "testo_libro": "zagaredd{e} _s.f._ (cal. _zagaredda_) Fettuccia, nastrino (mod.: _zagarell{e}_)."
+  },
+  {
+    "id": "zambaine",
+    "lemma": "zambaine",
+    "grafia": "zambain{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "da _zamb{e}_ o dal lat. _zinzalam_",
+      "da_voci": [
+        "zambe",
+        "zinzalam"
+      ]
+    },
+    "significati": [
+      "Zanzara"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 255,
+    "testo_libro": "zambain{e} _s.f._ (da _zamb{e}_ o dal lat. _zinzalam_) Zanzara."
+  },
+  {
+    "id": "zambe",
+    "lemma": "zambe",
+    "grafia": "zamb{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "lat. _zancam_",
+      "da_voci": []
+    },
+    "significati": [
+      "Zampa (anche: _ciamb{e}_)"
+    ],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "variante",
+        "voce": "ciambe",
+        "grafia": "ciamb{e}"
+      }
+    ],
+    "pagina": 255,
+    "testo_libro": "zamb{e} _s.f._ (lat. _zancam_) Zampa (anche: _ciamb{e}_)."
+  },
+  {
+    "id": "zambitte",
+    "lemma": "zambitte",
+    "grafia": "zambitt{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _zamb{e}_",
+      "da_voci": [
+        "zambe"
+      ]
+    },
+    "significati": [
+      "Ciocia (calzatura del contadino ciociaro e abruzzese, tipica dei ciaramellai)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 255,
+    "testo_libro": "zambitt{e} _s.m._ (da _zamb{e}_) Ciocia (calzatura del contadino ciociaro e abruzzese, tipica dei ciaramellai)."
+  },
+  {
+    "id": "zambogne",
+    "lemma": "zambogne",
+    "grafia": "zambogn{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "lat. _synphoniam_",
+      "da_voci": []
+    },
+    "significati": [
+      "Ciaramella"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "proverbio",
+        "dialetto": "_St{e}ip{e} la zambogn{e} p{e} quann{e} t’abb{e}sogn{e}_",
+        "italiano": null
+      }
+    ],
+    "rimandi": [],
+    "pagina": 255,
+    "testo_libro": "zambogn{e} _s.f._ (lat. _synphoniam_) Ciaramella || _prov.: St{e}ip{e} la zambogn{e} p{e} quann{e} t’abb{e}sogn{e}_."
+  },
+  {
+    "id": "zambre",
+    "lemma": "zambre",
+    "grafia": "zambr{e}",
+    "omografo": null,
+    "categoria": "agg.",
+    "etimologia": {
+      "testo": "fr. _chambre_",
+      "da_voci": []
+    },
+    "significati": [
+      "Cafone, zotico"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 255,
+    "testo_libro": "zambr{e} _agg._ (fr. _chambre_) Cafone, zotico."
+  },
+  {
+    "id": "zambugnoire",
+    "lemma": "zambugnoire",
+    "grafia": "zambugnoir{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _zambogn{e}_",
+      "da_voci": [
+        "zambogne"
+      ]
+    },
+    "significati": [
+      "Zampognaro, ciaramellaio"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 255,
+    "testo_libro": "zambugnoir{e} _s.m._ (da _zambogn{e}_) Zampognaro, ciaramellaio."
+  },
+  {
+    "id": "zambuselle",
+    "lemma": "zambuselle",
+    "grafia": "zambusell{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "ar. _sabbara_",
+      "da_voci": []
+    },
+    "significati": [
+      "Piccolo imbroglio, piccolo raggiro"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 255,
+    "testo_libro": "zambusell{e} _s.f._ (ar. _sabbara_) Piccolo imbroglio, piccolo raggiro."
+  },
+  {
+    "id": "zammeine",
+    "lemma": "zammeine",
+    "grafia": "zamm{e}in{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _’nzacchè_+_manè_",
+      "da_voci": [
+        "’nzacchè",
+        "manè"
+      ]
+    },
+    "significati": [
+      "Grande quantità (dalla bisaccia confezionata con tessuto elastico, che consente lo stipamento di grande quantità di paglia o altro)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 255,
+    "testo_libro": "zamm{e}in{e} _s.m._ (da _’nzacchè_+_manè_) Grande quantità (dalla bisaccia confezionata con tessuto elastico, che consente lo stipamento di grande quantità di paglia o altro)."
+  },
+  {
+    "id": "zandragliose",
+    "lemma": "zandragliose",
+    "grafia": "zandraglios{e}",
+    "omografo": null,
+    "categoria": "agg.",
+    "etimologia": {
+      "testo": "alter. di _zambraglios{e}_ da _zambr{e}_",
+      "da_voci": [
+        "zambragliose",
+        "zambre"
+      ]
+    },
+    "significati": [
+      "Sciatta e volgare"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 255,
+    "testo_libro": "zandraglios{e} _agg._ (alter. di _zambraglios{e}_ da _zambr{e}_) Sciatta e volgare."
+  },
+  {
+    "id": "zanghe",
+    "lemma": "zanghe",
+    "grafia": "zangh{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "cal. _zancu_",
+      "da_voci": []
+    },
+    "significati": [
+      "Fango, mota"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 255,
+    "testo_libro": "zangh{e} _s.m._ (cal. _zancu_) Fango, mota."
+  },
+  {
+    "id": "zanghigghie",
+    "lemma": "zanghigghie",
+    "grafia": "zanghigghi{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _zangh{e}_",
+      "da_voci": [
+        "zanghe"
+      ]
+    },
+    "significati": [
+      "Fanghiglia"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 255,
+    "testo_libro": "zanghigghi{e} _s.m._ (da _zangh{e}_) Fanghiglia."
+  },
+  {
+    "id": "zanne",
+    "lemma": "zanne",
+    "grafia": "zann{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "long. _zan_",
+      "da_voci": []
+    },
+    "significati": [
+      "Dente acuminato"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 255,
+    "testo_libro": "zann{e} _s.m._ (long. _zan_) Dente acuminato."
+  },
+  {
+    "id": "zannoute",
+    "lemma": "zannoute",
+    "grafia": "zannout{e}",
+    "omografo": null,
+    "categoria": "agg.",
+    "etimologia": {
+      "testo": "da _zann{e}_",
+      "da_voci": [
+        "zanne"
+      ]
+    },
+    "significati": [
+      "Dai denti grandi e sporgenti"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 255,
+    "testo_libro": "zannout{e} _agg._ (da _zann{e}_) Dai denti grandi e sporgenti."
+  },
+  {
+    "id": "zanzoine",
+    "lemma": "zanzoine",
+    "grafia": "zanzoin{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "ar. _simsar_",
+      "da_voci": []
+    },
+    "significati": [
+      "Mediatore, sensale"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 255,
+    "testo_libro": "zanzoin{e} _s.m._ (ar. _simsar_) Mediatore, sensale."
+  },
+  {
+    "id": "zappatoure",
+    "lemma": "zappatoure",
+    "grafia": "zappatour{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _zappè_",
+      "da_voci": [
+        "zappè"
+      ]
+    },
+    "significati": [
+      "Zappatore"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 255,
+    "testo_libro": "zappatour{e} _s.m._ (da _zappè_) Zappatore."
+  },
+  {
+    "id": "zappature",
+    "lemma": "zappature",
+    "grafia": "zappatur{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "da _zappè_",
+      "da_voci": [
+        "zappè"
+      ]
+    },
+    "significati": [
+      "Zappatura"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 255,
+    "testo_libro": "zappatur{e} _s.f._ (da _zappè_) Zappatura."
+  },
+  {
+    "id": "zappe",
+    "lemma": "zappe",
+    "grafia": "zapp{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. tardo _sappam_",
+      "da_voci": []
+    },
+    "significati": [
+      "Zappa"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 255,
+    "testo_libro": "zapp{e} _s.m._ (lat. tardo _sappam_) Zappa."
+  },
+  {
+    "id": "zappè",
+    "lemma": "zappè",
+    "grafia": "zappè",
+    "omografo": null,
+    "categoria": "v.",
+    "etimologia": {
+      "testo": "da _zapp{e}_",
+      "da_voci": [
+        "zappe"
+      ]
+    },
+    "significati": [
+      "Zappare"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "proverbio",
+        "dialetto": "_S{e} la zapp{e} t{e} p{e}s{e}, non put{e} fè la spais{e}_",
+        "italiano": null
+      },
+      {
+        "tipo": "proverbio",
+        "dialetto": "_Chi zapp{e} e pout{e} vign{e}, foic{e} la facc{e} d{e} la sign{e}_",
+        "italiano": null
+      }
+    ],
+    "rimandi": [],
+    "pagina": 255,
+    "testo_libro": "zappè _v._ (da _zapp{e}_) Zappare || _prov.: S{e} la zapp{e} t{e} p{e}s{e}, non put{e} fè la spais{e}; Chi zapp{e} e pout{e} vign{e}, foic{e} la facc{e} d{e} la sign{e}._"
+  },
+  {
+    "id": "zappodde",
+    "lemma": "zappodde",
+    "grafia": "zappodd{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "dim. di _zapp{e}_",
+      "da_voci": [
+        "zappe"
+      ]
+    },
+    "significati": [
+      "Zappetta"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "proverbio",
+        "dialetto": "_Acqu{e} e zappodd{e} fann{e} i c{e}podd{e}_",
+        "italiano": null
+      }
+    ],
+    "rimandi": [],
+    "pagina": 255,
+    "testo_libro": "zappodd{e} _s.f._ (dim. di _zapp{e}_) Zappetta || _prov.: Acqu{e} e zappodd{e} fann{e} i c{e}podd{e}_."
+  },
+  {
+    "id": "zappoune",
+    "lemma": "zappoune",
+    "grafia": "zappoun{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _zapp{e}_",
+      "da_voci": [
+        "zappe"
+      ]
+    },
+    "significati": [
+      "Piccone"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "proverbio",
+        "dialetto": "_Zapp{e} e zappoun{e} non vòl{e}n{e} d{e}scioun{e}_",
+        "italiano": null
+      }
+    ],
+    "rimandi": [],
+    "pagina": 255,
+    "testo_libro": "zappoun{e} _s.m._ (da _zapp{e}_) Piccone || _prov.: Zapp{e} e zappoun{e} non vòl{e}n{e} d{e}scioun{e}_."
+  },
+  {
+    "id": "zappudde",
+    "lemma": "zappudde",
+    "grafia": "zappudd{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "dim. di _zapp{e}_",
+      "da_voci": [
+        "zappe"
+      ]
+    },
+    "significati": [
+      "Zappetto"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 255,
+    "testo_libro": "zappudd{e} _s.m._ (dim. di _zapp{e}_) Zappetto."
+  },
+  {
+    "id": "zappunescè",
+    "lemma": "zappunescè",
+    "grafia": "zappun{e}scè",
+    "omografo": null,
+    "categoria": "v.",
+    "etimologia": {
+      "testo": "da _zapp{e}_",
+      "da_voci": [
+        "zappe"
+      ]
+    },
+    "significati": [
+      "Lavorare il terreno con la zappa in superficie, zappettare (anche: _sarchiè_)"
+    ],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "variante",
+        "voce": "sarchiè",
+        "grafia": "sarchiè"
+      }
+    ],
+    "pagina": 255,
+    "testo_libro": "zappun{e}scè _v._ (da _zapp{e}_) Lavorare il terreno con la zappa in superficie, zappettare (anche: _sarchiè_)."
+  },
+  {
+    "id": "zappunoite",
+    "lemma": "Zappunoite",
+    "grafia": "Zappunoit{e}",
+    "omografo": null,
+    "categoria": "n.pr.",
+    "etimologia": null,
+    "significati": [
+      "Zapponeta"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 255,
+    "testo_libro": "Zappunoit{e} _n.pr._ Zapponeta."
+  },
+  {
+    "id": "zarafaine",
+    "lemma": "Zarafaine",
+    "grafia": "Zarafain{e}",
+    "omografo": null,
+    "categoria": "n.pr.",
+    "etimologia": null,
+    "significati": [
+      "Serafina"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 255,
+    "testo_libro": "Zarafain{e} _n.pr._ Serafina."
+  },
+  {
+    "id": "zarafoine",
+    "lemma": "Zarafoine",
+    "grafia": "Zarafoin{e}",
+    "omografo": null,
+    "categoria": "n.pr.",
+    "etimologia": null,
+    "significati": [
+      "Serafino"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 255,
+    "testo_libro": "Zarafoin{e} _n.pr._ Serafino."
+  },
+  {
+    "id": "zassoune",
+    "lemma": "zassoune",
+    "grafia": "zassoun{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "letter.: Sansone",
+      "da_voci": []
+    },
+    "significati": [
+      "Gigante, uomo alto e robusto"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 255,
+    "testo_libro": "zassoun{e} _s.m._ (letter.: Sansone) Gigante, uomo alto e robusto."
+  },
+  {
+    "id": "zazì",
+    "lemma": "zazì!",
+    "grafia": "zazì!",
+    "omografo": null,
+    "categoria": "escl.",
+    "etimologia": null,
+    "significati": [
+      "Zia!"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 255,
+    "testo_libro": "zazì! _escl._ Zia!"
+  },
+  {
+    "id": "zazije",
+    "lemma": "zazije",
+    "grafia": "zazij{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "gr. _za_+_theia_",
+      "da_voci": []
+    },
+    "significati": [
+      "Zia"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 255,
+    "testo_libro": "zazij{e} _s.f._ (gr. _za_+_theia_) Zia."
+  },
+  {
+    "id": "zàzzere",
+    "lemma": "zàzzere",
+    "grafia": "zàzz{e}r{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "long. _zazera_",
+      "da_voci": []
+    },
+    "significati": [
+      "Capelli lunghi sul collo",
+      "Criniera"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 255,
+    "testo_libro": "zàzz{e}r{e} _s.f._ (long. _zazera_) Capelli lunghi sul collo; Criniera."
+  },
+  {
+    "id": "ze",
+    "lemma": "ze",
+    "grafia": "z{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "gr. _theios_",
+      "da_voci": []
+    },
+    "significati": [
+      "Zio"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 255,
+    "testo_libro": "z{e} _s.m._ (gr. _theios_) Zio."
+  },
+  {
+    "id": "zè",
+    "lemma": "zè",
+    "grafia": "zè",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "gr. _theia_",
+      "da_voci": []
+    },
+    "significati": [
+      "Zia"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 256,
+    "testo_libro": "zè _s.f._ (gr. _theia_) Zia."
+  },
+  {
+    "id": "zecchè",
+    "lemma": "zecchè",
+    "grafia": "z{e}cchè",
+    "omografo": null,
+    "categoria": "v.",
+    "etimologia": {
+      "testo": "da _zecch{e}^1_",
+      "da_voci": [
+        "zecche"
+      ]
+    },
+    "significati": [
+      "Incassare molto denaro (quasi coniandolo in proprio)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 256,
+    "testo_libro": "z{e}cchè _v._ (da _zecch{e}^1_) Incassare molto denaro (quasi coniandolo in proprio)."
+  },
+  {
+    "id": "zecche-1",
+    "lemma": "zecche",
+    "grafia": "zecch{e}",
+    "omografo": 1,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "ar. _sikka_",
+      "da_voci": []
+    },
+    "significati": [
+      "Zecca, conio di monete"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 256,
+    "testo_libro": "zecch{e}^1 _s.f._ (ar. _sikka_) Zecca, conio di monete."
+  },
+  {
+    "id": "zecche-2",
+    "lemma": "zecche",
+    "grafia": "zecch{e}",
+    "omografo": 2,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "long. _zekka_",
+      "da_voci": []
+    },
+    "significati": [
+      "Zecca, acaro"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 256,
+    "testo_libro": "zecch{e}^2 _s.f._ (long. _zekka_) Zecca, acaro."
+  },
+  {
+    "id": "zecchenette",
+    "lemma": "zecchenette",
+    "grafia": "z{e}cch{e}nett{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _z{e}ccoin{e}_",
+      "da_voci": [
+        "zeccoine"
+      ]
+    },
+    "significati": [
+      "Zecchinetta (gioco di carte introdotto in Italia nel ’500)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 256,
+    "testo_libro": "z{e}cch{e}nett{e} _s.m._ (da _z{e}ccoin{e}_) Zecchinetta (gioco di carte introdotto in Italia nel ’500)."
+  },
+  {
+    "id": "zecchernidde",
+    "lemma": "zecchernidde",
+    "grafia": "z{e}cch{e}rnidd{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _zùcch{e}r{e}_",
+      "da_voci": [
+        "zùcchere"
+      ]
+    },
+    "significati": [
+      "Bambino esile ma molto vivace"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 256,
+    "testo_libro": "z{e}cch{e}rnidd{e} _s.m._ (da _zùcch{e}r{e}_) Bambino esile ma molto vivace."
+  },
+  {
+    "id": "zeccoine",
+    "lemma": "zeccoine",
+    "grafia": "z{e}ccoin{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _z{e}cchè_",
+      "da_voci": [
+        "zecchè"
+      ]
+    },
+    "significati": [
+      "Zecchino, moneta d’oro"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 256,
+    "testo_libro": "z{e}ccoin{e} _s.m._ (da _z{e}cchè_) Zecchino, moneta d’oro."
+  },
+  {
+    "id": "zechennucchie",
+    "lemma": "zechennucchie",
+    "grafia": "z{e}ch{e}nnucchi{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _z{e}_+_ch{e}_+_n’ucchi{e}_",
+      "da_voci": [
+        "ze",
+        "che",
+        "n’ucchie"
+      ]
+    },
+    "significati": [
+      "Orbo",
+      "Strabico (letter.: zio con un occhio solo)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 256,
+    "testo_libro": "z{e}ch{e}nnucchi{e} _s.m._ (da _z{e}_+_ch{e}_+_n’ucchi{e}_) Orbo; Strabico (letter.: zio con un occhio solo)."
+  },
+  {
+    "id": "zechenonne",
+    "lemma": "zechenonne",
+    "grafia": "z{e}ch{e}nonn{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": null,
+    "significati": [
+      "Critica",
+      "Cavillo"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 256,
+    "testo_libro": "z{e}ch{e}nonn{e} _s.f._ Critica; Cavillo."
+  },
+  {
+    "id": "zechette",
+    "lemma": "zechette",
+    "grafia": "z{e}chett{e}",
+    "omografo": null,
+    "categoria": "s.m. onom.",
+    "etimologia": null,
+    "significati": [
+      "Scricchiolio di scarpe nuove"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 256,
+    "testo_libro": "z{e}chett{e} _s.m. onom._ Scricchiolio di scarpe nuove."
+  },
+  {
+    "id": "zechille",
+    "lemma": "zechille",
+    "grafia": "z{e}chill{e}",
+    "omografo": null,
+    "categoria": "s.m. onom.",
+    "etimologia": null,
+    "significati": [
+      "Segno lasciato sulla trottolina dal punteruolo di un’altra"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 256,
+    "testo_libro": "z{e}chill{e} _s.m. onom_. Segno lasciato sulla trottolina dal punteruolo di un’altra."
+  },
+  {
+    "id": "zecumboire",
+    "lemma": "zecumboire",
+    "grafia": "z{e}cumboir{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _z{e}_+_cumboir{e}_",
+      "da_voci": [
+        "ze",
+        "cumboire"
+      ]
+    },
+    "significati": [
+      "Zio e padrino",
+      "Padrino molto anziano"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 256,
+    "testo_libro": "z{e}cumboir{e} _s.m._ (da _z{e}_+_cumboir{e}_) Zio e padrino; Padrino molto anziano."
+  },
+  {
+    "id": "zeffecande",
+    "lemma": "zeffecande",
+    "grafia": "z{e}ff{e}cand{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _sic_+_figicantem_",
+      "da_voci": []
+    },
+    "significati": [
+      "Persona assai esigente, difficile da accontentare"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 256,
+    "testo_libro": "z{e}ff{e}cand{e} _s.m._ (lat. _sic_+_figicantem_) Persona assai esigente, difficile da accontentare."
+  },
+  {
+    "id": "zeffunne",
+    "lemma": "zeffunne",
+    "grafia": "z{e}ffunn{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _sub fundo_",
+      "da_voci": []
+    },
+    "significati": [
+      "Grande quantità"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "espressione",
+        "dialetto": "_A z{e}ffunn{e}_",
+        "italiano": "a dirotto, in grande copia"
+      }
+    ],
+    "rimandi": [],
+    "pagina": 256,
+    "testo_libro": "z{e}ffunn{e} _s.m._ (lat. _sub fundo_) Grande quantità || _A z{e}ffunn{e}:_ a dirotto, in grande copia."
+  },
+  {
+    "id": "zeffunnè",
+    "lemma": "zeffunnè",
+    "grafia": "z{e}ffunnè",
+    "omografo": null,
+    "categoria": "v.",
+    "etimologia": {
+      "testo": "lat. _subfundare_",
+      "da_voci": []
+    },
+    "significati": [
+      "Sprofondare"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 256,
+    "testo_libro": "z{e}ffunnè _v._ (lat. _subfundare_) Sprofondare."
+  },
+  {
+    "id": "zeffunnoite",
+    "lemma": "zeffunnoite",
+    "grafia": "z{e}ffunnoit{e}",
+    "omografo": null,
+    "categoria": "agg.",
+    "etimologia": {
+      "testo": "da _z{e}ffunnè_",
+      "da_voci": [
+        "zeffunnè"
+      ]
+    },
+    "significati": [
+      "Sprofondato"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 256,
+    "testo_libro": "z{e}ffunnoit{e} _agg._ (da _z{e}ffunnè_) Sprofondato."
+  },
+  {
+    "id": "zefirre",
+    "lemma": "zefirre",
+    "grafia": "zefirr{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "fr. _zéphyr_",
+      "da_voci": []
+    },
+    "significati": [
+      "Tessuto leggero"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 256,
+    "testo_libro": "zefirr{e} _s.m._ (fr. _zéphyr_) Tessuto leggero."
+  },
+  {
+    "id": "zeite-1",
+    "lemma": "zeite",
+    "grafia": "z{e}it{e}",
+    "omografo": 1,
+    "categoria": "s.",
+    "etimologia": {
+      "testo": "tosc. _zitta_",
+      "da_voci": []
+    },
+    "significati": [
+      "Fidanzata/o, sposa/o",
+      "Celibe",
+      "Nubile"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "espressione",
+        "dialetto": "_Vul{e}j{e} la z{e}it{e} ghind{e} au litt{e}_",
+        "italiano": "poltroneria tale da pretendere che qualcuno non solo trovi ad altro la sposa, ma gliela faccia trovare nel letto"
+      },
+      {
+        "tipo": "proverbio",
+        "dialetto": "_Chi t{e}n{e} faccia tost{e} s{e} mar{e}it{e} e chi non n{e} t{e}n{e} rest{e} z{e}it{e}_",
+        "italiano": null
+      },
+      {
+        "tipo": "proverbio",
+        "dialetto": "_La z{e}it{e} ò ’ss{e}m{e}gghiè ai parind{e}_",
+        "italiano": null
+      },
+      {
+        "tipo": "proverbio",
+        "dialetto": "_Z{e}it{e} e lutt{e}, lass{e} tutt{e}_",
+        "italiano": null
+      }
+    ],
+    "rimandi": [],
+    "pagina": 256,
+    "testo_libro": "z{e}it{e}^1 _s._ (tosc. _zitta_) Fidanzata/o, sposa/o; Celibe; Nubile || _Vul{e}j{e} la z{e}it{e} ghind{e} au litt{e}:_ poltroneria tale da pretendere che qualcuno non solo trovi ad altro la sposa, ma gliela faccia trovare nel letto || _prov.: Chi t{e}n{e} faccia tost{e} s{e} mar{e}it{e} e chi non n{e} t{e}n{e} rest{e} z{e}it{e}; La z{e}it{e} ò ’ss{e}m{e}gghiè ai parind{e}; Z{e}it{e} e lutt{e}, lass{e} tutt{e}._"
+  },
+  {
+    "id": "zeite-2",
+    "lemma": "zeite",
+    "grafia": "z{e}it{e}",
+    "omografo": 2,
+    "categoria": "s.m.",
+    "etimologia": null,
+    "significati": [
+      "Zito (tipo di maccherone, una volta tipico del pranzo nuziale)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 256,
+    "testo_libro": "z{e}it{e}^2 _s.m._ Zito (tipo di maccherone, una volta tipico del pranzo nuziale)."
+  },
+  {
+    "id": "zelle",
+    "lemma": "zelle",
+    "grafia": "zell{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "lat. _tsillam_",
+      "da_voci": []
+    },
+    "significati": [
+      "Tigna",
+      "Debito"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 256,
+    "testo_libro": "zell{e} _s.f._ (lat. _tsillam_) Tigna; Debito."
+  },
+  {
+    "id": "zellè",
+    "lemma": "zellè",
+    "grafia": "z{e}llè",
+    "omografo": null,
+    "categoria": "v.",
+    "etimologia": {
+      "testo": "da _zell{e}_",
+      "da_voci": [
+        "zelle"
+      ]
+    },
+    "significati": [
+      "Ottenere prestiti procastinando sempre il pagamento",
+      "Aver paura di fare a botte"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 256,
+    "testo_libro": "z{e}llè _v._ (da _zell{e}_) Ottenere prestiti procastinando sempre il pagamento; Aver paura di fare a botte."
+  },
+  {
+    "id": "zelloite",
+    "lemma": "zelloite",
+    "grafia": "z{e}lloit{e}",
+    "omografo": null,
+    "categoria": "agg.",
+    "etimologia": {
+      "testo": "da _zell{e}_",
+      "da_voci": [
+        "zelle"
+      ]
+    },
+    "significati": [
+      "Indebitato"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 256,
+    "testo_libro": "z{e}lloit{e} _agg._ (da _zell{e}_) Indebitato."
+  },
+  {
+    "id": "zellose",
+    "lemma": "zellose",
+    "grafia": "z{e}llos{e}",
+    "omografo": null,
+    "categoria": "f.",
+    "etimologia": null,
+    "significati": [],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "femminile",
+        "voce": "zellouse",
+        "grafia": "z{e}llous{e}"
+      }
+    ],
+    "pagina": 256,
+    "testo_libro": "z{e}llos{e} _f._ di _z{e}llous{e}_."
+  },
+  {
+    "id": "zellouse",
+    "lemma": "zellouse",
+    "grafia": "z{e}llous{e}",
+    "omografo": null,
+    "categoria": "agg.",
+    "etimologia": {
+      "testo": "da _zell{e}_",
+      "da_voci": [
+        "zelle"
+      ]
+    },
+    "significati": [
+      "Tignoso"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 256,
+    "testo_libro": "z{e}llous{e} _agg._ (da _zell{e}_) Tignoso."
+  },
+  {
+    "id": "zemarre",
+    "lemma": "zemarre",
+    "grafia": "z{e}marr{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "gr. _zumara_",
+      "da_voci": []
+    },
+    "significati": [
+      "Zimarra"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 256,
+    "testo_libro": "z{e}marr{e} _s.f._ (gr. _zumara_) Zimarra."
+  },
+  {
+    "id": "zembunije",
+    "lemma": "zembunije",
+    "grafia": "z{e}mbunij{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "lat. _synphoniam_",
+      "da_voci": []
+    },
+    "significati": [
+      "Sinfonia, musica, canto e ballo"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 256,
+    "testo_libro": "z{e}mbunij{e} _s.f._ (lat. _synphoniam_) Sinfonia, musica, canto e ballo."
+  },
+  {
+    "id": "zenevre",
+    "lemma": "zenevre",
+    "grafia": "z{e}nevr{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "dalla città di Ginevra",
+      "da_voci": []
+    },
+    "significati": [
+      "Ginevrina (ornamento della tenda per balcone o finestra)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 256,
+    "testo_libro": "z{e}nevr{e} _s.f._ (dalla città di Ginevra) Ginevrina (ornamento della tenda per balcone o finestra)."
+  },
+  {
+    "id": "zengaroune",
+    "lemma": "zengaroune",
+    "grafia": "z{e}ngaroun{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _zìngh{e}r{e}_",
+      "da_voci": [
+        "zìnghere"
+      ]
+    },
+    "significati": [
+      "Persona bugiarda e subdola"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 256,
+    "testo_libro": "z{e}ngaroun{e} _s.m._ (da _zìngh{e}r{e}_) Persona bugiarda e subdola."
+  },
+  {
+    "id": "zengheraminde",
+    "lemma": "zengheraminde",
+    "grafia": "z{e}ngh{e}ramind{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _zìngh{e}r{e}_",
+      "da_voci": [
+        "zìnghere"
+      ]
+    },
+    "significati": [
+      "Bugia riferita per mettere zizzania fra due persone (anche: _’mbucamind{e}_)"
+    ],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "variante",
+        "voce": "’mbucaminde",
+        "grafia": "’mbucamind{e}"
+      }
+    ],
+    "pagina": 256,
+    "testo_libro": "z{e}ngh{e}ramind{e} _s.m._ (da _zìngh{e}r{e}_) Bugia riferita per mettere zizzania fra due persone (anche: _’mbucamind{e}_)."
+  },
+  {
+    "id": "zènghere",
+    "lemma": "zènghere",
+    "grafia": "zèngh{e}r{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _zìngh{e}r{e}_",
+      "da_voci": [
+        "zìnghere"
+      ]
+    },
+    "significati": [
+      "Cavallaio, mercante e mediatore di cavalli (anche: _cavaddoir{e}_)"
+    ],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "variante",
+        "voce": "cavaddoire",
+        "grafia": "cavaddoir{e}"
+      }
+    ],
+    "pagina": 256,
+    "testo_libro": "zèngh{e}r{e} _s.m._ (da _zìngh{e}r{e}_) Cavallaio, mercante e mediatore di cavalli (anche: _cavaddoir{e}_)."
+  },
+  {
+    "id": "zennaridde",
+    "lemma": "zennaridde",
+    "grafia": "z{e}nnaridd{e}",
+    "omografo": null,
+    "categoria": "agg.",
+    "etimologia": {
+      "testo": "da _zenn{e}_",
+      "da_voci": [
+        "zenne"
+      ]
+    },
+    "significati": [
+      "Provocante"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 256,
+    "testo_libro": "z{e}nnaridd{e} _agg._ (da _zenn{e}_) Provocante."
+  },
+  {
+    "id": "zenne",
+    "lemma": "zenne",
+    "grafia": "zenn{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "long. _zinna_",
+      "da_voci": []
+    },
+    "significati": [
+      "Piccola parte, un pochino"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 256,
+    "testo_libro": "zenn{e} _s.f._ (long. _zinna_) Piccola parte, un pochino."
+  },
+  {
+    "id": "zenniaite",
+    "lemma": "zenniaite",
+    "grafia": "z{e}nniait{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "da _z{e}nniè_",
+      "da_voci": [
+        "zenniè"
+      ]
+    },
+    "significati": [
+      "Ammiccamento, occhiolino"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 256,
+    "testo_libro": "z{e}nniait{e} _s.f._ (da _z{e}nniè_) Ammiccamento, occhiolino."
+  },
+  {
+    "id": "zenniatedde",
+    "lemma": "zenniatedde",
+    "grafia": "z{e}nniatedd{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "dim. di _z{e}nniait{e}_",
+      "da_voci": [
+        "zenniaite"
+      ]
+    },
+    "significati": [
+      "Ammiccamento con l’occhio (mod.: _z{e}nniatell{e}_)"
+    ],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "forma_moderna",
+        "voce": "zenniatelle",
+        "grafia": "z{e}nniatell{e}"
+      }
+    ],
+    "pagina": 256,
+    "testo_libro": "z{e}nniatedd{e} _s.f._ (dim. di _z{e}nniait{e}_) Ammiccamento con l’occhio (mod.: _z{e}nniatell{e}_)."
+  },
+  {
+    "id": "zenniè",
+    "lemma": "zenniè",
+    "grafia": "z{e}nniè",
+    "omografo": null,
+    "categoria": "v.",
+    "etimologia": {
+      "testo": "lat. _cennare_",
+      "da_voci": []
+    },
+    "significati": [
+      "Ammiccare, fare l’occhiolino"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 256,
+    "testo_libro": "z{e}nniè _v._ (lat. _cennare_) Ammiccare, fare l’occhiolino."
+  },
+  {
+    "id": "zènzele",
+    "lemma": "zènzele",
+    "grafia": "zènz{e}l{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "lat. _cincium_",
+      "da_voci": []
+    },
+    "significati": [
+      "Straccio, brandello di stoffa, panno logoro e sporco"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 256,
+    "testo_libro": "zènz{e}l{e} _s.f._ (lat. _cincium_) Straccio, brandello di stoffa, panno logoro e sporco."
+  },
+  {
+    "id": "zenzelecchie",
+    "lemma": "zenzelecchie",
+    "grafia": "z{e}nz{e}lecchi{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "dim. di _zènz{e}l{e}_",
+      "da_voci": [
+        "zènzele"
+      ]
+    },
+    "significati": [
+      "Straccetto, robetta"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 256,
+    "testo_libro": "z{e}nz{e}lecchi{e} _s.f._ (dim. di _zènz{e}l{e}_) Straccetto, robetta."
+  },
+  {
+    "id": "zenzelose",
+    "lemma": "zenzelose",
+    "grafia": "z{e}nz{e}los{e}",
+    "omografo": null,
+    "categoria": "f.",
+    "etimologia": null,
+    "significati": [],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "femminile",
+        "voce": "zenzelouse",
+        "grafia": "z{e}nz{e}lous{e}"
+      }
+    ],
+    "pagina": 256,
+    "testo_libro": "z{e}nz{e}los{e} _f._ di _z{e}nz{e}lous{e}_."
+  },
+  {
+    "id": "zenzelouse",
+    "lemma": "zenzelouse",
+    "grafia": "z{e}nz{e}lous{e}",
+    "omografo": null,
+    "categoria": "agg. e s.",
+    "etimologia": {
+      "testo": "da _zènz{e}l{e}_",
+      "da_voci": [
+        "zènzele"
+      ]
+    },
+    "significati": [
+      "Straccione, cencioso, lercio"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 256,
+    "testo_libro": "z{e}nz{e}lous{e} _agg._ e _s._ (da _zènz{e}l{e}_) Straccione, cencioso, lercio."
+  },
+  {
+    "id": "zenzenidde",
+    "lemma": "zenzenidde",
+    "grafia": "z{e}nz{e}nidd{e}",
+    "omografo": null,
+    "categoria": "s.m. onom.",
+    "etimologia": null,
+    "significati": [
+      "Ugola, velo pendulo"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 256,
+    "testo_libro": "z{e}nz{e}nidd{e} _s.m. onom._ Ugola, velo pendulo."
+  },
+  {
+    "id": "zeppe-1",
+    "lemma": "zeppe",
+    "grafia": "zepp{e}",
+    "omografo": 1,
+    "categoria": "agg.",
+    "etimologia": {
+      "testo": "lat. _zeppare_",
+      "da_voci": []
+    },
+    "significati": [
+      "Pieno, colmo"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 256,
+    "testo_libro": "zepp{e}^1 _agg._ (lat. _zeppare_) Pieno, colmo."
+  },
+  {
+    "id": "zeppe-2",
+    "lemma": "zeppe",
+    "grafia": "zepp{e}",
+    "omografo": 2,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "lat. _cippum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Pezzetto di legno per livellare o otturare"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 256,
+    "testo_libro": "zepp{e}^2 _s.f._ (lat. _cippum_) Pezzetto di legno per livellare o otturare."
+  },
+  {
+    "id": "zèppele",
+    "lemma": "zèppele",
+    "grafia": "zèpp{e}l{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "nap. _zeppola_",
+      "da_voci": []
+    },
+    "significati": [
+      "Ciambella fritta con crema, tipica della festa di S. Giuseppe"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 256,
+    "testo_libro": "zèpp{e}l{e} _s.f._ (nap. _zeppola_) Ciambella fritta con crema, tipica della festa di S. Giuseppe."
+  },
+  {
+    "id": "zeppiè",
+    "lemma": "zeppiè",
+    "grafia": "z{e}ppiè",
+    "omografo": null,
+    "categoria": "v.",
+    "etimologia": {
+      "testo": "lat. _zeppare_",
+      "da_voci": []
+    },
+    "significati": [
+      "Colpire l’avversario con la punta del coltello"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 256,
+    "testo_libro": "z{e}ppiè _v._ (lat. _zeppare_) Colpire l’avversario con la punta del coltello."
+  },
+  {
+    "id": "zerosse",
+    "lemma": "zerosse",
+    "grafia": "z{e}ross{e}",
+    "omografo": null,
+    "categoria": "f.",
+    "etimologia": null,
+    "significati": [],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "femminile",
+        "voce": "zerusse",
+        "grafia": "z{e}russ{e}"
+      }
+    ],
+    "pagina": 256,
+    "testo_libro": "z{e}ross{e} _f._ di _z{e}russ{e}_."
+  },
+  {
+    "id": "zerusse",
+    "lemma": "zerusse",
+    "grafia": "z{e}russ{e}",
+    "omografo": null,
+    "categoria": "agg.",
+    "etimologia": {
+      "testo": "da _z{e}_+_russ{e}_",
+      "da_voci": [
+        "ze",
+        "russe"
+      ]
+    },
+    "significati": [
+      "Rosso di capelli"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "espressione",
+        "dialetto": "_Z{e}russ{e} malupoin{e}_",
+        "italiano": "malvagio perché rosso di capelli (anche: _pil{e}russ{e}_)"
+      }
+    ],
+    "rimandi": [],
+    "pagina": 256,
+    "testo_libro": "z{e}russ{e} _agg._ (da _z{e}_+_russ{e}_) Rosso di capelli || _Z{e}russ{e} malupoin{e}:_ malvagio perché rosso di capelli (anche: _pil{e}russ{e}_)."
+  },
+  {
+    "id": "zetoune",
+    "lemma": "zetoune",
+    "grafia": "z{e}toun{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _z{e}it{e}_",
+      "da_voci": [
+        "zeite"
+      ]
+    },
+    "significati": [
+      "Zitone (grosso maccherone bucato)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 256,
+    "testo_libro": "z{e}toun{e} _s.m._ (da _z{e}it{e}_) Zitone (grosso maccherone bucato)."
+  },
+  {
+    "id": "zezije",
+    "lemma": "zezije",
+    "grafia": "z{e}zij{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "gr. _za_+_theios_",
+      "da_voci": []
+    },
+    "significati": [
+      "Zio"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 256,
+    "testo_libro": "z{e}zij{e} _s.m._(gr. _za_+_theios_) Zio."
+  },
+  {
+    "id": "zezze",
+    "lemma": "Zezze",
+    "grafia": "Zezz{e}",
+    "omografo": null,
+    "categoria": "n.pr.",
+    "etimologia": null,
+    "significati": [
+      "Zezza (masseria dell’agro di Cerignola)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 256,
+    "testo_libro": "Zezz{e} _n.pr._ Zezza (masseria dell’agro di Cerignola)."
+  },
+  {
+    "id": "zezzose",
+    "lemma": "zezzose",
+    "grafia": "z{e}zzos{e}",
+    "omografo": null,
+    "categoria": "f.",
+    "etimologia": null,
+    "significati": [],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "femminile",
+        "voce": "zezzouse",
+        "grafia": "z{e}zzous{e}"
+      }
+    ],
+    "pagina": 256,
+    "testo_libro": "z{e}zzos{e} _f._ di _z{e}zzous{e}_."
+  },
+  {
+    "id": "zezzouse",
+    "lemma": "zezzouse",
+    "grafia": "z{e}zzous{e}",
+    "omografo": null,
+    "categoria": "agg.",
+    "etimologia": {
+      "testo": "prov. _sotz_",
+      "da_voci": []
+    },
+    "significati": [
+      "Sudicione"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 256,
+    "testo_libro": "z{e}zzous{e} _agg._ (prov. _sotz_) Sudicione."
+  },
+  {
+    "id": "ziaine",
+    "lemma": "ziaine",
+    "grafia": "ziain{e}",
+    "omografo": null,
+    "categoria": "f.",
+    "etimologia": null,
+    "significati": [],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "femminile",
+        "voce": "zioine",
+        "grafia": "zioin{e}"
+      }
+    ],
+    "pagina": 256,
+    "testo_libro": "ziain{e} _f._ di _zioin{e}_."
+  },
+  {
+    "id": "ziàneme",
+    "lemma": "ziàneme",
+    "grafia": "ziàn{e}m{e}",
+    "omografo": null,
+    "categoria": "s.",
+    "etimologia": {
+      "testo": "da _zioin{e}_+_a_+_m{e}j{e}_",
+      "da_voci": [
+        "zioine",
+        "a",
+        "meje"
+      ]
+    },
+    "significati": [
+      "Mio zio, mia zia"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 257,
+    "testo_libro": "ziàn{e}m{e} _s._ (da _zioin{e}_+_a_+_m{e}j{e}_) Mio zio, mia zia."
+  },
+  {
+    "id": "ziànete",
+    "lemma": "ziànete",
+    "grafia": "ziàn{e}t{e}",
+    "omografo": null,
+    "categoria": "s.",
+    "etimologia": {
+      "testo": "da _zioin{e}_+_a_+_t{e}j{e}_",
+      "da_voci": [
+        "zioine",
+        "a",
+        "teje"
+      ]
+    },
+    "significati": [
+      "Tuo zio, tua zia"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 257,
+    "testo_libro": "ziàn{e}t{e} _s._ (da _zioin{e}_+_a_+_t{e}j{e}_) Tuo zio, tua zia."
+  },
+  {
+    "id": "ziazije",
+    "lemma": "ziazije",
+    "grafia": "ziazij{e}",
+    "omografo": null,
+    "categoria": "s.f. pl.",
+    "etimologia": {
+      "testo": "letter.: zie",
+      "da_voci": []
+    },
+    "significati": [
+      "Donne che insieme ad altri pellegrini, a piedi e in fila indiana si recavano dai comuni del barese al Santuario dell’Incoronata, attraversando Cerignola; al loro passaggio i bambini cantilenavano: _Ziazij{e}, la mazz{e} d{e} la scoup{e}, ’u vangh{e}tidd{e}, pisc{e} pisc{e} ind’au cappidd{e}_"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 257,
+    "testo_libro": "ziazij{e} _s.f. pl._ (letter.: zie) Donne che insieme ad altri pellegrini, a piedi e in fila indiana si recavano dai comuni del barese al Santuario dell’Incoronata, attraversando Cerignola; al loro passaggio i bambini cantilenavano: _Ziazij{e}, la mazz{e} d{e} la scoup{e}, ’u vangh{e}tidd{e}, pisc{e} pisc{e} ind’au cappidd{e}_."
+  },
+  {
+    "id": "zicche",
+    "lemma": "zicche",
+    "grafia": "zicch{e}",
+    "omografo": null,
+    "categoria": "agg.",
+    "etimologia": {
+      "testo": "lat. _sic_",
+      "da_voci": []
+    },
+    "significati": [
+      "Giusto, affatto"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "espressione",
+        "dialetto": "_Zicch{e} nind{e}_",
+        "italiano": "proprio niente"
+      }
+    ],
+    "rimandi": [],
+    "pagina": 257,
+    "testo_libro": "zicch{e} _agg._ (lat. _sic_ ) Giusto, affatto || _Zicch{e} nind{e}:_ proprio niente."
+  },
+  {
+    "id": "zicche-zicche",
+    "lemma": "zicche-zicche",
+    "grafia": "zicch{e}-zicch{e}",
+    "omografo": null,
+    "categoria": "loc.",
+    "etimologia": null,
+    "significati": [
+      "Giusto giusto, appena in tempo"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 257,
+    "testo_libro": "zicch{e}-zicch{e} _loc._ Giusto giusto, appena in tempo."
+  },
+  {
+    "id": "zìnghere",
+    "lemma": "zìnghere",
+    "grafia": "zìngh{e}r{e}",
+    "omografo": null,
+    "categoria": "s.",
+    "etimologia": {
+      "testo": "gr. med. _tsinganoi_",
+      "da_voci": []
+    },
+    "significati": [
+      "Zingara/o",
+      "Bugiardo"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 257,
+    "testo_libro": "zìngh{e}r{e} _s._ (gr. med. _tsinganoi_) Zingara/o; Bugiardo."
+  },
+  {
+    "id": "zìnzele",
+    "lemma": "zìnzele",
+    "grafia": "zìnz{e}l{e}",
+    "omografo": null,
+    "categoria": "pl.",
+    "etimologia": null,
+    "significati": [],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "plurale",
+        "voce": "zènzele",
+        "grafia": "zènz{e}l{e}"
+      }
+    ],
+    "pagina": 257,
+    "testo_libro": "zìnz{e}l{e} _pl._ di _zènz{e}l{e}_."
+  },
+  {
+    "id": "zioine",
+    "lemma": "zioine",
+    "grafia": "zioin{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. basso _zianum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Zio; al _pl._: Parenti in genere"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 257,
+    "testo_libro": "zioin{e} _s.m._ (lat. basso _zianum_) Zio; al _pl._: Parenti in genere."
+  },
+  {
+    "id": "zìppere",
+    "lemma": "zìppere",
+    "grafia": "zìpp{e}r{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "long. _zippil_",
+      "da_voci": []
+    },
+    "significati": [
+      "Zipolo (palettino di legno ricavato da un rametto)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 257,
+    "testo_libro": "zìpp{e}r{e} _s.m._ (long. _zippil_) Zipolo (palettino di legno ricavato da un rametto)."
+  },
+  {
+    "id": "zippetragghie",
+    "lemma": "zippetragghie",
+    "grafia": "zipp{e}tragghi{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _zìpp{e}r{e}_",
+      "da_voci": [
+        "zìppere"
+      ]
+    },
+    "significati": [
+      "Catasta di legna minuta ricavata da fuscelli di ulivo"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 257,
+    "testo_libro": "zipp{e}tragghi{e} _s.m._ (da _zìpp{e}r{e}_) Catasta di legna minuta ricavata da fuscelli di ulivo."
+  },
+  {
+    "id": "zippe-zippe",
+    "lemma": "zippe-zippe",
+    "grafia": "zipp{e}-zipp{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _zìpp{e}r{e}_",
+      "da_voci": [
+        "zìppere"
+      ]
+    },
+    "significati": [
+      "Persona dalle gambe lunghe e magre"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 257,
+    "testo_libro": "zipp{e}-zipp{e} _s.m._ (da _zìpp{e}r{e}_) Persona dalle gambe lunghe e magre."
+  },
+  {
+    "id": "zìteme",
+    "lemma": "zìteme",
+    "grafia": "zìt{e}m{e}",
+    "omografo": null,
+    "categoria": "s.",
+    "etimologia": {
+      "testo": "da _z{e}it{e}+a+m{e}j{e}_",
+      "da_voci": [
+        "zeite+a+meje"
+      ]
+    },
+    "significati": [
+      "Fidanzata/o mia/o"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 257,
+    "testo_libro": "zìt{e}m{e} _s._ (da _z{e}it{e}+a+m{e}j{e}_) Fidanzata/o mia/o."
+  },
+  {
+    "id": "zìtete",
+    "lemma": "zìtete",
+    "grafia": "zìt{e}t{e}",
+    "omografo": null,
+    "categoria": "s.",
+    "etimologia": {
+      "testo": "da _z{e}it{e}+a+t{e}j{e}_",
+      "da_voci": [
+        "zeite+a+teje"
+      ]
+    },
+    "significati": [
+      "Fidanzata/o tua/o"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 257,
+    "testo_libro": "zìt{e}t{e} _s._ (da _z{e}it{e}+a+t{e}j{e}_) Fidanzata/o tua/o."
+  },
+  {
+    "id": "zizì",
+    "lemma": "zizì!",
+    "grafia": "zizì!",
+    "omografo": null,
+    "categoria": "escl.",
+    "etimologia": null,
+    "significati": [
+      "Zio!"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 257,
+    "testo_libro": "zizì! _escl._ Zio!"
+  },
+  {
+    "id": "zizze",
+    "lemma": "zizze",
+    "grafia": "zizz{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "ted. _zitze_",
+      "da_voci": []
+    },
+    "significati": [
+      "Mammella"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 257,
+    "testo_libro": "zizz{e} _s.f._ (ted. _zitze_) Mammella."
+  },
+  {
+    "id": "zòcchele",
+    "lemma": "zòcchele",
+    "grafia": "zòcch{e}l{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "lat. _sorculam_",
+      "da_voci": []
+    },
+    "significati": [
+      "Talpa, topo di fogna",
+      "Meretrice, donnaccia"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 257,
+    "testo_libro": "zòcch{e}l{e} _s.f._ (lat. _sorculam_) Talpa, topo di fogna; Meretrice, donnaccia."
+  },
+  {
+    "id": "zoire",
+    "lemma": "zoire",
+    "grafia": "zoir{e}",
+    "omografo": null,
+    "categoria": "num.",
+    "etimologia": null,
+    "significati": [
+      "_card._ (ar. _zifr_) Zero"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 257,
+    "testo_libro": "zoir{e} _num. card._ (ar. _zifr_) Zero."
+  },
+  {
+    "id": "zoppe",
+    "lemma": "zoppe",
+    "grafia": "zopp{e}",
+    "omografo": null,
+    "categoria": "f.",
+    "etimologia": null,
+    "significati": [],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "femminile",
+        "voce": "zuppe",
+        "grafia": "zupp{e}"
+      }
+    ],
+    "pagina": 257,
+    "testo_libro": "zopp{e} _f._ di _zupp{e}_."
+  },
+  {
+    "id": "zouche",
+    "lemma": "zouche",
+    "grafia": "zouch{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "sp. _zoga_",
+      "da_voci": []
+    },
+    "significati": [
+      "Corda"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 257,
+    "testo_libro": "zouch{e} _s.f._ (sp. _zoga_) Corda."
+  },
+  {
+    "id": "zuccarè",
+    "lemma": "zuccarè",
+    "grafia": "zuccarè",
+    "omografo": null,
+    "categoria": "v.",
+    "etimologia": {
+      "testo": "da _zùcch{e}r{e}_",
+      "da_voci": [
+        "zùcchere"
+      ]
+    },
+    "significati": [
+      "Zuccherare"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 257,
+    "testo_libro": "zuccarè _v._ (da _zùcch{e}r{e}_) Zuccherare."
+  },
+  {
+    "id": "zuccarijre",
+    "lemma": "zuccarijre",
+    "grafia": "zuccarijr{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "da _zùcch{e}r{e}_",
+      "da_voci": [
+        "zùcchere"
+      ]
+    },
+    "significati": [
+      "Zuccheriera (arc.: _zuccarair{e}_)"
+    ],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "forma_arcaica",
+        "voce": "zuccaraire",
+        "grafia": "zuccarair{e}"
+      }
+    ],
+    "pagina": 257,
+    "testo_libro": "zuccarijr{e} _s.f._ (da _zùcch{e}r{e}_) Zuccheriera (arc.: _zuccarair{e}_)."
+  },
+  {
+    "id": "zuccaroine",
+    "lemma": "zuccaroine",
+    "grafia": "zuccaroin{e}",
+    "omografo": null,
+    "categoria": "agg.",
+    "etimologia": {
+      "testo": "da _zùcch{e}r{e}_",
+      "da_voci": [
+        "zùcchere"
+      ]
+    },
+    "significati": [
+      "Zuccherino (specie riferito a melone)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 257,
+    "testo_libro": "zuccaroin{e} _agg._ (da _zùcch{e}r{e}_) Zuccherino (specie riferito a melone)."
+  },
+  {
+    "id": "zuccaroite",
+    "lemma": "zuccaroite",
+    "grafia": "zuccaroit{e}",
+    "omografo": null,
+    "categoria": "agg.",
+    "etimologia": {
+      "testo": "da _zuccarè_",
+      "da_voci": [
+        "zuccarè"
+      ]
+    },
+    "significati": [
+      "Zuccherato"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 257,
+    "testo_libro": "zuccaroit{e} _agg._ (da _zuccarè_) Zuccherato."
+  },
+  {
+    "id": "zucchelature",
+    "lemma": "zucchelature",
+    "grafia": "zucch{e}latur{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "lat. _socculum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Zoccolatura"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 257,
+    "testo_libro": "zucch{e}latur{e} _s.f._ (lat. _socculum_) Zoccolatura."
+  },
+  {
+    "id": "zùcchele",
+    "lemma": "zùcchele",
+    "grafia": "zùcch{e}l{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _socculum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Zoccolo"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 257,
+    "testo_libro": "zùcch{e}l{e} _s.m._ (lat. _socculum_) Zoccolo."
+  },
+  {
+    "id": "zucchelone",
+    "lemma": "zucchelone",
+    "grafia": "zucch{e}lon{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "accr. di _zòcch{e}l{e}_",
+      "da_voci": [
+        "zòcchele"
+      ]
+    },
+    "significati": [
+      "Vecchia meretrice"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 257,
+    "testo_libro": "zucch{e}lon{e} _s.f._ (accr. di _zòcch{e}l{e}_) Vecchia meretrice."
+  },
+  {
+    "id": "zùcchere",
+    "lemma": "zùcchere",
+    "grafia": "zùcch{e}r{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "ar. _zukkar_",
+      "da_voci": []
+    },
+    "significati": [
+      "Zucchero"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 257,
+    "testo_libro": "zùcch{e}r{e} _s.m._ (ar. _zukkar_) Zucchero."
+  },
+  {
+    "id": "zuccolette",
+    "lemma": "zuccolette",
+    "grafia": "zuccolett{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "da _zùcch{e}l{e}_",
+      "da_voci": [
+        "zùcchele"
+      ]
+    },
+    "significati": [
+      "Scannello (ciascuno dei due legni sopra e sotto l’asse della ruota)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 257,
+    "testo_libro": "zuccolett{e} _s.f._ (da _zùcch{e}l{e}_) Scannello (ciascuno dei due legni sopra e sotto l’asse della ruota)."
+  },
+  {
+    "id": "zucheledde",
+    "lemma": "zucheledde",
+    "grafia": "zuch{e}ledd{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "dim. di _zoch{e}_",
+      "da_voci": [
+        "zoche"
+      ]
+    },
+    "significati": [
+      "Cordicella"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 257,
+    "testo_libro": "zuch{e}ledd{e} _s.f._ (dim. di _zoch{e}_) Cordicella."
+  },
+  {
+    "id": "zuchelidde",
+    "lemma": "zuchelidde",
+    "grafia": "zuch{e}lidd{e}",
+    "omografo": null,
+    "categoria": "s.m. pl.",
+    "etimologia": {
+      "testo": "da _zuch{e}ledd{e}_",
+      "da_voci": [
+        "zucheledde"
+      ]
+    },
+    "significati": [
+      "Discorso senza fine"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "espressione",
+        "dialetto": "_E che sò, zuch{e}lidd{e}?_",
+        "italiano": "esclamazione di chi attende impaziente di entrare in bagno a chi vi si attarda"
+      }
+    ],
+    "rimandi": [],
+    "pagina": 257,
+    "testo_libro": "zuch{e}lidd{e} _s.m. pl._ (da _zuch{e}ledd{e}_) Discorso senza fine || _E che sò, zuch{e}lidd{e}?:_ esclamazione di chi attende impaziente di entrare in bagno a chi vi si attarda."
+  },
+  {
+    "id": "zufije",
+    "lemma": "Zufije",
+    "grafia": "Zufij{e}",
+    "omografo": null,
+    "categoria": "n.pr.",
+    "etimologia": {
+      "testo": "gr. _Sofia_",
+      "da_voci": []
+    },
+    "significati": [
+      "Sofia",
+      "Donna poco seria"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 257,
+    "testo_libro": "Zufij{e} _n.pr._ (gr. _Sofia_) Sofia; Donna poco seria."
+  },
+  {
+    "id": "zulfe",
+    "lemma": "zulfe",
+    "grafia": "zulf{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _sulphur_",
+      "da_voci": []
+    },
+    "significati": [
+      "Zolfo"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 257,
+    "testo_libro": "zulf{e} _s.m._ (lat. _sulphur_) Zolfo."
+  },
+  {
+    "id": "zumbafusse",
+    "lemma": "zumbafusse",
+    "grafia": "zumbafuss{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _zumbè_+_fuss{e}_",
+      "da_voci": [
+        "zumbè",
+        "fusse"
+      ]
+    },
+    "significati": [
+      "Calzoni più corti del normale"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 257,
+    "testo_libro": "zumbafuss{e} _s.m._ (da _zumbè_+_fuss{e}_) Calzoni più corti del normale."
+  },
+  {
+    "id": "zumbanne-zumbanne",
+    "lemma": "zumbanne-zumbanne",
+    "grafia": "zumbann{e}-zumbann{e}",
+    "omografo": null,
+    "categoria": "avv.",
+    "etimologia": {
+      "testo": "da _zumbè_",
+      "da_voci": [
+        "zumbè"
+      ]
+    },
+    "significati": [
+      "Saltelloni, a salti"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 257,
+    "testo_libro": "zumbann{e}-zumbann{e} _avv._ (da _zumbè_) Saltelloni, a salti."
+  },
+  {
+    "id": "zumbaroule",
+    "lemma": "zumbaroule",
+    "grafia": "zumbaroul{e}",
+    "omografo": null,
+    "categoria": "agg.",
+    "etimologia": {
+      "testo": "da _zumbè_",
+      "da_voci": [
+        "zumbè"
+      ]
+    },
+    "significati": [
+      "Detto di fagiolo o cece che non cuoce a dovere e saltella mentre viene cotto"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 257,
+    "testo_libro": "zumbaroul{e} _agg._ (da _zumbè_) Detto di fagiolo o cece che non cuoce a dovere e saltella mentre viene cotto."
+  },
+  {
+    "id": "zumbe",
+    "lemma": "zumbe",
+    "grafia": "zumb{e}",
+    "omografo": null,
+    "categoria": "s.m. onom.",
+    "etimologia": null,
+    "significati": [
+      "Salto"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 257,
+    "testo_libro": "zumb{e} _s.m. onom._ Salto."
+  },
+  {
+    "id": "zumbè",
+    "lemma": "zumbè",
+    "grafia": "zumbè",
+    "omografo": null,
+    "categoria": "v.",
+    "etimologia": {
+      "testo": "da _zumb{e}_",
+      "da_voci": [
+        "zumbe"
+      ]
+    },
+    "significati": [
+      "Saltare"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "proverbio",
+        "dialetto": "_’U cavadd{e} gruss{e} zomb{e} ’u fuss{e}_",
+        "italiano": null
+      },
+      {
+        "tipo": "proverbio",
+        "dialetto": "_Zomb{e} ’u c{e}troul{e} e vè ’ngul{e} all’urt{e}loin{e}_",
+        "italiano": null
+      }
+    ],
+    "rimandi": [],
+    "pagina": 257,
+    "testo_libro": "zumbè _v._ (da _zumb{e}_) Saltare || _prov.: ’U cavadd{e} gruss{e} zomb{e} ’u fuss{e}; Zomb{e} ’u c{e}troul{e} e vè ’ngul{e} all’urt{e}loin{e}_."
+  },
+  {
+    "id": "zumbellaine",
+    "lemma": "zumbellaine",
+    "grafia": "zumb{e}llain{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "da _zumbè_",
+      "da_voci": [
+        "zumbè"
+      ]
+    },
+    "significati": [
+      "Ragazza poco seria"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 257,
+    "testo_libro": "zumb{e}llain{e} _s.f._ (da _zumbè_) Ragazza poco seria."
+  },
+  {
+    "id": "zupparedde",
+    "lemma": "zupparedde",
+    "grafia": "zupparedd{e}",
+    "omografo": null,
+    "categoria": "f.",
+    "etimologia": null,
+    "significati": [],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "femminile",
+        "voce": "zupparidde",
+        "grafia": "zupparidd{e}"
+      }
+    ],
+    "pagina": 257,
+    "testo_libro": "zupparedd{e} _f._ di _zupparidd{e}_."
+  },
+  {
+    "id": "zupparidde",
+    "lemma": "zupparidde",
+    "grafia": "zupparidd{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "dim. di _zupp{e}_",
+      "da_voci": [
+        "zuppe"
+      ]
+    },
+    "significati": [
+      "Zoppetto",
+      "Alla maniera di uno zoppetto"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "proverbio",
+        "dialetto": "_Chi cam{e}in{e} zupparidd{e}, camb{e} bunaridd{e}_",
+        "italiano": null
+      }
+    ],
+    "rimandi": [],
+    "pagina": 257,
+    "testo_libro": "zupparidd{e} _s.m._ (dim. di _zupp{e}_) Zoppetto; Alla maniera di uno zoppetto || _prov.: Chi cam{e}in{e} zupparidd{e}, camb{e} bunaridd{e}_."
+  },
+  {
+    "id": "zupparije",
+    "lemma": "zupparije",
+    "grafia": "zupparij{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "da _zupp{e}_",
+      "da_voci": [
+        "zuppe"
+      ]
+    },
+    "significati": [
+      "Zoppia"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 257,
+    "testo_libro": "zupparij{e} _s.f._ (da _zupp{e}_) Zoppia."
+  },
+  {
+    "id": "zuppe-1",
+    "lemma": "zuppe",
+    "grafia": "zupp{e}",
+    "omografo": 1,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "germ. _suppa_",
+      "da_voci": []
+    },
+    "significati": [
+      "Zuppa"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 257,
+    "testo_libro": "zupp{e}^1 _s.f._ (germ. _suppa_) Zuppa."
+  },
+  {
+    "id": "zuppe-2",
+    "lemma": "zuppe",
+    "grafia": "zupp{e}",
+    "omografo": 2,
+    "categoria": "agg. e s.m.",
+    "etimologia": {
+      "testo": "lat. _cloppum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Zoppo, claudicante"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "proverbio",
+        "dialetto": "_Chi vè cu zupp{e}, ’ngoip{e} a n’ann{e} gaj{e} zupp{e} e c{e}coit{e}_",
+        "italiano": null
+      }
+    ],
+    "rimandi": [],
+    "pagina": 257,
+    "testo_libro": "zupp{e}^2 _agg._ e _s.m._ (lat. _cloppum_) Zoppo, claudicante || _prov.: Chi vè cu zupp{e}, ’ngoip{e} a n’ann{e} gaj{e} zupp{e} e c{e}coit{e}_."
+  },
+  {
+    "id": "zuppe-zuppe",
+    "lemma": "zuppe-zuppe",
+    "grafia": "zupp{e}-zupp{e}",
+    "omografo": null,
+    "categoria": "loc.",
+    "etimologia": {
+      "testo": "da _zupp{e}^1_",
+      "da_voci": [
+        "zuppe"
+      ]
+    },
+    "significati": [
+      "Bagnato fradicio, intriso, inzuppato"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 257,
+    "testo_libro": "zupp{e}-zupp{e} _loc._ (da _zupp{e}^1_) Bagnato fradicio, intriso, inzuppato."
+  },
+  {
+    "id": "zuppe-zuppe-loc",
+    "lemma": "zuppe-zuppe",
+    "grafia": "zupp{e}-zupp{e}",
+    "omografo": null,
+    "categoria": "loc.",
+    "etimologia": {
+      "testo": "da _zupp{e}^2_",
+      "da_voci": [
+        "zuppe"
+      ]
+    },
+    "significati": [
+      "Zoppicando zoppicando"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 257,
+    "testo_libro": "zupp{e}-zupp{e} _loc._ (da _zupp{e}^2_) Zoppicando zoppicando."
+  },
+  {
+    "id": "zuppechè",
+    "lemma": "zuppechè",
+    "grafia": "zupp{e}chè",
+    "omografo": null,
+    "categoria": "v.",
+    "etimologia": {
+      "testo": "da _zupp{e}^2_",
+      "da_voci": [
+        "zuppe"
+      ]
+    },
+    "significati": [
+      "Zoppicare"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 257,
+    "testo_libro": "zupp{e}chè _v._ (da _zupp{e}^2_) Zoppicare."
+  },
+  {
+    "id": "zupperedde",
+    "lemma": "zupperedde",
+    "grafia": "zupp{e}redd{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "dim. di _zuppijr{e}_",
+      "da_voci": [
+        "zuppijre"
+      ]
+    },
+    "significati": [
+      "Zuppierina, scodellina"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 257,
+    "testo_libro": "zupp{e}redd{e} _s.f._ (dim. di _zuppijr{e}_) Zuppierina, scodellina."
+  },
+  {
+    "id": "zuppetelle",
+    "lemma": "zuppetelle",
+    "grafia": "zupp{e}tell{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "prob. da _’nzuppè_",
+      "da_voci": []
+    },
+    "significati": [
+      "Pezzuola che si metteva a contatto del sederino del neonato, prima delle fasce"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 257,
+    "testo_libro": "zupp{e}tell{e} _s.f._ (prob. da _’nzuppè_) Pezzuola che si metteva a contatto del sederino del neonato, prima delle fasce."
+  },
+  {
+    "id": "zuppijre",
+    "lemma": "zuppijre",
+    "grafia": "zuppijr{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "da _zupp{e}^1_",
+      "da_voci": [
+        "zuppe"
+      ]
+    },
+    "significati": [
+      "Zuppiera"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 257,
+    "testo_libro": "zuppijr{e} _s.f._ (da _zupp{e}^1_) Zuppiera."
+  },
+  {
+    "id": "zurle",
+    "lemma": "zurle",
+    "grafia": "zurl{e}",
+    "omografo": null,
+    "categoria": "s.m. onom.",
+    "etimologia": null,
+    "significati": [
+      "Allegria"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 257,
+    "testo_libro": "zurl{e} _s.m. onom._ Allegria."
+  },
+  {
+    "id": "zurliè",
+    "lemma": "zurliè",
+    "grafia": "zurliè",
+    "omografo": null,
+    "categoria": "v.",
+    "etimologia": {
+      "testo": "da _zurl{e}_",
+      "da_voci": [
+        "zurle"
+      ]
+    },
+    "significati": [
+      "Giocherellare festosamente"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 257,
+    "testo_libro": "zurliè _v._ (da _zurl{e}_) Giocherellare festosamente."
+  },
+  {
+    "id": "zurre",
+    "lemma": "zurre",
+    "grafia": "zurr{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "sp. _zurron_",
+      "da_voci": []
+    },
+    "significati": [
+      "Caprone"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 257,
+    "testo_libro": "zurr{e} _s.m._ (sp. _zurron)_ Caprone."
+  }
+]

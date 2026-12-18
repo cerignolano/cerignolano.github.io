@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+{% block titolo %}Parole per argomento — {{ NOME_SITO }}{% endblock %}
+{% block contenuto %}
+<h1>Parole per argomento</h1>
+<p>Nel libro, dentro la parte italiano → dialetto, alcuni riquadri raccolgono le parole
+dialettali di uno stesso argomento.</p>
+<ul class="elenco-temi">
+{% for t in temi %}
+  <li><a href="{{ r }}{{ u_tema(t.id) }}">{{ t.titolo }}</a>
+    <span class="breve">{% set n = namespace(c=0) %}{% for g in t.gruppi %}{% set n.c = n.c + g.parole|length %}{% endfor %}{{ n.c }} parole{% if t.gruppi|length > 1 and t.gruppi[0].titolo %}: {% for g in t.gruppi %}{{ g.titolo }}{{ ", " if not loop.last }}{% endfor %}{% endif %}</span></li>
+{% endfor %}
+</ul>
+{% endblock %}

@@ -1,0 +1,70 @@
+[
+  {
+    "id": "jemma",
+    "lemma": "Jemma",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Jemm{e}",
+        "voce": "Jemme",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "jemme"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 317,
+    "testo_libro": "Jemma _Jemm{e}._"
+  },
+  {
+    "id": "jettatore",
+    "lemma": "jettatore",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Cucch{e}vascjul{e}",
+        "voce": "Cucchevascjule",
+        "omografo": null,
+        "nota": "f.: _cucch{e}vasciol{e}_",
+        "forme": [
+          {
+            "tipo": "femminile",
+            "grafia": "cucch{e}vasciol{e}",
+            "voce": "cucchevasciole"
+          }
+        ],
+        "id_voci": [
+          "cucchevascjule"
+        ]
+      },
+      {
+        "grafia": "j{e}ttatour{e}",
+        "voce": "jettatoure",
+        "omografo": 1,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "jettatoure-1"
+        ]
+      },
+      {
+        "grafia": "malaguri{e}",
+        "voce": "malagurie",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "malagurie"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 317,
+    "testo_libro": "jettatore _Cucch{e}vascjul{e}_ (f.: _cucch{e}vasciol{e}_), _j{e}ttatour{e}^1_, _malaguri{e}_."
+  }
+]

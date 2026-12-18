@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+{% block titolo %}Abbreviazioni — {{ NOME_SITO }}{% endblock %}
+{% block contenuto %}
+<h1>Abbreviazioni</h1>
+<p>Le abbreviazioni usate nelle voci. Quelle segnate come <span class="aggiunta">aggiunta</span>
+compaiono nelle voci ma non nella tabella del libro: la spiegazione è stata aggiunta per il sito.</p>
+<p class="nel-libro">Nel libro: {{ link_pdf(10) }}</p>
+<table class="abbreviazioni">
+  <thead><tr><th scope="col">Sigla</th><th scope="col">Significato</th></tr></thead>
+  <tbody>
+  {% for a in abbreviazioni %}
+    <tr><td><i>{{ a.sigla }}</i></td><td>{{ testo(a.significato) }}{% if a.fonte == "aggiunta" %} <span class="aggiunta">aggiunta</span>{% endif %}</td></tr>
+  {% endfor %}
+  </tbody>
+</table>
+{% endblock %}

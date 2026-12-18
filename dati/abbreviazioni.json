@@ -1,0 +1,724 @@
+[
+  {
+    "sigla": "abbr.",
+    "significato": "abbreviazione",
+    "fonte": "libro"
+  },
+  {
+    "sigla": "accr.",
+    "significato": "accrescitivo",
+    "fonte": "libro"
+  },
+  {
+    "sigla": "afer.",
+    "significato": "aferesi",
+    "fonte": "libro"
+  },
+  {
+    "sigla": "afr.",
+    "significato": "africano",
+    "fonte": "libro"
+  },
+  {
+    "sigla": "agg.",
+    "significato": "aggettivo",
+    "fonte": "libro"
+  },
+  {
+    "sigla": "alter.",
+    "significato": "alterazione",
+    "fonte": "libro"
+  },
+  {
+    "sigla": "amar.",
+    "significato": "amarico",
+    "fonte": "libro"
+  },
+  {
+    "sigla": "ant.",
+    "significato": "antico",
+    "fonte": "libro"
+  },
+  {
+    "sigla": "apoc.",
+    "significato": "apocope",
+    "fonte": "libro"
+  },
+  {
+    "sigla": "ar.",
+    "significato": "arabo",
+    "fonte": "libro"
+  },
+  {
+    "sigla": "arc.",
+    "significato": "arcaico",
+    "fonte": "libro"
+  },
+  {
+    "sigla": "avv.",
+    "significato": "avverbio",
+    "fonte": "libro"
+  },
+  {
+    "sigla": "berb.",
+    "significato": "berbero",
+    "fonte": "libro"
+  },
+  {
+    "sigla": "biz.",
+    "significato": "bizantino",
+    "fonte": "libro"
+  },
+  {
+    "sigla": "cal.",
+    "significato": "calabrese",
+    "fonte": "libro"
+  },
+  {
+    "sigla": "cant.",
+    "significato": "cantilena",
+    "fonte": "libro"
+  },
+  {
+    "sigla": "cat.",
+    "significato": "catalano",
+    "fonte": "libro"
+  },
+  {
+    "sigla": "cong.",
+    "significato": "congiunzione",
+    "fonte": "libro"
+  },
+  {
+    "sigla": "corr.",
+    "significato": "corrispettivo",
+    "fonte": "libro"
+  },
+  {
+    "sigla": "dial.",
+    "significato": "dialettale",
+    "fonte": "libro"
+  },
+  {
+    "sigla": "dim.",
+    "significato": "diminutivo",
+    "fonte": "libro"
+  },
+  {
+    "sigla": "dispr.",
+    "significato": "dispregiativo",
+    "fonte": "libro"
+  },
+  {
+    "sigla": "ebr.",
+    "significato": "ebraico",
+    "fonte": "libro"
+  },
+  {
+    "sigla": "egiz.",
+    "significato": "egiziano",
+    "fonte": "libro"
+  },
+  {
+    "sigla": "escl.",
+    "significato": "esclamazione",
+    "fonte": "libro"
+  },
+  {
+    "sigla": "etim.",
+    "significato": "etimologia",
+    "fonte": "libro"
+  },
+  {
+    "sigla": "euf.",
+    "significato": "eufemistico",
+    "fonte": "libro"
+  },
+  {
+    "sigla": "f.",
+    "significato": "femminile",
+    "fonte": "libro"
+  },
+  {
+    "sigla": "farm.",
+    "significato": "farmacia",
+    "fonte": "libro"
+  },
+  {
+    "sigla": "filastr.",
+    "significato": "filastrocca",
+    "fonte": "libro"
+  },
+  {
+    "sigla": "germ.",
+    "significato": "germanico",
+    "fonte": "libro"
+  },
+  {
+    "sigla": "giaculat.",
+    "significato": "giaculatoria",
+    "fonte": "libro"
+  },
+  {
+    "sigla": "giapp.",
+    "significato": "giapponese",
+    "fonte": "libro"
+  },
+  {
+    "sigla": "got.",
+    "significato": "gotico",
+    "fonte": "libro"
+  },
+  {
+    "sigla": "gr.",
+    "significato": "greco",
+    "fonte": "libro"
+  },
+  {
+    "sigla": "imper.",
+    "significato": "imperativo",
+    "fonte": "libro"
+  },
+  {
+    "sigla": "incr.",
+    "significato": "incrementato",
+    "fonte": "libro"
+  },
+  {
+    "sigla": "ind.",
+    "significato": "indiano",
+    "fonte": "libro"
+  },
+  {
+    "sigla": "indov.",
+    "significato": "indovinello",
+    "fonte": "libro"
+  },
+  {
+    "sigla": "inf.",
+    "significato": "infantile",
+    "fonte": "libro"
+  },
+  {
+    "sigla": "ingl.",
+    "significato": "inglese",
+    "fonte": "libro"
+  },
+  {
+    "sigla": "int.",
+    "significato": "interrogativo",
+    "fonte": "libro"
+  },
+  {
+    "sigla": "irl.",
+    "significato": "irlandese",
+    "fonte": "libro"
+  },
+  {
+    "sigla": "it.",
+    "significato": "italiano",
+    "fonte": "libro"
+  },
+  {
+    "sigla": "lat.",
+    "significato": "latino",
+    "fonte": "libro"
+  },
+  {
+    "sigla": "letter.",
+    "significato": "letteralmente",
+    "fonte": "libro"
+  },
+  {
+    "sigla": "loc.",
+    "significato": "locuzione",
+    "fonte": "libro"
+  },
+  {
+    "sigla": "long.",
+    "significato": "longobardo",
+    "fonte": "libro"
+  },
+  {
+    "sigla": "m.",
+    "significato": "maschile",
+    "fonte": "libro"
+  },
+  {
+    "sigla": "med.",
+    "significato": "medioevale",
+    "fonte": "libro"
+  },
+  {
+    "sigla": "mess.",
+    "significato": "messicano",
+    "fonte": "libro"
+  },
+  {
+    "sigla": "metat.",
+    "significato": "metatesi",
+    "fonte": "libro"
+  },
+  {
+    "sigla": "mod.",
+    "significato": "moderno",
+    "fonte": "libro"
+  },
+  {
+    "sigla": "mus.",
+    "significato": "musicale",
+    "fonte": "libro"
+  },
+  {
+    "sigla": "n.pr.",
+    "significato": "nome proprio",
+    "fonte": "libro"
+  },
+  {
+    "sigla": "nap.",
+    "significato": "napoletano",
+    "fonte": "libro"
+  },
+  {
+    "sigla": "norv.",
+    "significato": "norvegese",
+    "fonte": "libro"
+  },
+  {
+    "sigla": "num.",
+    "significato": "numerale",
+    "fonte": "libro"
+  },
+  {
+    "sigla": "oland.",
+    "significato": "olandese",
+    "fonte": "libro"
+  },
+  {
+    "sigla": "onom.",
+    "significato": "onomatopeico",
+    "fonte": "libro"
+  },
+  {
+    "sigla": "ord.",
+    "significato": "ordinale",
+    "fonte": "libro"
+  },
+  {
+    "sigla": "orient.",
+    "significato": "orientale",
+    "fonte": "libro"
+  },
+  {
+    "sigla": "orol.",
+    "significato": "orologeria",
+    "fonte": "libro"
+  },
+  {
+    "sigla": "pers.",
+    "significato": "persiano",
+    "fonte": "libro"
+  },
+  {
+    "sigla": "piem.",
+    "significato": "piemontese",
+    "fonte": "libro"
+  },
+  {
+    "sigla": "pl.",
+    "significato": "plurale",
+    "fonte": "libro"
+  },
+  {
+    "sigla": "pol.",
+    "significato": "polacco",
+    "fonte": "libro"
+  },
+  {
+    "sigla": "pop.",
+    "significato": "popolare",
+    "fonte": "libro"
+  },
+  {
+    "sigla": "port.",
+    "significato": "portoghese",
+    "fonte": "libro"
+  },
+  {
+    "sigla": "pref.",
+    "significato": "prefisso",
+    "fonte": "libro"
+  },
+  {
+    "sigla": "pron. pers.",
+    "significato": "pronome personale",
+    "fonte": "libro"
+  },
+  {
+    "sigla": "prep. art.",
+    "significato": "preposizione articolata",
+    "fonte": "libro"
+  },
+  {
+    "sigla": "prep. sempl.",
+    "significato": "preposizione semplice",
+    "fonte": "libro"
+  },
+  {
+    "sigla": "prob.",
+    "significato": "probabilmente",
+    "fonte": "libro"
+  },
+  {
+    "sigla": "pron. indef.",
+    "significato": "pronome indefinito",
+    "fonte": "libro"
+  },
+  {
+    "sigla": "pron. interr.",
+    "significato": "pronome interrogativo",
+    "fonte": "libro"
+  },
+  {
+    "sigla": "pron. rel.",
+    "significato": "pronome relativo",
+    "fonte": "libro"
+  },
+  {
+    "sigla": "prost.",
+    "significato": "prostesi",
+    "fonte": "libro"
+  },
+  {
+    "sigla": "provenz.",
+    "significato": "provenzale",
+    "fonte": "libro"
+  },
+  {
+    "sigla": "prov.",
+    "significato": "proverbio",
+    "fonte": "libro"
+  },
+  {
+    "sigla": "rifl.",
+    "significato": "riflessivo",
+    "fonte": "libro"
+  },
+  {
+    "sigla": "rom.",
+    "significato": "romanesco",
+    "fonte": "libro"
+  },
+  {
+    "sigla": "s.",
+    "significato": "sostantivo",
+    "fonte": "libro"
+  },
+  {
+    "sigla": "scherz.",
+    "significato": "scherzoso",
+    "fonte": "libro"
+  },
+  {
+    "sigla": "s.f.",
+    "significato": "sostantivo femminile",
+    "fonte": "libro"
+  },
+  {
+    "sigla": "s.m.",
+    "significato": "sostantivo maschile",
+    "fonte": "libro"
+  },
+  {
+    "sigla": "scient.",
+    "significato": "scientifico",
+    "fonte": "libro"
+  },
+  {
+    "sigla": "sciogl.",
+    "significato": "scioglilingua",
+    "fonte": "libro"
+  },
+  {
+    "sigla": "sic.",
+    "significato": "siciliano",
+    "fonte": "libro"
+  },
+  {
+    "sigla": "sinc.",
+    "significato": "sincope",
+    "fonte": "libro"
+  },
+  {
+    "sigla": "sl.",
+    "significato": "slavo",
+    "fonte": "libro"
+  },
+  {
+    "sigla": "sp.",
+    "significato": "spagnolo",
+    "fonte": "libro"
+  },
+  {
+    "sigla": "suff.",
+    "significato": "suffisso",
+    "fonte": "libro"
+  },
+  {
+    "sigla": "superl.",
+    "significato": "superlativo",
+    "fonte": "libro"
+  },
+  {
+    "sigla": "sved.",
+    "significato": "svedese",
+    "fonte": "libro"
+  },
+  {
+    "sigla": "tarant.",
+    "significato": "tarantino",
+    "fonte": "libro"
+  },
+  {
+    "sigla": "tosc.",
+    "significato": "toscano",
+    "fonte": "libro"
+  },
+  {
+    "sigla": "trasl.",
+    "significato": "traslato",
+    "fonte": "libro"
+  },
+  {
+    "sigla": "ungh.",
+    "significato": "ungherese",
+    "fonte": "libro"
+  },
+  {
+    "sigla": "vd.",
+    "significato": "vedi",
+    "fonte": "libro"
+  },
+  {
+    "sigla": "v.",
+    "significato": "verbo",
+    "fonte": "libro"
+  },
+  {
+    "sigla": "var.",
+    "significato": "variante",
+    "fonte": "libro"
+  },
+  {
+    "sigla": "ven.",
+    "significato": "veneto",
+    "fonte": "libro"
+  },
+  {
+    "sigla": "vezz.",
+    "significato": "vezzeggiativo",
+    "fonte": "libro"
+  },
+  {
+    "sigla": "volg.",
+    "significato": "volgare",
+    "fonte": "libro"
+  },
+  {
+    "sigla": "zing.",
+    "significato": "zingaresco",
+    "fonte": "libro"
+  },
+  {
+    "sigla": "fr.",
+    "significato": "francese",
+    "fonte": "aggiunta",
+    "da_verificare": false
+  },
+  {
+    "sigla": "p.p.",
+    "significato": "participio passato",
+    "fonte": "aggiunta",
+    "da_verificare": false
+  },
+  {
+    "sigla": "pron.",
+    "significato": "pronome",
+    "fonte": "aggiunta",
+    "da_verificare": false
+  },
+  {
+    "sigla": "ted.",
+    "significato": "tedesco",
+    "fonte": "aggiunta",
+    "da_verificare": false
+  },
+  {
+    "sigla": "prep.",
+    "significato": "preposizione",
+    "fonte": "aggiunta",
+    "da_verificare": false
+  },
+  {
+    "sigla": "art.",
+    "significato": "articolo",
+    "fonte": "aggiunta",
+    "da_verificare": false
+  },
+  {
+    "sigla": "pr.",
+    "significato": "pronome (in «pr. poss.»: pronome possessivo)",
+    "fonte": "aggiunta",
+    "da_verificare": true
+  },
+  {
+    "sigla": "ital.",
+    "significato": "italiano",
+    "fonte": "aggiunta",
+    "da_verificare": false
+  },
+  {
+    "sigla": "interr.",
+    "significato": "interrogativo",
+    "fonte": "aggiunta",
+    "da_verificare": false
+  },
+  {
+    "sigla": "calabr.",
+    "significato": "calabrese",
+    "fonte": "aggiunta",
+    "da_verificare": false
+  },
+  {
+    "sigla": "cfr.",
+    "significato": "confronta",
+    "fonte": "aggiunta",
+    "da_verificare": false
+  },
+  {
+    "sigla": "napol.",
+    "significato": "napoletano",
+    "fonte": "aggiunta",
+    "da_verificare": false
+  },
+  {
+    "sigla": "poss.",
+    "significato": "possessivo",
+    "fonte": "aggiunta",
+    "da_verificare": false
+  },
+  {
+    "sigla": "indef.",
+    "significato": "indefinito",
+    "fonte": "aggiunta",
+    "da_verificare": false
+  },
+  {
+    "sigla": "sempl.",
+    "significato": "semplice",
+    "fonte": "aggiunta",
+    "da_verificare": false
+  },
+  {
+    "sigla": "ger.",
+    "significato": "germanico (in _guardie_); gerundio (in _scenne-scenne_)",
+    "fonte": "aggiunta",
+    "da_verificare": true
+  },
+  {
+    "sigla": "arab.",
+    "significato": "arabo",
+    "fonte": "aggiunta",
+    "da_verificare": false
+  },
+  {
+    "sigla": "fig.",
+    "significato": "figurato",
+    "fonte": "aggiunta",
+    "da_verificare": false
+  },
+  {
+    "sigla": "met.",
+    "significato": "metatesi (nella tabella: «metat.»)",
+    "fonte": "aggiunta",
+    "da_verificare": true
+  },
+  {
+    "sigla": "crist.",
+    "significato": "cristiano (in «lat. crist.»: latino cristiano)",
+    "fonte": "aggiunta",
+    "da_verificare": false
+  },
+  {
+    "sigla": "apopl.",
+    "significato": "?",
+    "fonte": "aggiunta",
+    "da_verificare": true
+  },
+  {
+    "sigla": "sicil.",
+    "significato": "siciliano",
+    "fonte": "aggiunta",
+    "da_verificare": false
+  },
+  {
+    "sigla": "tronc.",
+    "significato": "troncamento",
+    "fonte": "aggiunta",
+    "da_verificare": false
+  },
+  {
+    "sigla": "superl.",
+    "significato": "superlativo",
+    "fonte": "aggiunta",
+    "da_verificare": false
+  },
+  {
+    "sigla": "celt.",
+    "significato": "celtico",
+    "fonte": "aggiunta",
+    "da_verificare": false
+  },
+  {
+    "sigla": "catal.",
+    "significato": "catalano (nella tabella: «cat.»)",
+    "fonte": "aggiunta",
+    "da_verificare": false
+  },
+  {
+    "sigla": "corruz.",
+    "significato": "corruzione (deformazione di una parola)",
+    "fonte": "aggiunta",
+    "da_verificare": false
+  },
+  {
+    "sigla": "log.",
+    "significato": "longobardo (nella tabella: «long.»)",
+    "fonte": "aggiunta",
+    "da_verificare": true
+  },
+  {
+    "sigla": "aram.",
+    "significato": "aramaico",
+    "fonte": "aggiunta",
+    "da_verificare": false
+  },
+  {
+    "sigla": "etn.",
+    "significato": "etnico",
+    "fonte": "aggiunta",
+    "da_verificare": true
+  },
+  {
+    "sigla": "alt.",
+    "significato": "alterazione (nella tabella: «alter.»)",
+    "fonte": "aggiunta",
+    "da_verificare": false
+  },
+  {
+    "sigla": "sing.",
+    "significato": "singolare",
+    "fonte": "aggiunta",
+    "da_verificare": false
+  }
+]

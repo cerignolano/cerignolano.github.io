@@ -1,0 +1,3941 @@
+[
+  {
+    "id": "nacchere",
+    "lemma": "nacchere",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Castagnett{e}",
+        "voce": "Castagnette",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": []
+      },
+      {
+        "grafia": "castagnol{e}",
+        "voce": "castagnole",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "castagnole"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 339,
+    "testo_libro": "nacchere _Castagnett{e}, castagnol{e}_."
+  },
+  {
+    "id": "nano",
+    "lemma": "nano",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Bacongh{e}",
+        "voce": "Baconghe",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "baconghe"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 339,
+    "testo_libro": "nano _Bacongh{e}._"
+  },
+  {
+    "id": "napoli",
+    "lemma": "Napoli",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Nàp{e}l{e}",
+        "voce": "Nàpele",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "nàpele"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 339,
+    "testo_libro": "Napoli _Nàp{e}l{e}_."
+  },
+  {
+    "id": "nappa",
+    "lemma": "nappa",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Bombosc{e}",
+        "voce": "Bombosce",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "bombosce"
+        ]
+      },
+      {
+        "grafia": "cuccard{e}",
+        "voce": "cuccarde",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "cuccarde"
+        ]
+      },
+      {
+        "grafia": "fiocch{e}",
+        "voce": "fiocche",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "fiocche"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 339,
+    "testo_libro": "nappa _Bombosc{e}, cuccard{e}, fiocch{e}_."
+  },
+  {
+    "id": "narcosi",
+    "lemma": "narcosi",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Addubbi{e}",
+        "voce": "Addubbie",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "addubbie",
+          "addubbiè"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 339,
+    "testo_libro": "narcosi _Addubbi{e}_."
+  },
+  {
+    "id": "narcotizzare",
+    "lemma": "narcotizzare",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Addubbiè",
+        "voce": "Addubbiè",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "addubbie",
+          "addubbiè"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 339,
+    "testo_libro": "narcotizzare _Addubbiè_."
+  },
+  {
+    "id": "narcotizzato",
+    "lemma": "narcotizzato",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Addubbioit{e}",
+        "voce": "Addubbioite",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "addubbioite"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 339,
+    "testo_libro": "narcotizzato _Addubbioit{e}_."
+  },
+  {
+    "id": "narice",
+    "lemma": "narice",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Frouc{e}",
+        "voce": "Frouce",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "frouce"
+        ]
+      },
+      {
+        "grafia": "nasch{e}",
+        "voce": "nasche",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "nasche"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 339,
+    "testo_libro": "narice _Frouc{e}, nasch{e}_."
+  },
+  {
+    "id": "narrare",
+    "lemma": "narrare",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "D{e}ic{e}",
+        "voce": "Deice",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "deice"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 339,
+    "testo_libro": "narrare _D{e}ic{e}_."
+  },
+  {
+    "id": "narrato",
+    "lemma": "narrato",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Ditt{e}",
+        "voce": "Ditte",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "ditte-1",
+          "ditte-2"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 339,
+    "testo_libro": "narrato _Ditt{e}_."
+  },
+  {
+    "id": "narrazione",
+    "lemma": "narrazione",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Fatt{e}",
+        "voce": "Fatte",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "fatte"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 339,
+    "testo_libro": "narrazione _Fatt{e}_."
+  },
+  {
+    "id": "nascere",
+    "lemma": "nascere",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Nasc{e}",
+        "voce": "Nasce",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "nasce"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 339,
+    "testo_libro": "nascere _Nasc{e}_."
+  },
+  {
+    "id": "nascondere",
+    "lemma": "nascondere",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Ammuccè",
+        "voce": "Ammuccè",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "ammuccè"
+        ]
+      },
+      {
+        "grafia": "annasconn{e}",
+        "voce": "annasconne",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "annasconne"
+        ]
+      },
+      {
+        "grafia": "asconn{e}",
+        "voce": "asconne",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "asconne"
+        ]
+      },
+      {
+        "grafia": "nasconn{e}",
+        "voce": "nasconne",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": []
+      },
+      {
+        "grafia": "sch{e}ffunnè",
+        "voce": "scheffunnè",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "scheffunne"
+        ]
+      },
+      {
+        "grafia": "scumb{e}rnè",
+        "voce": "scumbernè",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "scumbernè"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 339,
+    "testo_libro": "nascondere _Ammuccè, annasconn{e}, asconn{e}, nasconn{e}, sch{e}ffunnè, scumb{e}rnè_."
+  },
+  {
+    "id": "nascondiglio",
+    "lemma": "nascondiglio",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Ascunnigghi{e}",
+        "voce": "Ascunnigghie",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "ascunnigghie"
+        ]
+      },
+      {
+        "grafia": "scunnigghi{e}",
+        "voce": "scunnigghie",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "scunnigghie"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 339,
+    "testo_libro": "nascondiglio _Ascunnigghi{e}, scunnigghi{e}._"
+  },
+  {
+    "id": "nascondino",
+    "lemma": "nascondino",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "A nasconn{e}",
+        "voce": "A nasconne",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "a-nasconne"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 339,
+    "testo_libro": "nascondino _A nasconn{e}_."
+  },
+  {
+    "id": "nascostamente",
+    "lemma": "nascostamente",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "All’amm{e}ccioun{e}",
+        "voce": "All’ammeccioune",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "allammeccioune"
+        ]
+      },
+      {
+        "grafia": "amm{e} ccioun{e}",
+        "voce": "amme ccioune",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "ammeccioune-1",
+          "ammeccioune-2"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 339,
+    "testo_libro": "nascostamente _All’amm{e}ccioun{e}, amm{e} ccioun{e}_."
+  },
+  {
+    "id": "nascosto",
+    "lemma": "nascosto",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Ammuccioit{e}",
+        "voce": "Ammuccioite",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": []
+      },
+      {
+        "grafia": "annasch{e}nnout{e}",
+        "voce": "annaschennoute",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": []
+      },
+      {
+        "grafia": "asch{e}nnout{e}",
+        "voce": "aschennoute",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "aschennoute"
+        ]
+      },
+      {
+        "grafia": "nasch{e}nnout{e}",
+        "voce": "naschennoute",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "naschennoute"
+        ]
+      },
+      {
+        "grafia": "sch{e}ffunnoit{e}",
+        "voce": "scheffunnoite",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": []
+      },
+      {
+        "grafia": "scumb{e}rnoit{e}",
+        "voce": "scumbernoite",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "scumbernoite"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 339,
+    "testo_libro": "nascosto _Ammuccioit{e}, annasch{e}nnout{e}, asch{e}nnout{e}, nasch{e}nnout{e}, sch{e}ffunnoit{e}, scumb{e}rnoit{e}_."
+  },
+  {
+    "id": "nasello-di-chiave",
+    "lemma": "nasello di chiave",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Nasidd{e}",
+        "voce": "Nasidde",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "nasidde"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 339,
+    "testo_libro": "nasello di chiave _Nasidd{e}_."
+  },
+  {
+    "id": "nasello-di-fava",
+    "lemma": "nasello di fava",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Nasidd{e}",
+        "voce": "Nasidde",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "nasidde"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 339,
+    "testo_libro": "nasello di fava _Nasidd{e}_."
+  },
+  {
+    "id": "nasello-per-bue",
+    "lemma": "nasello per bue",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Nasidd{e}",
+        "voce": "Nasidde",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "nasidde"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 339,
+    "testo_libro": "nasello per bue _Nasidd{e}_."
+  },
+  {
+    "id": "nasino",
+    "lemma": "nasino",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Nascaridd{e}",
+        "voce": "Nascaridde",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "nascaridde"
+        ]
+      },
+      {
+        "grafia": "nasidd{e}",
+        "voce": "nasidde",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "nasidde"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 339,
+    "testo_libro": "nasino _Nascaridd{e}, nasidd{e}_."
+  },
+  {
+    "id": "nasino-allin-su",
+    "lemma": "nasino all’in su",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Ciaffagnidd{e}",
+        "voce": "Ciaffagnidde",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "ciaffagnidde"
+        ]
+      },
+      {
+        "grafia": "naschett{e}",
+        "voce": "naschette",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "naschette"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 339,
+    "testo_libro": "nasino all’in su _Ciaffagnidd{e}, naschett{e}_."
+  },
+  {
+    "id": "naso",
+    "lemma": "naso",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Nois{e}",
+        "voce": "Noise",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "noise"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 339,
+    "testo_libro": "naso _Nois{e}_."
+  },
+  {
+    "id": "nasone",
+    "lemma": "nasone",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Nasoun{e}",
+        "voce": "Nasoune",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "nasoune"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 339,
+    "testo_libro": "nasone _Nasoun{e}_."
+  },
+  {
+    "id": "nastrino",
+    "lemma": "nastrino",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Zagarell{e}",
+        "voce": "Zagarelle",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": []
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 339,
+    "testo_libro": "nastrino _Zagarell{e}_."
+  },
+  {
+    "id": "natale",
+    "lemma": "Natale",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Natoil{e}",
+        "voce": "Natoile",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "natoile-1",
+          "natoile-2"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 339,
+    "testo_libro": "Natale _Natoil{e}_."
+  },
+  {
+    "id": "natica",
+    "lemma": "natica",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Chiapp{e}",
+        "voce": "Chiappe",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "chiappe-1",
+          "chiappe-2"
+        ]
+      },
+      {
+        "grafia": "pacch{e}",
+        "voce": "pacche",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "pacche-1",
+          "pacche-2"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 339,
+    "testo_libro": "natica _Chiapp{e}, pacch{e}_."
+  },
+  {
+    "id": "nativo",
+    "lemma": "nativo",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Natoiv{e}",
+        "voce": "Natoive",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "natoive"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 339,
+    "testo_libro": "nativo _Natoiv{e}_."
+  },
+  {
+    "id": "nato",
+    "lemma": "nato",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Nasciout{e}",
+        "voce": "Nascioute",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": []
+      },
+      {
+        "grafia": "noit{e}",
+        "voce": "noite",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "noite"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 339,
+    "testo_libro": "nato _Nasciout{e}, noit{e}_."
+  },
+  {
+    "id": "natura",
+    "lemma": "natura",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Natur{e}",
+        "voce": "Nature",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "nature"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 339,
+    "testo_libro": "natura _Natur{e}_."
+  },
+  {
+    "id": "nave",
+    "lemma": "nave",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Bast{e}mend{e}",
+        "voce": "Bastemende",
+        "omografo": null,
+        "nota": "pl.: _bast{e}mind{e}_",
+        "forme": [
+          {
+            "tipo": "plurale",
+            "grafia": "bast{e}mind{e}",
+            "voce": "basteminde"
+          }
+        ],
+        "id_voci": [
+          "bastemende"
+        ]
+      },
+      {
+        "grafia": "legn{e}",
+        "voce": "legne",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "legne"
+        ]
+      },
+      {
+        "grafia": "naiv{e}",
+        "voce": "naive",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "naive"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 339,
+    "testo_libro": "nave _Bast{e}mend{e}_ (pl.: _bast{e}mind{e}_), _legn{e}, naiv{e}_."
+  },
+  {
+    "id": "nazionale",
+    "lemma": "nazionale",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Nazziunoil{e}",
+        "voce": "Nazziunoile",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "nazziunoile"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 339,
+    "testo_libro": "nazionale _Nazziunoil{e}_."
+  },
+  {
+    "id": "neanche",
+    "lemma": "neanche",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Chessij{e}",
+        "voce": "Chessije",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "chessije"
+        ]
+      },
+      {
+        "grafia": "mangh{e}",
+        "voce": "manghe",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "manghe-1",
+          "manghe-2",
+          "manghè"
+        ]
+      },
+      {
+        "grafia": "nembicch{e}",
+        "voce": "nembicche",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "nembicche"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 339,
+    "testo_libro": "neanche _Chessij{e}, mangh{e}, nembicch{e}_."
+  },
+  {
+    "id": "nebbia",
+    "lemma": "nebbia",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Negghi{e}",
+        "voce": "Negghie",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "negghie"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 339,
+    "testo_libro": "nebbia _Negghi{e}_."
+  },
+  {
+    "id": "nebbiolina",
+    "lemma": "nebbiolina",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "N{e}gghiaredd{e}",
+        "voce": "Negghiaredde",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "negghiaredde"
+        ]
+      },
+      {
+        "grafia": "n{e}gghizz{e}",
+        "voce": "negghizze",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "negghizze"
+        ]
+      },
+      {
+        "grafia": "’nghiezz{e}",
+        "voce": "’nghiezze",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "nghiezze"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 339,
+    "testo_libro": "nebbiolina _N{e}gghiaredd{e}_, _n{e}gghizz{e}, ’nghiezz{e}_."
+  },
+  {
+    "id": "necessario",
+    "lemma": "necessario",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Assorbend{e}",
+        "voce": "Assorbende",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "assorbende"
+        ]
+      },
+      {
+        "grafia": "essenzioil{e}",
+        "voce": "essenzioile",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "essenzioile"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 339,
+    "testo_libro": "necessario _Assorbend{e}, essenzioil{e}_."
+  },
+  {
+    "id": "negare",
+    "lemma": "negare",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "N{e}ghè",
+        "voce": "Neghè",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "neghè"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 339,
+    "testo_libro": "negare _N{e}ghè_."
+  },
+  {
+    "id": "negato",
+    "lemma": "negato",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "N{e}goit{e}",
+        "voce": "Negoite",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": []
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 339,
+    "testo_libro": "negato _N{e}goit{e}_."
+  },
+  {
+    "id": "negatore",
+    "lemma": "negatore",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Facc{e} d{e} noiga-noigh{e}",
+        "voce": "Facce de noiga-noighe",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": []
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 339,
+    "testo_libro": "negatore _Facc{e} d{e} noiga-noigh{e}_."
+  },
+  {
+    "id": "negli",
+    "lemma": "negli",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Ghind’ai",
+        "voce": "Ghind’ai",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": []
+      },
+      {
+        "grafia": "ghindr’ai",
+        "voce": "ghindr’ai",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": []
+      },
+      {
+        "grafia": "ind’ai",
+        "voce": "ind’ai",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": []
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 339,
+    "testo_libro": "negli _Ghind’ai, ghindr’ai, ind’ai_."
+  },
+  {
+    "id": "negoziare",
+    "lemma": "negoziare",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "N{e}guzziè",
+        "voce": "Neguzziè",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "neguzziè"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 339,
+    "testo_libro": "negoziare _N{e}guzziè_."
+  },
+  {
+    "id": "negozio",
+    "lemma": "negozio",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "N{e}gozzi{e}",
+        "voce": "Negozzie",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "negozzie"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 339,
+    "testo_libro": "negozio _N{e}gozzi{e}_."
+  },
+  {
+    "id": "negozio-di-tessuti",
+    "lemma": "negozio di tessuti",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Fùnn{e}ch{e}",
+        "voce": "Fùnneche",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "fùnneche"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 339,
+    "testo_libro": "negozio di tessuti _Fùnn{e}ch{e}_."
+  },
+  {
+    "id": "nel",
+    "lemma": "nel",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Ghind’au",
+        "voce": "Ghind’au",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": []
+      },
+      {
+        "grafia": "ghindr’au",
+        "voce": "ghindr’au",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": []
+      },
+      {
+        "grafia": "ind’au",
+        "voce": "ind’au",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": []
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 339,
+    "testo_libro": "nel _Ghind’au, ghindr’au, ind’au._"
+  },
+  {
+    "id": "nella",
+    "lemma": "nella",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Ghind’a la",
+        "voce": "Ghind’a la",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": []
+      },
+      {
+        "grafia": "ghindr’a la",
+        "voce": "ghindr’a la",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": []
+      },
+      {
+        "grafia": "ind’a la",
+        "voce": "ind’a la",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": []
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 339,
+    "testo_libro": "nella _Ghind’a la, ghindr’a la, ind’a la_."
+  },
+  {
+    "id": "nelle",
+    "lemma": "nelle",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Ghind’ai",
+        "voce": "Ghind’ai",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": []
+      },
+      {
+        "grafia": "ghindr’ai",
+        "voce": "ghindr’ai",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": []
+      },
+      {
+        "grafia": "ind’ai",
+        "voce": "ind’ai",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": []
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 339,
+    "testo_libro": "nelle _Ghind’ai, ghindr’ai, ind’ai._"
+  },
+  {
+    "id": "nemico",
+    "lemma": "nemico",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "N{e}moich{e}",
+        "voce": "Nemoiche",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "nemoiche"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 339,
+    "testo_libro": "nemico _N{e}moich{e}_."
+  },
+  {
+    "id": "nemmeno",
+    "lemma": "nemmeno",
+    "nota": null,
+    "traduzioni": [],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "vedi",
+        "voce": "neanche"
+      }
+    ],
+    "pagina": 339,
+    "testo_libro": "nemmeno v. neanche."
+  },
+  {
+    "id": "neo",
+    "lemma": "neo",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Noigh{e}",
+        "voce": "Noighe",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "noighe"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 339,
+    "testo_libro": "neo _Noigh{e}_."
+  },
+  {
+    "id": "neonato",
+    "lemma": "neonato",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Skamaridd{e}",
+        "voce": "Skamaridde",
+        "omografo": null,
+        "nota": "f.: _skamaredd{e}_",
+        "forme": [
+          {
+            "tipo": "femminile",
+            "grafia": "skamaredd{e}",
+            "voce": "skamaredde"
+          }
+        ],
+        "id_voci": [
+          "skamaridde"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 339,
+    "testo_libro": "neonato _Skamaridd{e}_ (f.: _skamaredd{e}_)."
+  },
+  {
+    "id": "neonato-abbandonato",
+    "lemma": "neonato abbandonato",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Sc{e}ttatidd{e}",
+        "voce": "Scettatidde",
+        "omografo": null,
+        "nota": "f.: _sc{e}tta tedd{e}_",
+        "forme": [
+          {
+            "tipo": "femminile",
+            "grafia": "sc{e}tta tedd{e}",
+            "voce": "scetta tedde"
+          }
+        ],
+        "id_voci": [
+          "scettatidde"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 339,
+    "testo_libro": "neonato abbandonato _Sc{e}ttatidd{e}_ (f.: _sc{e}tta tedd{e}_)."
+  },
+  {
+    "id": "neonato-tranquillo",
+    "lemma": "neonato tranquillo",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Mang{e}ddurm{e}",
+        "voce": "Mangeddurme",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "mangeddurme"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 339,
+    "testo_libro": "neonato tranquillo _Mang{e}ddurm{e}_."
+  },
+  {
+    "id": "nerbo",
+    "lemma": "nerbo",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Staffoil{e}",
+        "voce": "Staffoile",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "staffoile"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 339,
+    "testo_libro": "nerbo _Staffoil{e}_."
+  },
+  {
+    "id": "nero",
+    "lemma": "nero",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Negr{e}",
+        "voce": "Negre",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "negre"
+        ]
+      },
+      {
+        "grafia": "nergh{e}",
+        "voce": "nerghe",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "nerghe"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 339,
+    "testo_libro": "nero _Negr{e}, nergh{e}_."
+  },
+  {
+    "id": "nerofumo",
+    "lemma": "nerofumo",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "N{e}gr{e}foum{e}",
+        "voce": "Negrefoume",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "negrefoume"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 339,
+    "testo_libro": "nerofumo _N{e}gr{e}foum{e}_."
+  },
+  {
+    "id": "nervo",
+    "lemma": "nervo",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Nerv{e}",
+        "voce": "Nerve",
+        "omografo": null,
+        "nota": "pl.: _nirv{e}_",
+        "forme": [
+          {
+            "tipo": "plurale",
+            "grafia": "nirv{e}",
+            "voce": "nirve"
+          }
+        ],
+        "id_voci": [
+          "nerve"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 339,
+    "testo_libro": "nervo _Nerv{e}_ (pl.: _nirv{e}_)."
+  },
+  {
+    "id": "nervosismo",
+    "lemma": "nervosismo",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Sust{e}",
+        "voce": "Suste",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "suste"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 339,
+    "testo_libro": "nervosismo _Sust{e}_."
+  },
+  {
+    "id": "nervoso",
+    "lemma": "nervoso",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "N{e}rvous{e}",
+        "voce": "Nervouse",
+        "omografo": null,
+        "nota": "f.: _n{e}rvos{e}_",
+        "forme": [
+          {
+            "tipo": "femminile",
+            "grafia": "n{e}rvos{e}",
+            "voce": "nervose"
+          }
+        ],
+        "id_voci": [
+          "nervouse"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 339,
+    "testo_libro": "nervoso _N{e}rvous{e}_ (f.: _n{e}rvos{e}_)."
+  },
+  {
+    "id": "nespola-o",
+    "lemma": "nespola/o",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Nèspul{e}",
+        "voce": "Nèspule",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": []
+      }
+    ],
+    "fraseologia": [
+      {
+        "italiano": "Varietà",
+        "dialetto": "_giappon{e}, nespr{e}_"
+      }
+    ],
+    "rimandi": [],
+    "pagina": 339,
+    "testo_libro": "nespola/o _Nèspul{e}_ || Varietà: _giappon{e}, nespr{e}._"
+  },
+  {
+    "id": "nessuno",
+    "lemma": "nessuno",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "N{e}scioun{e}",
+        "voce": "Nescioune",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "nescioune"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 339,
+    "testo_libro": "nessuno _N{e}scioun{e}_."
+  },
+  {
+    "id": "nettare",
+    "lemma": "nettare",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Ann{e}ttè",
+        "voce": "Annettè",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "annettè"
+        ]
+      },
+      {
+        "grafia": "pulzè",
+        "voce": "pulzè",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "pulze",
+          "pulzè"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 339,
+    "testo_libro": "nettare _Ann{e}ttè, pulzè_."
+  },
+  {
+    "id": "nettato",
+    "lemma": "nettato",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Ann{e}ttoit{e}",
+        "voce": "Annettoite",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "annettoite"
+        ]
+      },
+      {
+        "grafia": "pulzoit{e}",
+        "voce": "pulzoite",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "pulzoite"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 339,
+    "testo_libro": "nettato _Ann{e}ttoit{e}, pulzoit{e}_."
+  },
+  {
+    "id": "nevaia",
+    "lemma": "nevaia",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "N{e}vair{e}",
+        "voce": "Nevaire",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "nevaire"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 340,
+    "testo_libro": "nevaia _N{e}vair{e}_."
+  },
+  {
+    "id": "neve",
+    "lemma": "neve",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "N{e}v{e}",
+        "voce": "Neve",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "neve"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 340,
+    "testo_libro": "neve _N{e}v{e}_."
+  },
+  {
+    "id": "nevicare",
+    "lemma": "nevicare",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "N{e}v{e}chè",
+        "voce": "Nevechè",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "nevechè"
+        ]
+      },
+      {
+        "grafia": "panniè",
+        "voce": "panniè",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "panniè"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 340,
+    "testo_libro": "nevicare _N{e}v{e}chè, panniè_."
+  },
+  {
+    "id": "nevralgia",
+    "lemma": "nevralgia",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "N{e}rvaggij{e}",
+        "voce": "Nervaggije",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "nervaggije"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 340,
+    "testo_libro": "nevralgia _N{e}rvaggij{e}_."
+  },
+  {
+    "id": "nevrotico",
+    "lemma": "nevrotico",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "’Ngazzous{e}",
+        "voce": "’Ngazzouse",
+        "omografo": null,
+        "nota": "f.: _’ngazzos{e}_",
+        "forme": [
+          {
+            "tipo": "femminile",
+            "grafia": "’ngazzos{e}",
+            "voce": "’ngazzose"
+          }
+        ],
+        "id_voci": [
+          "ngazzouse"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 340,
+    "testo_libro": "nevrotico _’Ngazzous{e}_ (f.: _’ngazzos{e}_)."
+  },
+  {
+    "id": "nibbio",
+    "lemma": "nibbio",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Nigghi{e}",
+        "voce": "Nigghie",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "nigghie"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 340,
+    "testo_libro": "nibbio _Nigghi{e}_."
+  },
+  {
+    "id": "nicchia",
+    "lemma": "nicchia",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Annicchi{e}",
+        "voce": "Annicchie",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "annicchie"
+        ]
+      },
+      {
+        "grafia": "nicchi{e}",
+        "voce": "nicchie",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "nicchie"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 340,
+    "testo_libro": "nicchia _Annicchi{e}, nicchi{e}_."
+  },
+  {
+    "id": "nichelino",
+    "lemma": "nichelino",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "N{e}chell{e}",
+        "voce": "Nechelle",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "nechelle"
+        ]
+      },
+      {
+        "grafia": "quazzold{e}",
+        "voce": "quazzolde",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "quazzolde"
+        ]
+      },
+      {
+        "grafia": "vind{e}l{e}ir{e}",
+        "voce": "vindeleire",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "vindeleire"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 340,
+    "testo_libro": "nichelino _N{e}chell{e}, quazzold{e}, vind{e}l{e}ir{e}._"
+  },
+  {
+    "id": "nicola",
+    "lemma": "Nicola",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "N{e}coul{e}",
+        "voce": "Necoule",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "necoule"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 340,
+    "testo_libro": "Nicola _N{e}coul{e}_."
+  },
+  {
+    "id": "nido",
+    "lemma": "nido",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Noid{e}",
+        "voce": "Noide",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "noide"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 340,
+    "testo_libro": "nido _Noid{e}_."
+  },
+  {
+    "id": "niente",
+    "lemma": "niente",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Nicc{e}",
+        "voce": "Nicce",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "nicce"
+        ]
+      },
+      {
+        "grafia": "nind{e}",
+        "voce": "ninde",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "ninde"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 340,
+    "testo_libro": "niente _Nicc{e}, nind{e}_."
+  },
+  {
+    "id": "niente-assolutamente",
+    "lemma": "niente assolutamente",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Zicch{e} nind{e}",
+        "voce": "Zicche ninde",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": []
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 340,
+    "testo_libro": "niente assolutamente _Zicch{e} nind{e}._"
+  },
+  {
+    "id": "niente-meno",
+    "lemma": "niente meno",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Ind{e}moin{e}",
+        "voce": "Indemoine",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "indemoine"
+        ]
+      },
+      {
+        "grafia": "’nd{e}moin{e}",
+        "voce": "’ndemoine",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": []
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 340,
+    "testo_libro": "niente meno _Ind{e}moin{e}, ’nd{e}moin{e}._"
+  },
+  {
+    "id": "nipote",
+    "lemma": "nipote",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "N{e}pout{e}",
+        "voce": "Nepoute",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "nepoute"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 340,
+    "testo_libro": "nipote _N{e}pout{e}._"
+  },
+  {
+    "id": "nipote-mia-o",
+    "lemma": "nipote mia/o",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "N{e}pòt{e}m{e}",
+        "voce": "Nepòteme",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "nepòteme"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 340,
+    "testo_libro": "nipote mia/o _N{e}pòt{e}m{e}._"
+  },
+  {
+    "id": "nipote-tua-o",
+    "lemma": "nipote tua/o",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "N{e}pòtt{e}",
+        "voce": "Nepòtte",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "nepotte"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 340,
+    "testo_libro": "nipote tua/o _N{e}pòtt{e}_."
+  },
+  {
+    "id": "no",
+    "lemma": "no",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "’Gnernò",
+        "voce": "’Gnernò",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "gnernò"
+        ]
+      },
+      {
+        "grafia": "nonzignour{e}",
+        "voce": "nonzignoure",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "nonzignoure"
+        ]
+      },
+      {
+        "grafia": "noun{e}",
+        "voce": "noune",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "noune-1",
+          "noune-2"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 340,
+    "testo_libro": "no _’Gnernò, nonzignour{e}, noun{e}_."
+  },
+  {
+    "id": "no-2",
+    "lemma": "no!",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Macchè!",
+        "voce": "Macchè!",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "macchè"
+        ]
+      },
+      {
+        "grafia": "noun{e}!",
+        "voce": "noune!",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "noune-1",
+          "noune-2"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 340,
+    "testo_libro": "no! _Macchè!, noun{e}!_"
+  },
+  {
+    "id": "nobile",
+    "lemma": "nobile",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Nòbb{e}l{e}",
+        "voce": "Nòbbele",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": []
+      },
+      {
+        "grafia": "s{e}gnour{e}",
+        "voce": "segnoure",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "segnoure"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 340,
+    "testo_libro": "nobile _Nòbb{e}l{e}, s{e}gnour{e}_."
+  },
+  {
+    "id": "nobiltà",
+    "lemma": "nobiltà",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Nubb{e}ltà",
+        "voce": "Nubbeltà",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "nubbeltà"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 340,
+    "testo_libro": "nobiltà _Nubb{e}ltà_."
+  },
+  {
+    "id": "nocca",
+    "lemma": "nocca",
+    "nota": "della mano",
+    "traduzioni": [
+      {
+        "grafia": "Nocchi{e}",
+        "voce": "Nocchie",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "nocchie"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 340,
+    "testo_libro": "nocca (della mano) _Nocchi{e}_."
+  },
+  {
+    "id": "nocca-2",
+    "lemma": "nocca",
+    "nota": "di nastro o laccio",
+    "traduzioni": [
+      {
+        "grafia": "Cioff{e}",
+        "voce": "Cioffe",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "cioffe"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 340,
+    "testo_libro": "nocca (di nastro o laccio) _Cioff{e}_."
+  },
+  {
+    "id": "nocchetta",
+    "lemma": "nocchetta",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Nucchett{e}",
+        "voce": "Nucchette",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "nucchette"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 340,
+    "testo_libro": "nocchetta _Nucchett{e}_."
+  },
+  {
+    "id": "nocciolo",
+    "lemma": "nocciolo",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Nùzz{e}l{e}",
+        "voce": "Nùzzele",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "nùzzele"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 340,
+    "testo_libro": "nocciolo _Nùzz{e}l{e}_."
+  },
+  {
+    "id": "nocciolo-di-pesca",
+    "lemma": "nocciolo di pesca",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Marroun{e}",
+        "voce": "Marroune",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "marroune"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 340,
+    "testo_libro": "nocciolo di pesca _Marroun{e}_."
+  },
+  {
+    "id": "noce",
+    "lemma": "noce",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Nouc{e}",
+        "voce": "Nouce",
+        "omografo": null,
+        "nota": "pl.: _nuc{e}_",
+        "forme": [
+          {
+            "tipo": "plurale",
+            "grafia": "nuc{e}",
+            "voce": "nuce"
+          }
+        ],
+        "id_voci": [
+          "nouce-1",
+          "nouce-2"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 340,
+    "testo_libro": "noce _Nouc{e}_ (pl.: _nuc{e}_)."
+  },
+  {
+    "id": "nocumento",
+    "lemma": "nocumento",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Dammagg{e}",
+        "voce": "Dammagge",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "dammagge"
+        ]
+      },
+      {
+        "grafia": "dann{e}",
+        "voce": "danne",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "dannè"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 340,
+    "testo_libro": "nocumento _Dammagg{e}, dann{e}._"
+  },
+  {
+    "id": "nodo",
+    "lemma": "nodo",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Nut{e}",
+        "voce": "Nute",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "nute"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 340,
+    "testo_libro": "nodo _Nut{e}._"
+  },
+  {
+    "id": "nodosa",
+    "lemma": "nodosa",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "A nut{e} a nut{e}",
+        "voce": "A nute a nute",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": []
+      },
+      {
+        "grafia": "sbr{e}cch{e}nous{e}",
+        "voce": "sbrecchenouse",
+        "omografo": null,
+        "nota": "f.: _sbr{e}cch{e}nos{e}_",
+        "forme": [
+          {
+            "tipo": "femminile",
+            "grafia": "sbr{e}cch{e}nos{e}",
+            "voce": "sbrecchenose"
+          }
+        ],
+        "id_voci": [
+          "sbrecchenouse"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 340,
+    "testo_libro": "nodosa _A nut{e} a nut{e}, sbr{e}cch{e}nous{e}_ (f.: _sbr{e}cch{e}nos{e}_)."
+  },
+  {
+    "id": "noi",
+    "lemma": "noi",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Nu{e}",
+        "voce": "Nue",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "nue"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 340,
+    "testo_libro": "noi _Nu{e}_."
+  },
+  {
+    "id": "noiosa-o",
+    "lemma": "noiosa/o",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Chiasm{e}",
+        "voce": "Chiasme",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "chiasme"
+        ]
+      },
+      {
+        "grafia": "s{e}ccand{e}",
+        "voce": "seccande",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": []
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 340,
+    "testo_libro": "noiosa/o _Chiasm{e}, s{e}ccand{e}_."
+  },
+  {
+    "id": "nome",
+    "lemma": "nome",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Noum{e}",
+        "voce": "Noume",
+        "omografo": null,
+        "nota": "pl.: _num{e}_",
+        "forme": [
+          {
+            "tipo": "plurale",
+            "grafia": "num{e}",
+            "voce": "nume"
+          }
+        ],
+        "id_voci": [
+          "noume"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 340,
+    "testo_libro": "nome _Noum{e}_ (pl.: _num{e}_)."
+  },
+  {
+    "id": "nomea",
+    "lemma": "nomea",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Num{e}j{e}",
+        "voce": "Numeje",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "numeje"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 340,
+    "testo_libro": "nomea _Num{e}j{e}_."
+  },
+  {
+    "id": "nomea-di-sfacciata",
+    "lemma": "nomea di sfacciata",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Num{e}nait{e}",
+        "voce": "Numenaite",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "numenaite"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 340,
+    "testo_libro": "nomea di sfacciata _Num{e}nait{e}_."
+  },
+  {
+    "id": "nominare",
+    "lemma": "nominare",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "App{e}llè",
+        "voce": "Appellè",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "appellè"
+        ]
+      },
+      {
+        "grafia": "chiamè",
+        "voce": "chiamè",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "chiamè"
+        ]
+      },
+      {
+        "grafia": "m{e}nduè",
+        "voce": "menduè",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "menduè"
+        ]
+      },
+      {
+        "grafia": "num{e}nè",
+        "voce": "numenè",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "numenè"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 340,
+    "testo_libro": "nominare _App{e}llè, chiamè, m{e}nduè, num{e}nè_."
+  },
+  {
+    "id": "non",
+    "lemma": "non",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "’Ngocch{e}",
+        "voce": "’Ngocche",
+        "omografo": null,
+        "nota": "arc.",
+        "forme": [],
+        "id_voci": [
+          "ngocche"
+        ]
+      },
+      {
+        "grafia": "nen",
+        "voce": "nen",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "nen"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 340,
+    "testo_libro": "non _’Ngocch{e}_ (arc.)_, nen._"
+  },
+  {
+    "id": "non-è",
+    "lemma": "non è",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Nennaj{e}",
+        "voce": "Nennaje",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": []
+      },
+      {
+        "grafia": "nonnaj{e}",
+        "voce": "nonnaje",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": []
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 340,
+    "testo_libro": "non è _Nennaj{e}, nonnaj{e}_."
+  },
+  {
+    "id": "non-è-vero",
+    "lemma": "non è vero!",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Addò mangh{e}?",
+        "voce": "Addò manghe?",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "addò-manghe"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 340,
+    "testo_libro": "non è vero! _Addò mangh{e}?_"
+  },
+  {
+    "id": "non-ha",
+    "lemma": "non ha",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Nennaiv{e}",
+        "voce": "Nennaive",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": []
+      },
+      {
+        "grafia": "nonnaiv{e}",
+        "voce": "nonnaive",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": []
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 340,
+    "testo_libro": "non ha _Nennaiv{e}, nonnaiv{e}_."
+  },
+  {
+    "id": "nonna",
+    "lemma": "nonna",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Mammanonn{e}",
+        "voce": "Mammanonne",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "mammanonne"
+        ]
+      },
+      {
+        "grafia": "nanonn{e}",
+        "voce": "nanonne",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "nanonne"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 340,
+    "testo_libro": "nonna _Mammanonn{e}, nanonn{e}_."
+  },
+  {
+    "id": "nonna-mia",
+    "lemma": "nonna mia",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Nònn{e}m{e}",
+        "voce": "Nònneme",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "nònneme"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 340,
+    "testo_libro": "nonna mia _Nònn{e}m{e}_."
+  },
+  {
+    "id": "nonna-tua",
+    "lemma": "nonna tua",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Nònn{e}t{e}",
+        "voce": "Nònnete",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "nònnete"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 340,
+    "testo_libro": "nonna tua _Nònn{e}t{e}_."
+  },
+  {
+    "id": "nonno",
+    "lemma": "nonno",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Nanunn{e}",
+        "voce": "Nanunne",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "nanunne"
+        ]
+      },
+      {
+        "grafia": "papanonn{e}",
+        "voce": "papanonne",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "papanonne"
+        ]
+      },
+      {
+        "grafia": "tataruss{e}",
+        "voce": "tatarusse",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "tatarusse"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 340,
+    "testo_libro": "nonno _Nanunn{e}, papanonn{e}, tataruss{e}_."
+  },
+  {
+    "id": "nonno-mio",
+    "lemma": "nonno mio",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Nùnn{e}m{e}",
+        "voce": "Nùnneme",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "nùnneme"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 340,
+    "testo_libro": "nonno mio _Nùnn{e}m{e}_."
+  },
+  {
+    "id": "nonno-tuo",
+    "lemma": "nonno tuo",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Nùnn{e}t{e}",
+        "voce": "Nùnnete",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "nùnnete"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 340,
+    "testo_libro": "nonno tuo _Nùnn{e}t{e}_."
+  },
+  {
+    "id": "nonostante",
+    "lemma": "nonostante",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Ch{e} tutt{e} ca",
+        "voce": "Che tutte ca",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "che-tutte-ca"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 340,
+    "testo_libro": "nonostante _Ch{e} tutt{e} ca._"
+  },
+  {
+    "id": "non-sia-mai",
+    "lemma": "non sia mai!",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Longasij{e}!",
+        "voce": "Longasije!",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "longasije"
+        ]
+      },
+      {
+        "grafia": "mogghiaddij{e}!",
+        "voce": "mogghiaddije!",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "mogghiaddije"
+        ]
+      },
+      {
+        "grafia": "’nziamè!",
+        "voce": "’nziamè!",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "nziamè"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 340,
+    "testo_libro": "non sia mai! _Longasij{e}!, mogghiaddij{e}!, ’nziamè!_"
+  },
+  {
+    "id": "noria",
+    "lemma": "noria",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "’Nnori{e}",
+        "voce": "’Nnorie",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "nnorie"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 340,
+    "testo_libro": "noria _’Nnori{e}_."
+  },
+  {
+    "id": "nossignore",
+    "lemma": "nossignore",
+    "nota": null,
+    "traduzioni": [],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "vedi",
+        "voce": "no"
+      }
+    ],
+    "pagina": 340,
+    "testo_libro": "nossignore v. no."
+  },
+  {
+    "id": "nostra-o",
+    "lemma": "nostra/o",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Nost{e}",
+        "voce": "Noste",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "noste"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 340,
+    "testo_libro": "nostra/o _Nost{e}_."
+  },
+  {
+    "id": "nostrano",
+    "lemma": "nostrano",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Nustroil{e}",
+        "voce": "Nustroile",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "nustroile"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 341,
+    "testo_libro": "nostrano _Nustroil{e}_."
+  },
+  {
+    "id": "nostro-i",
+    "lemma": "nostro/i",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Nust{e}",
+        "voce": "Nuste",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "nuste"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 341,
+    "testo_libro": "nostro/i _Nust{e}_."
+  },
+  {
+    "id": "notaio",
+    "lemma": "notaio",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Nutoir{e}",
+        "voce": "Nutoire",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "nutoire"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 341,
+    "testo_libro": "notaio _Nutoir{e}_."
+  },
+  {
+    "id": "notifica-di-morosità",
+    "lemma": "notifica di morosità",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Lengu{e} d{e} vouv{e}",
+        "voce": "Lengue de vouve",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "lengue-de-vouve"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 341,
+    "testo_libro": "notifica di morosità _Lengu{e} d{e} vouv{e}_."
+  },
+  {
+    "id": "notificatore",
+    "lemma": "notificatore",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "’Scijr{e}",
+        "voce": "’Scijre",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "scijre"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 341,
+    "testo_libro": "notificatore _’Scijr{e}_."
+  },
+  {
+    "id": "notizia",
+    "lemma": "notizia",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Nouv{e}",
+        "voce": "Nouve",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "nouve-1",
+          "nouve-2"
+        ]
+      },
+      {
+        "grafia": "nutizzi{e}",
+        "voce": "nutizzie",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": []
+      },
+      {
+        "grafia": "nuvell{e}",
+        "voce": "nuvelle",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "nuvelle"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 341,
+    "testo_libro": "notizia _Nouv{e}, nutizzi{e}, nuvell{e}_."
+  },
+  {
+    "id": "noto",
+    "lemma": "noto",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Can{e}sciout{e}",
+        "voce": "Canescioute",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "canescioute"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 341,
+    "testo_libro": "noto _Can{e}sciout{e}_."
+  },
+  {
+    "id": "nottambulo",
+    "lemma": "nottambulo",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Nuttàmbul{e}",
+        "voce": "Nuttàmbule",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "nuttàmbule"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 341,
+    "testo_libro": "nottambulo _Nuttàmbul{e}_."
+  },
+  {
+    "id": "nottata",
+    "lemma": "nottata",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Nuttait{e}",
+        "voce": "Nuttaite",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "nuttaite"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 341,
+    "testo_libro": "nottata _Nuttait{e}_."
+  },
+  {
+    "id": "nottola",
+    "lemma": "nottola",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Tarèngul{e}",
+        "voce": "Tarèngule",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "tarèngule"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 341,
+    "testo_libro": "nottola _Tarèngul{e}_."
+  },
+  {
+    "id": "novanta",
+    "lemma": "novanta",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Nuand{e}",
+        "voce": "Nuande",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "nuande"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 341,
+    "testo_libro": "novanta _Nuand{e}_."
+  },
+  {
+    "id": "novelli",
+    "lemma": "Novelli",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Nuell{e}",
+        "voce": "Nuelle",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "nuelle"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 341,
+    "testo_libro": "Novelli _Nuell{e}._"
+  },
+  {
+    "id": "novembre",
+    "lemma": "novembre",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Nuembr{e}",
+        "voce": "Nuembre",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "nuembre"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 341,
+    "testo_libro": "novembre _Nuembr{e}_."
+  },
+  {
+    "id": "novena",
+    "lemma": "novena",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Nuain{e}",
+        "voce": "Nuaine",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "nuaine"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 341,
+    "testo_libro": "novena _Nuain{e}_."
+  },
+  {
+    "id": "novena-notturna",
+    "lemma": "novena notturna",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Nuvair{e}",
+        "voce": "Nuvaire",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "nuvaire"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 341,
+    "testo_libro": "novena notturna _Nuvair{e}_."
+  },
+  {
+    "id": "novità",
+    "lemma": "novità",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Nuv{e}tà",
+        "voce": "Nuvetà",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "nuvetà"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 341,
+    "testo_libro": "novità _Nuv{e}tà_."
+  },
+  {
+    "id": "novizia-o",
+    "lemma": "novizia/o",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Nuvizzi{e}",
+        "voce": "Nuvizzie",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "nuvizzie"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 341,
+    "testo_libro": "novizia/o _Nuvizzi{e}_."
+  },
+  {
+    "id": "nozze",
+    "lemma": "nozze",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Spusalizzi{e}",
+        "voce": "Spusalizzie",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "spusalizzie"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 341,
+    "testo_libro": "nozze _Spusalizzi{e}_."
+  },
+  {
+    "id": "nubile",
+    "lemma": "nubile",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Vacandij{e}",
+        "voce": "Vacandije",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "vacandije"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 341,
+    "testo_libro": "nubile _Vacandij{e}_."
+  },
+  {
+    "id": "nuca",
+    "lemma": "nuca",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Coip{e}cudd{e}",
+        "voce": "Coipecudde",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "coipecudde"
+        ]
+      },
+      {
+        "grafia": "cuzzett{e}",
+        "voce": "cuzzette",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "cuzzette-1",
+          "cuzzette-2"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 341,
+    "testo_libro": "nuca _Coip{e}cudd{e}, cuzzett{e}_."
+  },
+  {
+    "id": "nudo",
+    "lemma": "nudo",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Alla nout{e}",
+        "voce": "Alla noute",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "alla-noute"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 341,
+    "testo_libro": "nudo _Alla nout{e}_."
+  },
+  {
+    "id": "nugolo",
+    "lemma": "nugolo",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Nùv{e}l{e}",
+        "voce": "Nùvele",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "nùvele-1",
+          "nùvele-2"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 341,
+    "testo_libro": "nugolo _Nùv{e}l{e}_."
+  },
+  {
+    "id": "nulla",
+    "lemma": "nulla",
+    "nota": null,
+    "traduzioni": [],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "vedi",
+        "voce": "niente"
+      }
+    ],
+    "pagina": 341,
+    "testo_libro": "nulla v. niente."
+  },
+  {
+    "id": "numero",
+    "lemma": "numero",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Numbr{e}",
+        "voce": "Numbre",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "numbre"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 341,
+    "testo_libro": "numero _Numbr{e}_."
+  },
+  {
+    "id": "nunzia-o",
+    "lemma": "Nunzia/o",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Nunzi{e}",
+        "voce": "Nunzie",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "nunzie"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 341,
+    "testo_libro": "Nunzia/o _Nunzi{e}_."
+  },
+  {
+    "id": "nuocere",
+    "lemma": "nuocere",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Nouc{e}",
+        "voce": "Nouce",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "nouce-1",
+          "nouce-2"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 341,
+    "testo_libro": "nuocere _Nouc{e}_."
+  },
+  {
+    "id": "nuora",
+    "lemma": "nuora",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Nour{e}",
+        "voce": "Noure",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "noure"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 341,
+    "testo_libro": "nuora _Nour{e}_."
+  },
+  {
+    "id": "nuora-mia",
+    "lemma": "nuora mia",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Nòr{e}m{e}",
+        "voce": "Nòreme",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "nòreme"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 341,
+    "testo_libro": "nuora mia _Nòr{e}m{e}_."
+  },
+  {
+    "id": "nuora-tua",
+    "lemma": "nuora tua",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Nòr{e}t{e}",
+        "voce": "Nòrete",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "nòrete"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 341,
+    "testo_libro": "nuora tua _Nòr{e}t{e}_."
+  },
+  {
+    "id": "nuotare",
+    "lemma": "nuotare",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Natè",
+        "voce": "Natè",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "natè"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 341,
+    "testo_libro": "nuotare _Natè_."
+  },
+  {
+    "id": "nuotatore",
+    "lemma": "nuotatore",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Natatour{e}",
+        "voce": "Natatoure",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "natatoure"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 341,
+    "testo_libro": "nuotatore _Natatour{e}_."
+  },
+  {
+    "id": "nuovamente",
+    "lemma": "nuovamente",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "A coip{e} arroit{e}",
+        "voce": "A coipe arroite",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "a-coipe-arroite"
+        ]
+      },
+      {
+        "grafia": "arroit{e}",
+        "voce": "arroite",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "arroite-1",
+          "arroite-2"
+        ]
+      },
+      {
+        "grafia": "da coip{e}",
+        "voce": "da coipe",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "da-coipe"
+        ]
+      },
+      {
+        "grafia": "da roit{e}",
+        "voce": "da roite",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "daroite",
+          "da-roite"
+        ]
+      },
+      {
+        "grafia": "’n’outa volt{e}",
+        "voce": "’n’outa volte",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": []
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 341,
+    "testo_libro": "nuovamente _A coip{e} arroit{e}, arroit{e}, da coip{e}, da roit{e}, ’n’outa volt{e}_."
+  },
+  {
+    "id": "nuovissimo",
+    "lemma": "nuovissimo",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Nuv{e}-nuv{e}",
+        "voce": "Nuve-nuve",
+        "omografo": null,
+        "nota": "f.: _nova-nov{e}_",
+        "forme": [
+          {
+            "tipo": "femminile",
+            "grafia": "nova-nov{e}",
+            "voce": "nova-nove"
+          }
+        ],
+        "id_voci": [
+          "nuve-nuve"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 341,
+    "testo_libro": "nuovissimo _Nuv{e}-nuv{e}_ (f.: _nova-nov{e}_)."
+  },
+  {
+    "id": "nuovo",
+    "lemma": "nuovo",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Nuv{e}",
+        "voce": "Nuve",
+        "omografo": null,
+        "nota": "f.: _nov{e}_",
+        "forme": [
+          {
+            "tipo": "femminile",
+            "grafia": "nov{e}",
+            "voce": "nove"
+          }
+        ],
+        "id_voci": [
+          "nuve"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 341,
+    "testo_libro": "nuovo _Nuv{e}_ (f.: _nov{e}_)."
+  },
+  {
+    "id": "nutrice",
+    "lemma": "nutrice",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Mamm{e} d{e} latt{e}",
+        "voce": "Mamme de latte",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "mamme-de-latte"
+        ]
+      },
+      {
+        "grafia": "nutrizz{e}",
+        "voce": "nutrizze",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "nutrizze"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 341,
+    "testo_libro": "nutrice _Mamm{e} d{e} latt{e}, nutrizz{e}_."
+  },
+  {
+    "id": "nutrice-a-pagamento",
+    "lemma": "nutrice a pagamento",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Mamma menonne",
+        "voce": "Mamma menonne",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "mamma-menonne"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 341,
+    "testo_libro": "nutrice a pagamento _Mamma menonne_."
+  },
+  {
+    "id": "nutrire",
+    "lemma": "nutrire",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Dè a mangè",
+        "voce": "Dè a mangè",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": []
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 341,
+    "testo_libro": "nutrire _Dè a mangè_."
+  },
+  {
+    "id": "nutrito",
+    "lemma": "nutrito",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Allattamoit{e}",
+        "voce": "Allattamoite",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "allattamoite"
+        ]
+      },
+      {
+        "grafia": "pasciout{e}",
+        "voce": "pascioute",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "pascioute"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 341,
+    "testo_libro": "nutrito _Allattamoit{e}, pasciout{e}_."
+  },
+  {
+    "id": "nuvola",
+    "lemma": "nuvola",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Nùv{e}l{e}",
+        "voce": "Nùvele",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "nùvele-1",
+          "nùvele-2"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 341,
+    "testo_libro": "nuvola _Nùv{e}l{e}_."
+  },
+  {
+    "id": "nuvola-a-cirro",
+    "lemma": "nuvola a cirro",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "P{e}curedd{e}",
+        "voce": "Pecuredde",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "pecuredde-1",
+          "pecuredde-2"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 341,
+    "testo_libro": "nuvola a cirro _P{e}curedd{e}_."
+  },
+  {
+    "id": "nuvoloso",
+    "lemma": "nuvoloso",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Annuv{e}lout{e}",
+        "voce": "Annuveloute",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "annuveloute"
+        ]
+      },
+      {
+        "grafia": "trùv{e}l{e}",
+        "voce": "trùvele",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "trùvele"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 341,
+    "testo_libro": "nuvoloso _Annuv{e}lout{e}, trùv{e}l{e}_."
+  }
+]

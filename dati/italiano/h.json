@@ -1,0 +1,95 @@
+[
+  {
+    "id": "hai-rotto-lanima",
+    "lemma": "hai rotto l’anima!",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "À rutt{e}!",
+        "voce": "À rutte!",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "a-rutte",
+          "à-rutte"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 316,
+    "testo_libro": "hai rotto l’anima! _À rutt{e}!_"
+  },
+  {
+    "id": "hai-voglia",
+    "lemma": "hai voglia!",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Avogghi{e}!",
+        "voce": "Avogghie!",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "avogghie"
+        ]
+      },
+      {
+        "grafia": "evogghi{e}!",
+        "voce": "evogghie!",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": []
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 316,
+    "testo_libro": "hai voglia! _Avogghi{e}!, evogghi{e}!_"
+  },
+  {
+    "id": "handicappato",
+    "lemma": "handicappato",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Struppioit{e}",
+        "voce": "Struppioite",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "struppioite"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 316,
+    "testo_libro": "handicappato _Struppioit{e}_"
+  },
+  {
+    "id": "hop",
+    "lemma": "hop!",
+    "nota": null,
+    "traduzioni": [
+      {
+        "grafia": "Ejopp{e}!",
+        "voce": "Ejoppe!",
+        "omografo": null,
+        "nota": null,
+        "forme": [],
+        "id_voci": [
+          "ejoppe"
+        ]
+      }
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 316,
+    "testo_libro": "hop! _Ejopp{e}!_"
+  }
+]

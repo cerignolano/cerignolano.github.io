@@ -1,0 +1,7348 @@
+[
+  {
+    "id": "vabbune",
+    "lemma": "vabbune!",
+    "grafia": "vabbun{e}!",
+    "omografo": null,
+    "categoria": "escl.",
+    "etimologia": {
+      "testo": "da _vè_+_bun{e}_",
+      "da_voci": [
+        "vè",
+        "bune"
+      ]
+    },
+    "significati": [
+      "Va bene!"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 247,
+    "testo_libro": "vabbun{e}! _escl._ (da _vè_+_bun{e}_) Va bene!"
+  },
+  {
+    "id": "vacandaire",
+    "lemma": "vacandaire",
+    "grafia": "vacandair{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "da _vacand{e}_",
+      "da_voci": [
+        "vacande"
+      ]
+    },
+    "significati": [
+      "Spazio di terreno lasciato incolto tra un filare e l’altro di vigneto (anche: _màscul{e}_)"
+    ],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "variante",
+        "voce": "màscule",
+        "grafia": "màscul{e}"
+      }
+    ],
+    "pagina": 247,
+    "testo_libro": "vacandair{e} _s.f._ (da _vacand{e}_) Spazio di terreno lasciato incolto tra un filare e l’altro di vigneto (anche: _màscul{e}_)."
+  },
+  {
+    "id": "vacande",
+    "lemma": "vacande",
+    "grafia": "vacand{e}",
+    "omografo": null,
+    "categoria": "agg.",
+    "etimologia": {
+      "testo": "lat. _vacantem_",
+      "da_voci": []
+    },
+    "significati": [
+      "Vuoto"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "proverbio",
+        "dialetto": "_Quann{e} ’u vendr{e} è vacand{e} non s{e} soun{e} e non s{e} cand{e}_",
+        "italiano": null
+      }
+    ],
+    "rimandi": [],
+    "pagina": 247,
+    "testo_libro": "vacand{e} _agg._ (lat. _vacantem_) Vuoto || _prov.: Quann{e} ’u vendr{e} è vacand{e} non s{e} soun{e} e non s{e} cand{e}._"
+  },
+  {
+    "id": "vacandije",
+    "lemma": "vacandije",
+    "grafia": "vacandij{e}",
+    "omografo": null,
+    "categoria": "agg. e s.",
+    "etimologia": {
+      "testo": "da _vacand{e}_+_gaj{e}_",
+      "da_voci": [
+        "vacande",
+        "gaje"
+      ]
+    },
+    "significati": [
+      "Celibe, nubile"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "proverbio",
+        "dialetto": "_Quann’{e}v{e} vacandij{e} purtoiv{e} i scarp{e} a moud{e} mij{e}, mou{e} ca m’agghi{e} ’nzuroit{e} port{e} i scarp{e} arr{e}p{e}zzoit{e}_",
+        "italiano": null
+      }
+    ],
+    "rimandi": [],
+    "pagina": 247,
+    "testo_libro": "vacandij{e} _agg._ e _s._ (da _vacand{e}_+_gaj{e}_) Celibe, nubile || _prov.: Quann’{e}v{e} vacandij{e} purtoiv{e} i scarp{e} a moud{e} mij{e}, mou{e} ca m’agghi{e} ’nzuroit{e} port{e} i scarp{e} arr{e}p{e}zzoit{e}_."
+  },
+  {
+    "id": "vaccarizze",
+    "lemma": "Vaccarizze",
+    "grafia": "Vaccarizz{e}",
+    "omografo": null,
+    "categoria": "n.pr.",
+    "etimologia": null,
+    "significati": [
+      "Vaccariccia o Vaccareccia di Zezza (masseria dell’agro di Cerignola, un tempo celebre per l’allevamento di armentii, dove il bandito Nicola Morra – persona di fiducia della proprietaria – provocato commise il suo primo omicidio, per il quale subì una condanna sproporzionata rispetto al reato. Gli furono infatti inflitte le aggravanti per le idee anticlericali e antiborboniche, che professava nel carcere di Lucera in attesa di giudizio)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 247,
+    "testo_libro": "Vaccarizz{e} _n.pr._ Vaccariccia o Vaccareccia di Zezza (masseria dell’agro di Cerignola, un tempo celebre per l’allevamento di armentii, dove il bandito Nicola Morra – persona di fiducia della proprietaria – provocato commise il suo primo omicidio, per il quale subì una condanna sproporzionata rispetto al reato. Gli furono infatti inflitte le aggravanti per le idee anticlericali e antiborboniche, che professava nel carcere di Lucera in attesa di giudizio)."
+  },
+  {
+    "id": "vacciaine",
+    "lemma": "vacciaine",
+    "grafia": "vacciain{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "da _vacch{e}_",
+      "da_voci": [
+        "vacche"
+      ]
+    },
+    "significati": [
+      "Mucca giovane, bestia vaccina"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 247,
+    "testo_libro": "vacciain{e} _s.f._ (da _vacch{e}_) Mucca giovane, bestia vaccina."
+  },
+  {
+    "id": "vacche",
+    "lemma": "vacche",
+    "grafia": "vacch{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "lat. _vaccam_",
+      "da_voci": []
+    },
+    "significati": [
+      "Vacca, mucca"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 247,
+    "testo_libro": "vacch{e} _s.f._ (lat. _vaccam_) Vacca, mucca."
+  },
+  {
+    "id": "vaccoire",
+    "lemma": "vaccoire",
+    "grafia": "vaccoir{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _vacch{e}_",
+      "da_voci": [
+        "vacche"
+      ]
+    },
+    "significati": [
+      "Guardiano o proprietario di vacche"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 247,
+    "testo_libro": "vaccoir{e} _s.m._ (da _vacch{e}_) Guardiano o proprietario di vacche."
+  },
+  {
+    "id": "vacioile",
+    "lemma": "vacioile",
+    "grafia": "vacioil{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _bacinum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Bacinella, catinella, catino in ferro smaltato"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "proverbio",
+        "dialetto": "_M’agghi{e} fatt{e} ’u vaciol{e} d’our{e} ch’anghill{e} d{e} sangh{e}?_",
+        "italiano": null
+      }
+    ],
+    "rimandi": [],
+    "pagina": 247,
+    "testo_libro": "vacioil{e} _s.m._ (lat. _bacinum_) Bacinella, catinella, catino in ferro smaltato || _prov.: M’agghi{e} fatt{e} ’u vaciol{e} d’our{e} ch’anghill{e} d{e} sangh{e}?_"
+  },
+  {
+    "id": "vàcule",
+    "lemma": "vàcule",
+    "grafia": "vàcul{e}",
+    "omografo": null,
+    "categoria": "agg. e s.m.",
+    "etimologia": {
+      "testo": "lat. _baculum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Testa vuota, stupido"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 247,
+    "testo_libro": "vàcul{e} _agg._ e _s.m._ (lat. _baculum_) Testa vuota, stupido."
+  },
+  {
+    "id": "vagabonde",
+    "lemma": "vagabonde",
+    "grafia": "vagabond{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": null,
+    "significati": [
+      "Vagabondo, sfaccendato"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 247,
+    "testo_libro": "vagabond{e} _s.m._ Vagabondo, sfaccendato."
+  },
+  {
+    "id": "vagne",
+    "lemma": "vagne",
+    "grafia": "vagn{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "lat. _balneum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Pecora al bagno prima della tosatura"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 247,
+    "testo_libro": "vagn{e} _s.f._ (lat. _balneum_) Pecora al bagno prima della tosatura."
+  },
+  {
+    "id": "vaine",
+    "lemma": "vaine",
+    "grafia": "vain{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "lat. _venam_",
+      "da_voci": []
+    },
+    "significati": [
+      "Vena, arteria"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 247,
+    "testo_libro": "vain{e} _s.f._ (lat. _venam_) Vena, arteria."
+  },
+  {
+    "id": "vaive-1",
+    "lemma": "vaive",
+    "grafia": "vaiv{e}",
+    "omografo": 1,
+    "categoria": "v.",
+    "etimologia": {
+      "testo": "lat. tardo _bevere_",
+      "da_voci": []
+    },
+    "significati": [
+      "Bere"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "proverbio",
+        "dialetto": "_Chi vol{e} vaiv{e} ò scij{e} au puzz{e}_",
+        "italiano": null
+      },
+      {
+        "tipo": "proverbio",
+        "dialetto": "_Chi zapp{e} vaiv{e} l’acqu{e} e chi put{e} vaiv{e} ’u voin{e}_",
+        "italiano": null
+      }
+    ],
+    "rimandi": [],
+    "pagina": 247,
+    "testo_libro": "vaiv{e}^1 _v._ (lat. tardo _bevere_) Bere || _prov.: Chi vol{e} vaiv{e} ò scij{e} au puzz{e}; Chi zapp{e} vaiv{e} l’acqu{e} e chi put{e} vaiv{e} ’u voin{e}_."
+  },
+  {
+    "id": "vaive-2",
+    "lemma": "vaive",
+    "grafia": "vaiv{e}",
+    "omografo": 2,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "lat. _babam_",
+      "da_voci": []
+    },
+    "significati": [
+      "Bava (anche: _vavugghi{e}_)"
+    ],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "variante",
+        "voce": "vavugghie",
+        "grafia": "vavugghi{e}"
+      }
+    ],
+    "pagina": 247,
+    "testo_libro": "vaiv{e}^2 _s.f._ (lat. _babam_) Bava (anche: _vavugghi{e}_)."
+  },
+  {
+    "id": "vaiasse",
+    "lemma": "vaiasse",
+    "grafia": "vaiass{e}",
+    "omografo": null,
+    "categoria": "s.",
+    "etimologia": {
+      "testo": "ar. _baassa_",
+      "da_voci": []
+    },
+    "significati": [
+      "Villana/o, cafona/e"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 247,
+    "testo_libro": "vaiass{e} _s._ (ar. _baassa_) Villana/o, cafona/e."
+  },
+  {
+    "id": "valeje",
+    "lemma": "valeje",
+    "grafia": "val{e}j{e}",
+    "omografo": null,
+    "categoria": "v.",
+    "etimologia": {
+      "testo": "lat. _valere_",
+      "da_voci": []
+    },
+    "significati": [
+      "Valere, aver valore"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "proverbio",
+        "dialetto": "_L’oum{e} quand{e} soip{e}, tand{e} voil{e}_",
+        "italiano": null
+      }
+    ],
+    "rimandi": [],
+    "pagina": 247,
+    "testo_libro": "val{e}j{e} _v._ (lat. _valere_) Valere, aver valore || _prov.: L’oum{e} quand{e} soip{e}, tand{e} voil{e}_."
+  },
+  {
+    "id": "valestre",
+    "lemma": "valestre",
+    "grafia": "valestr{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "lat. tardo _balistam_",
+      "da_voci": []
+    },
+    "significati": [
+      "Balestra di carro o automobile",
+      "Coltello a serramanico con chiusura a scatto e lunga lama"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 247,
+    "testo_libro": "valestr{e} _s.f._ (lat. tardo _balistam_) Balestra di carro o automobile; Coltello a serramanico con chiusura a scatto e lunga lama."
+  },
+  {
+    "id": "valijre",
+    "lemma": "valijre",
+    "grafia": "valijr{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "da _val{e}j{e}_",
+      "da_voci": [
+        "valeje"
+      ]
+    },
+    "significati": [
+      "Ripresa di coraggio, superiorità"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 247,
+    "testo_libro": "valijr{e} _s.f._ (da _val{e}j{e}_) Ripresa di coraggio, superiorità."
+  },
+  {
+    "id": "valve",
+    "lemma": "valve",
+    "grafia": "valv{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "fr. _valve_",
+      "da_voci": []
+    },
+    "significati": [
+      "Valvola"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 247,
+    "testo_libro": "valv{e} _s.f._ (fr. _valve_) Valvola."
+  },
+  {
+    "id": "vàlvule",
+    "lemma": "vàlvule",
+    "grafia": "vàlvul{e}",
+    "omografo": null,
+    "categoria": "pl.",
+    "etimologia": null,
+    "significati": [],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "plurale",
+        "voce": "valve",
+        "grafia": "valv{e}"
+      }
+    ],
+    "pagina": 247,
+    "testo_libro": "vàlvul{e} _pl._ di _valv{e}_."
+  },
+  {
+    "id": "valzanoise",
+    "lemma": "valzanoise",
+    "grafia": "valzanois{e}",
+    "omografo": null,
+    "categoria": "agg. e s.m.",
+    "etimologia": null,
+    "significati": [
+      "Valenzanese, di Valenzano"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "espressione",
+        "dialetto": "_La bann{e} d’i valzaneis{e}_",
+        "italiano": "complesso musicale formato da quattro calzolai, una volta oriundi di Valenzano, che precede il dipinto della Madonna di Ripalta – patrona di Cerignola – nei due pellegrinaggi di andata e ritorno al santuario sull’Ofanto"
+      }
+    ],
+    "rimandi": [],
+    "pagina": 247,
+    "testo_libro": "valzanois{e} _agg._ e _s.m._ Valenzanese, di Valenzano || _La bann{e} d’i valzaneis{e}:_ complesso musicale formato da quattro calzolai, una volta oriundi di Valenzano, che precede il dipinto della Madonna di Ripalta – patrona di Cerignola – nei due pellegrinaggi di andata e ritorno al santuario sull’Ofanto."
+  },
+  {
+    "id": "valze",
+    "lemma": "valze",
+    "grafia": "valz{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "ted. _walzer_",
+      "da_voci": []
+    },
+    "significati": [
+      "Valzer"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 247,
+    "testo_libro": "valz{e} _s.m._ (ted. _walzer_) Valzer."
+  },
+  {
+    "id": "vambaite",
+    "lemma": "vambaite",
+    "grafia": "vambait{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "da _vamb{e}_",
+      "da_voci": [
+        "vambe"
+      ]
+    },
+    "significati": [
+      "Fiammata, ondata di calore"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 247,
+    "testo_libro": "vambait{e} _s.f._ (da _vamb{e}_) Fiammata, ondata di calore."
+  },
+  {
+    "id": "vambe",
+    "lemma": "vambe",
+    "grafia": "vamb{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "lat. _vaporem_",
+      "da_voci": []
+    },
+    "significati": [
+      "Fiamma, calore"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 247,
+    "testo_libro": "vamb{e} _s.f._ (lat. _vaporem_) Fiamma, calore."
+  },
+  {
+    "id": "vammaice",
+    "lemma": "vammaice",
+    "grafia": "vammaic{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "lat. tardo _bambacem_",
+      "da_voci": []
+    },
+    "significati": [
+      "Bambagia"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "proverbio",
+        "dialetto": "_I corn{e} d’i s{e}gnur{e} sò d{e} vammaic{e}, i corn{e} d’i pov{e}ridd{e} sò d{e} nouc{e}_",
+        "italiano": null
+      }
+    ],
+    "rimandi": [],
+    "pagina": 247,
+    "testo_libro": "vammaic{e} _s.f._ (lat. tardo _bambacem_) Bambagia || _prov.: I corn{e} d’i s{e}gnur{e} sò d{e} vammaic{e}, i corn{e} d’i pov{e}ridd{e} sò d{e} nouc{e}_."
+  },
+  {
+    "id": "vammaire",
+    "lemma": "vammaire",
+    "grafia": "vammair{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "lat. _mammam_",
+      "da_voci": []
+    },
+    "significati": [
+      "Levatrice, ostetrica (anche: _mammain{e}_)"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "proverbio",
+        "dialetto": "_’Na volt{e} mang{e} ’u mìd{e}ch{e}, ’na volt{e} la vammair{e}, e ’u criatour{e} non nasc{e} mè_",
+        "italiano": null
+      }
+    ],
+    "rimandi": [
+      {
+        "tipo": "variante",
+        "voce": "mammaine",
+        "grafia": "mammain{e}"
+      }
+    ],
+    "pagina": 247,
+    "testo_libro": "vammair{e} _s.f._ (lat. _mammam_) Levatrice, ostetrica (anche: _mammain{e}_) || _prov.: ’Na volt{e} mang{e} ’u mìd{e}ch{e}, ’na volt{e} la vammair{e}, e ’u criatour{e} non nasc{e} mè_."
+  },
+  {
+    "id": "vandaire",
+    "lemma": "vandaire",
+    "grafia": "vandair{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "sp. _devantal_",
+      "da_voci": []
+    },
+    "significati": [
+      "Grembiule"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 248,
+    "testo_libro": "vandair{e} _s.f._ (sp. _devantal_) Grembiule."
+  },
+  {
+    "id": "vandaminde",
+    "lemma": "vandaminde",
+    "grafia": "vandamind{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _vandè_",
+      "da_voci": [
+        "vandè"
+      ]
+    },
+    "significati": [
+      "Elogio"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 248,
+    "testo_libro": "vandamind{e} _s.m._ (da _vandè_) Elogio."
+  },
+  {
+    "id": "vandasciotte",
+    "lemma": "vandasciotte",
+    "grafia": "vandasciott{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _vandè_",
+      "da_voci": [
+        "vandè"
+      ]
+    },
+    "significati": [
+      "Vanaglorioso, millantatore"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 248,
+    "testo_libro": "vandasciott{e} _s.m._ (da _vandè_) Vanaglorioso, millantatore."
+  },
+  {
+    "id": "vandè-arse",
+    "lemma": "vandè/arse",
+    "grafia": "vandè/ars{e}",
+    "omografo": null,
+    "categoria": "v.",
+    "etimologia": {
+      "testo": "lat. tardo _vantare_",
+      "da_voci": []
+    },
+    "significati": [
+      "Vantare, vantarsi, elogiare (anche: _avvandè_)"
+    ],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "variante",
+        "voce": "avvandè",
+        "grafia": "avvandè"
+      }
+    ],
+    "pagina": 248,
+    "testo_libro": "vandè/ars{e} _v._ (lat. tardo _vantare_) Vantare, vantarsi, elogiare (anche: _avvandè_)."
+  },
+  {
+    "id": "vangelaise",
+    "lemma": "Vangelaise",
+    "grafia": "Vang{e}lais{e}",
+    "omografo": null,
+    "categoria": "n.pr.",
+    "etimologia": null,
+    "significati": [
+      "Vangelese (masseria dell’agro di Cerignola presso la quale l’on. Giuseppe Di Vittorio visse da bambino fino alla morte del padre per broncopolmonite, per essere rimasto immerso tutta la notte nell’acqua che aveva inondato la zona a salvare gli armenti del proprietario. A seguito del decesso il piccolo Di Vittorio divenne “capofamiglia” e sostegno della madre, e fu costretto ad abbandonare la scuola, dando inizio all’attività sindacale)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 248,
+    "testo_libro": "Vang{e}lais{e} _n.pr._ Vangelese (masseria dell’agro di Cerignola presso la quale l’on. Giuseppe Di Vittorio visse da bambino fino alla morte del padre per broncopolmonite, per essere rimasto immerso tutta la notte nell’acqua che aveva inondato la zona a salvare gli armenti del proprietario. A seguito del decesso il piccolo Di Vittorio divenne “capofamiglia” e sostegno della madre, e fu costretto ad abbandonare la scuola, dando inizio all’attività sindacale)."
+  },
+  {
+    "id": "vanghe-1",
+    "lemma": "vanghe",
+    "grafia": "vangh{e}",
+    "omografo": 1,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "germ. _bank_",
+      "da_voci": []
+    },
+    "significati": [
+      "Panca di legno"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 248,
+    "testo_libro": "vangh{e}^1 _s.f._ (germ. _bank_) Panca di legno."
+  },
+  {
+    "id": "vanghe-2",
+    "lemma": "vanghe",
+    "grafia": "vangh{e}",
+    "omografo": 2,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "lat. tardo _vangam_",
+      "da_voci": []
+    },
+    "significati": [
+      "Vanga, badile"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 248,
+    "testo_libro": "vangh{e}^2 _s.f._ (lat. tardo _vangam_) Vanga, badile."
+  },
+  {
+    "id": "vanghetidde",
+    "lemma": "vanghetidde",
+    "grafia": "vangh{e}tidd{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _vangh{e}^1_",
+      "da_voci": [
+        "vanghe"
+      ]
+    },
+    "significati": [
+      "Panchetta di legno"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 248,
+    "testo_libro": "vangh{e}tidd{e} _s.m._ (da _vangh{e}^1_) Panchetta di legno."
+  },
+  {
+    "id": "vanne",
+    "lemma": "vanne",
+    "grafia": "vann{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "fr. _bande_",
+      "da_voci": []
+    },
+    "significati": [
+      "Parte, luogo, sito"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "espressione",
+        "dialetto": "_A la vann{e}_",
+        "italiano": "dalla parte, in favore"
+      },
+      {
+        "tipo": "espressione",
+        "dialetto": "_A quedda vann{e}_",
+        "italiano": "nell’altra stanza"
+      },
+      {
+        "tipo": "proverbio",
+        "dialetto": "_Addò a ’na vann{e} non sì chiamoit{e}, cume nu ciucc{e} sì appr{e}zzoit{e}_",
+        "italiano": null
+      }
+    ],
+    "rimandi": [],
+    "pagina": 248,
+    "testo_libro": "vann{e} _s.f._ (fr. _bande_) Parte, luogo, sito || _A la vann{e}:_ dalla parte, in favore; _A quedda vann{e}:_ nell’altra stanza || _prov.: Addò a ’na vann{e} non sì chiamoit{e}, cume nu ciucc{e} sì appr{e}zzoit{e}_."
+  },
+  {
+    "id": "vannoine",
+    "lemma": "vannoine",
+    "grafia": "vannoin{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _vann{e}_",
+      "da_voci": [
+        "vanne"
+      ]
+    },
+    "significati": [
+      "Cavallino di pochi mesi che sta sempre accanto alla fattrice"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 248,
+    "testo_libro": "vannoin{e} _s.m._ (da _vann{e}_) Cavallino di pochi mesi che sta sempre accanto alla fattrice."
+  },
+  {
+    "id": "vardaridde",
+    "lemma": "vardaridde",
+    "grafia": "vardaridd{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _vard{e}_",
+      "da_voci": [
+        "varde"
+      ]
+    },
+    "significati": [
+      "Cavallino al quale si insegna il tiro o a portare la soma",
+      "Ragazzo (specialmente apprendista)"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "proverbio",
+        "dialetto": "_Quidd{e} ca non pozz{e} fè au vard{e}, ’u fazz{e} au vardaridd{e}_",
+        "italiano": null
+      }
+    ],
+    "rimandi": [],
+    "pagina": 248,
+    "testo_libro": "vardaridd{e} _s.m._ (da _vard{e}_) Cavallino al quale si insegna il tiro o a portare la soma; Ragazzo (specialmente apprendista) || _prov.: Quidd{e} ca non pozz{e} fè au vard{e}, ’u fazz{e} au vardaridd{e}._"
+  },
+  {
+    "id": "varde",
+    "lemma": "varde",
+    "grafia": "vard{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "ar. _barda’a_",
+      "da_voci": []
+    },
+    "significati": [
+      "Sella senza arcioni, basto per animali da soma"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "proverbio",
+        "dialetto": "_’U ciucc{e} cresc{e} e ’u vard{e} ammangh{e}_",
+        "italiano": null
+      }
+    ],
+    "rimandi": [],
+    "pagina": 248,
+    "testo_libro": "vard{e} _s.m._ (ar. _barda’a_) Sella senza arcioni, basto per animali da soma || _prov.: ’U ciucc{e} cresc{e} e ’u vard{e} ammangh{e}._"
+  },
+  {
+    "id": "vardedde",
+    "lemma": "vardedde",
+    "grafia": "vardedd{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "da _vard{e}_",
+      "da_voci": [
+        "varde"
+      ]
+    },
+    "significati": [
+      "Bardella (sella rozza, larga e pesante, con l’arcione davanti rilevato) (mod.: _vardell{e}_)"
+    ],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "forma_moderna",
+        "voce": "vardelle",
+        "grafia": "vardell{e}"
+      }
+    ],
+    "pagina": 248,
+    "testo_libro": "vardedd{e} _s.f._ (da _vard{e}_) Bardella (sella rozza, larga e pesante, con l’arcione davanti rilevato) (mod.: _vardell{e}_)."
+  },
+  {
+    "id": "vardotte",
+    "lemma": "vardotte",
+    "grafia": "vardott{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _vard{e}_",
+      "da_voci": [
+        "varde"
+      ]
+    },
+    "significati": [
+      "Bardotto (incrocio fra asina e cavallo)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 248,
+    "testo_libro": "vardott{e} _s.m._ (da _vard{e}_) Bardotto (incrocio fra asina e cavallo)."
+  },
+  {
+    "id": "vareloire",
+    "lemma": "vareloire",
+    "grafia": "var{e}loir{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _varoil{e}_",
+      "da_voci": [
+        "varoile"
+      ]
+    },
+    "significati": [
+      "Barilaio, costruttore di barili e _mandegn{e}_"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 248,
+    "testo_libro": "var{e}loir{e} _s.m._ (da _varoil{e}_) Barilaio, costruttore di barili e _mandegn{e}._"
+  },
+  {
+    "id": "varelotte",
+    "lemma": "varelotte",
+    "grafia": "var{e}lott{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _varoil{e}_",
+      "da_voci": [
+        "varoile"
+      ]
+    },
+    "significati": [
+      "Barilotto, barile piuttosto piccolo e tozzo"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 248,
+    "testo_libro": "var{e}lott{e} _s.m._ (da _varoil{e}_) Barilotto, barile piuttosto piccolo e tozzo."
+  },
+  {
+    "id": "varoile",
+    "lemma": "varoile",
+    "grafia": "varoil{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "fr. ant. _baril_",
+      "da_voci": []
+    },
+    "significati": [
+      "Piccolo barile per acqua potabile (anche: _mandegn{e}_)"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "proverbio",
+        "dialetto": "_I ciucc{e} s{e} sfèss{e}n{e} e i varoil{e} s{e} sfàsc{e}n{e}_",
+        "italiano": null
+      }
+    ],
+    "rimandi": [
+      {
+        "tipo": "variante",
+        "voce": "mandegne",
+        "grafia": "mandegn{e}"
+      }
+    ],
+    "pagina": 248,
+    "testo_libro": "varoil{e} _s.m._ (fr. ant. _baril_) Piccolo barile per acqua potabile (anche: _mandegn{e}_) || _prov.: I ciucc{e} s{e} sfèss{e}n{e} e i varoil{e} s{e} sfàsc{e}n{e}_."
+  },
+  {
+    "id": "varole",
+    "lemma": "varole",
+    "grafia": "varol{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "gr. _bàlaros_",
+      "da_voci": []
+    },
+    "significati": [
+      "Padella bucherellata per caldarroste"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 248,
+    "testo_libro": "varol{e} _s.f._ (gr. _bàlaros_) Padella bucherellata per caldarroste."
+  },
+  {
+    "id": "varraite",
+    "lemma": "varraite",
+    "grafia": "varrait{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "da _varr{e}_",
+      "da_voci": [
+        "varre"
+      ]
+    },
+    "significati": [
+      "Recinto per animali (specialmente bovini e ovini)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 248,
+    "testo_libro": "varrait{e} _s.f._ (da _varr{e}_) Recinto per animali (specialmente bovini e ovini)."
+  },
+  {
+    "id": "varre-1",
+    "lemma": "varre",
+    "grafia": "varr{e}",
+    "omografo": 1,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "fr. ant. _barre_",
+      "da_voci": []
+    },
+    "significati": [
+      "Sbarra"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 248,
+    "testo_libro": "varr{e}^1 _s.f._ (fr. ant. _barre_) Sbarra."
+  },
+  {
+    "id": "varre-2",
+    "lemma": "varre",
+    "grafia": "varr{e}",
+    "omografo": 2,
+    "categoria": null,
+    "etimologia": null,
+    "significati": [],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "vedi",
+        "voce": "ciavarre",
+        "grafia": "ciavarr{e}"
+      }
+    ],
+    "pagina": 248,
+    "testo_libro": "varr{e}^2 v. _ciavarr{e}_."
+  },
+  {
+    "id": "varrelle",
+    "lemma": "varrelle",
+    "grafia": "varrell{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "lat. _barella_",
+      "da_voci": []
+    },
+    "significati": [
+      "Barella per trasporto di feriti o ammalati"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 248,
+    "testo_libro": "varrell{e} _s.f._ (lat. _barella_) Barella per trasporto di feriti o ammalati."
+  },
+  {
+    "id": "varroile",
+    "lemma": "varroile",
+    "grafia": "varroil{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. tardo _barrilum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Barile (misura di capacità pari a 43,625 litri)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 248,
+    "testo_libro": "varroil{e} _s.m._ (lat. tardo _barrilum_) Barile (misura di capacità pari a 43,625 litri)."
+  },
+  {
+    "id": "varroune",
+    "lemma": "varroune",
+    "grafia": "varroun{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _varr{e}_",
+      "da_voci": [
+        "varre"
+      ]
+    },
+    "significati": [
+      "Paletto di ferro che chiude le imposte"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 248,
+    "testo_libro": "varroun{e} _s.m._ (da _varr{e}_) Paletto di ferro che chiude le imposte."
+  },
+  {
+    "id": "varvajanne",
+    "lemma": "varvajanne",
+    "grafia": "varvajann{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _varv{e}_",
+      "da_voci": [
+        "varve"
+      ]
+    },
+    "significati": [
+      "Barbagianni",
+      "Bambino con labbra, mento e naso sporchi di cioccolato, crema, grasso, terriccio o altro"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 248,
+    "testo_libro": "varvajann{e} _s.m._ (da _varv{e}_) Barbagianni; Bambino con labbra, mento e naso sporchi di cioccolato, crema, grasso, terriccio o altro."
+  },
+  {
+    "id": "varvaredde",
+    "lemma": "varvaredde",
+    "grafia": "varvaredd{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "da _varv{e}_",
+      "da_voci": [
+        "varve"
+      ]
+    },
+    "significati": [
+      "Bavaglino che si lega al collo dei bambini (anche: _bavett{e}_)"
+    ],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "variante",
+        "voce": "bavette",
+        "grafia": "bavett{e}"
+      }
+    ],
+    "pagina": 248,
+    "testo_libro": "varvaredd{e} _s.f._ (da _varv{e}_) Bavaglino che si lega al collo dei bambini (anche: _bavett{e}_)."
+  },
+  {
+    "id": "varvaridde",
+    "lemma": "varvaridde",
+    "grafia": "varvaridd{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _varv{e}_",
+      "da_voci": [
+        "varve"
+      ]
+    },
+    "significati": [
+      "Mento"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 248,
+    "testo_libro": "varvaridd{e} _s.m._ (da _varv{e}_) Mento."
+  },
+  {
+    "id": "varvarije",
+    "lemma": "varvarije",
+    "grafia": "varvarij{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "da _varv{e}_",
+      "da_voci": [
+        "varve"
+      ]
+    },
+    "significati": [
+      "Sala da barba"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 248,
+    "testo_libro": "varvarij{e} _s.f._ (da _varv{e}_) Sala da barba."
+  },
+  {
+    "id": "varvazzoile",
+    "lemma": "varvazzoile",
+    "grafia": "varvazzoil{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _varv{e}_",
+      "da_voci": [
+        "varve"
+      ]
+    },
+    "significati": [
+      "Barbazzale (catenella che unisce i due occhi del morso, passando dietro la barbozza del cavallo)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 248,
+    "testo_libro": "varvazzoil{e} _s.m._ (da _varv{e}_) Barbazzale (catenella che unisce i due occhi del morso, passando dietro la barbozza del cavallo)."
+  },
+  {
+    "id": "varve",
+    "lemma": "varve",
+    "grafia": "varv{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "lat. _barbam_",
+      "da_voci": []
+    },
+    "significati": [
+      "Barba"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "proverbio",
+        "dialetto": "_Oum{e} senza varv{e} e senza ch{e}lour{e}, n{e}m{e}ich{e} d{e} Crist{e} e trad{e}tour{e}_",
+        "italiano": null
+      }
+    ],
+    "rimandi": [],
+    "pagina": 248,
+    "testo_libro": "varv{e} _s.f._ (lat. _barbam_) Barba || _prov.: Oum{e} senza varv{e} e senza ch{e}lour{e}, n{e}m{e}ich{e} d{e} Crist{e} e trad{e}tour{e}_."
+  },
+  {
+    "id": "varvette",
+    "lemma": "varvette",
+    "grafia": "varvett{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "da _varv{e}_",
+      "da_voci": [
+        "varve"
+      ]
+    },
+    "significati": [
+      "Bargiglio del gallo"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 248,
+    "testo_libro": "varvett{e} _s.f._ (da _varv{e}_) Bargiglio del gallo."
+  },
+  {
+    "id": "varvijre",
+    "lemma": "varvijre",
+    "grafia": "varvijr{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _varv{e}_",
+      "da_voci": [
+        "varve"
+      ]
+    },
+    "significati": [
+      "Barbiere"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 248,
+    "testo_libro": "varvijr{e} _s.m._ (da _varv{e}_) Barbiere."
+  },
+  {
+    "id": "varvoune",
+    "lemma": "varvoune",
+    "grafia": "varvoun{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _varv{e}_",
+      "da_voci": [
+        "varve"
+      ]
+    },
+    "significati": [
+      "Barba incolta"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 248,
+    "testo_libro": "varvoun{e} _s.m._ (da _varv{e}_) Barba incolta."
+  },
+  {
+    "id": "varvùscene",
+    "lemma": "varvùscene",
+    "grafia": "varvùsc{e}n{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "accr. di _varvoun{e}_",
+      "da_voci": [
+        "varvoune"
+      ]
+    },
+    "significati": [
+      "Barbaccia lunga e incolta"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 248,
+    "testo_libro": "varvùsc{e}n{e} _s.m._ (accr. di _varvoun{e}_) Barbaccia lunga e incolta."
+  },
+  {
+    "id": "vasce",
+    "lemma": "vasce",
+    "grafia": "vasc{e}",
+    "omografo": null,
+    "categoria": "agg. e s.m.",
+    "etimologia": {
+      "testo": "lat. _bassum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Basso",
+      "Pianterreno (a volte un gradino sotto il piano stradale)"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "espressione",
+        "dialetto": "_Au vasc{e} catoin{e}_",
+        "italiano": "prezzo ribassato"
+      },
+      {
+        "tipo": "proverbio",
+        "dialetto": "_L’oum{e} vasc{e} non cresc{e} p{e} la malizzi{e}_",
+        "italiano": null
+      },
+      {
+        "tipo": "proverbio",
+        "dialetto": "_Dij{e} t{e} guard{e} da caduta vasc{e}_",
+        "italiano": null
+      }
+    ],
+    "rimandi": [],
+    "pagina": 248,
+    "testo_libro": "vasc{e} _agg._ e _s.m._ (lat. _bassum_) Basso; Pianterreno (a volte un gradino sotto il piano stradale) || _Au vasc{e} catoin{e}:_ prezzo ribassato || _prov.: L’oum{e} vasc{e} non cresc{e} p{e} la malizzi{e}; Dij{e} t{e} guard{e} da caduta vasc{e}_."
+  },
+  {
+    "id": "vasceledde",
+    "lemma": "vasceledde",
+    "grafia": "vasc{e}ledd{e}",
+    "omografo": null,
+    "categoria": "f.",
+    "etimologia": null,
+    "significati": [],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "femminile",
+        "voce": "vascelidde",
+        "grafia": "vasc{e}lidd{e}"
+      }
+    ],
+    "pagina": 248,
+    "testo_libro": "vasc{e}ledd{e} _f._ di _vasc{e}lidd{e}._"
+  },
+  {
+    "id": "vascelidde",
+    "lemma": "vascelidde",
+    "grafia": "vasc{e}lidd{e}",
+    "omografo": null,
+    "categoria": "agg. e s.m.",
+    "etimologia": {
+      "testo": "dim. di _vasc{e}_",
+      "da_voci": [
+        "vasce"
+      ]
+    },
+    "significati": [
+      "Bassino di statura"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 248,
+    "testo_libro": "vasc{e}lidd{e} _agg._ e _s.m._ (dim. di _vasc{e}_) Bassino di statura."
+  },
+  {
+    "id": "vasceludde",
+    "lemma": "vasceludde",
+    "grafia": "vasc{e}ludd{e}",
+    "omografo": null,
+    "categoria": "agg. e s.m.",
+    "etimologia": null,
+    "significati": [
+      "Basso di statura"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 248,
+    "testo_libro": "vasc{e}ludd{e} _agg._ e _s.m._ Basso di statura."
+  },
+  {
+    "id": "vascezze",
+    "lemma": "vascezze",
+    "grafia": "vascezz{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "da _vasc{e}_",
+      "da_voci": [
+        "vasce"
+      ]
+    },
+    "significati": [
+      "Bassezza"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 248,
+    "testo_libro": "vascezz{e} _s.f._ (da _vasc{e}_) Bassezza."
+  },
+  {
+    "id": "vasciajole",
+    "lemma": "vasciajole",
+    "grafia": "vasciajol{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "da _vasc{e}_",
+      "da_voci": [
+        "vasce"
+      ]
+    },
+    "significati": [
+      "Donna volgare e pettegola, tipica dei “bassi” napoletani"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 248,
+    "testo_libro": "vasciajol{e} _s.f._ (da _vasc{e}_) Donna volgare e pettegola, tipica dei “bassi” napoletani."
+  },
+  {
+    "id": "vasciajule",
+    "lemma": "vasciajule",
+    "grafia": "vasciajul{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": null,
+    "significati": [
+      "Sfossatore che scendeva nelle fosse da grano per caricare i cesti tirati su dai compagni nelle operazioni di svuotamento"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 248,
+    "testo_libro": "vasciajul{e} _s.m._ Sfossatore che scendeva nelle fosse da grano per caricare i cesti tirati su dai compagni nelle operazioni di svuotamento."
+  },
+  {
+    "id": "vascidde",
+    "lemma": "vascidde",
+    "grafia": "vascidd{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _vascellum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Tino o botte per vino"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 248,
+    "testo_libro": "vascidd{e} _s.m._ (lat. _vascellum_) Tino o botte per vino."
+  },
+  {
+    "id": "vasciotte",
+    "lemma": "vasciotte",
+    "grafia": "vasciott{e}",
+    "omografo": null,
+    "categoria": "agg.",
+    "etimologia": {
+      "testo": "da _vasc{e}_",
+      "da_voci": [
+        "vasce"
+      ]
+    },
+    "significati": [
+      "Bassotto, uomo basso e tarchiato"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 249,
+    "testo_libro": "vasciott{e} _agg._ (da _vasc{e}_) Bassotto, uomo basso e tarchiato."
+  },
+  {
+    "id": "vasè",
+    "lemma": "vasè",
+    "grafia": "vasè",
+    "omografo": null,
+    "categoria": "v.",
+    "etimologia": {
+      "testo": "lat. _basiare_",
+      "da_voci": []
+    },
+    "significati": [
+      "Baciare"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 249,
+    "testo_libro": "vasè _v._ (lat. _basiare_) Baciare."
+  },
+  {
+    "id": "vasenecoule",
+    "lemma": "vasenecoule",
+    "grafia": "vas{e}n{e}coul{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "gr. _basilikos_",
+      "da_voci": []
+    },
+    "significati": [
+      "Basilico"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 249,
+    "testo_libro": "vas{e}n{e}coul{e} _s.m._ (gr. _basilikos_) Basilico."
+  },
+  {
+    "id": "vastaise",
+    "lemma": "vastaise",
+    "grafia": "vastais{e}",
+    "omografo": null,
+    "categoria": "f.",
+    "etimologia": null,
+    "significati": [],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "femminile",
+        "voce": "vastoise",
+        "grafia": "vastois{e}"
+      }
+    ],
+    "pagina": 249,
+    "testo_libro": "vastais{e} _f._ di _vastois{e}_."
+  },
+  {
+    "id": "vastarde",
+    "lemma": "vastarde",
+    "grafia": "vastard{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "lat. _bastum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Palo di sostegno del carro"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 249,
+    "testo_libro": "vastard{e} _s.f._ (lat. _bastum_) Palo di sostegno del carro."
+  },
+  {
+    "id": "vastoise",
+    "lemma": "vastoise",
+    "grafia": "vastois{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "gr. _bastasion_",
+      "da_voci": []
+    },
+    "significati": [
+      "Cafone, scostumato",
+      "Facchino"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 249,
+    "testo_libro": "vastois{e} _s.m._ (gr. _bastasion_) Cafone, scostumato; Facchino."
+  },
+  {
+    "id": "vatracchie",
+    "lemma": "vatracchie",
+    "grafia": "vatracchi{e}",
+    "omografo": null,
+    "categoria": "loc.",
+    "etimologia": {
+      "testo": "da _vè t{e} l’acchi{e}_",
+      "da_voci": [
+        "vè te l’acchie"
+      ]
+    },
+    "significati": [
+      "Chissà chi lo sa (letter.: vallo a trovare) (anche: _vattrouv{e}_ e _vet{e}llacchi{e}_)"
+    ],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "variante",
+        "voce": "vattrouve",
+        "grafia": "vattrouv{e}"
+      },
+      {
+        "tipo": "variante",
+        "voce": "vetellacchie",
+        "grafia": "vet{e}llacchi{e}"
+      }
+    ],
+    "pagina": 249,
+    "testo_libro": "vatracchi{e} _loc._ (da _vè t{e} l’acchi{e}_) Chissà chi lo sa (letter.: vallo a trovare) (anche: _vattrouv{e}_ e _vet{e}llacchi{e}_)."
+  },
+  {
+    "id": "vattagghie",
+    "lemma": "vattagghie",
+    "grafia": "vattagghi{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _battuaculum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Batacchio"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 249,
+    "testo_libro": "vattagghi{e} _s.m._ (lat. _battuaculum_) Batacchio."
+  },
+  {
+    "id": "vatte",
+    "lemma": "vatte",
+    "grafia": "vatt{e}",
+    "omografo": null,
+    "categoria": "v.",
+    "etimologia": {
+      "testo": "lat. tardo _battere_",
+      "da_voci": []
+    },
+    "significati": [
+      "Percuotere, battere (anche: _vatt{e}scè_)"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "proverbio",
+        "dialetto": "_Quann{e} sì ’ngùd{e}n{e}, statt{e}; quann{e} sì martidd{e}, vatt{e}_",
+        "italiano": null
+      }
+    ],
+    "rimandi": [
+      {
+        "tipo": "variante",
+        "voce": "vattescè",
+        "grafia": "vatt{e}scè"
+      }
+    ],
+    "pagina": 249,
+    "testo_libro": "vatt{e} _v._ (lat. tardo _battere_) Percuotere, battere (anche: _vatt{e}scè_) || _prov.: Quann{e} sì ’ngùd{e}n{e}, statt{e}; quann{e} sì martidd{e}, vatt{e}_."
+  },
+  {
+    "id": "vatte-sm",
+    "lemma": "’vatte",
+    "grafia": "’vatt{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "fr. _ouate_",
+      "da_voci": []
+    },
+    "significati": [
+      "Ovatta"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 249,
+    "testo_libro": "’vatt{e} _s.m._ (fr. _ouate_) Ovatta."
+  },
+  {
+    "id": "vattelufriche",
+    "lemma": "vattelufriche!",
+    "grafia": "vatt{e}lufrich{e}!",
+    "omografo": null,
+    "categoria": "loc.",
+    "etimologia": {
+      "testo": "letter.: va’ a fregartelo!",
+      "da_voci": []
+    },
+    "significati": [
+      "Via di corsa!, gambe in spalla! (anche: _att{e}lufrìch{e}_)"
+    ],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "variante",
+        "voce": "attelufrìche",
+        "grafia": "att{e}lufrìch{e}"
+      }
+    ],
+    "pagina": 249,
+    "testo_libro": "vatt{e}lufrich{e}! _loc._ (letter.: va’ a fregartelo!) Via di corsa!, gambe in spalla! (anche: _att{e}lufrìch{e}_)."
+  },
+  {
+    "id": "vattescè",
+    "lemma": "vattescè",
+    "grafia": "vatt{e}scè",
+    "omografo": null,
+    "categoria": "v.",
+    "etimologia": {
+      "testo": "var. di _vatt{e}_",
+      "da_voci": []
+    },
+    "significati": [
+      "Percuotere, battere"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 249,
+    "testo_libro": "vatt{e}scè _v._ (var. di _vatt{e}_) Percuotere, battere."
+  },
+  {
+    "id": "vattetraice",
+    "lemma": "vattetraice",
+    "grafia": "vatt{e}traic{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "da _vatt{e}_",
+      "da_voci": [
+        "vatte"
+      ]
+    },
+    "significati": [
+      "Battitrice (donna che batte la bambagia per filarla)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 249,
+    "testo_libro": "vatt{e}traic{e} _s.f._ (da _vatt{e}_) Battitrice (donna che batte la bambagia per filarla)."
+  },
+  {
+    "id": "vattrouve",
+    "lemma": "vattrouve",
+    "grafia": "vattrouv{e}",
+    "omografo": null,
+    "categoria": "loc.",
+    "etimologia": {
+      "testo": "da _vè_+_a_+_truè_",
+      "da_voci": [
+        "vè",
+        "a",
+        "truè"
+      ]
+    },
+    "significati": [
+      "Chissà dov’è (anche: _vet{e}llacchi{e}_ e _vatracchi{e}_)"
+    ],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "variante",
+        "voce": "vetellacchie",
+        "grafia": "vet{e}llacchi{e}"
+      },
+      {
+        "tipo": "variante",
+        "voce": "vatracchie",
+        "grafia": "vatracchi{e}"
+      }
+    ],
+    "pagina": 249,
+    "testo_libro": "vattrouv{e} _loc._ (da _vè_+_a_+_truè_) Chissà dov’è (anche: _vet{e}llacchi{e}_ e _vatracchi{e}_)."
+  },
+  {
+    "id": "vavescè-1",
+    "lemma": "vavescè",
+    "grafia": "vav{e}scè",
+    "omografo": 1,
+    "categoria": "v.",
+    "etimologia": {
+      "testo": "da _vaiv{e}^2_",
+      "da_voci": [
+        "vaive"
+      ]
+    },
+    "significati": [
+      "Sbavare (specie di bambini che mettono i dentini, o di vecchi)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 249,
+    "testo_libro": "vav{e}scè^1 _v._ (da _vaiv{e}^2_) Sbavare (specie di bambini che mettono i dentini, o di vecchi)."
+  },
+  {
+    "id": "vavescè-2",
+    "lemma": "vavescè",
+    "grafia": "vav{e}scè",
+    "omografo": 2,
+    "categoria": "v.",
+    "etimologia": null,
+    "significati": [
+      "Piovigginare appena"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 249,
+    "testo_libro": "vav{e}scè^2 _v._ Piovigginare appena."
+  },
+  {
+    "id": "vavonne",
+    "lemma": "vavonne",
+    "grafia": "vavonn{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": null,
+    "significati": [
+      "Bisnonno"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 249,
+    "testo_libro": "vavonn{e} _s.m._ Bisnonno."
+  },
+  {
+    "id": "vavoune",
+    "lemma": "vavoune",
+    "grafia": "vavoun{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": null,
+    "significati": [
+      "Bisnonno"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "espressione",
+        "dialetto": "_Ai timb{e} d{e} vavoun{e}_",
+        "italiano": "nei tempi antichi"
+      }
+    ],
+    "rimandi": [],
+    "pagina": 249,
+    "testo_libro": "vavoun{e} _s.m._ Bisnonno || _Ai timb{e} d{e} vavoun{e}:_ nei tempi antichi."
+  },
+  {
+    "id": "vavouse",
+    "lemma": "vavouse",
+    "grafia": "vavous{e}",
+    "omografo": null,
+    "categoria": "agg. e s.m.",
+    "etimologia": {
+      "testo": "da _vaiv{e}^2_",
+      "da_voci": [
+        "vaive"
+      ]
+    },
+    "significati": [
+      "Bavoso",
+      "Uomo da poco"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 249,
+    "testo_libro": "vavous{e} _agg._ e _s.m._ (da _vaiv{e}^2_) Bavoso; Uomo da poco."
+  },
+  {
+    "id": "vavugghie",
+    "lemma": "vavugghie",
+    "grafia": "vavugghi{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _vaiv{e}^2_",
+      "da_voci": [
+        "vaive"
+      ]
+    },
+    "significati": [
+      "Bava (anche: _vaiv{e}^2_)"
+    ],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "variante",
+        "voce": "vaive",
+        "grafia": "vaiv{e}^2"
+      }
+    ],
+    "pagina": 249,
+    "testo_libro": "vavugghi{e} _s.m._ (da _vaiv{e}^2_) Bava (anche: _vaiv{e}^2_)."
+  },
+  {
+    "id": "ve",
+    "lemma": "ve",
+    "grafia": "v{e}",
+    "omografo": null,
+    "categoria": "pron. pers.",
+    "etimologia": null,
+    "significati": [
+      "Vi"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 249,
+    "testo_libro": "v{e} _pron. pers._ Vi."
+  },
+  {
+    "id": "vecchie",
+    "lemma": "vecchie",
+    "grafia": "vecchi{e}",
+    "omografo": null,
+    "categoria": "agg. e s.",
+    "etimologia": {
+      "testo": "lat. _veterem_",
+      "da_voci": []
+    },
+    "significati": [
+      "Vecchia/o"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 249,
+    "testo_libro": "vecchi{e} _agg._ e _s._ (lat. _veterem_) Vecchia/o."
+  },
+  {
+    "id": "vecchiezze",
+    "lemma": "vecchiezze",
+    "grafia": "v{e}cchiezz{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "da _vecchi{e}_",
+      "da_voci": [
+        "vecchie"
+      ]
+    },
+    "significati": [
+      "Vecchiaia"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 249,
+    "testo_libro": "v{e}cchiezz{e} _s.f._ (da _vecchi{e}_) Vecchiaia."
+  },
+  {
+    "id": "vecciarije",
+    "lemma": "vecciarije",
+    "grafia": "v{e}cciarij{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "fr. _boucherie_",
+      "da_voci": []
+    },
+    "significati": [
+      "Macelleria (arc.: _bucciarij{e}_)"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "proverbio",
+        "dialetto": "_N{e}sciouna carn{e} rumoin{e} a la v{e}cciarij{e}_",
+        "italiano": null
+      }
+    ],
+    "rimandi": [
+      {
+        "tipo": "forma_arcaica",
+        "voce": "bucciarije",
+        "grafia": "bucciarij{e}"
+      }
+    ],
+    "pagina": 249,
+    "testo_libro": "v{e}cciarij{e} _s.f._ (fr. _boucherie_) Macelleria (arc.: _bucciarij{e}_) || _prov.: N{e}sciouna carn{e} rumoin{e} a la v{e}cciarij{e}_."
+  },
+  {
+    "id": "veccijre",
+    "lemma": "veccijre",
+    "grafia": "v{e}ccijr{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _v{e}cciarij{e}_",
+      "da_voci": [
+        "vecciarije"
+      ]
+    },
+    "significati": [
+      "Macellaio, commerciante di animali"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "proverbio",
+        "dialetto": "_I t{e}rnois{e} ca à dè au mìd{e}ch{e}, daccill{e} au v{e}ccijr{e}_",
+        "italiano": null
+      },
+      {
+        "tipo": "proverbio",
+        "dialetto": "_’U v{e}ccijr{e}, quidd{e} ca t{e}n{e} venn{e}_",
+        "italiano": null
+      }
+    ],
+    "rimandi": [],
+    "pagina": 249,
+    "testo_libro": "v{e}ccijr{e} _s.m._ (da _v{e}cciarij{e}_) Macellaio, commerciante di animali || _prov.: I t{e}rnois{e} ca à dè au mìd{e}ch{e}, daccill{e} au v{e}ccijr{e}; ’U v{e}ccijr{e}, quidd{e} ca t{e}n{e} venn{e}_."
+  },
+  {
+    "id": "veccoune",
+    "lemma": "veccoune",
+    "grafia": "v{e}ccoun{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _vocch{e}_",
+      "da_voci": [
+        "vocche"
+      ]
+    },
+    "significati": [
+      "Boccone"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "espressione",
+        "dialetto": "_’U v{e}ccoun{e} ricch{e}_",
+        "italiano": "il miglior boccone di carne"
+      },
+      {
+        "tipo": "proverbio",
+        "dialetto": "_I làgr{e}m{e} all’ucchi{e} e ’u v{e}ccoun{e} ’mmocch{e}_",
+        "italiano": null
+      }
+    ],
+    "rimandi": [],
+    "pagina": 249,
+    "testo_libro": "v{e}ccoun{e} _s.m._ (da _vocch{e}_) Boccone || _’U v{e}ccoun{e} ricch{e}:_ il miglior boccone di carne || _prov.: I làgr{e}m{e} all’ucchi{e} e ’u v{e}ccoun{e} ’mmocch{e}_."
+  },
+  {
+    "id": "veccoute",
+    "lemma": "veccoute",
+    "grafia": "v{e}ccout{e}",
+    "omografo": null,
+    "categoria": "agg.",
+    "etimologia": {
+      "testo": "da _vocch{e}_",
+      "da_voci": [
+        "vocche"
+      ]
+    },
+    "significati": [
+      "Parolaio (anche: _chiacchiaroun{e}, faff{e}llous{e}_ e _vucch{e}loun{e}_)"
+    ],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "variante",
+        "voce": "chiacchiaroune, faffellouse",
+        "grafia": "chiacchiaroun{e}, faff{e}llous{e}"
+      },
+      {
+        "tipo": "variante",
+        "voce": "vuccheloune",
+        "grafia": "vucch{e}loun{e}"
+      }
+    ],
+    "pagina": 249,
+    "testo_libro": "v{e}ccout{e} _agg._ (da _vocch{e}_) Parolaio (anche: _chiacchiaroun{e}, faff{e}llous{e}_ e _vucch{e}loun{e}_)."
+  },
+  {
+    "id": "vecenze",
+    "lemma": "Vecenze",
+    "grafia": "V{e}cenz{e}",
+    "omografo": null,
+    "categoria": "f.",
+    "etimologia": {
+      "testo": "dim.: _C{e}nzell{e}_",
+      "da_voci": []
+    },
+    "significati": [],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "femminile",
+        "voce": "Vecinze",
+        "grafia": "V{e}cinz{e}"
+      }
+    ],
+    "pagina": 249,
+    "testo_libro": "V{e}cenz{e} _f._ di _V{e}cinz{e}_ (dim.: _C{e}nzell{e}_)."
+  },
+  {
+    "id": "vecinze",
+    "lemma": "Vecinze",
+    "grafia": "V{e}cinz{e}",
+    "omografo": null,
+    "categoria": "n.pr.",
+    "etimologia": {
+      "testo": "lat. _vincentem_",
+      "da_voci": []
+    },
+    "significati": [
+      "Vincenzo (dim.: _Cenzin{e}_)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 249,
+    "testo_libro": "V{e}cinz{e} _n.pr._ (lat. _vincentem_) Vincenzo (dim.: _Cenzin{e}_)."
+  },
+  {
+    "id": "vecioine",
+    "lemma": "vecioine",
+    "grafia": "v{e}cioin{e}",
+    "omografo": null,
+    "categoria": "agg. e s.m.",
+    "etimologia": {
+      "testo": "lat. _vicinum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Vicino, vicino di casa"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "proverbio",
+        "dialetto": "_È megghi{e} nu bun{e} v{e}cioin{e} ca nu parend{e} lundoin{e}_",
+        "italiano": null
+      }
+    ],
+    "rimandi": [],
+    "pagina": 249,
+    "testo_libro": "v{e}cioin{e} _agg._ e _s.m._ (lat. _vicinum_) Vicino, vicino di casa || _prov.: È megghi{e} nu bun{e} v{e}cioin{e} ca nu parend{e} lundoin{e}._"
+  },
+  {
+    "id": "vedaje",
+    "lemma": "vedaje",
+    "grafia": "v{e}daj{e}",
+    "omografo": null,
+    "categoria": "v.",
+    "etimologia": {
+      "testo": "lat. _videre_",
+      "da_voci": []
+    },
+    "significati": [
+      "Vedere, guardare"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "proverbio",
+        "dialetto": "_Moil{e} a quedda terr{e} ca non v{e}d{e} au patroun{e}_",
+        "italiano": null
+      }
+    ],
+    "rimandi": [],
+    "pagina": 249,
+    "testo_libro": "v{e}daj{e} _v._ (lat. _videre_) Vedere, guardare || _prov.: Moil{e} a quedda terr{e} ca non v{e}d{e} au patroun{e}_."
+  },
+  {
+    "id": "vedanne",
+    "lemma": "vedanne",
+    "grafia": "v{e}dann{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "fr. _viande_",
+      "da_voci": []
+    },
+    "significati": [
+      "Vivanda"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 249,
+    "testo_libro": "v{e}dann{e} _s.f._ (fr. _viande_) Vivanda."
+  },
+  {
+    "id": "veddeiche",
+    "lemma": "veddeiche",
+    "grafia": "v{e}dd{e}ich{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _umbilicum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Ombelico"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 249,
+    "testo_libro": "v{e}dd{e}ich{e} _s.m._ (lat. _umbilicum_) Ombelico."
+  },
+  {
+    "id": "vedue",
+    "lemma": "Vedue",
+    "grafia": "Vedu{e}",
+    "omografo": null,
+    "categoria": "n.pr.",
+    "etimologia": null,
+    "significati": [
+      "Vedova (contrada e masseria dell’agro di Cerignola)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 249,
+    "testo_libro": "Vedu{e} _n.pr._ Vedova (contrada e masseria dell’agro di Cerignola)."
+  },
+  {
+    "id": "vedue-sf",
+    "lemma": "vedue",
+    "grafia": "vedu{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "lat. _viduam_",
+      "da_voci": []
+    },
+    "significati": [
+      "Vedova"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 249,
+    "testo_libro": "vedu{e} _s.f._ (lat. _viduam_) Vedova."
+  },
+  {
+    "id": "veduelle",
+    "lemma": "veduelle",
+    "grafia": "v{e}duell{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "dim. di _vedu{e}_",
+      "da_voci": [
+        "vedue"
+      ]
+    },
+    "significati": [
+      "Vedovella; “Vedova allegra”"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 249,
+    "testo_libro": "v{e}duell{e} _s.f._ (dim. di _vedu{e}_) Vedovella; “Vedova allegra”."
+  },
+  {
+    "id": "vedute",
+    "lemma": "vedute",
+    "grafia": "v{e}dut{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "da _v{e}daj{e}_",
+      "da_voci": [
+        "vedaje"
+      ]
+    },
+    "significati": [
+      "Vetrina di negozio con oggetti",
+      "Panorama"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 249,
+    "testo_libro": "v{e}dut{e} _s.f._ (da _v{e}daj{e}_) Vetrina di negozio con oggetti; Panorama."
+  },
+  {
+    "id": "vegghiette",
+    "lemma": "vegghiette",
+    "grafia": "v{e}gghiett{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "fr. _billet_",
+      "da_voci": []
+    },
+    "significati": [
+      "Biglietto"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 249,
+    "testo_libro": "v{e}gghiett{e} _s.m._ (fr. _billet_) Biglietto."
+  },
+  {
+    "id": "veggilie",
+    "lemma": "veggilie",
+    "grafia": "v{e}ggili{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "lat. _vigiliam_",
+      "da_voci": []
+    },
+    "significati": [],
+    "fraseologia": [
+      {
+        "tipo": "proverbio",
+        "dialetto": "_Ogn{e} fest{e} t{e}n{e} la v{e}ggili{e}_",
+        "italiano": null
+      }
+    ],
+    "rimandi": [],
+    "pagina": 249,
+    "testo_libro": "v{e}ggili{e} _s.f._ (lat. _vigiliam_) || _prov.: Ogn{e} fest{e} t{e}n{e} la v{e}ggili{e}_."
+  },
+  {
+    "id": "vegnaredde",
+    "lemma": "vegnaredde",
+    "grafia": "v{e}gnaredd{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "dim. di _vign{e}_",
+      "da_voci": [
+        "vigne"
+      ]
+    },
+    "significati": [
+      "Vignetino"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 249,
+    "testo_libro": "v{e}gnaredd{e} _s.f._ (dim. di _vign{e}_) Vignetino."
+  },
+  {
+    "id": "vegnarole",
+    "lemma": "vegnarole",
+    "grafia": "v{e}gnarol{e}",
+    "omografo": null,
+    "categoria": "f.",
+    "etimologia": null,
+    "significati": [],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "femminile",
+        "voce": "vegnaroule",
+        "grafia": "v{e}gnaroul{e}"
+      }
+    ],
+    "pagina": 249,
+    "testo_libro": "v{e}gnarol{e} _f._ di _v{e}gnaroul{e}_."
+  },
+  {
+    "id": "vegnaroule",
+    "lemma": "vegnaroule",
+    "grafia": "v{e}gnaroul{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _vign{e}_",
+      "da_voci": [
+        "vigne"
+      ]
+    },
+    "significati": [
+      "Vignaiolo"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 249,
+    "testo_libro": "v{e}gnaroul{e} _s.m._ (da _vign{e}_) Vignaiolo."
+  },
+  {
+    "id": "vegnoile",
+    "lemma": "vegnoile",
+    "grafia": "v{e}gnoil{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _vign{e}_",
+      "da_voci": [
+        "vigne"
+      ]
+    },
+    "significati": [
+      "Vignale (casa, una volta tipica dei vigneti, al piano rialzato o al piano terra e primo piano, con lunga scala di accesso esterna)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 249,
+    "testo_libro": "v{e}gnoil{e} _s.m._ (da _vign{e}_) Vignale (casa, una volta tipica dei vigneti, al piano rialzato o al piano terra e primo piano, con lunga scala di accesso esterna)."
+  },
+  {
+    "id": "vegnoune",
+    "lemma": "vegnoune",
+    "grafia": "v{e}gnoun{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _vign{e}_",
+      "da_voci": [
+        "vigne"
+      ]
+    },
+    "significati": [
+      "Succhione, ramo giovane"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 249,
+    "testo_libro": "v{e}gnoun{e} _s.m._ (da _vign{e}_) Succhione, ramo giovane."
+  },
+  {
+    "id": "veite-1",
+    "lemma": "veite",
+    "grafia": "v{e}it{e}",
+    "omografo": 1,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "lat. _vitam_",
+      "da_voci": []
+    },
+    "significati": [
+      "Esistenza"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 249,
+    "testo_libro": "v{e}it{e}^1 _s.f._ (lat. _vitam_) Esistenza."
+  },
+  {
+    "id": "veite-2",
+    "lemma": "veite",
+    "grafia": "v{e}it{e}",
+    "omografo": 2,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "lat. _vitem_",
+      "da_voci": []
+    },
+    "significati": [
+      "Vite (articolo di ferramenta)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 249,
+    "testo_libro": "v{e}it{e}^2 _s.f._ (lat. _vitem_) Vite (articolo di ferramenta)."
+  },
+  {
+    "id": "velacchioune",
+    "lemma": "velacchioune",
+    "grafia": "v{e}lacchioun{e}",
+    "omografo": null,
+    "categoria": "agg. e s.m.",
+    "etimologia": {
+      "testo": "lat. _vilem_",
+      "da_voci": []
+    },
+    "significati": [
+      "Vile, vigliacco"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 249,
+    "testo_libro": "v{e}lacchioun{e} _agg._ e _s.m._ (lat. _vilem_) Vile, vigliacco."
+  },
+  {
+    "id": "velanze",
+    "lemma": "velanze",
+    "grafia": "v{e}lanz{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "sp. _balanza_",
+      "da_voci": []
+    },
+    "significati": [
+      "Bilancia"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "espressione",
+        "dialetto": "_La v{e}lanz{e} d{e} sand{e} M{e}coil{e}_",
+        "italiano": "piena giustizia"
+      }
+    ],
+    "rimandi": [],
+    "pagina": 249,
+    "testo_libro": "v{e}lanz{e} _s.f._ (sp. _balanza_) Bilancia || _La v{e}lanz{e} d{e} sand{e} M{e}coil{e}:_ piena giustizia."
+  },
+  {
+    "id": "velanzedde",
+    "lemma": "velanzedde",
+    "grafia": "v{e}lanzedd{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "dim. di _v{e}lanz{e}_",
+      "da_voci": [
+        "velanze"
+      ]
+    },
+    "significati": [
+      "Bilancina"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 249,
+    "testo_libro": "v{e}lanzedd{e} _s.f._ (dim. di _v{e}lanz{e}_) Bilancina."
+  },
+  {
+    "id": "velanzoine",
+    "lemma": "velanzoine",
+    "grafia": "v{e}lanzoin{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _v{e}lanz{e}_",
+      "da_voci": [
+        "velanze"
+      ]
+    },
+    "significati": [
+      "Bilancino del carro",
+      "Secondo o terzo cavallo da tiro affiancato al cavallo centrale"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 249,
+    "testo_libro": "v{e}lanzoin{e} _s.m._ (da _v{e}lanz{e}_) Bilancino del carro; Secondo o terzo cavallo da tiro affiancato al cavallo centrale."
+  },
+  {
+    "id": "velanzoule",
+    "lemma": "velanzoule",
+    "grafia": "v{e}lanzoul{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "var. di _v{e}lanzoin{e}_",
+      "da_voci": []
+    },
+    "significati": [
+      "Bilancino"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 249,
+    "testo_libro": "v{e}lanzoul{e} _s.m._ (var. di _v{e}lanzoin{e}_) Bilancino."
+  },
+  {
+    "id": "velarde",
+    "lemma": "Velarde",
+    "grafia": "V{e}lard{e}",
+    "omografo": null,
+    "categoria": "n.pr.",
+    "etimologia": {
+      "testo": "germ. _herin hard_",
+      "da_voci": []
+    },
+    "significati": [
+      "Berardo, Bernardo (dim.: _V{e}lardoin{e}_)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 249,
+    "testo_libro": "V{e}lard{e} _n.pr._ (germ. _herin hard_) Berardo, Bernardo (dim.: _V{e}lardoin{e}_)."
+  },
+  {
+    "id": "velette",
+    "lemma": "velette",
+    "grafia": "v{e}lett{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "dim. di _voil{e}_",
+      "da_voci": [
+        "voile"
+      ]
+    },
+    "significati": [
+      "Veletta che, scendendo dal cappello, copre a metà o per intero il volto della donna"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 250,
+    "testo_libro": "v{e}lett{e} _s.f._ (dim. di _voil{e}_) Veletta che, scendendo dal cappello, copre a metà o per intero il volto della donna."
+  },
+  {
+    "id": "velloute",
+    "lemma": "velloute",
+    "grafia": "v{e}llout{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _villutum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Velluto"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 250,
+    "testo_libro": "v{e}llout{e} _s.m._ (lat. _villutum_) Velluto."
+  },
+  {
+    "id": "velpoune",
+    "lemma": "velpoune",
+    "grafia": "v{e}lpoun{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "accr. di _volp{e}_",
+      "da_voci": [
+        "volpe"
+      ]
+    },
+    "significati": [
+      "Furbacchione, volpone"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 250,
+    "testo_libro": "v{e}lpoun{e} _s.m._ (accr. di _volp{e}_) Furbacchione, volpone."
+  },
+  {
+    "id": "velurre",
+    "lemma": "velurre",
+    "grafia": "velurr{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "fr. _velours_",
+      "da_voci": []
+    },
+    "significati": [
+      "Stoffa di lana pelosa e morbida simile al velluto"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 250,
+    "testo_libro": "velurr{e} _s.m._ (fr. _velours_) Stoffa di lana pelosa e morbida simile al velluto."
+  },
+  {
+    "id": "venardije",
+    "lemma": "venardije",
+    "grafia": "v{e}nardij{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _Veneris diem_",
+      "da_voci": []
+    },
+    "significati": [
+      "Venerdì"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 250,
+    "testo_libro": "v{e}nardij{e} _s.m._ (lat. _Veneris diem_) Venerdì."
+  },
+  {
+    "id": "venazze",
+    "lemma": "venazze",
+    "grafia": "v{e}nazz{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _voin{e}_",
+      "da_voci": [
+        "voine"
+      ]
+    },
+    "significati": [
+      "Vinaccia"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 250,
+    "testo_libro": "v{e}nazz{e} _s.m._ (da _voin{e}_) Vinaccia."
+  },
+  {
+    "id": "vendagghie",
+    "lemma": "vendagghie",
+    "grafia": "v{e}ndagghi{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "fr. _eventail_",
+      "da_voci": []
+    },
+    "significati": [
+      "Ventaglio"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 250,
+    "testo_libro": "v{e}ndagghi{e} _s.m._ (fr. _eventail_) Ventaglio."
+  },
+  {
+    "id": "vendagliette",
+    "lemma": "vendagliette",
+    "grafia": "v{e}ndagliett{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _v{e}ndagghi{e}_",
+      "da_voci": [
+        "vendagghie"
+      ]
+    },
+    "significati": [
+      "Schiaffetto col dorso della mano, lieve manrovescio"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 250,
+    "testo_libro": "v{e}ndagliett{e} _s.m._ (da _v{e}ndagghi{e}_) Schiaffetto col dorso della mano, lieve manrovescio."
+  },
+  {
+    "id": "vendarole",
+    "lemma": "vendarole",
+    "grafia": "v{e}ndarol{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "da _vind{e}_",
+      "da_voci": [
+        "vinde"
+      ]
+    },
+    "significati": [
+      "Ventola di cartone a bandiera"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 250,
+    "testo_libro": "v{e}ndarol{e} _s.f._ (da _vind{e}_) Ventola di cartone a bandiera."
+  },
+  {
+    "id": "vendecidde",
+    "lemma": "vendecidde",
+    "grafia": "v{e}nd{e}cidd{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _vind{e}_",
+      "da_voci": [
+        "vinde"
+      ]
+    },
+    "significati": [
+      "Brezza, venticello"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 250,
+    "testo_libro": "v{e}nd{e}cidd{e} _s.m._ (da _vind{e}_) Brezza, venticello."
+  },
+  {
+    "id": "vendelatorie",
+    "lemma": "vendelatorie",
+    "grafia": "v{e}nd{e}latori{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "da _vind{e}_",
+      "da_voci": [
+        "vinde"
+      ]
+    },
+    "significati": [
+      "Vento impetuoso"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 250,
+    "testo_libro": "v{e}nd{e}latori{e} _s.f._ (da _vind{e}_) Vento impetuoso."
+  },
+  {
+    "id": "vendelescè",
+    "lemma": "vendelescè",
+    "grafia": "v{e}nd{e}l{e}scè",
+    "omografo": null,
+    "categoria": "v.",
+    "etimologia": {
+      "testo": "da _vind{e}_",
+      "da_voci": [
+        "vinde"
+      ]
+    },
+    "significati": [
+      "Ventilare il grano"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 250,
+    "testo_libro": "v{e}nd{e}l{e}scè _v._ (da _vind{e}_) Ventilare il grano."
+  },
+  {
+    "id": "vendre",
+    "lemma": "vendre",
+    "grafia": "vendr{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "lat. _ventrem_",
+      "da_voci": []
+    },
+    "significati": [
+      "Pancia, ventre"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 250,
+    "testo_libro": "vendr{e} _s.f._ (lat. _ventrem_) Pancia, ventre."
+  },
+  {
+    "id": "vendrecute",
+    "lemma": "vendrecute",
+    "grafia": "v{e}ndr{e}cut{e}",
+    "omografo": null,
+    "categoria": "agg.",
+    "etimologia": {
+      "testo": "da _vendr{e}_",
+      "da_voci": [
+        "vendre"
+      ]
+    },
+    "significati": [
+      "Panciuta per le reiterate gravidanze"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 250,
+    "testo_libro": "v{e}ndr{e}cut{e} _agg._ (da _vendr{e}_) Panciuta per le reiterate gravidanze."
+  },
+  {
+    "id": "vendreske",
+    "lemma": "vendreske",
+    "grafia": "v{e}ndresk{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "da _vendr{e}_",
+      "da_voci": [
+        "vendre"
+      ]
+    },
+    "significati": [
+      "Pancetta di maiale"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 250,
+    "testo_libro": "v{e}ndresk{e} _s.f._ (da _vendr{e}_) Pancetta di maiale."
+  },
+  {
+    "id": "vendure",
+    "lemma": "vendure",
+    "grafia": "v{e}ndur{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "lat. _venturam_",
+      "da_voci": []
+    },
+    "significati": [
+      "Sorte, ventura"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "espressione",
+        "dialetto": "_Adduv{e}nè la v{e}ndur{e}_",
+        "italiano": "predire la sorte"
+      }
+    ],
+    "rimandi": [],
+    "pagina": 250,
+    "testo_libro": "v{e}ndur{e} _s.f._ (lat. _venturam_) Sorte, ventura || _Adduv{e}nè la v{e}ndur{e}:_ predire la sorte."
+  },
+  {
+    "id": "venegnè",
+    "lemma": "venegnè",
+    "grafia": "v{e}n{e}gnè",
+    "omografo": null,
+    "categoria": "v.",
+    "etimologia": {
+      "testo": "lat. _vindemiare_",
+      "da_voci": []
+    },
+    "significati": [
+      "Vendemmiare (anche: _v{e}n{e}gghiè_)"
+    ],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "variante",
+        "voce": "venegghiè",
+        "grafia": "v{e}n{e}gghiè"
+      }
+    ],
+    "pagina": 250,
+    "testo_libro": "v{e}n{e}gnè _v._ (lat. _vindemiare_) Vendemmiare (anche: _v{e}n{e}gghiè_)."
+  },
+  {
+    "id": "venenne-ca",
+    "lemma": "venenne ca",
+    "grafia": "v{e}nenn{e} ca",
+    "omografo": null,
+    "categoria": "loc.",
+    "etimologia": null,
+    "significati": [
+      "Ammesso che"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 250,
+    "testo_libro": "v{e}nenn{e} ca _loc._ Ammesso che."
+  },
+  {
+    "id": "veneranne",
+    "lemma": "Veneranne",
+    "grafia": "V{e}n{e}rann{e}",
+    "omografo": null,
+    "categoria": "n.pr.",
+    "etimologia": {
+      "testo": "lat. _venerandam_",
+      "da_voci": []
+    },
+    "significati": [
+      "Veneranda"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 250,
+    "testo_libro": "V{e}n{e}rann{e} _n.pr._ (lat. _venerandam_) Veneranda."
+  },
+  {
+    "id": "venge",
+    "lemma": "venge",
+    "grafia": "veng{e}",
+    "omografo": null,
+    "categoria": "v.",
+    "etimologia": {
+      "testo": "lat. _vincere_",
+      "da_voci": []
+    },
+    "significati": [
+      "Vincere"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "proverbio",
+        "dialetto": "_Chi lìt{e}gh{e}, veng{e}_",
+        "italiano": null
+      },
+      {
+        "tipo": "proverbio",
+        "dialetto": "_Chi pr{e}im{e} veng{e}, ’u cul{e} s{e} teng{e}_",
+        "italiano": null
+      }
+    ],
+    "rimandi": [],
+    "pagina": 250,
+    "testo_libro": "veng{e} _v._ (lat. _vincere_) Vincere || _prov.: Chi lìt{e}gh{e}, veng{e}; Chi pr{e}im{e} veng{e}, ’u cul{e} s{e} teng{e}_."
+  },
+  {
+    "id": "vengioute",
+    "lemma": "vengioute",
+    "grafia": "v{e}ngiout{e}",
+    "omografo": null,
+    "categoria": "agg.",
+    "etimologia": {
+      "testo": "da _veng{e}_",
+      "da_voci": [
+        "venge"
+      ]
+    },
+    "significati": [
+      "Vinto"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "proverbio",
+        "dialetto": "_Avvucoit{e} giòv{e}n{e}, causa v{e}ngiout{e}_",
+        "italiano": null
+      }
+    ],
+    "rimandi": [],
+    "pagina": 250,
+    "testo_libro": "v{e}ngiout{e} _agg._ (da _veng{e}_) Vinto || _prov.: Avvucoit{e} giòv{e}n{e}, causa v{e}ngiout{e}_."
+  },
+  {
+    "id": "venije-ersinne",
+    "lemma": "venije/-ersinne",
+    "grafia": "v{e}nij{e}/-{e}rsinn{e}",
+    "omografo": null,
+    "categoria": "v.",
+    "etimologia": {
+      "testo": "lat. _venire_",
+      "da_voci": []
+    },
+    "significati": [
+      "Venire, giungere, arrivare"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "proverbio",
+        "dialetto": "_O vin{e}, o vè, o vengh{e}, t’i doich{e} quann{e} i tengh{e}_",
+        "italiano": null
+      }
+    ],
+    "rimandi": [],
+    "pagina": 250,
+    "testo_libro": "v{e}nij{e}/-{e}rsinn{e} _v._ (lat. _venire_) Venire, giungere, arrivare || _prov.: O vin{e}, o vè, o vengh{e}, t’i doich{e} quann{e} i tengh{e}._"
+  },
+  {
+    "id": "venne",
+    "lemma": "venne",
+    "grafia": "venn{e}",
+    "omografo": null,
+    "categoria": "v.",
+    "etimologia": {
+      "testo": "lat. _vendere_",
+      "da_voci": []
+    },
+    "significati": [
+      "Vendere"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "proverbio",
+        "dialetto": "_’U voin{e} bun{e} s{e} venn{e} senza bandijr{e}_",
+        "italiano": null
+      }
+    ],
+    "rimandi": [],
+    "pagina": 250,
+    "testo_libro": "venn{e} _v._ (lat. _vendere_) Vendere || _prov.: ’U voin{e} bun{e} s{e} venn{e} senza bandijr{e}_."
+  },
+  {
+    "id": "vennegne",
+    "lemma": "vennegne",
+    "grafia": "v{e}nnegn{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "lat. _vindemiam_",
+      "da_voci": []
+    },
+    "significati": [
+      "Vendemmia"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 250,
+    "testo_libro": "v{e}nnegn{e} _s.f._ (lat. _vindemiam_) Vendemmia."
+  },
+  {
+    "id": "vennetraice",
+    "lemma": "vennetraice",
+    "grafia": "v{e}nn{e}traic{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "da _venn{e}_",
+      "da_voci": [
+        "venne"
+      ]
+    },
+    "significati": [
+      "Venditrice di roba usata, rigattiera"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 250,
+    "testo_libro": "v{e}nn{e}traic{e} _s.f._ (da _venn{e}_) Venditrice di roba usata, rigattiera."
+  },
+  {
+    "id": "vennoute",
+    "lemma": "vennoute",
+    "grafia": "v{e}nnout{e}",
+    "omografo": null,
+    "categoria": "agg.",
+    "etimologia": {
+      "testo": "da _venn{e}_",
+      "da_voci": [
+        "venne"
+      ]
+    },
+    "significati": [
+      "Venduto"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "proverbio",
+        "dialetto": "_V{e}nnout{e}, f{e}rnout{e}_",
+        "italiano": null
+      }
+    ],
+    "rimandi": [],
+    "pagina": 250,
+    "testo_libro": "v{e}nnout{e} _agg._ (da _venn{e}_) Venduto || _prov.: V{e}nnout{e}, f{e}rnout{e}_."
+  },
+  {
+    "id": "venute",
+    "lemma": "venute",
+    "grafia": "v{e}nut{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "da _v{e}nij{e}_",
+      "da_voci": [
+        "venije"
+      ]
+    },
+    "significati": [
+      "Venuta, arrivo"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 250,
+    "testo_libro": "v{e}nut{e} _s.f._ (da _v{e}nij{e}_) Venuta, arrivo."
+  },
+  {
+    "id": "vèppete",
+    "lemma": "vèppete",
+    "grafia": "vèpp{e}t{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "da _vìpp{e}t{e}, p.p._ di _vaiv{e}_",
+      "da_voci": [
+        "vìppete, p.p",
+        "vaive"
+      ]
+    },
+    "significati": [
+      "Bevuta"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 250,
+    "testo_libro": "vèpp{e}t{e} _s.f._ (da _vìpp{e}t{e}, p.p._ di _vaiv{e}_) Bevuta."
+  },
+  {
+    "id": "vergione",
+    "lemma": "vergione",
+    "grafia": "v{e}rgion{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "nap. _riggiola_",
+      "da_voci": []
+    },
+    "significati": [
+      "Mattone per pavimenti di ottima fattura, di terracotta invetriata e lucida, ricco di disegni e colori"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 250,
+    "testo_libro": "v{e}rgion{e} _s.m._ (nap. _riggiola_) Mattone per pavimenti di ottima fattura, di terracotta invetriata e lucida, ricco di disegni e colori."
+  },
+  {
+    "id": "vèrgule",
+    "lemma": "vèrgule",
+    "grafia": "vèrgul{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "lat. _virgam_",
+      "da_voci": []
+    },
+    "significati": [
+      "Bacchio, bastone per battere gli alberi e far cadere i frutti"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 250,
+    "testo_libro": "vèrgul{e} _s.f._ (lat. _virgam_) Bacchio, bastone per battere gli alberi e far cadere i frutti."
+  },
+  {
+    "id": "vermenaite",
+    "lemma": "vermenaite",
+    "grafia": "v{e}rm{e}nait{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "da _verm{e}_",
+      "da_voci": [
+        "verme"
+      ]
+    },
+    "significati": [
+      "Paura che produce verminosi",
+      "Ammasso di vermetti"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 250,
+    "testo_libro": "v{e}rm{e}nait{e} _s.f._ (da _verm{e}_) Paura che produce verminosi; Ammasso di vermetti."
+  },
+  {
+    "id": "vermenose-1",
+    "lemma": "vermenose",
+    "grafia": "v{e}rm{e}nos{e}",
+    "omografo": 1,
+    "categoria": "f.",
+    "etimologia": null,
+    "significati": [],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "femminile",
+        "voce": "vermenouse",
+        "grafia": "v{e}rm{e}nous{e}"
+      }
+    ],
+    "pagina": 250,
+    "testo_libro": "v{e}rm{e}nos{e}^1 _f._ di _v{e}rm{e}nous{e}_."
+  },
+  {
+    "id": "vermenose-2",
+    "lemma": "vermenose",
+    "grafia": "v{e}rm{e}nos{e}",
+    "omografo": 2,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "da _verm{e}_",
+      "da_voci": [
+        "verme"
+      ]
+    },
+    "significati": [
+      "Piaga infetta, verminosi"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 250,
+    "testo_libro": "v{e}rm{e}nos{e}^2 _s.f._ (da _verm{e}_) Piaga infetta, verminosi."
+  },
+  {
+    "id": "vermenouse",
+    "lemma": "vermenouse",
+    "grafia": "v{e}rm{e}nous{e}",
+    "omografo": null,
+    "categoria": "agg.",
+    "etimologia": {
+      "testo": "da _verm{e}_",
+      "da_voci": [
+        "verme"
+      ]
+    },
+    "significati": [
+      "Verminotico, affetto da verminosi"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 250,
+    "testo_libro": "v{e}rm{e}nous{e} _agg._ (da _verm{e}_) Verminotico, affetto da verminosi."
+  },
+  {
+    "id": "vernaice",
+    "lemma": "vernaice",
+    "grafia": "v{e}rnaic{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "lat. _veronicem_",
+      "da_voci": []
+    },
+    "significati": [
+      "Vernice",
+      "Pelle o similpelle per scarpe da morto e scarpe e borsette da donna"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 250,
+    "testo_libro": "v{e}rnaic{e} _s.f._ (lat. _veronicem_) Vernice; Pelle o similpelle per scarpe da morto e scarpe e borsette da donna."
+  },
+  {
+    "id": "vernaite",
+    "lemma": "vernaite",
+    "grafia": "v{e}rnait{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "lat. med. _hibernatum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Invernata, durata dell’inverno"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 250,
+    "testo_libro": "v{e}rnait{e} _s.f._ (lat. med. _hibernatum_) Invernata, durata dell’inverno."
+  },
+  {
+    "id": "vernecè",
+    "lemma": "vernecè",
+    "grafia": "v{e}rn{e}cè",
+    "omografo": null,
+    "categoria": "v.",
+    "etimologia": {
+      "testo": "da _v{e}rnaic{e}_",
+      "da_voci": [
+        "vernaice"
+      ]
+    },
+    "significati": [
+      "Verniciare"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 250,
+    "testo_libro": "v{e}rn{e}cè _v._ (da _v{e}rnaic{e}_) Verniciare."
+  },
+  {
+    "id": "vernecioite",
+    "lemma": "vernecioite",
+    "grafia": "v{e}rn{e}cioit{e}",
+    "omografo": null,
+    "categoria": "agg.",
+    "etimologia": {
+      "testo": "da _v{e}rn{e}cè_",
+      "da_voci": [
+        "vernecè"
+      ]
+    },
+    "significati": [
+      "Verniciato"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 250,
+    "testo_libro": "v{e}rn{e}cioit{e} _agg._ (da _v{e}rn{e}cè_) Verniciato."
+  },
+  {
+    "id": "vernoine",
+    "lemma": "vernoine",
+    "grafia": "v{e}rnoin{e}",
+    "omografo": null,
+    "categoria": "agg.",
+    "etimologia": {
+      "testo": "da _virn{e}_",
+      "da_voci": [
+        "virne"
+      ]
+    },
+    "significati": [
+      "Invernale (specie detto di frutti)"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "espressione",
+        "dialetto": "_M{e}loun{e} v{e}rnoin{e}_",
+        "italiano": "melone invernale"
+      }
+    ],
+    "rimandi": [],
+    "pagina": 250,
+    "testo_libro": "v{e}rnoin{e} _agg._ (da _virn{e}_) Invernale (specie detto di frutti) || _M{e}loun{e} v{e}rnoin{e}:_ melone invernale."
+  },
+  {
+    "id": "veròneche",
+    "lemma": "Veròneche",
+    "grafia": "V{e}ròn{e}ch{e}",
+    "omografo": null,
+    "categoria": "n.pr.",
+    "etimologia": null,
+    "significati": [
+      "Veronica"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 250,
+    "testo_libro": "V{e}ròn{e}ch{e} _n.pr._ Veronica."
+  },
+  {
+    "id": "veròneche-sf",
+    "lemma": "veròneche",
+    "grafia": "v{e}ròn{e}ch{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": null,
+    "significati": [
+      "Stoffa assai sottile"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 250,
+    "testo_libro": "v{e}ròn{e}ch{e} _s.f._ Stoffa assai sottile."
+  },
+  {
+    "id": "verre",
+    "lemma": "verre",
+    "grafia": "verr{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _verrem_",
+      "da_voci": []
+    },
+    "significati": [
+      "Maiale da monta"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 250,
+    "testo_libro": "verr{e} _s.m._ (lat. _verrem_) Maiale da monta."
+  },
+  {
+    "id": "verricchie",
+    "lemma": "verricchie",
+    "grafia": "v{e}rricchi{e}",
+    "omografo": null,
+    "categoria": "s.m. arc.",
+    "etimologia": {
+      "testo": "lat. _veruinam_",
+      "da_voci": []
+    },
+    "significati": [
+      "Proposito di divertimento con banchetto"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 250,
+    "testo_libro": "v{e}rricchi{e} _s.m. arc._ (lat. _veruinam_) Proposito di divertimento con banchetto."
+  },
+  {
+    "id": "verròchele",
+    "lemma": "verròchele",
+    "grafia": "v{e}rròch{e}l{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "gr. _broukos_",
+      "da_voci": []
+    },
+    "significati": [
+      "Cavalletta, locusta (anche: _vrouch{e}_)"
+    ],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "variante",
+        "voce": "vrouche",
+        "grafia": "vrouch{e}"
+      }
+    ],
+    "pagina": 250,
+    "testo_libro": "v{e}rròch{e}l{e} _s.m._ (gr. _broukos_) Cavalletta, locusta (anche: _vrouch{e}_)."
+  },
+  {
+    "id": "verroune",
+    "lemma": "verroune",
+    "grafia": "v{e}rroun{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "prob. alter. di _vr{e}v{e}doun{e}_",
+      "da_voci": []
+    },
+    "significati": [
+      "Brivido"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 250,
+    "testo_libro": "v{e}rroun{e} _s.m._ (prob. alter. di _vr{e}v{e}doun{e}_) Brivido."
+  },
+  {
+    "id": "verroute",
+    "lemma": "verroute",
+    "grafia": "v{e}rrout{e}",
+    "omografo": null,
+    "categoria": "agg.",
+    "etimologia": {
+      "testo": "da _verr{e}_",
+      "da_voci": [
+        "verre"
+      ]
+    },
+    "significati": [
+      "Irritato, eccitato, arrabbiato, pronto al litigio"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 250,
+    "testo_libro": "v{e}rrout{e} _agg._ (da _verr{e}_) Irritato, eccitato, arrabbiato, pronto al litigio."
+  },
+  {
+    "id": "verrùchele",
+    "lemma": "verrùchele",
+    "grafia": "v{e}rrùch{e}l{e}",
+    "omografo": null,
+    "categoria": "pl.",
+    "etimologia": null,
+    "significati": [],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "plurale",
+        "voce": "verròchele",
+        "grafia": "v{e}rròch{e}l{e}"
+      }
+    ],
+    "pagina": 250,
+    "testo_libro": "v{e}rrùch{e}l{e} _pl._ di _v{e}rròch{e}l{e}_."
+  },
+  {
+    "id": "versure",
+    "lemma": "versure",
+    "grafia": "v{e}rsur{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "lat. _versuram_",
+      "da_voci": []
+    },
+    "significati": [
+      "Versura, superficie agraria pari a 12.345 mq (vezz.: _v{e}rsuredd{e}_)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 250,
+    "testo_libro": "v{e}rsur{e} _s.f._ (lat. _versuram_) Versura, superficie agraria pari a 12.345 mq (vezz.: _v{e}rsuredd{e}_)."
+  },
+  {
+    "id": "verze",
+    "lemma": "verze",
+    "grafia": "verz{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _virdiam_",
+      "da_voci": []
+    },
+    "significati": [
+      "Cavolo"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 250,
+    "testo_libro": "verz{e} _s.m._ (lat. _virdiam_) Cavolo."
+  },
+  {
+    "id": "verzellose",
+    "lemma": "verzellose",
+    "grafia": "v{e}rz{e}llos{e}",
+    "omografo": null,
+    "categoria": "f.",
+    "etimologia": null,
+    "significati": [],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "femminile",
+        "voce": "verzellouse",
+        "grafia": "v{e}rz{e}llous{e}"
+      }
+    ],
+    "pagina": 250,
+    "testo_libro": "v{e}rz{e}llos{e} _f._ di _v{e}rz{e}llous{e}_."
+  },
+  {
+    "id": "verzellouse",
+    "lemma": "verzellouse",
+    "grafia": "v{e}rz{e}llous{e}",
+    "omografo": null,
+    "categoria": "agg.",
+    "etimologia": {
+      "testo": "da _v{e}rzill{e}_",
+      "da_voci": [
+        "verzille"
+      ]
+    },
+    "significati": [
+      "Allegro, festoso come un fringuello"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 250,
+    "testo_libro": "v{e}rz{e}llous{e} _agg._ (da _v{e}rzill{e}_) Allegro, festoso come un fringuello."
+  },
+  {
+    "id": "verzille",
+    "lemma": "verzille",
+    "grafia": "v{e}rzill{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _v{e}rzour{e}_",
+      "da_voci": [
+        "verzoure"
+      ]
+    },
+    "significati": [
+      "Fringuello (anche: _fr{e}ngidd{e}_)"
+    ],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "variante",
+        "voce": "frengidde",
+        "grafia": "fr{e}ngidd{e}"
+      }
+    ],
+    "pagina": 250,
+    "testo_libro": "v{e}rzill{e} _s.m._ (da _v{e}rzour{e}_) Fringuello (anche: _fr{e}ngidd{e}_)."
+  },
+  {
+    "id": "verzure",
+    "lemma": "verzure",
+    "grafia": "v{e}rzur{e}",
+    "omografo": null,
+    "categoria": "s.f. pl.",
+    "etimologia": {
+      "testo": "lat. _viridem_",
+      "da_voci": []
+    },
+    "significati": [
+      "Piante verdi"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 250,
+    "testo_libro": "v{e}rzur{e} _s.f. pl._ (lat. _viridem_) Piante verdi."
+  },
+  {
+    "id": "vesazze",
+    "lemma": "vesazze",
+    "grafia": "v{e}sazz{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "lat. _bisaccium_",
+      "da_voci": []
+    },
+    "significati": [
+      "Bisaccia, grossa borsa a due tasche che si porta su animali da soma o a spalla"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "espressione",
+        "dialetto": "_V{e}sazz{e} paijs{e}_",
+        "italiano": "andar via (letter.: prendere la bisaccia e lasciare il paese)"
+      }
+    ],
+    "rimandi": [],
+    "pagina": 250,
+    "testo_libro": "v{e}sazz{e} _s.f._ (lat. _bisaccium_) Bisaccia, grossa borsa a due tasche che si porta su animali da soma o a spalla || _V{e}sazz{e} paijs{e}:_ andar via (letter.: prendere la bisaccia e lasciare il paese)."
+  },
+  {
+    "id": "vescegghie",
+    "lemma": "Vescegghie",
+    "grafia": "V{e}scegghi{e}",
+    "omografo": null,
+    "categoria": "n.pr.",
+    "etimologia": null,
+    "significati": [
+      "Bisceglie"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "proverbio",
+        "dialetto": "_Rumanij{e} cume la z{e}it{e} d{e} V{e}scegghi{e}_",
+        "italiano": null
+      }
+    ],
+    "rimandi": [],
+    "pagina": 250,
+    "testo_libro": "V{e}scegghi{e} _n.pr._ Bisceglie || _prov.: Rumanij{e} cume la z{e}it{e} d{e} V{e}scegghi{e}_."
+  },
+  {
+    "id": "vescegghioise",
+    "lemma": "vescegghioise",
+    "grafia": "v{e}sc{e}gghiois{e}",
+    "omografo": null,
+    "categoria": "agg. e s.m.",
+    "etimologia": null,
+    "significati": [
+      "Biscegliese"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 251,
+    "testo_libro": "v{e}sc{e}gghiois{e} _agg._ e _s.m._ Biscegliese."
+  },
+  {
+    "id": "vessecande",
+    "lemma": "vessecande",
+    "grafia": "v{e}ss{e}cand{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "da _v{e}sseich{e}_",
+      "da_voci": [
+        "vesseiche"
+      ]
+    },
+    "significati": [
+      "Impacco di garza, medicamento empirico che, applicato bollente sulla pelle, provoca vescichette"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 251,
+    "testo_libro": "v{e}ss{e}cand{e} _s.f._ (da _v{e}sseich{e}_) Impacco di garza, medicamento empirico che, applicato bollente sulla pelle, provoca vescichette."
+  },
+  {
+    "id": "vessecoune",
+    "lemma": "vessecoune",
+    "grafia": "v{e}ss{e}coun{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _v{e}ss{e}ich{e}_",
+      "da_voci": [
+        "vesseiche"
+      ]
+    },
+    "significati": [
+      "Uomo grosso e panciuto, e perciò lento nei movimenti"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 251,
+    "testo_libro": "v{e}ss{e}coun{e} _s.m._ (da _v{e}ss{e}ich{e}_) Uomo grosso e panciuto, e perciò lento nei movimenti."
+  },
+  {
+    "id": "vesseiche",
+    "lemma": "vesseiche",
+    "grafia": "v{e}ss{e}ich{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "lat. _vesicam_",
+      "da_voci": []
+    },
+    "significati": [
+      "Vescica"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 251,
+    "testo_libro": "v{e}ss{e}ich{e} _s.f._ (lat. _vesicam_) Vescica."
+  },
+  {
+    "id": "veste-da-prèvete",
+    "lemma": "veste da prèvete",
+    "grafia": "vest{e} da prèv{e}t{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": null,
+    "significati": [
+      "Abito talare"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 251,
+    "testo_libro": "vest{e} da prèv{e}t{e} _s.f._ Abito talare."
+  },
+  {
+    "id": "veste-1",
+    "lemma": "veste",
+    "grafia": "vest{e}",
+    "omografo": 1,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "lat. _vestem_",
+      "da_voci": []
+    },
+    "significati": [
+      "Vestito, abito da donna"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "espressione",
+        "dialetto": "_Mett{e} la vest{e}_",
+        "italiano": "detto di uomo che rinunzia in casa al suo ruolo"
+      }
+    ],
+    "rimandi": [],
+    "pagina": 251,
+    "testo_libro": "vest{e}^1 _s.f._ (lat. _vestem_) Vestito, abito da donna || _Mett{e} la vest{e}:_ detto di uomo che rinunzia in casa al suo ruolo."
+  },
+  {
+    "id": "veste-2",
+    "lemma": "veste",
+    "grafia": "vest{e}",
+    "omografo": 2,
+    "categoria": "v.",
+    "etimologia": {
+      "testo": "lat. _vestire_",
+      "da_voci": []
+    },
+    "significati": [
+      "Vestire, indossare"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 251,
+    "testo_libro": "vest{e}^2 _v._ (lat. _vestire_) Vestire, indossare."
+  },
+  {
+    "id": "vestecedde",
+    "lemma": "vestecedde",
+    "grafia": "v{e}st{e}cedd{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "dim. di _vest{e}_",
+      "da_voci": [
+        "veste"
+      ]
+    },
+    "significati": [
+      "Vestina"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 251,
+    "testo_libro": "v{e}st{e}cedd{e} _s.f._ (dim. di _vest{e}_) Vestina."
+  },
+  {
+    "id": "vestoite",
+    "lemma": "vestoite",
+    "grafia": "v{e}stoit{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _vest{e}_",
+      "da_voci": [
+        "veste"
+      ]
+    },
+    "significati": [
+      "Abito"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 251,
+    "testo_libro": "v{e}stoit{e} _s.m._ (da _vest{e}_) Abito."
+  },
+  {
+    "id": "vestoute",
+    "lemma": "vestoute",
+    "grafia": "v{e}stout{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "da _vest{e}^2_",
+      "da_voci": [
+        "veste"
+      ]
+    },
+    "significati": [
+      "Insieme degli abiti che si indossano"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "proverbio",
+        "dialetto": "_All’affamoit{e}, è megghie fall{e} ’na v{e}stout{e} ca ’na mangiait{e}_",
+        "italiano": null
+      }
+    ],
+    "rimandi": [],
+    "pagina": 251,
+    "testo_libro": "v{e}stout{e} _s.f._ (da _vest{e}^2_) Insieme degli abiti che si indossano || _prov.: All’affamoit{e}, è megghie fall{e} ’na v{e}stout{e} ca ’na mangiait{e}_."
+  },
+  {
+    "id": "vetàcule",
+    "lemma": "vetàcule",
+    "grafia": "v{e}tàcul{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _habitaculum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Coabitante, famiglia che vive nella stessa abitazione di un altro nucleo, spesso senza consaguineità, al solo scopo di spartire il canone di locazione"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 251,
+    "testo_libro": "v{e}tàcul{e} _s.m._ (lat. _habitaculum_) Coabitante, famiglia che vive nella stessa abitazione di un altro nucleo, spesso senza consaguineità, al solo scopo di spartire il canone di locazione."
+  },
+  {
+    "id": "vetarelle",
+    "lemma": "vetarelle",
+    "grafia": "v{e}tarell{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "da _v{e}it{e}^2_",
+      "da_voci": [
+        "veite"
+      ]
+    },
+    "significati": [
+      "Chiodino per scarponi con testina larga a forma di borchia e lieve solco di impanatura"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 251,
+    "testo_libro": "v{e}tarell{e} _s.f._ (da _v{e}it{e}^2_) Chiodino per scarponi con testina larga a forma di borchia e lieve solco di impanatura."
+  },
+  {
+    "id": "vetecedde",
+    "lemma": "vetecedde",
+    "grafia": "v{e}t{e}cedd{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "lat. _viticulam_",
+      "da_voci": []
+    },
+    "significati": [
+      "Viticcio, organo della vite, tenero e sottile, dal sapore asprigno ma gradevole"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 251,
+    "testo_libro": "v{e}t{e}cedd{e} _s.f._ (lat. _viticulam_) Viticcio, organo della vite, tenero e sottile, dal sapore asprigno ma gradevole."
+  },
+  {
+    "id": "vetellacchie",
+    "lemma": "vetellacchie!",
+    "grafia": "vet{e}llacchi{e}!",
+    "omografo": null,
+    "categoria": "loc.",
+    "etimologia": {
+      "testo": "da _vè_+_t{e}_+_l’acchi{e}_",
+      "da_voci": [
+        "vè",
+        "te",
+        "l’acchie"
+      ]
+    },
+    "significati": [
+      "Vallo a trovare! (anche: _vattrouv{e}_ e _vatracchi{e}_)"
+    ],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "variante",
+        "voce": "vattrouve",
+        "grafia": "vattrouv{e}"
+      },
+      {
+        "tipo": "variante",
+        "voce": "vatracchie",
+        "grafia": "vatracchi{e}"
+      }
+    ],
+    "pagina": 251,
+    "testo_libro": "vet{e}llacchi{e}! _loc._ (da _vè_+_t{e}_+_l’acchi{e}_) Vallo a trovare! (anche: _vattrouv{e}_ e _vatracchi{e}_)."
+  },
+  {
+    "id": "veteperie",
+    "lemma": "veteperie",
+    "grafia": "v{e}t{e}peri{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _vituperationem_",
+      "da_voci": []
+    },
+    "significati": [
+      "Grossa quantità"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 251,
+    "testo_libro": "v{e}t{e}peri{e} _s.m._ (lat. _vituperationem_) Grossa quantità."
+  },
+  {
+    "id": "vetidde",
+    "lemma": "vetidde",
+    "grafia": "v{e}tidd{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _vitellum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Vitello (mod.: _v{e}till{e}_)"
+    ],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "forma_moderna",
+        "voce": "vetille",
+        "grafia": "v{e}till{e}"
+      }
+    ],
+    "pagina": 251,
+    "testo_libro": "v{e}tidd{e} _s.m._ (lat. _vitellum_) Vitello (mod.: _v{e}till{e}_)."
+  },
+  {
+    "id": "vetraine",
+    "lemma": "vetraine",
+    "grafia": "v{e}train{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "lat. _vitrum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Morbillo",
+      "Rosolia"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 251,
+    "testo_libro": "v{e}train{e} _s.f._ (lat. _vitrum_) Morbillo; Rosolia."
+  },
+  {
+    "id": "vetraite",
+    "lemma": "vetraite",
+    "grafia": "v{e}trait{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "da _vitr{e}_",
+      "da_voci": [
+        "vitre"
+      ]
+    },
+    "significati": [
+      "Vetrata di finestra, balcone, ecc"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 251,
+    "testo_libro": "v{e}trait{e} _s.f._ (da _vitr{e}_) Vetrata di finestra, balcone, ecc."
+  },
+  {
+    "id": "vetriule",
+    "lemma": "vetriule",
+    "grafia": "v{e}triul{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _vitriolum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Vetriuolo (attrezzo di legno con cannello metallico per travasare vino da una botte all’altra)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 251,
+    "testo_libro": "v{e}triul{e} _s.m._ (lat. _vitriolum_) Vetriuolo (attrezzo di legno con cannello metallico per travasare vino da una botte all’altra)."
+  },
+  {
+    "id": "vetroite",
+    "lemma": "vetroite",
+    "grafia": "v{e}troit{e}",
+    "omografo": null,
+    "categoria": "agg.",
+    "etimologia": {
+      "testo": "da _vitr{e}_",
+      "da_voci": [
+        "vitre"
+      ]
+    },
+    "significati": [
+      "Vetrato"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 251,
+    "testo_libro": "v{e}troit{e} _agg._ (da _vitr{e}_) Vetrato."
+  },
+  {
+    "id": "vettoune",
+    "lemma": "vettoune",
+    "grafia": "v{e}ttoun{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "fr. _bouton_",
+      "da_voci": []
+    },
+    "significati": [
+      "Bottone",
+      "Falera, borchia o piastra ornamentale delle bardature"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 251,
+    "testo_libro": "v{e}ttoun{e} _s.m._ (fr. _bouton_) Bottone; Falera, borchia o piastra ornamentale delle bardature."
+  },
+  {
+    "id": "viacruce",
+    "lemma": "Viacruce",
+    "grafia": "Viacruc{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "lat. _Viam Crucis_",
+      "da_voci": []
+    },
+    "significati": [
+      "_Via Crucis_",
+      "Odissea"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 251,
+    "testo_libro": "Viacruc{e} _s.f._ (lat. _Viam Crucis_) _Via Crucis_; Odissea."
+  },
+  {
+    "id": "viagge",
+    "lemma": "viagge",
+    "grafia": "viagg{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "fr. _voyage_",
+      "da_voci": []
+    },
+    "significati": [
+      "Viaggio",
+      "Carico"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 251,
+    "testo_libro": "viagg{e} _s.m._ (fr. _voyage_) Viaggio; Carico."
+  },
+  {
+    "id": "vianove",
+    "lemma": "vianove",
+    "grafia": "vianov{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "da _vij{e}_+_nouv{e}_",
+      "da_voci": [
+        "vije",
+        "nouve"
+      ]
+    },
+    "significati": [
+      "Stradone di campagna non asfaltato"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 251,
+    "testo_libro": "vianov{e} _s.f._ (da _vij{e}_+_nouv{e}_) Stradone di campagna non asfaltato."
+  },
+  {
+    "id": "viatecoile",
+    "lemma": "viatecoile",
+    "grafia": "viat{e}coil{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _viaticum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Trasportatore di merci con carretto da un paese all’altro"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 251,
+    "testo_libro": "viat{e}coil{e} _s.m._ (lat. _viaticum_) Trasportatore di merci con carretto da un paese all’altro."
+  },
+  {
+    "id": "via-vije",
+    "lemma": "via-vije",
+    "grafia": "via-vij{e}",
+    "omografo": null,
+    "categoria": "loc.",
+    "etimologia": null,
+    "significati": [
+      "Lungo la strada"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 251,
+    "testo_libro": "via-vij{e} _loc._ Lungo la strada."
+  },
+  {
+    "id": "vicce",
+    "lemma": "vicce",
+    "grafia": "vicc{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "prob. lat. _bombycium_",
+      "da_voci": []
+    },
+    "significati": [
+      "Tacchino"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "espressione",
+        "dialetto": "_Vicc{e}, vicc{e}, vù fè la s{e}gnor{e}?_",
+        "italiano": "invito al tacchino a far la ruota"
+      }
+    ],
+    "rimandi": [],
+    "pagina": 251,
+    "testo_libro": "vicc{e} _s.m._ (prob. lat. _bombycium_) Tacchino || _Vicc{e}, vicc{e}, vù fè la s{e}gnor{e}?:_ invito al tacchino a far la ruota."
+  },
+  {
+    "id": "vicce-vicce",
+    "lemma": "vicce-vicce",
+    "grafia": "vicc{e}-vicc{e}",
+    "omografo": null,
+    "categoria": "loc.",
+    "etimologia": null,
+    "significati": [
+      "Sazio, pieno come un tacchino"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 251,
+    "testo_libro": "vicc{e}-vicc{e} _loc._ Sazio, pieno come un tacchino."
+  },
+  {
+    "id": "vicchie",
+    "lemma": "vicchie",
+    "grafia": "vicchi{e}",
+    "omografo": null,
+    "categoria": "pl.",
+    "etimologia": null,
+    "significati": [],
+    "fraseologia": [
+      {
+        "tipo": "proverbio",
+        "dialetto": "_Vicchi{e} e fr{e}stijr{e}, no i cr{e}denn{e} vul{e}ndijr{e}_",
+        "italiano": null
+      }
+    ],
+    "rimandi": [
+      {
+        "tipo": "plurale",
+        "voce": "vecchie",
+        "grafia": "vecchi{e}"
+      }
+    ],
+    "pagina": 251,
+    "testo_libro": "vicchi{e} _pl._ di _vecchi{e}_ || _prov.: Vicchi{e} e fr{e}stijr{e}, no i cr{e}denn{e} vul{e}ndijr{e}_."
+  },
+  {
+    "id": "vidue",
+    "lemma": "vidue",
+    "grafia": "vidu{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _viduum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Vedovo"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 251,
+    "testo_libro": "vidu{e} _s.m._ (lat. _viduum_) Vedovo."
+  },
+  {
+    "id": "vigne",
+    "lemma": "vigne",
+    "grafia": "vign{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "lat. _vineam_",
+      "da_voci": []
+    },
+    "significati": [
+      "Vigneto",
+      "Misura di superficie agraria pari a 1.899,67 mq (in auge nel XVIII secolo, come risulta da un _apprezzo_ dell’epoca)"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "proverbio",
+        "dialetto": "_S{e} sìm{e}n{e} ghind{e} a la vign{e}, nè mit{e} e nè v{e}nign{e}_",
+        "italiano": null
+      },
+      {
+        "tipo": "proverbio",
+        "dialetto": "_Figghi{e}, vign{e} e giardoin{e}, guàrd{e}l{e} dai v{e}cioin{e}_",
+        "italiano": null
+      }
+    ],
+    "rimandi": [],
+    "pagina": 251,
+    "testo_libro": "vign{e} _s.f._ (lat. _vineam_) Vigneto; Misura di superficie agraria pari a 1.899,67 mq (in auge nel XVIII secolo, come risulta da un _apprezzo_ dell’epoca) || _prov.: S{e} sìm{e}n{e} ghind{e} a la vign{e}, nè mit{e} e nè v{e}nign{e}; Figghi{e}, vign{e} e giardoin{e}, guàrd{e}l{e} dai v{e}cioin{e}_."
+  },
+  {
+    "id": "vije",
+    "lemma": "vije",
+    "grafia": "vij{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "lat. _viam_",
+      "da_voci": []
+    },
+    "significati": [
+      "Via, strada"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "proverbio",
+        "dialetto": "_S{e} la f{e}rtoun{e} ’u vol{e}, la vij{e} d{e} cast{e} l’acchi{e}_",
+        "italiano": null
+      }
+    ],
+    "rimandi": [],
+    "pagina": 251,
+    "testo_libro": "vij{e} _s.f._ (lat. _viam_) Via, strada || _prov.: S{e} la f{e}rtoun{e} ’u vol{e}, la vij{e} d{e} cast{e} l’acchi{e}_."
+  },
+  {
+    "id": "vinde-1",
+    "lemma": "vinde",
+    "grafia": "vind{e}",
+    "omografo": 1,
+    "categoria": "agg. num.",
+    "etimologia": {
+      "testo": "lat. _viginti_",
+      "da_voci": []
+    },
+    "significati": [
+      "Venti"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "espressione",
+        "dialetto": "_Da vind{e} a trend{e}, fort{e} e puntend{e}; da trend{e} a quarand{e}, fort{e}, ma non tand{e}; da quarand{e} a c{e}nguand{e}, d{e} tand{e} ’ndand{e}; da c{e}nguand{e} a s{e}ssand{e}, ’na volta tand{e}; doup{e} i s{e}ssand{e}, scìtt{e}l{e} a moir{e} ch{e} tutt’i pann{e}_ (parabola della vita sessuale dell’uomo)",
+        "italiano": null
+      }
+    ],
+    "rimandi": [],
+    "pagina": 251,
+    "testo_libro": "vind{e}^1 _agg. num._ (lat. _viginti_) Venti || _Da vind{e} a trend{e}, fort{e} e puntend{e}; da trend{e} a quarand{e}, fort{e}, ma non tand{e}; da quarand{e} a c{e}nguand{e}, d{e} tand{e} ’ndand{e}; da c{e}nguand{e} a s{e}ssand{e}, ’na volta tand{e}; doup{e} i s{e}ssand{e}, scìtt{e}l{e} a moir{e} ch{e} tutt’i pann{e}_ (parabola della vita sessuale dell’uomo)."
+  },
+  {
+    "id": "vinde-2",
+    "lemma": "vinde",
+    "grafia": "vind{e}",
+    "omografo": 2,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _ventum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Vento"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 251,
+    "testo_libro": "vind{e}^2 _s.m._ (lat. _ventum_) Vento."
+  },
+  {
+    "id": "vindeleire",
+    "lemma": "vindeleire",
+    "grafia": "vind{e}l{e}ir{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": null,
+    "significati": [
+      "Ventino, monetina da 20 lire"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 251,
+    "testo_libro": "vind{e}l{e}ir{e} _s.f._ Ventino, monetina da 20 lire."
+  },
+  {
+    "id": "vindiquattoure",
+    "lemma": "vindiquattoure",
+    "grafia": "vindiquattour{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "da _vindiquatt{e}_+_our{e}_",
+      "da_voci": [
+        "vindiquatte",
+        "oure"
+      ]
+    },
+    "significati": [
+      "Ventiquattrore (suono di campane, ora abolito, annunziante l’Ave Maria; è la compieta dell’ufficio ecclesiastico)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 251,
+    "testo_libro": "vindiquattour{e} _s.f._ (da _vindiquatt{e}_+_our{e}_) Ventiquattrore (suono di campane, ora abolito, annunziante l’Ave Maria; è la compieta dell’ufficio ecclesiastico)."
+  },
+  {
+    "id": "vindunoure",
+    "lemma": "vindunoure",
+    "grafia": "vindunour{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _vindun{e}_+_our{e}_",
+      "da_voci": [
+        "vindune",
+        "oure"
+      ]
+    },
+    "significati": [
+      "Ventunore (suono di campane, ora abolito, annunziante l’ora nona – le tre pomeridiane – del canone dell’ufficio ecclesiastico)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 251,
+    "testo_libro": "vindunour{e} _s.m._ (da _vindun{e}_+_our{e}_) Ventunore (suono di campane, ora abolito, annunziante l’ora nona – le tre pomeridiane – del canone dell’ufficio ecclesiastico)."
+  },
+  {
+    "id": "vinghie",
+    "lemma": "vinghie",
+    "grafia": "vinghi{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _vineustum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Vinca (rametto che cresce alla base del tronco dell’ulivo, adatto a confezionare cesti)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 251,
+    "testo_libro": "vinghi{e} _s.m._ (lat. _vineustum_) Vinca (rametto che cresce alla base del tronco dell’ulivo, adatto a confezionare cesti)."
+  },
+  {
+    "id": "vioile",
+    "lemma": "vioile",
+    "grafia": "vioil{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _vij{e}_",
+      "da_voci": [
+        "vije"
+      ]
+    },
+    "significati": [
+      "Viale, strada alberata"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 251,
+    "testo_libro": "vioil{e} _s.m._ (da _vij{e}_) Viale, strada alberata."
+  },
+  {
+    "id": "vioule-1",
+    "lemma": "vioule",
+    "grafia": "vioul{e}",
+    "omografo": 1,
+    "categoria": "agg. e s.f.",
+    "etimologia": {
+      "testo": "lat. _violam_",
+      "da_voci": []
+    },
+    "significati": [
+      "Viola, violaceo",
+      "Violetta"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 251,
+    "testo_libro": "vioul{e}^1 _agg._ e _s.f._ (lat. _violam_) Viola, violaceo; Violetta."
+  },
+  {
+    "id": "vioule-2",
+    "lemma": "vioule",
+    "grafia": "vioul{e}",
+    "omografo": 2,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "prov. _viula_",
+      "da_voci": []
+    },
+    "significati": [
+      "Viola (strumento musicale)"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "espressione",
+        "dialetto": "_Tinatill{e} a la vioul{e}_",
+        "italiano": "sta’ attento!, sta’ sulla corda!"
+      }
+    ],
+    "rimandi": [],
+    "pagina": 251,
+    "testo_libro": "vioul{e}^2 _s.f._ (prov. _viula_) Viola (strumento musicale) || _Tinatill{e} a la vioul{e}:_ sta’ attento!, sta’ sulla corda!"
+  },
+  {
+    "id": "vìppete",
+    "lemma": "vìppete",
+    "grafia": "vìpp{e}t{e}",
+    "omografo": null,
+    "categoria": "agg.",
+    "etimologia": {
+      "testo": "da _vaiv{e}_",
+      "da_voci": [
+        "vaive"
+      ]
+    },
+    "significati": [
+      "Bevuto"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "proverbio",
+        "dialetto": "_Doup{e} mangioit{e} e vìpp{e}t{e}, ’u poin{e} f{e}t{e} d{e} foss{e}_",
+        "italiano": null
+      }
+    ],
+    "rimandi": [],
+    "pagina": 252,
+    "testo_libro": "vìpp{e}t{e} _agg._ (da _vaiv{e}_) Bevuto || _prov.: Doup{e} mangioit{e} e vìpp{e}t{e}, ’u poin{e} f{e}t{e} d{e} foss{e}_."
+  },
+  {
+    "id": "virme",
+    "lemma": "virme",
+    "grafia": "virm{e}",
+    "omografo": null,
+    "categoria": "s.m. pl.",
+    "etimologia": {
+      "testo": "da _verm{e}_",
+      "da_voci": [
+        "verme"
+      ]
+    },
+    "significati": [
+      "Verminosi"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 252,
+    "testo_libro": "virm{e} _s.m. pl._ (da _verm{e}_) Verminosi."
+  },
+  {
+    "id": "virne",
+    "lemma": "virne",
+    "grafia": "virn{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _hibernum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Inverno"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "proverbio",
+        "dialetto": "_’U virn{e} s{e} non t{e}n{e} coip{e}, t{e}n{e} coud{e}_",
+        "italiano": null
+      }
+    ],
+    "rimandi": [],
+    "pagina": 252,
+    "testo_libro": "virn{e} _s.m._ (lat. _hibernum_) Inverno || _prov.: ’U virn{e} s{e} non t{e}n{e} coip{e}, t{e}n{e} coud{e}_."
+  },
+  {
+    "id": "visavì",
+    "lemma": "visavì",
+    "grafia": "visavì",
+    "omografo": null,
+    "categoria": "loc.",
+    "etimologia": {
+      "testo": "fr._vis-à-vis_",
+      "da_voci": []
+    },
+    "significati": [
+      "Faccia a faccia"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 252,
+    "testo_libro": "visavì _loc._ (fr._vis-à-vis_) Faccia a faccia."
+  },
+  {
+    "id": "vìscele",
+    "lemma": "vìscele",
+    "grafia": "vìsc{e}l{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "alter. di _pìsc{e}l{e}_",
+      "da_voci": [
+        "pìscele"
+      ]
+    },
+    "significati": [
+      "Beccuccio di orcio (anche: _p{e}sciaridd{e}_)"
+    ],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "variante",
+        "voce": "pesciaridde",
+        "grafia": "p{e}sciaridd{e}"
+      }
+    ],
+    "pagina": 252,
+    "testo_libro": "vìsc{e}l{e} _s.m._ (alter. di _pìsc{e}l{e}_) Beccuccio di orcio (anche: _p{e}sciaridd{e}_)."
+  },
+  {
+    "id": "vitte",
+    "lemma": "vitte",
+    "grafia": "vitt{e}",
+    "omografo": null,
+    "categoria": "agg.",
+    "etimologia": {
+      "testo": "fr. _vite_",
+      "da_voci": []
+    },
+    "significati": [
+      "Svelto"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 252,
+    "testo_libro": "vitt{e} _agg._ (fr. _vite_) Svelto."
+  },
+  {
+    "id": "vitte-vitte",
+    "lemma": "vitte-vitte",
+    "grafia": "vitt{e}-vitt{e}",
+    "omografo": null,
+    "categoria": "avv.",
+    "etimologia": {
+      "testo": "fr. _vite-vite_",
+      "da_voci": []
+    },
+    "significati": [
+      "Sveltamente"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 252,
+    "testo_libro": "vitt{e}-vitt{e} _avv._ (fr. _vite-vite_) Sveltamente."
+  },
+  {
+    "id": "viuleniste",
+    "lemma": "viuleniste",
+    "grafia": "viul{e}nist{e}",
+    "omografo": null,
+    "categoria": "s.",
+    "etimologia": {
+      "testo": "da _viuloin{e}_",
+      "da_voci": [
+        "viuloine"
+      ]
+    },
+    "significati": [
+      "Violinista"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 252,
+    "testo_libro": "viul{e}nist{e} _s._ (da _viuloin{e}_) Violinista."
+  },
+  {
+    "id": "viuloine",
+    "lemma": "viuloine",
+    "grafia": "viuloin{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _vioul{e}^2_",
+      "da_voci": [
+        "vioule"
+      ]
+    },
+    "significati": [
+      "Violino"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 252,
+    "testo_libro": "viuloin{e} _s.m._ (da _vioul{e}^2_) Violino."
+  },
+  {
+    "id": "vive",
+    "lemma": "vive",
+    "grafia": "viv{e}",
+    "omografo": null,
+    "categoria": "agg. e s.m.",
+    "etimologia": {
+      "testo": "lat. _vivum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Vivo"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 252,
+    "testo_libro": "viv{e} _agg._ e _s.m._ (lat. _vivum_) Vivo."
+  },
+  {
+    "id": "vìvele",
+    "lemma": "vìvele",
+    "grafia": "vìv{e}l{e}",
+    "omografo": null,
+    "categoria": "agg.",
+    "etimologia": {
+      "testo": "lat. _vivum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Vitale, vispo"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "espressione",
+        "dialetto": "_Ucchi{e} vìv{e}l{e}_",
+        "italiano": "sguardo furbo"
+      },
+      {
+        "tipo": "espressione",
+        "dialetto": "_Ucchi{e} vìv{e}l{e}!_",
+        "italiano": "fa’ attenzione!, sta’ attento!"
+      }
+    ],
+    "rimandi": [],
+    "pagina": 252,
+    "testo_libro": "vìv{e}l{e} _agg._ (lat. _vivum_) Vitale, vispo || _Ucchi{e} vìv{e}l{e}:_ sguardo furbo; _Ucchi{e} vìv{e}l{e}!:_ fa’ attenzione!, sta’ attento!"
+  },
+  {
+    "id": "vì-vì",
+    "lemma": "vì-vì!",
+    "grafia": "vì-vì!",
+    "omografo": null,
+    "categoria": "escl.",
+    "etimologia": null,
+    "significati": [
+      "Ma guarda un po’!"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "espressione",
+        "dialetto": "_T{e}n{e}j{e} vìvì_",
+        "italiano": "tenere da conto come un tesoro da vedere e non toccare"
+      }
+    ],
+    "rimandi": [],
+    "pagina": 252,
+    "testo_libro": "vì-vì! _escl._ Ma guarda un po’! || _T{e}n{e}j{e} vìvì:_ tenere da conto come un tesoro da vedere e non toccare."
+  },
+  {
+    "id": "vizzie",
+    "lemma": "vizzie",
+    "grafia": "vizzi{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _vitium_",
+      "da_voci": []
+    },
+    "significati": [
+      "Vizio, cattiva abitudine"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "proverbio",
+        "dialetto": "_La malatij{e}, quann{e} add{e}mor{e}, add{e}vend{e} vizzi{e}_",
+        "italiano": null
+      }
+    ],
+    "rimandi": [],
+    "pagina": 252,
+    "testo_libro": "vizzi{e} _s.m._ (lat. _vitium_) Vizio, cattiva abitudine || _prov.: La malatij{e}, quann{e} add{e}mor{e}, add{e}vend{e} vizzi{e}._"
+  },
+  {
+    "id": "voccaperte",
+    "lemma": "voccaperte",
+    "grafia": "voccapert{e}",
+    "omografo": null,
+    "categoria": "f.",
+    "etimologia": null,
+    "significati": [],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "femminile",
+        "voce": "voccapirte",
+        "grafia": "voccapirt{e}"
+      }
+    ],
+    "pagina": 252,
+    "testo_libro": "voccapert{e} _f._ di _voccapirt{e}_."
+  },
+  {
+    "id": "voccapirte",
+    "lemma": "voccapirte",
+    "grafia": "voccapirt{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _vocch{e}_+_apert{e}_",
+      "da_voci": [
+        "vocche",
+        "aperte"
+      ]
+    },
+    "significati": [
+      "Chi non sa tenere un segreto",
+      "Stupido, allocco"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 252,
+    "testo_libro": "voccapirt{e} _s.m._ (da _vocch{e}_+_apert{e}_) Chi non sa tenere un segreto; Stupido, allocco."
+  },
+  {
+    "id": "vocche",
+    "lemma": "vocche",
+    "grafia": "vocch{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "lat. _buccam_",
+      "da_voci": []
+    },
+    "significati": [
+      "Bocca"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "espressione",
+        "dialetto": "_La vocch{e} du curp{e}_",
+        "italiano": "l’ano"
+      },
+      {
+        "tipo": "espressione",
+        "dialetto": "_La vocch{e} du stòm{e}ch{e}_",
+        "italiano": "il piloro"
+      },
+      {
+        "tipo": "espressione",
+        "dialetto": "_Vocch{e} ciutt{e}_",
+        "italiano": "millantatore, spaccone"
+      },
+      {
+        "tipo": "proverbio",
+        "dialetto": "_Non t{e} m{e}ttenn{e} ’ngamoin{e}, s{e} la vocch{e} non soip{e} d{e} voin{e}_",
+        "italiano": null
+      }
+    ],
+    "rimandi": [],
+    "pagina": 252,
+    "testo_libro": "vocch{e} _s.f._ (lat. _buccam_) Bocca || _La vocch{e} du curp{e}:_ l’ano; _La vocch{e} du stòm{e}ch{e}:_ il piloro; _Vocch{e} ciutt{e}:_ millantatore, spaccone || _prov.: Non t{e} m{e}ttenn{e} ’ngamoin{e}, s{e} la vocch{e} non soip{e} d{e} voin{e}_."
+  },
+  {
+    "id": "vòcchele",
+    "lemma": "vòcchele",
+    "grafia": "vòcch{e}l{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "lat. _cochleam_",
+      "da_voci": []
+    },
+    "significati": [
+      "Chioccia, gallina che cova le uova"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 252,
+    "testo_libro": "vòcch{e}l{e} _s.f._ (lat. _cochleam_) Chioccia, gallina che cova le uova."
+  },
+  {
+    "id": "vodde",
+    "lemma": "vodde",
+    "grafia": "vodd{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "lat. _bullam_",
+      "da_voci": []
+    },
+    "significati": [
+      "Bolla, veschichetta della pelle"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 252,
+    "testo_libro": "vodd{e} _s.f._ (lat. _bullam_) Bolla, veschichetta della pelle."
+  },
+  {
+    "id": "voile",
+    "lemma": "voile",
+    "grafia": "voil{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "fr. _voile_",
+      "da_voci": []
+    },
+    "significati": [
+      "Velo"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 252,
+    "testo_libro": "voil{e} _s.m._ (fr. _voile_) Velo."
+  },
+  {
+    "id": "voine",
+    "lemma": "voine",
+    "grafia": "voin{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _vinum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Vino"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "proverbio",
+        "dialetto": "_Am{e}ic{e} e voin{e} anna ghess{e} vicchi{e}_",
+        "italiano": null
+      },
+      {
+        "tipo": "proverbio",
+        "dialetto": "_Voin{e} vecchi{e} e ugghi{e} nuv{e}_",
+        "italiano": null
+      }
+    ],
+    "rimandi": [],
+    "pagina": 252,
+    "testo_libro": "voin{e} _s.m._ (lat. _vinum_) Vino || _prov.: Am{e}ic{e} e voin{e} anna ghess{e} vicchi{e}; Voin{e} vecchi{e} e ugghi{e} nuv{e}_."
+  },
+  {
+    "id": "voise",
+    "lemma": "voise",
+    "grafia": "vois{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _basium_",
+      "da_voci": []
+    },
+    "significati": [
+      "Bacio"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 252,
+    "testo_libro": "vois{e} _s.m._ (lat. _basium_) Bacio."
+  },
+  {
+    "id": "voite",
+    "lemma": "Voite",
+    "grafia": "Voit{e}",
+    "omografo": null,
+    "categoria": "n.pr.",
+    "etimologia": {
+      "testo": "prob. lat. _vitam_",
+      "da_voci": []
+    },
+    "significati": [
+      "Vito (dim.: _V{e}tucc{e}, Tuccill{e}_)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 252,
+    "testo_libro": "Voit{e} _n.pr._ (prob. lat. _vitam_) Vito (dim.: _V{e}tucc{e}, Tuccill{e}_)."
+  },
+  {
+    "id": "volande",
+    "lemma": "volande",
+    "grafia": "voland{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "fr. _volant_",
+      "da_voci": []
+    },
+    "significati": [
+      "Balzana, piegone svolazzante di abito femminile"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 252,
+    "testo_libro": "voland{e} _s.m._ (fr. _volant_) Balzana, piegone svolazzante di abito femminile."
+  },
+  {
+    "id": "volpe",
+    "lemma": "volpe",
+    "grafia": "volp{e}",
+    "omografo": null,
+    "categoria": "agg. e s.f.",
+    "etimologia": {
+      "testo": "lat. _vulpem_",
+      "da_voci": []
+    },
+    "significati": [
+      "Furbo",
+      "Volpe"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 252,
+    "testo_libro": "volp{e} _agg._ e _s.f._ (lat. _vulpem_) Furbo; Volpe."
+  },
+  {
+    "id": "voltabbandijre",
+    "lemma": "voltabbandijre",
+    "grafia": "voltabbandijr{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _vultè_+_bandijr{e}_",
+      "da_voci": [
+        "vultè",
+        "bandijre"
+      ]
+    },
+    "significati": [
+      "Voltafaccia, opportunista"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 252,
+    "testo_libro": "voltabbandijr{e} _s.m._ (da _vultè_+_bandijr{e}_) Voltafaccia, opportunista."
+  },
+  {
+    "id": "voltacappidde",
+    "lemma": "voltacappidde",
+    "grafia": "voltacappidd{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _vultè_+_cappidd{e}_",
+      "da_voci": [
+        "vultè",
+        "cappidde"
+      ]
+    },
+    "significati": [
+      "Rivolgimento di ombrello a causa di ventata"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 252,
+    "testo_libro": "voltacappidd{e} _s.m._ (da _vultè_+_cappidd{e}_) Rivolgimento di ombrello a causa di ventata."
+  },
+  {
+    "id": "voltamacchie",
+    "lemma": "voltamacchie",
+    "grafia": "voltamacchi{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _vultè_+_macchi{e}_",
+      "da_voci": [
+        "vultè",
+        "macchie"
+      ]
+    },
+    "significati": [
+      "Marinare la scuola"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 252,
+    "testo_libro": "voltamacchi{e} _s.m._ (da _vultè_+_macchi{e}_) Marinare la scuola."
+  },
+  {
+    "id": "voltaveite",
+    "lemma": "voltaveite",
+    "grafia": "voltav{e}it{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _vultè_+_v{e}it{e}_",
+      "da_voci": [
+        "vultè",
+        "veite"
+      ]
+    },
+    "significati": [
+      "Giravite"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 252,
+    "testo_libro": "voltav{e}it{e} _s.m._ (da _vultè_+_v{e}it{e}_) Giravite."
+  },
+  {
+    "id": "volte",
+    "lemma": "volte",
+    "grafia": "volt{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "lat. _volvitam_",
+      "da_voci": []
+    },
+    "significati": [
+      "Volta"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "espressione",
+        "dialetto": "_Mangh{e} ’na volt{e}_",
+        "italiano": "mai"
+      },
+      {
+        "tipo": "espressione",
+        "dialetto": "_N’outa volt{e}_",
+        "italiano": "un’altra volta"
+      },
+      {
+        "tipo": "espressione",
+        "dialetto": "_’Na volt{e}_",
+        "italiano": "un tempo"
+      },
+      {
+        "tipo": "espressione",
+        "dialetto": "_’Sta volt{e}_",
+        "italiano": "questa volta"
+      },
+      {
+        "tipo": "espressione",
+        "dialetto": "_Stoiv{e} ’na volt{e}_",
+        "italiano": "c’era una volta"
+      },
+      {
+        "tipo": "espressione",
+        "dialetto": "_Tutt{e} ind’a ’na volt{e}_",
+        "italiano": "in una volta sola"
+      },
+      {
+        "tipo": "espressione",
+        "dialetto": "_Tutt{e} ’na volt{e}_",
+        "italiano": "improvvisamente, ad un tratto"
+      },
+      {
+        "tipo": "espressione",
+        "dialetto": "_Tutt{e} i volt{e}_",
+        "italiano": "sempre, tutte le volte"
+      }
+    ],
+    "rimandi": [],
+    "pagina": 252,
+    "testo_libro": "volt{e} _s.f._ (lat. _volvitam_) Volta || _Mangh{e} ’na volt{e}:_ mai; _N’outa volt{e}:_ un’altra volta; _’Na volt{e}:_ un tempo; _’Sta volt{e}:_ questa volta; _Stoiv{e} ’na volt{e}:_ c’era una volta; _Tutt{e} ind’a ’na volt{e}:_ in una volta sola; _Tutt{e} ’na volt{e}:_ improvvisamente, ad un tratto; _Tutt{e} i volt{e}:_ sempre, tutte le volte."
+  },
+  {
+    "id": "vombre",
+    "lemma": "vombre",
+    "grafia": "vombr{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _vomerem_",
+      "da_voci": []
+    },
+    "significati": [
+      "Vomere dell’aratro"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 252,
+    "testo_libro": "vombr{e} _s.m._ (lat. _vomerem_) Vomere dell’aratro."
+  },
+  {
+    "id": "vònghele-1",
+    "lemma": "vònghele",
+    "grafia": "vòngh{e}l{e}",
+    "omografo": 1,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _chonculum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Baccello di fava"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 252,
+    "testo_libro": "vòngh{e}l{e}^1 _s.m._ (lat. _chonculum_) Baccello di fava."
+  },
+  {
+    "id": "vònghele-2",
+    "lemma": "vònghele",
+    "grafia": "vòngh{e}l{e}",
+    "omografo": 2,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "lat. _chonculam_",
+      "da_voci": []
+    },
+    "significati": [
+      "Vongola"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 252,
+    "testo_libro": "vòngh{e}l{e}^2 _s.f._ (lat. _chonculam_) Vongola."
+  },
+  {
+    "id": "vorchie-1",
+    "lemma": "vorchie",
+    "grafia": "vorchi{e}",
+    "omografo": 1,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "prov. _boclam_",
+      "da_voci": []
+    },
+    "significati": [
+      "Borchia, dischetto metallico per finimenti di cavalli e per oggetti in cuoio e pelle"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 252,
+    "testo_libro": "vorchi{e}^1 _s.f._ (prov. _boclam_) Borchia, dischetto metallico per finimenti di cavalli e per oggetti in cuoio e pelle."
+  },
+  {
+    "id": "vorchie-2",
+    "lemma": "vorchie",
+    "grafia": "vorchi{e}",
+    "omografo": 2,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "lat. _forculam_",
+      "da_voci": []
+    },
+    "significati": [
+      "Tana di lepre e di coniglio (mod.: _forchi{e}_)"
+    ],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "forma_moderna",
+        "voce": "forchie",
+        "grafia": "forchi{e}"
+      }
+    ],
+    "pagina": 252,
+    "testo_libro": "vorchi{e}^2 _s.f._ (lat. _forculam_) Tana di lepre e di coniglio (mod.: _forchi{e}_)."
+  },
+  {
+    "id": "vorie",
+    "lemma": "vorie",
+    "grafia": "vori{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "lat. _boream_",
+      "da_voci": []
+    },
+    "significati": [
+      "Borea, vento di tramontana",
+      "Superbia (anche: _bori{e}_)"
+    ],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "variante",
+        "voce": "borie",
+        "grafia": "bori{e}"
+      }
+    ],
+    "pagina": 252,
+    "testo_libro": "vori{e} _s.f._ (lat. _boream_) Borea, vento di tramontana; Superbia (anche: _bori{e}_)."
+  },
+  {
+    "id": "vorse",
+    "lemma": "vorse",
+    "grafia": "vors{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "lat. tardo _bursam_",
+      "da_voci": []
+    },
+    "significati": [
+      "Borsa"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "proverbio",
+        "dialetto": "_Quann{e} l’avoir{e} gapr{e} la vors{e}, bioit{e} a chi s’acchi{e} ’nnand{e}_",
+        "italiano": null
+      },
+      {
+        "tipo": "proverbio",
+        "dialetto": "_Megghi{e} d{e}lour{e} d{e} vors{e}, ca d{e}lour{e} d{e} cour{e}_",
+        "italiano": null
+      }
+    ],
+    "rimandi": [],
+    "pagina": 252,
+    "testo_libro": "vors{e} _s.f._ (lat. tardo _bursam_) Borsa || _prov.: Quann{e} l’avoir{e} gapr{e} la vors{e}, bioit{e} a chi s’acchi{e} ’nnand{e}; Megghi{e} d{e}lour{e} d{e} vors{e}, ca d{e}lour{e} d{e} cour{e}_."
+  },
+  {
+    "id": "vosche",
+    "lemma": "vosche",
+    "grafia": "vosch{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. med. _buscum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Bosco (dim.: _vuschett{e}_)"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "proverbio",
+        "dialetto": "_S{e} i corn{e} sarrinn{e} frasch{e}, tutt{e} ’u munn{e} sarij{e} nu vosch{e}_",
+        "italiano": null
+      }
+    ],
+    "rimandi": [],
+    "pagina": 252,
+    "testo_libro": "vosch{e} _s.m._ (lat. med. _buscum_) Bosco (dim.: _vuschett{e}_) || _prov.: S{e} i corn{e} sarrinn{e} frasch{e}, tutt{e} ’u munn{e} sarij{e} nu vosch{e}_."
+  },
+  {
+    "id": "voste",
+    "lemma": "voste",
+    "grafia": "vost{e}",
+    "omografo": null,
+    "categoria": "agg. e pr.",
+    "etimologia": null,
+    "significati": [
+      "Vostra, vostre"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 252,
+    "testo_libro": "vost{e} _agg._ e _pr._ Vostra, vostre."
+  },
+  {
+    "id": "votte",
+    "lemma": "votte",
+    "grafia": "vott{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "lat. _buttem_",
+      "da_voci": []
+    },
+    "significati": [
+      "Botte"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "espressione",
+        "dialetto": "_Sciogl.: Ghind{e} a ’na vott{e}, tu{e} m{e} vutt{e} e ghij{e} t{e} vott{e}_",
+        "italiano": null
+      },
+      {
+        "tipo": "proverbio",
+        "dialetto": "_La megghi{e} vott{e} s{e} n’ò sciut{e} all’acioit{e}_",
+        "italiano": null
+      },
+      {
+        "tipo": "proverbio",
+        "dialetto": "_’U mir{e} bun{e} stè ghind’a la vott{e} p{e}cc{e}nonn{e}_",
+        "italiano": null
+      }
+    ],
+    "rimandi": [],
+    "pagina": 252,
+    "testo_libro": "vott{e} _s.f._ (lat. _buttem_) Botte || _Sciogl.: Ghind{e} a ’na vott{e}, tu{e} m{e} vutt{e} e ghij{e} t{e} vott{e}_ || _prov.: La megghi{e} vott{e} s{e} n’ò sciut{e} all’acioit{e}; ’U mir{e} bun{e} stè ghind’a la vott{e} p{e}cc{e}nonn{e}_."
+  },
+  {
+    "id": "vouce",
+    "lemma": "vouce",
+    "grafia": "vouc{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "lat. _vocem_",
+      "da_voci": []
+    },
+    "significati": [
+      "Voce, grido"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "espressione",
+        "dialetto": "_Sanda vouc{e} d{e} Dij{e}_",
+        "italiano": "si diceva quando si sentiva suonare una campana, quasi a conferma divina di quanto si stava affermando"
+      }
+    ],
+    "rimandi": [],
+    "pagina": 252,
+    "testo_libro": "vouc{e} _s.f._ (lat. _vocem_) Voce, grido || _Sanda vouc{e} d{e} Dij{e}:_ si diceva quando si sentiva suonare una campana, quasi a conferma divina di quanto si stava affermando."
+  },
+  {
+    "id": "vouche",
+    "lemma": "vouche",
+    "grafia": "vouch{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "prob. da _’nfuchè_",
+      "da_voci": []
+    },
+    "significati": [
+      "Bollicina della pelle"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 252,
+    "testo_libro": "vouch{e} _s.f._ (prob. da _’nfuchè_) Bollicina della pelle."
+  },
+  {
+    "id": "vouse",
+    "lemma": "vouse",
+    "grafia": "vous{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "lat. tardo _hosam_",
+      "da_voci": []
+    },
+    "significati": [
+      "Uosa, specie di ghetta per scarpe di contadino"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 252,
+    "testo_libro": "vous{e} _s.f._ (lat. tardo _hosam_) Uosa, specie di ghetta per scarpe di contadino."
+  },
+  {
+    "id": "voute-1",
+    "lemma": "voute",
+    "grafia": "vout{e}",
+    "omografo": 1,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _votum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Voto, promessa solenne a Dio o a un santo in cambio di una grazia sperata"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 252,
+    "testo_libro": "vout{e}^1 _s.m._ (lat. _votum_) Voto, promessa solenne a Dio o a un santo in cambio di una grazia sperata."
+  },
+  {
+    "id": "voute-2",
+    "lemma": "voute",
+    "grafia": "vout{e}",
+    "omografo": 2,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _vutè_",
+      "da_voci": [
+        "vutè"
+      ]
+    },
+    "significati": [
+      "Voto, suffragio elettorale"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 253,
+    "testo_libro": "vout{e}^2 _s.m._ (da _vutè_) Voto, suffragio elettorale."
+  },
+  {
+    "id": "vouve",
+    "lemma": "vouve",
+    "grafia": "vouv{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _bovem_",
+      "da_voci": []
+    },
+    "significati": [
+      "Bue"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "proverbio",
+        "dialetto": "_’U vouv{e} t{e}n{e} la lengua longh{e}, ma non parl{e}_",
+        "italiano": null
+      }
+    ],
+    "rimandi": [],
+    "pagina": 253,
+    "testo_libro": "vouv{e} _s.m._ (lat. _bovem_) Bue || _prov.: ’U vouv{e} t{e}n{e} la lengua longh{e}, ma non parl{e}_."
+  },
+  {
+    "id": "vozze",
+    "lemma": "vozze",
+    "grafia": "vozz{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "da _bozza_",
+      "da_voci": [
+        "bozza"
+      ]
+    },
+    "significati": [
+      "Pianta e frutto delle cucurbitacee",
+      "Gozzo"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 253,
+    "testo_libro": "vozz{e} _s.f._ (da _bozza_) Pianta e frutto delle cucurbitacee; Gozzo."
+  },
+  {
+    "id": "vracche",
+    "lemma": "vracche",
+    "grafia": "vracch{e}",
+    "omografo": null,
+    "categoria": "agg.",
+    "etimologia": {
+      "testo": "germ. _brakko_",
+      "da_voci": []
+    },
+    "significati": [
+      "Bracco"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "espressione",
+        "dialetto": "_Coin{e} vracch{e}_",
+        "italiano": "brutta faccia; Cane bracco"
+      }
+    ],
+    "rimandi": [],
+    "pagina": 253,
+    "testo_libro": "vracch{e} _agg._ (germ. _brakko_) Bracco || _Coin{e} vracch{e}:_ brutta faccia; Cane bracco."
+  },
+  {
+    "id": "vraccotte",
+    "lemma": "vraccotte",
+    "grafia": "vraccott{e}",
+    "omografo": null,
+    "categoria": "agg.",
+    "etimologia": {
+      "testo": "da _vracch{e}_",
+      "da_voci": [
+        "vracche"
+      ]
+    },
+    "significati": [
+      "Basso di statura"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 253,
+    "testo_libro": "vraccott{e} _agg._ (da _vracch{e}_) Basso di statura."
+  },
+  {
+    "id": "vrachette",
+    "lemma": "vrachette",
+    "grafia": "vrachett{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "da _vraich{e}_",
+      "da_voci": [
+        "vraiche"
+      ]
+    },
+    "significati": [
+      "Patta anteriore dei pantaloni"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "espressione",
+        "dialetto": "_’Na bona vrachett{e}_",
+        "italiano": "donnaiolo"
+      }
+    ],
+    "rimandi": [],
+    "pagina": 253,
+    "testo_libro": "vrachett{e} _s.f._ (da _vraich{e}_) Patta anteriore dei pantaloni || _’Na bona vrachett{e}:_ donnaiolo."
+  },
+  {
+    "id": "vraiche",
+    "lemma": "vraiche",
+    "grafia": "vraich{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "lat. _bracam_",
+      "da_voci": []
+    },
+    "significati": [
+      "Brache, calzoni",
+      "Imbraca (lunga cinta di cuoio pendente intorno alle cosce di cavalli e simili, che serve a trattenere il carro in discesa)"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "espressione",
+        "dialetto": "_Non ò vist{e} mè vraich{e}_",
+        "italiano": "non ha mai goduto il benessere"
+      }
+    ],
+    "rimandi": [],
+    "pagina": 253,
+    "testo_libro": "vraich{e} _s.f._ (lat. _bracam_) Brache, calzoni; Imbraca (lunga cinta di cuoio pendente intorno alle cosce di cavalli e simili, che serve a trattenere il carro in discesa) || _Non ò vist{e} mè vraich{e}:_ non ha mai goduto il benessere."
+  },
+  {
+    "id": "vraime",
+    "lemma": "vraime",
+    "grafia": "vraim{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "da _vramè_",
+      "da_voci": [
+        "vramè"
+      ]
+    },
+    "significati": [
+      "Desiderio, brama",
+      "Pianto lamentoso"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 253,
+    "testo_libro": "vraim{e} _s.f._ (da _vramè_) Desiderio, brama; Pianto lamentoso."
+  },
+  {
+    "id": "vraisce",
+    "lemma": "vraisce",
+    "grafia": "vraisc{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "lat. tardo _brasam_",
+      "da_voci": []
+    },
+    "significati": [
+      "Brace"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 253,
+    "testo_libro": "vraisc{e} _s.f._ (lat. tardo _brasam_) Brace."
+  },
+  {
+    "id": "vramè",
+    "lemma": "vramè",
+    "grafia": "vramè",
+    "omografo": null,
+    "categoria": "v.",
+    "etimologia": {
+      "testo": "lat. _bramire_",
+      "da_voci": []
+    },
+    "significati": [
+      "Bramare, desiderare ardentemente",
+      "Piangere, lamentarsi"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 253,
+    "testo_libro": "vramè _v._ (lat. _bramire_) Bramare, desiderare ardentemente; Piangere, lamentarsi."
+  },
+  {
+    "id": "vrasciajre",
+    "lemma": "vrasciajre",
+    "grafia": "vrasciajr{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "da _vraisc{e}_",
+      "da_voci": [
+        "vraisce"
+      ]
+    },
+    "significati": [
+      "Braciere (mod.: _vrascijr{e}_)"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "proverbio",
+        "dialetto": "_A Tutt’i Sand{e}, ch{e} la vrasciajr{e} ’nnand{e}_",
+        "italiano": null
+      }
+    ],
+    "rimandi": [
+      {
+        "tipo": "forma_moderna",
+        "voce": "vrascijre",
+        "grafia": "vrascijr{e}"
+      }
+    ],
+    "pagina": 253,
+    "testo_libro": "vrasciajr{e} _s.f._ (da _vraisc{e}_) Braciere (mod.: _vrascijr{e}_) || _prov.: A Tutt’i Sand{e}, ch{e} la vrasciajr{e} ’nnand{e}_."
+  },
+  {
+    "id": "vrazzaite",
+    "lemma": "vrazzaite",
+    "grafia": "vrazzait{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "da _vrazz{e}_",
+      "da_voci": [
+        "vrazze"
+      ]
+    },
+    "significati": [
+      "Bracciata, fascio"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 253,
+    "testo_libro": "vrazzait{e} _s.f._ (da _vrazz{e}_) Bracciata, fascio."
+  },
+  {
+    "id": "vrazze",
+    "lemma": "vrazze",
+    "grafia": "vrazz{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "fr. _bras;_ sp. _brazo_",
+      "da_voci": []
+    },
+    "significati": [
+      "Braccio"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "espressione",
+        "dialetto": "_A vrazz{e} a vrazz{e}_",
+        "italiano": "trasportare o scacciare qualcuno"
+      },
+      {
+        "tipo": "espressione",
+        "dialetto": "_Pigghiars{e} la moin{e} ch{e} tutt{e} ’u vrazz{e}_",
+        "italiano": "approfittare"
+      },
+      {
+        "tipo": "proverbio",
+        "dialetto": "_Gamm{e} au litt{e} e vrazz{e} ’mbitt{e}_",
+        "italiano": null
+      },
+      {
+        "tipo": "proverbio",
+        "dialetto": "_Nu vrazz{e} curt{e} e goun{e} lungh{e}_",
+        "italiano": null
+      }
+    ],
+    "rimandi": [],
+    "pagina": 253,
+    "testo_libro": "vrazz{e} _s.m._ (fr. _bras;_ sp. _brazo_) Braccio || _A vrazz{e} a vrazz{e}:_ trasportare o scacciare qualcuno; _Pigghiars{e} la moin{e} ch{e} tutt{e} ’u vrazz{e}:_ approfittare || _prov.: Gamm{e} au litt{e} e vrazz{e} ’mbitt{e}; Nu vrazz{e} curt{e} e goun{e} lungh{e}_."
+  },
+  {
+    "id": "vrazzudde",
+    "lemma": "vrazzudde",
+    "grafia": "vrazzudd{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _vrazz{e}_",
+      "da_voci": [
+        "vrazze"
+      ]
+    },
+    "significati": [
+      "Moncherino"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 253,
+    "testo_libro": "vrazzudd{e} _s.m._ (da _vrazz{e}_) Moncherino."
+  },
+  {
+    "id": "vrecciajule",
+    "lemma": "vrecciajule",
+    "grafia": "vr{e}cciajul{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _vricc{e}_",
+      "da_voci": [
+        "vricce"
+      ]
+    },
+    "significati": [
+      "Brecciaiolo"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 253,
+    "testo_libro": "vr{e}cciajul{e} _s.m._ (da _vricc{e}_) Brecciaiolo."
+  },
+  {
+    "id": "vreccialette",
+    "lemma": "vreccialette",
+    "grafia": "vr{e}ccialett{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _vricc{e}_",
+      "da_voci": [
+        "vricce"
+      ]
+    },
+    "significati": [
+      "Brecciolina, pietrisco, ghiaia"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 253,
+    "testo_libro": "vr{e}ccialett{e} _s.m._ (da _vricc{e}_) Brecciolina, pietrisco, ghiaia."
+  },
+  {
+    "id": "vreccioune",
+    "lemma": "vreccioune",
+    "grafia": "vr{e}ccioun{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "accr. di _vricc{e}_",
+      "da_voci": [
+        "vricce"
+      ]
+    },
+    "significati": [
+      "Pietra piuttosto grande, ciottolo"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "proverbio",
+        "dialetto": "_Chi sèmen{e} pr{e}t{e}, r{e}cogghi{e} vr{e}cc{e}un{e}_",
+        "italiano": null
+      }
+    ],
+    "rimandi": [],
+    "pagina": 253,
+    "testo_libro": "vr{e}ccioun{e} _s.m._ (accr. di _vricc{e}_) Pietra piuttosto grande, ciottolo || _prov.: Chi sèmen{e} pr{e}t{e}, r{e}cogghi{e} vr{e}cc{e}un{e}_."
+  },
+  {
+    "id": "vregnùcchele",
+    "lemma": "vregnùcchele",
+    "grafia": "vr{e}gnùcch{e}l{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _noccam_",
+      "da_voci": []
+    },
+    "significati": [
+      "Bernoccolo, bozza, bitorzolo"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 253,
+    "testo_libro": "vr{e}gnùcch{e}l{e} _s.m._ (lat. _noccam_) Bernoccolo, bozza, bitorzolo."
+  },
+  {
+    "id": "vregogne",
+    "lemma": "vregogne",
+    "grafia": "vr{e}gogn{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "lat. _verecundiam_",
+      "da_voci": []
+    },
+    "significati": [
+      "Vergogna, disonore (anche: _svr{e}gogn{e}_)"
+    ],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "variante",
+        "voce": "svregogne",
+        "grafia": "svr{e}gogn{e}"
+      }
+    ],
+    "pagina": 253,
+    "testo_libro": "vr{e}gogn{e} _s.f._ (lat. _verecundiam_) Vergogna, disonore (anche: _svr{e}gogn{e}_)."
+  },
+  {
+    "id": "vremmecocche",
+    "lemma": "vremmecocche",
+    "grafia": "vr{e}mm{e}cocch{e}",
+    "omografo": null,
+    "categoria": "s.",
+    "etimologia": {
+      "testo": "cal. _virnicocca_",
+      "da_voci": []
+    },
+    "significati": [
+      "Albicocca/o"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "espressione",
+        "dialetto": "_Vr{e}mm{e}cocch{e} amèn{e}l{e}, vr{e}mm{e}cocch{e} annassait{e}_",
+        "italiano": "varietà di albicocche"
+      },
+      {
+        "tipo": "cantilena",
+        "dialetto": "_Vr{e}mm{e}cocca vr{e}mm{e}cocch{e}, ognegoun{e} s{e} vè a colch{e}_",
+        "italiano": null
+      }
+    ],
+    "rimandi": [],
+    "pagina": 253,
+    "testo_libro": "vr{e}mm{e}cocch{e} _s._ (cal. _virnicocca_) Albicocca/o || _Vr{e}mm{e}cocch{e} amèn{e}l{e}, vr{e}mm{e}cocch{e} annassait{e}:_ varietà di albicocche || _cant.: Vr{e}mm{e}cocca vr{e}mm{e}cocch{e}, ognegoun{e} s{e} vè a colch{e}._"
+  },
+  {
+    "id": "vrene",
+    "lemma": "vrene",
+    "grafia": "vr{e}n{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "lat. tardo _Venerinum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Mammella, seno materno"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 253,
+    "testo_libro": "vr{e}n{e} _s.f._ (lat. tardo _Venerinum_) Mammella, seno materno."
+  },
+  {
+    "id": "vrènzele",
+    "lemma": "vrènzele",
+    "grafia": "vrènz{e}l{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _brandeum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Brandello (anche: _zènz{e}l{e}_)"
+    ],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "variante",
+        "voce": "zènzele",
+        "grafia": "zènz{e}l{e}"
+      }
+    ],
+    "pagina": 253,
+    "testo_libro": "vrènz{e}l{e} _s.m._ (lat. _brandeum_) Brandello (anche: _zènz{e}l{e}_)."
+  },
+  {
+    "id": "vrequè-arse",
+    "lemma": "vrequè/arse",
+    "grafia": "vr{e}què/ars{e}",
+    "omografo": null,
+    "categoria": "v.",
+    "etimologia": {
+      "testo": "fr. _briquer_",
+      "da_voci": []
+    },
+    "significati": [
+      "Chinarsi per raccogliere qualcosa da terra",
+      "Strofinare"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 253,
+    "testo_libro": "vr{e}què/ars{e} _v._ (fr. _briquer_) Chinarsi per raccogliere qualcosa da terra; Strofinare."
+  },
+  {
+    "id": "vrescegnacche",
+    "lemma": "vrescegnacche",
+    "grafia": "vr{e}sc{e}gnacch{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "gergo zing.",
+      "da_voci": []
+    },
+    "significati": [
+      "Uomo abituato a frequentare prostitute"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 253,
+    "testo_libro": "vr{e}sc{e}gnacch{e} _s.m._ (gergo zing.) Uomo abituato a frequentare prostitute."
+  },
+  {
+    "id": "vrescegnule",
+    "lemma": "vrescegnule",
+    "grafia": "vr{e}sc{e}gnul{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _lusciniolam_",
+      "da_voci": []
+    },
+    "significati": [
+      "Usignolo, rossignuolo"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 253,
+    "testo_libro": "vr{e}sc{e}gnul{e} _s.m._ (lat. _lusciniolam_) Usignolo, rossignuolo."
+  },
+  {
+    "id": "vrevegghione",
+    "lemma": "vrevegghione",
+    "grafia": "vr{e}v{e}gghion{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _curculionem_",
+      "da_voci": []
+    },
+    "significati": [
+      "Gorgoglione (insetto della farina)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 253,
+    "testo_libro": "vr{e}v{e}gghion{e} _s.m._ (lat. _curculionem_) Gorgoglione (insetto della farina)."
+  },
+  {
+    "id": "vreveloune",
+    "lemma": "vreveloune",
+    "grafia": "vr{e}v{e}loun{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _vrìv{e}l{e}_",
+      "da_voci": [
+        "vrìvele"
+      ]
+    },
+    "significati": [
+      "Pasticcio, imbroglio, azione scriteriata"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 253,
+    "testo_libro": "vr{e}v{e}loun{e} _s.m._ (da _vrìv{e}l{e}_) Pasticcio, imbroglio, azione scriteriata."
+  },
+  {
+    "id": "vrevuttaminde",
+    "lemma": "vrevuttaminde",
+    "grafia": "vr{e}vuttamind{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _vr{e}vuttè_",
+      "da_voci": [
+        "vrevuttè"
+      ]
+    },
+    "significati": [
+      "Borbottio, brontolio"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 253,
+    "testo_libro": "vr{e}vuttamind{e} _s.m._ (da _vr{e}vuttè_) Borbottio, brontolio."
+  },
+  {
+    "id": "vrevuttè",
+    "lemma": "vrevuttè",
+    "grafia": "vr{e}vuttè",
+    "omografo": null,
+    "categoria": "v. onom.",
+    "etimologia": null,
+    "significati": [
+      "Borbottare, brontolare"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 253,
+    "testo_libro": "vr{e}vuttè _v. onom._ Borbottare, brontolare."
+  },
+  {
+    "id": "vrezzechè-arse",
+    "lemma": "vrezzechè/-arse",
+    "grafia": "vr{e}zz{e}chè/-ars{e}",
+    "omografo": null,
+    "categoria": "v.",
+    "etimologia": {
+      "testo": "gr. _riziko_",
+      "da_voci": []
+    },
+    "significati": [
+      "Agitarsi, dimenarsi, rigirarsi"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 253,
+    "testo_libro": "vr{e}zz{e}chè/-ars{e} _v._ (gr. _riziko_) Agitarsi, dimenarsi, rigirarsi."
+  },
+  {
+    "id": "vricce",
+    "lemma": "vricce",
+    "grafia": "vricc{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _bricciam_",
+      "da_voci": []
+    },
+    "significati": [
+      "Pietra, sasso, breccia, ghiaia"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 253,
+    "testo_libro": "vricc{e} _s.m._ (lat. _bricciam_) Pietra, sasso, breccia, ghiaia."
+  },
+  {
+    "id": "vrigghie",
+    "lemma": "vrigghie",
+    "grafia": "vrigghi{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "fr. _bride_",
+      "da_voci": []
+    },
+    "significati": [
+      "Briglia"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 253,
+    "testo_libro": "vrigghi{e} _s.f._ (fr. _bride_) Briglia."
+  },
+  {
+    "id": "vrìvele",
+    "lemma": "vrìvele",
+    "grafia": "vrìv{e}l{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "prob. da _brìv{e}d{e}_",
+      "da_voci": []
+    },
+    "significati": [
+      "Pasticcio, imbroglio"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 253,
+    "testo_libro": "vrìv{e}l{e} _s.m._ (prob. da _brìv{e}d{e}_) Pasticcio, imbroglio."
+  },
+  {
+    "id": "vrìzzeche",
+    "lemma": "vrìzzeche",
+    "grafia": "vrìzz{e}ch{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _vr{e}zz{e}chè_",
+      "da_voci": [
+        "vrezzechè"
+      ]
+    },
+    "significati": [
+      "Agitazione nervosa, dimenamento"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 253,
+    "testo_libro": "vrìzz{e}ch{e} _s.m._ (da _vr{e}zz{e}chè_) Agitazione nervosa, dimenamento."
+  },
+  {
+    "id": "vrocche-1",
+    "lemma": "vrocche",
+    "grafia": "vrocch{e}",
+    "omografo": 1,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "gr. _brochis_",
+      "da_voci": []
+    },
+    "significati": [
+      "Brocca, boccale"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 253,
+    "testo_libro": "vrocch{e}^1 _s.f._ (gr. _brochis_) Brocca, boccale."
+  },
+  {
+    "id": "vrocche-2",
+    "lemma": "vrocche",
+    "grafia": "vrocch{e}",
+    "omografo": 2,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "lat. _broccus_",
+      "da_voci": []
+    },
+    "significati": [
+      "Forchetta a due punte"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 253,
+    "testo_libro": "vrocch{e}^2 _s.f._ (lat. _broccus_) Forchetta a due punte."
+  },
+  {
+    "id": "vrouche",
+    "lemma": "vrouche",
+    "grafia": "vrouch{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "gr. _broukos_",
+      "da_voci": []
+    },
+    "significati": [
+      "Cavalletta, bruco"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 253,
+    "testo_libro": "vrouch{e} _s.m._ (gr. _broukos_) Cavalletta, bruco."
+  },
+  {
+    "id": "vrùcchele",
+    "lemma": "vrùcchele",
+    "grafia": "vrùcch{e}l{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _broccum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Broccolo, cavolo",
+      "Parolaccia"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 253,
+    "testo_libro": "vrùcch{e}l{e} _s.m._ (lat. _broccum_) Broccolo, cavolo; Parolaccia."
+  },
+  {
+    "id": "vruccheliè",
+    "lemma": "vruccheliè",
+    "grafia": "vrucch{e}liè",
+    "omografo": null,
+    "categoria": "v.",
+    "etimologia": null,
+    "significati": [
+      "Fare carezze, moine"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 253,
+    "testo_libro": "vrucch{e}liè _v._ Fare carezze, moine."
+  },
+  {
+    "id": "vruche",
+    "lemma": "vruche",
+    "grafia": "vruch{e}",
+    "omografo": null,
+    "categoria": "agg.",
+    "etimologia": {
+      "testo": "lat. _raucum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Rauco"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 253,
+    "testo_libro": "vruch{e} _agg._ (lat. _raucum_) Rauco."
+  },
+  {
+    "id": "vrudette",
+    "lemma": "vrudette",
+    "grafia": "vrudett{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "alter. di _brudett{e}_",
+      "da_voci": [
+        "brudette"
+      ]
+    },
+    "significati": [
+      "Brodetto (vivanda di uova ribattute con brodo o acqua)",
+      "Zuppa di pesce"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 253,
+    "testo_libro": "vrudett{e} _s.m._ (alter. di _brudett{e}_) Brodetto (vivanda di uova ribattute con brodo o acqua); Zuppa di pesce."
+  },
+  {
+    "id": "vrùscele",
+    "lemma": "vrùscele",
+    "grafia": "vrùsc{e}l{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _bruscum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Foruncolo"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 253,
+    "testo_libro": "vrùsc{e}l{e} _s.m._ (lat. _bruscum_) Foruncolo."
+  },
+  {
+    "id": "vu",
+    "lemma": "v’u",
+    "grafia": "v’u",
+    "omografo": null,
+    "categoria": "pron. pers.",
+    "etimologia": null,
+    "significati": [
+      "Ve lo"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 253,
+    "testo_libro": "v’u _pron. pers._ Ve lo."
+  },
+  {
+    "id": "vualle",
+    "lemma": "vualle",
+    "grafia": "vuall{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "fr. _voile_",
+      "da_voci": []
+    },
+    "significati": [
+      "Velo, tessuto leggerissimo"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 253,
+    "testo_libro": "vuall{e} _s.m._ (fr. _voile_) Velo, tessuto leggerissimo."
+  },
+  {
+    "id": "vucatoure",
+    "lemma": "vucatoure",
+    "grafia": "vucatour{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "prob. lat. _focum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Ceneracciolo (grosso panno sul quale si posava la cenere per fare il bucato)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 253,
+    "testo_libro": "vucatour{e} _s.m._ (prob. lat. _focum_) Ceneracciolo (grosso panno sul quale si posava la cenere per fare il bucato)."
+  },
+  {
+    "id": "vuccheloune",
+    "lemma": "vuccheloune",
+    "grafia": "vucch{e}loun{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _vocch{e}_",
+      "da_voci": [
+        "vocche"
+      ]
+    },
+    "significati": [
+      "Fanfarone, millantatore, chi si fa forte solo a parole"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 253,
+    "testo_libro": "vucch{e}loun{e} _s.m._ (da _vocch{e}_) Fanfarone, millantatore, chi si fa forte solo a parole."
+  },
+  {
+    "id": "vuceddoune",
+    "lemma": "vuceddoune",
+    "grafia": "vuc{e}ddoun{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "accr. di _vucidd{e}_",
+      "da_voci": [
+        "vucidde"
+      ]
+    },
+    "significati": [
+      "Uccellaccio"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 253,
+    "testo_libro": "vuc{e}ddoun{e} _s.m._ (accr. di _vucidd{e}_) Uccellaccio."
+  },
+  {
+    "id": "vucedduzze",
+    "lemma": "vucedduzze",
+    "grafia": "vuc{e}dduzz{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "dim. di _vucidd{e}_",
+      "da_voci": [
+        "vucidde"
+      ]
+    },
+    "significati": [
+      "Uccellino"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 254,
+    "testo_libro": "vuc{e}dduzz{e} _s.m._ (dim. di _vucidd{e}_) Uccellino."
+  },
+  {
+    "id": "vucidde",
+    "lemma": "vucidde",
+    "grafia": "vucidd{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "lat. _aucellum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Uccello (mod.: _vucill{e}_)"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "proverbio",
+        "dialetto": "_La mala nuv{e}tà la port{e} la vucidd{e}_",
+        "italiano": null
+      },
+      {
+        "tipo": "proverbio",
+        "dialetto": "_Tutt{e} i vucill{e} s{e} crèd{e}n{e} candatour{e}_",
+        "italiano": null
+      }
+    ],
+    "rimandi": [
+      {
+        "tipo": "forma_moderna",
+        "voce": "vucille",
+        "grafia": "vucill{e}"
+      }
+    ],
+    "pagina": 254,
+    "testo_libro": "vucidd{e} _s.f._ (lat. _aucellum_) Uccello (mod.: _vucill{e}_) || _prov.: La mala nuv{e}tà la port{e} la vucidd{e}; Tutt{e} i vucill{e} s{e} crèd{e}n{e} candatour{e}_."
+  },
+  {
+    "id": "vucoile",
+    "lemma": "vucoile",
+    "grafia": "vucoil{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _vocch{e}_",
+      "da_voci": [
+        "vocche"
+      ]
+    },
+    "significati": [
+      "Boccale, brocca di terracotta panciuta con manico, piede e labbro rovesciato"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 254,
+    "testo_libro": "vucoil{e} _s.m._ (da _vocch{e}_) Boccale, brocca di terracotta panciuta con manico, piede e labbro rovesciato."
+  },
+  {
+    "id": "vudde",
+    "lemma": "vudde",
+    "grafia": "vudd{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _bullam_",
+      "da_voci": []
+    },
+    "significati": [
+      "Bollitura (mod.: _vull{e}_)"
+    ],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "forma_moderna",
+        "voce": "vulle",
+        "grafia": "vull{e}"
+      }
+    ],
+    "pagina": 254,
+    "testo_libro": "vudd{e} _s.m._ (lat. _bullam_) Bollitura (mod.: _vull{e}_)."
+  },
+  {
+    "id": "vue",
+    "lemma": "vue",
+    "grafia": "vu{e}",
+    "omografo": null,
+    "categoria": "pron. pers.",
+    "etimologia": {
+      "testo": "fr. _vous_",
+      "da_voci": []
+    },
+    "significati": [
+      "Voi"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 254,
+    "testo_libro": "vu{e} _pron. pers._ (fr. _vous_) Voi."
+  },
+  {
+    "id": "vùffele",
+    "lemma": "vùffele",
+    "grafia": "vùff{e}l{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "fr. _mufle_",
+      "da_voci": []
+    },
+    "significati": [
+      "Boccata, sorso"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 254,
+    "testo_libro": "vùff{e}l{e} _s.m._ (fr. _mufle_) Boccata, sorso."
+  },
+  {
+    "id": "vule",
+    "lemma": "vule",
+    "grafia": "vul{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _vulè_",
+      "da_voci": [
+        "vulè"
+      ]
+    },
+    "significati": [
+      "Volo"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 254,
+    "testo_libro": "vul{e} _s.m._ (da _vulè_) Volo."
+  },
+  {
+    "id": "vulè",
+    "lemma": "vulè",
+    "grafia": "vulè",
+    "omografo": null,
+    "categoria": "v.",
+    "etimologia": {
+      "testo": "lat. _volare_",
+      "da_voci": []
+    },
+    "significati": [
+      "Volare"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 254,
+    "testo_libro": "vulè _v._ (lat. _volare_) Volare."
+  },
+  {
+    "id": "vuleisce",
+    "lemma": "vuleisce",
+    "grafia": "vul{e}isc{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _vul{e}j{e}_",
+      "da_voci": [
+        "vuleje"
+      ]
+    },
+    "significati": [
+      "Voglia",
+      "Angioma"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 254,
+    "testo_libro": "vul{e}isc{e} _s.m._ (da _vul{e}j{e}_) Voglia; Angioma."
+  },
+  {
+    "id": "vuleje",
+    "lemma": "vuleje",
+    "grafia": "vul{e}j{e}",
+    "omografo": null,
+    "categoria": "v.",
+    "etimologia": {
+      "testo": "lat. _volere_",
+      "da_voci": []
+    },
+    "significati": [
+      "Volere, avere voglia"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "espressione",
+        "dialetto": "_Vul{e}j{e} ’u cucch{e} munnoit{e} e bun{e}_",
+        "italiano": "pretendere troppo"
+      },
+      {
+        "tipo": "espressione",
+        "dialetto": "_S{e} Dij{e} vol{e}!_",
+        "italiano": "quando sarà tempo"
+      },
+      {
+        "tipo": "espressione",
+        "dialetto": "_S{e} vol{e} Dij{e}_",
+        "italiano": "se Dio vorrà"
+      },
+      {
+        "tipo": "proverbio",
+        "dialetto": "_Cart{e} e donn{e} fann{e} quidd{e} ca vòl{e}n{e}_",
+        "italiano": null
+      }
+    ],
+    "rimandi": [],
+    "pagina": 254,
+    "testo_libro": "vul{e}j{e} _v._ (lat. _volere_) Volere, avere voglia || _Vul{e}j{e} ’u cucch{e} munnoit{e} e bun{e}:_ pretendere troppo; _S{e} Dij{e} vol{e}!:_ quando sarà tempo; _S{e} vol{e} Dij{e}:_ se Dio vorrà || _prov.: Cart{e} e donn{e} fann{e} quidd{e} ca vòl{e}n{e}_."
+  },
+  {
+    "id": "vulesciose",
+    "lemma": "vulesciose",
+    "grafia": "vul{e}scios{e}",
+    "omografo": null,
+    "categoria": "f.",
+    "etimologia": null,
+    "significati": [],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "femminile",
+        "voce": "vulesciouse",
+        "grafia": "vul{e}scious{e}"
+      }
+    ],
+    "pagina": 254,
+    "testo_libro": "vul{e}scios{e} _f._ di _vul{e}scious{e}_."
+  },
+  {
+    "id": "vulesciouse",
+    "lemma": "vulesciouse",
+    "grafia": "vul{e}scious{e}",
+    "omografo": null,
+    "categoria": "agg.",
+    "etimologia": {
+      "testo": "da _vul{e}isc{e}_",
+      "da_voci": [
+        "vuleisce"
+      ]
+    },
+    "significati": [
+      "Desideroso"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 254,
+    "testo_libro": "vul{e}scious{e} _agg._ (da _vul{e}isc{e}_) Desideroso."
+  },
+  {
+    "id": "vuloive-manghè",
+    "lemma": "vuloive manghè?",
+    "grafia": "vuloiv{e} manghè?",
+    "omografo": null,
+    "categoria": "escl.",
+    "etimologia": null,
+    "significati": [
+      "Poteva mancare?"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 254,
+    "testo_libro": "vuloiv{e} manghè? _escl._ Poteva mancare?"
+  },
+  {
+    "id": "vulpe",
+    "lemma": "vulpe",
+    "grafia": "vulp{e}",
+    "omografo": null,
+    "categoria": "pl.",
+    "etimologia": null,
+    "significati": [],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "plurale",
+        "voce": "volpe",
+        "grafia": "volp{e}"
+      }
+    ],
+    "pagina": 254,
+    "testo_libro": "vulp{e} _pl._ di _volp{e}._"
+  },
+  {
+    "id": "vulpoine",
+    "lemma": "vulpoine",
+    "grafia": "vulpoin{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _verpam_",
+      "da_voci": []
+    },
+    "significati": [
+      "Frustino, scudiscio di nerbo di bue"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 254,
+    "testo_libro": "vulpoin{e} _s.m._ (lat. _verpam_) Frustino, scudiscio di nerbo di bue."
+  },
+  {
+    "id": "vultaite",
+    "lemma": "vultaite",
+    "grafia": "vultait{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "da _vultè_",
+      "da_voci": [
+        "vultè"
+      ]
+    },
+    "significati": [
+      "Girata"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 254,
+    "testo_libro": "vultait{e} _s.f._ (da _vultè_) Girata."
+  },
+  {
+    "id": "vultè-cuzze",
+    "lemma": "vultè cuzze",
+    "grafia": "vultè cuzz{e}",
+    "omografo": null,
+    "categoria": "loc.",
+    "etimologia": null,
+    "significati": [
+      "Tornare indietro"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 254,
+    "testo_libro": "vultè cuzz{e} _loc._ Tornare indietro."
+  },
+  {
+    "id": "vultè-arse",
+    "lemma": "vultè/-arse",
+    "grafia": "vultè/-ars{e}",
+    "omografo": null,
+    "categoria": "v.",
+    "etimologia": {
+      "testo": "lat. _volutare_",
+      "da_voci": []
+    },
+    "significati": [
+      "Girare, voltare"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "espressione",
+        "dialetto": "_S’ann{e} vultoit{e} i Vangioil{e}_",
+        "italiano": "è troppo tardi"
+      }
+    ],
+    "rimandi": [],
+    "pagina": 254,
+    "testo_libro": "vultè/-ars{e} _v._ (lat. _volutare_) Girare, voltare || _S’ann{e} vultoit{e} i Vangioil{e}:_ è troppo tardi."
+  },
+  {
+    "id": "vultè-la-terre",
+    "lemma": "vultè la terre",
+    "grafia": "vultè la terr{e}",
+    "omografo": null,
+    "categoria": "v.",
+    "etimologia": null,
+    "significati": [
+      "Ravagliare, portare in superficie con la vanga la terra scavata dall’aratro, gettandola sopra le zolle rovesciate"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 254,
+    "testo_libro": "vultè la terr{e} _v._ Ravagliare, portare in superficie con la vanga la terra scavata dall’aratro, gettandola sopra le zolle rovesciate."
+  },
+  {
+    "id": "vultoite",
+    "lemma": "vultoite",
+    "grafia": "vultoit{e}",
+    "omografo": null,
+    "categoria": "agg.",
+    "etimologia": {
+      "testo": "da _vultè_",
+      "da_voci": [
+        "vultè"
+      ]
+    },
+    "significati": [
+      "Girato"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 254,
+    "testo_libro": "vultoit{e} _agg._ (da _vultè_) Girato."
+  },
+  {
+    "id": "vulze",
+    "lemma": "vulze",
+    "grafia": "vulz{e}",
+    "omografo": null,
+    "categoria": "agg.",
+    "etimologia": {
+      "testo": "lat. _vulsum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Bolso, fiacco, mogio (specie di cavallo e simili)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 254,
+    "testo_libro": "vulz{e} _agg._ (lat. _vulsum_) Bolso, fiacco, mogio (specie di cavallo e simili)."
+  },
+  {
+    "id": "vùmeche",
+    "lemma": "vùmeche",
+    "grafia": "vùm{e}ch{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _vum{e}chè_",
+      "da_voci": [
+        "vumechè"
+      ]
+    },
+    "significati": [
+      "Vomito (anche: _scitt{e}_)"
+    ],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "variante",
+        "voce": "scitte",
+        "grafia": "scitt{e}"
+      }
+    ],
+    "pagina": 254,
+    "testo_libro": "vùm{e}ch{e} _s.m._ (da _vum{e}chè_) Vomito (anche: _scitt{e}_)."
+  },
+  {
+    "id": "vumechè",
+    "lemma": "vumechè",
+    "grafia": "vum{e}chè",
+    "omografo": null,
+    "categoria": "v.",
+    "etimologia": {
+      "testo": "lat. tardo _momicare_",
+      "da_voci": []
+    },
+    "significati": [
+      "Vomitare (anche: _sc{e}ttè_)",
+      "Confessare reati, vuotare il sacco"
+    ],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "variante",
+        "voce": "scettè",
+        "grafia": "sc{e}ttè"
+      }
+    ],
+    "pagina": 254,
+    "testo_libro": "vum{e}chè _v._ (lat. tardo _momicare_) Vomitare (anche: _sc{e}ttè_); Confessare reati, vuotare il sacco."
+  },
+  {
+    "id": "vùnghele",
+    "lemma": "vùnghele",
+    "grafia": "vùngh{e}l{e}",
+    "omografo": null,
+    "categoria": "pl.",
+    "etimologia": null,
+    "significati": [],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "plurale",
+        "voce": "vònghele",
+        "grafia": "vòngh{e}l{e}^1"
+      }
+    ],
+    "pagina": 254,
+    "testo_libro": "vùngh{e}l{e} _pl._ di _vòngh{e}l{e}^1_."
+  },
+  {
+    "id": "vunnelle",
+    "lemma": "vunnelle",
+    "grafia": "vunnell{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "lat. tardo _gunnam_",
+      "da_voci": []
+    },
+    "significati": [
+      "Gonnella"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "espressione",
+        "dialetto": "_La vunnella m{e}j{e} è tonna-tonn{e}: non appenn{e} da n{e}scioun{e} pizz{e}_",
+        "italiano": "la mia donna è perfetta"
+      }
+    ],
+    "rimandi": [],
+    "pagina": 254,
+    "testo_libro": "vunnell{e} _s.f._ (lat. tardo _gunnam_) Gonnella || _La vunnella m{e}j{e} è tonna-tonn{e}: non appenn{e} da n{e}scioun{e} pizz{e}:_ la mia donna è perfetta."
+  },
+  {
+    "id": "vurràscene",
+    "lemma": "vurràscene",
+    "grafia": "vurràsc{e}n{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "lat. _burraginem_",
+      "da_voci": []
+    },
+    "significati": [
+      "Borragine (pianta medicinale)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 254,
+    "testo_libro": "vurràsc{e}n{e} _s.f._ (lat. _burraginem_) Borragine (pianta medicinale)."
+  },
+  {
+    "id": "vurredde",
+    "lemma": "vurredde",
+    "grafia": "vurredd{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "fr. _borreau_",
+      "da_voci": []
+    },
+    "significati": [
+      "Covone di grano"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 254,
+    "testo_libro": "vurredd{e} _s.m._ (fr. _borreau_) Covone di grano."
+  },
+  {
+    "id": "vurridde",
+    "lemma": "vurridde",
+    "grafia": "vurridd{e}",
+    "omografo": null,
+    "categoria": "pl.",
+    "etimologia": null,
+    "significati": [],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "plurale",
+        "voce": "vurredde",
+        "grafia": "vurredd{e}"
+      }
+    ],
+    "pagina": 254,
+    "testo_libro": "vurridd{e} _pl._ di _vurredd{e}_."
+  },
+  {
+    "id": "vursidde",
+    "lemma": "vursidde",
+    "grafia": "vursidd{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _vors{e}_",
+      "da_voci": [
+        "vorse"
+      ]
+    },
+    "significati": [
+      "Borsellino"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 254,
+    "testo_libro": "vursidd{e} _s.m._ (da _vors{e}_) Borsellino."
+  },
+  {
+    "id": "vurtellaine",
+    "lemma": "vurtellaine",
+    "grafia": "vurt{e}llain{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "alt. di _vutt{e}llain{e}_ da _vuttè_",
+      "da_voci": []
+    },
+    "significati": [
+      "Bastonatura"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 254,
+    "testo_libro": "vurt{e}llain{e} _s.f._ (alt. di _vutt{e}llain{e}_ da _vuttè_) Bastonatura."
+  },
+  {
+    "id": "vuschette",
+    "lemma": "vuschette",
+    "grafia": "vuschett{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "dim. di _vosch{e}_",
+      "da_voci": [
+        "vosche"
+      ]
+    },
+    "significati": [
+      "Boschetto"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 254,
+    "testo_libro": "vuschett{e} _s.m._ (dim. di _vosch{e}_) Boschetto."
+  },
+  {
+    "id": "vuste",
+    "lemma": "vuste",
+    "grafia": "vust{e}",
+    "omografo": null,
+    "categoria": "agg. e pr. poss.",
+    "etimologia": null,
+    "significati": [
+      "_m._ Vostro, vostri"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 254,
+    "testo_libro": "vust{e} _agg._ e _pr. poss. m._ Vostro, vostri."
+  },
+  {
+    "id": "vutazzione",
+    "lemma": "vutazzione",
+    "grafia": "vutazzion{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "lat. _votationem_",
+      "da_voci": []
+    },
+    "significati": [
+      "Votazione"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 254,
+    "testo_libro": "vutazzion{e} _s.f._ (lat. _votationem_) Votazione."
+  },
+  {
+    "id": "vutè",
+    "lemma": "vutè",
+    "grafia": "vutè",
+    "omografo": null,
+    "categoria": "v.",
+    "etimologia": {
+      "testo": "lat. _votare_",
+      "da_voci": []
+    },
+    "significati": [
+      "Votare, eleggere"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 254,
+    "testo_libro": "vutè _v._ (lat. _votare_) Votare, eleggere."
+  },
+  {
+    "id": "vutoite",
+    "lemma": "vutoite",
+    "grafia": "vutoit{e}",
+    "omografo": null,
+    "categoria": "agg.",
+    "etimologia": {
+      "testo": "da _vutè_",
+      "da_voci": [
+        "vutè"
+      ]
+    },
+    "significati": [
+      "Votato"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 254,
+    "testo_libro": "vutoit{e} _agg._ (da _vutè_) Votato."
+  },
+  {
+    "id": "vutta-vutte",
+    "lemma": "vutta-vutte",
+    "grafia": "vutta-vutt{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": null,
+    "significati": [
+      "Calca, ressa, spingi spingi"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 254,
+    "testo_libro": "vutta-vutt{e} _s.m._ Calca, ressa, spingi spingi."
+  },
+  {
+    "id": "vuttaite",
+    "lemma": "vuttaite",
+    "grafia": "vuttait{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "da _vuttè_",
+      "da_voci": [
+        "vuttè"
+      ]
+    },
+    "significati": [
+      "Spintone"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 254,
+    "testo_libro": "vuttait{e} _s.f._ (da _vuttè_) Spintone."
+  },
+  {
+    "id": "vuttande",
+    "lemma": "vuttande",
+    "grafia": "vuttand{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _vuttè_",
+      "da_voci": [
+        "vuttè"
+      ]
+    },
+    "significati": [
+      "Catenaccio"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 254,
+    "testo_libro": "vuttand{e} _s.m._ (da _vuttè_) Catenaccio."
+  },
+  {
+    "id": "vutte",
+    "lemma": "vutte",
+    "grafia": "vutt{e}",
+    "omografo": null,
+    "categoria": "pl.",
+    "etimologia": null,
+    "significati": [],
+    "fraseologia": [
+      {
+        "tipo": "proverbio",
+        "dialetto": "_S{e} vu ghegn{e} i vutt{e}, zapp{e} affunn{e} e put{e} curt{e}_",
+        "italiano": null
+      }
+    ],
+    "rimandi": [
+      {
+        "tipo": "plurale",
+        "voce": "votte",
+        "grafia": "vott{e}"
+      }
+    ],
+    "pagina": 254,
+    "testo_libro": "vutt{e} _pl._ di _vott{e}_ || _prov.: S{e} vu ghegn{e} i vutt{e}, zapp{e} affunn{e} e put{e} curt{e}_."
+  },
+  {
+    "id": "vuttè-arse",
+    "lemma": "vuttè/-arse",
+    "grafia": "vuttè/-ars{e}",
+    "omografo": null,
+    "categoria": "v.",
+    "etimologia": {
+      "testo": "fr. _bouter_",
+      "da_voci": []
+    },
+    "significati": [
+      "Spingere, urtare"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "espressione",
+        "dialetto": "_Vutt{e}, ca s{e} gapr{e}_",
+        "italiano": "spingi, si aprirà"
+      },
+      {
+        "tipo": "espressione",
+        "dialetto": "_Vutt{e} i lizz{e}!_",
+        "italiano": "più svelto!, picchia più forte!"
+      }
+    ],
+    "rimandi": [],
+    "pagina": 254,
+    "testo_libro": "vuttè/-ars{e} _v._ (fr. _bouter_) Spingere, urtare || _Vutt{e}, ca s{e} gapr{e}:_ spingi, si aprirà; _Vutt{e} i lizz{e}!:_ più svelto!, picchia più forte!"
+  },
+  {
+    "id": "vuttoire",
+    "lemma": "vuttoire",
+    "grafia": "vuttoir{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _vutte_",
+      "da_voci": [
+        "vutte"
+      ]
+    },
+    "significati": [
+      "Bottaio"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 254,
+    "testo_libro": "vuttoir{e} _s.m._ (da _vutte_) Bottaio."
+  },
+  {
+    "id": "vuve-1",
+    "lemma": "vuve",
+    "grafia": "vuv{e}",
+    "omografo": 1,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _vaiv{e}_",
+      "da_voci": [
+        "vaive"
+      ]
+    },
+    "significati": [
+      "Sorso d’acqua"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 254,
+    "testo_libro": "vuv{e}^1 _s.m._ (da _vaiv{e}_) Sorso d’acqua."
+  },
+  {
+    "id": "vuve-2",
+    "lemma": "vuve",
+    "grafia": "vuv{e}",
+    "omografo": 2,
+    "categoria": "pl.",
+    "etimologia": null,
+    "significati": [],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "plurale",
+        "voce": "vouve",
+        "grafia": "vouv{e}"
+      }
+    ],
+    "pagina": 254,
+    "testo_libro": "vuv{e}^2 _pl._ di _vouv{e}_."
+  },
+  {
+    "id": "vuvelizze",
+    "lemma": "vuvelizze",
+    "grafia": "vuv{e}lizz{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _vuv{e}^2_",
+      "da_voci": [
+        "vuve"
+      ]
+    },
+    "significati": [
+      "Muggito, frastuono"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 254,
+    "testo_libro": "vuv{e}lizz{e} _s.m._ (da _vuv{e}^2_) Muggito, frastuono."
+  },
+  {
+    "id": "vuzze",
+    "lemma": "vuzze",
+    "grafia": "vuzz{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "sp. _boza_",
+      "da_voci": []
+    },
+    "significati": [
+      "Bozza, enfiatura, bitorzolo, bernoccolo"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 254,
+    "testo_libro": "vuzz{e} _s.m._ (sp. _boza_) Bozza, enfiatura, bitorzolo, bernoccolo."
+  },
+  {
+    "id": "vuzzetedde",
+    "lemma": "vuzzetedde",
+    "grafia": "vuzz{e}tedd{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "dim. di _vozz{e}_",
+      "da_voci": [
+        "vozze"
+      ]
+    },
+    "significati": [
+      "Cocuzza, frutto delle cucurbitacee simile al cetriolo (anche: _carusidd{e}_)"
+    ],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "variante",
+        "voce": "carusidde",
+        "grafia": "carusidd{e}"
+      }
+    ],
+    "pagina": 254,
+    "testo_libro": "vuzz{e}tedd{e} _s.f._ (dim. di _vozz{e}_) Cocuzza, frutto delle cucurbitacee simile al cetriolo (anche: _carusidd{e}_)."
+  }
+]

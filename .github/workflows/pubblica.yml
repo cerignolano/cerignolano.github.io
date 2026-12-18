@@ -1,0 +1,48 @@
+# Pubblica il sito su GitHub Pages ogni volta che si caricano modifiche sul ramo «main».
+# GitHub controlla i dati, genera il sito con sito/genera.py e lo mette online.
+# Se i dati contengono un errore, la pubblicazione si ferma e il sito online resta com'era.
+name: Pubblica il sito
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:   # permette di ripubblicare a mano dalla scheda «Actions»
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  genera:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Installa le librerie
+        run: pip install -r requisiti-sito.txt
+      - name: Controlla i dati
+        run: python controlli/verifica_dati.py
+      - name: Genera il sito
+        run: python sito/genera.py
+      - name: Controlla i collegamenti
+        run: python controlli/verifica_link.py
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: pubblico
+
+  pubblica:
+    needs: genera
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.pubblicazione.outputs.page_url }}
+    steps:
+      - id: pubblicazione
+        uses: actions/deploy-pages@v4

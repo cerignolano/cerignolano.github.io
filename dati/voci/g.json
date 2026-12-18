@@ -1,0 +1,7357 @@
+[
+  {
+    "id": "gabbè",
+    "lemma": "gabbè",
+    "grafia": "gabbè",
+    "omografo": null,
+    "categoria": "v.",
+    "etimologia": {
+      "testo": "fr. _gaber_",
+      "da_voci": []
+    },
+    "significati": [
+      "Ingannare, imbrogliare"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "espressione",
+        "dialetto": "_Cundend{e} e gabboit{e}_",
+        "italiano": "contento e imbrogliato"
+      }
+    ],
+    "rimandi": [],
+    "pagina": 108,
+    "testo_libro": "gabbè _v._ (fr. _gaber_) Ingannare, imbrogliare || _Cundend{e} e gabboit{e}:_ contento e imbrogliato."
+  },
+  {
+    "id": "gabbaine",
+    "lemma": "gabbaine",
+    "grafia": "gabbain{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "fr. _cabin_",
+      "da_voci": []
+    },
+    "significati": [
+      "Cabina"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 108,
+    "testo_libro": "gabbain{e} _s.f._ (fr. _cabin_) Cabina."
+  },
+  {
+    "id": "gabboine",
+    "lemma": "gabboine",
+    "grafia": "gabboin{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "ar. _gaba_",
+      "da_voci": []
+    },
+    "significati": [
+      "Gabbano (ampio soprabito aperto avanti e munito di cappuccio)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 108,
+    "testo_libro": "gabboin{e} _s.m._ (ar. _gaba_) Gabbano (ampio soprabito aperto avanti e munito di cappuccio)."
+  },
+  {
+    "id": "gàceme",
+    "lemma": "gàceme",
+    "grafia": "gàc{e}m{e}",
+    "omografo": null,
+    "categoria": "agg.",
+    "etimologia": {
+      "testo": "gr. _aziumos_",
+      "da_voci": []
+    },
+    "significati": [
+      "Azzimo, non fermentato"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 108,
+    "testo_libro": "gàc{e}m{e} _agg._ (gr. _aziumos_) Azzimo, non fermentato."
+  },
+  {
+    "id": "gàcene",
+    "lemma": "gàcene",
+    "grafia": "gàc{e}n{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _acinum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Chicco, acino"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "proverbio",
+        "dialetto": "_A gàc{e}n{e} a gàc{e}n{e} s{e} foic{e} la màc{e}n{e}_",
+        "italiano": null
+      }
+    ],
+    "rimandi": [],
+    "pagina": 108,
+    "testo_libro": "gàc{e}n{e} _s.m._ (lat. _acinum_) Chicco, acino || _prov.: A gàc{e}n{e} a gàc{e}n{e} s{e} foic{e} la màc{e}n{e}_."
+  },
+  {
+    "id": "gàcene-de-poipe",
+    "lemma": "gàcene de poipe",
+    "grafia": "gàc{e}n{e} d{e} poip{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": null,
+    "significati": [
+      "Pastina per brodo"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 108,
+    "testo_libro": "gàc{e}n{e} d{e} poip{e} _s.f._ Pastina per brodo."
+  },
+  {
+    "id": "gàcene-de-roise",
+    "lemma": "gàcene de roise",
+    "grafia": "gàc{e}n{e} d{e} rois{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": null,
+    "significati": [
+      "Pastina per brodo"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 108,
+    "testo_libro": "gàc{e}n{e} d{e} rois{e} _s.f._ Pastina per brodo."
+  },
+  {
+    "id": "gaddaine",
+    "lemma": "gaddaine",
+    "grafia": "gaddain{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "lat. _gallinam_",
+      "da_voci": []
+    },
+    "significati": [
+      "Gallina"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 108,
+    "testo_libro": "gaddain{e} _s.f._ (lat. _gallinam_) Gallina."
+  },
+  {
+    "id": "gadde",
+    "lemma": "gadde",
+    "grafia": "gadd{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _gallum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Gallo"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 108,
+    "testo_libro": "gadd{e} _s.m._ (lat. _gallum_) Gallo."
+  },
+  {
+    "id": "gaddecchidde",
+    "lemma": "gaddecchidde",
+    "grafia": "gadd{e}cchidd{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "dim. di _gaddicchi{e}_",
+      "da_voci": [
+        "gaddicchie"
+      ]
+    },
+    "significati": [
+      "Grappolino d’uva con pochissimi acini"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 108,
+    "testo_libro": "gadd{e}cchidd{e} _s.m._ (dim. di _gaddicchi{e}_) Grappolino d’uva con pochissimi acini."
+  },
+  {
+    "id": "gaddedinje",
+    "lemma": "gaddedinje",
+    "grafia": "gadd{e}dinj{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _gadd{e}_+_d{e}_+_Inj{e}_",
+      "da_voci": [
+        "gadde",
+        "de",
+        "Inje"
+      ]
+    },
+    "significati": [
+      "Gallo d’India (assai più grosso del nostrano, con cresta rossa e cerulea e con una caruncola carnosa alla radice del naso)"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "espressione",
+        "dialetto": "_Stè semb{e} cume nu gadd{e}dinj{e}_",
+        "italiano": "essere costantemente aggressivo"
+      }
+    ],
+    "rimandi": [],
+    "pagina": 108,
+    "testo_libro": "gadd{e}dinj{e} _s.m._ (da _gadd{e}_+_d{e}_+_Inj{e}_) Gallo d’India (assai più grosso del nostrano, con cresta rossa e cerulea e con una caruncola carnosa alla radice del naso) || _Stè semb{e} cume nu gadd{e}dinj{e}:_ essere costantemente aggressivo."
+  },
+  {
+    "id": "gaddenedde",
+    "lemma": "gaddenedde",
+    "grafia": "gadd{e}nedd{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "dim. di _gaddain{e}_",
+      "da_voci": [
+        "gaddaine"
+      ]
+    },
+    "significati": [
+      "Gallinella"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 108,
+    "testo_libro": "gadd{e}nedd{e} _s.f._ (dim. di _gaddain{e}_) Gallinella."
+  },
+  {
+    "id": "gaddenoire",
+    "lemma": "gaddenoire",
+    "grafia": "gadd{e}noir{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _gallinarium_",
+      "da_voci": []
+    },
+    "significati": [
+      "Gallinaio, pollaio",
+      "Casa piccola come un pollaio",
+      "Venditore di polli"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "proverbio",
+        "dialetto": "_Quann{e} i vulp{e} s{e} cunzìgli{e}n{e}, achioud{e} ’u gadd{e}noir{e}_",
+        "italiano": null
+      }
+    ],
+    "rimandi": [],
+    "pagina": 108,
+    "testo_libro": "gadd{e}noir{e} _s.m._ (lat. _gallinarium_) Gallinaio, pollaio; Casa piccola come un pollaio; Venditore di polli || _prov.: Quann{e} i vulp{e} s{e} cunzìgli{e}n{e}, achioud{e} ’u gadd{e}noir{e}_."
+  },
+  {
+    "id": "gaddescè",
+    "lemma": "gaddescè",
+    "grafia": "gadd{e}scè",
+    "omografo": null,
+    "categoria": "v.",
+    "etimologia": {
+      "testo": "da _gadd{e}_",
+      "da_voci": [
+        "gadde"
+      ]
+    },
+    "significati": [
+      "Starnazzare, fare il galletto (anche: _gall{e}scè_)"
+    ],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "variante",
+        "voce": "gallescè",
+        "grafia": "gall{e}scè"
+      }
+    ],
+    "pagina": 108,
+    "testo_libro": "gadd{e}scè _v._ (da _gadd{e}_) Starnazzare, fare il galletto (anche: _gall{e}scè_)."
+  },
+  {
+    "id": "gaddicchie",
+    "lemma": "gaddicchie",
+    "grafia": "gaddicchi{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "pers. _gaad_",
+      "da_voci": []
+    },
+    "significati": [
+      "Grappolino d’uva"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 108,
+    "testo_libro": "gaddicchi{e} _s.m._ (pers. _gaad_) Grappolino d’uva."
+  },
+  {
+    "id": "gadducce",
+    "lemma": "gadducce",
+    "grafia": "gadducc{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "dim. di _gadd{e}_",
+      "da_voci": [
+        "gadde"
+      ]
+    },
+    "significati": [
+      "Galletto"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "proverbio",
+        "dialetto": "_Chi mang{e} gadducc{e}, e chi gnott{e} v{e}loin{e}_",
+        "italiano": null
+      }
+    ],
+    "rimandi": [],
+    "pagina": 108,
+    "testo_libro": "gadducc{e} _s.m._ (dim. di _gadd{e}_) Galletto || _prov.: Chi mang{e} gadducc{e}, e chi gnott{e} v{e}loin{e}._"
+  },
+  {
+    "id": "gagaridde",
+    "lemma": "gagaridde",
+    "grafia": "gagaridd{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "fr. _gaga_",
+      "da_voci": []
+    },
+    "significati": [
+      "Damerino, piccolo gagà"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 108,
+    "testo_libro": "gagaridd{e} _s.m._ (fr. _gaga_) Damerino, piccolo gagà."
+  },
+  {
+    "id": "gaggije",
+    "lemma": "gaggije",
+    "grafia": "gaggij{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "gr. _akachia_",
+      "da_voci": []
+    },
+    "significati": [
+      "Acacia"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 108,
+    "testo_libro": "gaggij{e} _s.f._ (gr. _akachia_) Acacia."
+  },
+  {
+    "id": "gaghetaine",
+    "lemma": "Gaghetaine",
+    "grafia": "Gagh{e}tain{e}",
+    "omografo": null,
+    "categoria": "n.pr.",
+    "etimologia": {
+      "testo": "gr. _agatè_",
+      "da_voci": []
+    },
+    "significati": [
+      "Agata, Agatina (dim.: _Iatell{e}_)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 108,
+    "testo_libro": "Gagh{e}tain{e} _n.pr._ (gr. _agatè_) Agata, Agatina (dim.: _Iatell{e}_)."
+  },
+  {
+    "id": "gagre",
+    "lemma": "gagre",
+    "grafia": "gagr{e}",
+    "omografo": null,
+    "categoria": "agg.",
+    "etimologia": {
+      "testo": "lat. _acre_",
+      "da_voci": []
+    },
+    "significati": [
+      "Acre, acerbo (anche: _gargh{e}_)"
+    ],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "variante",
+        "voce": "garghe",
+        "grafia": "gargh{e}"
+      }
+    ],
+    "pagina": 108,
+    "testo_libro": "gagr{e} _agg._ (lat. _acre_) Acre, acerbo (anche: _gargh{e}_)."
+  },
+  {
+    "id": "gaitaine",
+    "lemma": "Gaitaine",
+    "grafia": "Gaitaine",
+    "omografo": null,
+    "categoria": null,
+    "etimologia": null,
+    "significati": [],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "vedi",
+        "voce": "Aitaine",
+        "grafia": "Aitain{e}"
+      }
+    ],
+    "pagina": 108,
+    "testo_libro": "Gaitaine v. _Aitain{e}._"
+  },
+  {
+    "id": "gaitoine",
+    "lemma": "Gaitoine",
+    "grafia": "Gaitoin{e}",
+    "omografo": null,
+    "categoria": null,
+    "etimologia": null,
+    "significati": [],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "vedi",
+        "voce": "Aitoine",
+        "grafia": "Aitoin{e}"
+      }
+    ],
+    "pagina": 108,
+    "testo_libro": "Gaitoin{e} v. _Aitoin{e}._"
+  },
+  {
+    "id": "galandoume",
+    "lemma": "galandoume",
+    "grafia": "galandoum{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "fr. _galant homme_",
+      "da_voci": []
+    },
+    "significati": [
+      "Gentiluomo, uomo onesto, signore"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "proverbio",
+        "dialetto": "_’U b{e}rband{e}, quann{e} s’arr{e}cchisc{e} add{e}vend{e} galandoum{e}_",
+        "italiano": null
+      }
+    ],
+    "rimandi": [],
+    "pagina": 108,
+    "testo_libro": "galandoum{e} _s.m._ (fr. _galant homme_) Gentiluomo, uomo onesto, signore || _prov.: ’U b{e}rband{e}, quann{e} s’arr{e}cchisc{e} add{e}vend{e} galandoum{e}_."
+  },
+  {
+    "id": "galandùmene",
+    "lemma": "galandùmene",
+    "grafia": "galandùm{e}n{e}",
+    "omografo": null,
+    "categoria": "pl.",
+    "etimologia": null,
+    "significati": [],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "plurale",
+        "voce": "galandoume",
+        "grafia": "galandoum{e}"
+      }
+    ],
+    "pagina": 108,
+    "testo_libro": "galandùm{e}n{e} _pl._ di _galandoum{e}._"
+  },
+  {
+    "id": "galatoine",
+    "lemma": "galatoine",
+    "grafia": "galatoin{e}",
+    "omografo": null,
+    "categoria": "agg.",
+    "etimologia": {
+      "testo": "dalla città di Galatina",
+      "da_voci": []
+    },
+    "significati": [
+      "Galatino (pomodorino saporitissimo, primaticcio)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 108,
+    "testo_libro": "galatoin{e} _agg._ (dalla città di Galatina) Galatino (pomodorino saporitissimo, primaticcio)."
+  },
+  {
+    "id": "galescè",
+    "lemma": "galescè",
+    "grafia": "gal{e}scè",
+    "omografo": null,
+    "categoria": "v.",
+    "etimologia": {
+      "testo": "lat. _halitum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Alitare"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 108,
+    "testo_libro": "gal{e}scè _v._ (lat. _halitum_) Alitare."
+  },
+  {
+    "id": "galette",
+    "lemma": "galette",
+    "grafia": "galett{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "gr. _gala_",
+      "da_voci": []
+    },
+    "significati": [
+      "Secchia di legno dogata e cerchiata per pozzi (una volta usata anche per il latte appena munto, come da etimo)"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "espressione",
+        "dialetto": "_Fè cum’i galett{e} du puzz{e}_",
+        "italiano": "andirivieni fra due persone che non riescono ad incontrarsi"
+      }
+    ],
+    "rimandi": [],
+    "pagina": 108,
+    "testo_libro": "galett{e} _s.f._ (gr. _gala_) Secchia di legno dogata e cerchiata per pozzi (una volta usata anche per il latte appena munto, come da etimo) || _Fè cum’i galett{e} du puzz{e}:_ andirivieni fra due persone che non riescono ad incontrarsi."
+  },
+  {
+    "id": "galiè",
+    "lemma": "galiè",
+    "grafia": "galiè",
+    "omografo": null,
+    "categoria": null,
+    "etimologia": null,
+    "significati": [],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "vedi",
+        "voce": "galescè",
+        "grafia": "gal{e}scè"
+      }
+    ],
+    "pagina": 108,
+    "testo_libro": "galiè v. _gal{e}scè_."
+  },
+  {
+    "id": "galioute",
+    "lemma": "galioute",
+    "grafia": "galiout{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "gr. _galea_",
+      "da_voci": []
+    },
+    "significati": [
+      "Delinquente, galeotto, uomo da galera (anche in senso scherzoso) o da galea (come rematore)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 108,
+    "testo_libro": "galiout{e} _s.m._ (gr. _galea_) Delinquente, galeotto, uomo da galera (anche in senso scherzoso) o da galea (come rematore)."
+  },
+  {
+    "id": "gallescè",
+    "lemma": "gallescè",
+    "grafia": "gall{e}scè",
+    "omografo": null,
+    "categoria": "v.",
+    "etimologia": {
+      "testo": "da _gall{e}_ per _gadd{e}_",
+      "da_voci": [
+        "galle",
+        "gadde"
+      ]
+    },
+    "significati": [
+      "Dominare come un gallo nel pollaio"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 108,
+    "testo_libro": "gall{e}scè _v._ (da _gall{e}_ per _gadd{e}_) Dominare come un gallo nel pollaio."
+  },
+  {
+    "id": "galte",
+    "lemma": "galte",
+    "grafia": "galt{e}",
+    "omografo": null,
+    "categoria": "agg.",
+    "etimologia": {
+      "testo": "lat. _altum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Alto (arc.: _ghilt{e}_)"
+    ],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "forma_arcaica",
+        "voce": "ghilte",
+        "grafia": "ghilt{e}"
+      }
+    ],
+    "pagina": 108,
+    "testo_libro": "galt{e} _agg._ (lat. _altum_) Alto (arc.: _ghilt{e}_)."
+  },
+  {
+    "id": "galzaite",
+    "lemma": "galzaite",
+    "grafia": "galzait{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "da _galzè_",
+      "da_voci": [
+        "galzè"
+      ]
+    },
+    "significati": [
+      "Alzata (altezza del gradino della scalinata)",
+      "Atto dell’alzarsi"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "espressione",
+        "dialetto": "_Facemm{e} tutt{e} ’na galzait{e}_",
+        "italiano": "ci alzammo tutti contemporaneamente"
+      }
+    ],
+    "rimandi": [],
+    "pagina": 108,
+    "testo_libro": "galzait{e} _s.f._ (da _galzè_) Alzata (altezza del gradino della scalinata); Atto dell’alzarsi || _Facemm{e} tutt{e} ’na galzait{e}:_ ci alzammo tutti contemporaneamente."
+  },
+  {
+    "id": "galzè-arse",
+    "lemma": "galzè/-arse",
+    "grafia": "galzè/-ars{e}",
+    "omografo": null,
+    "categoria": "v.",
+    "etimologia": {
+      "testo": "lat. tardo _altiare_",
+      "da_voci": []
+    },
+    "significati": [
+      "Alzare, elevare"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "proverbio",
+        "dialetto": "_S{e} coid{e} e t{e} galz{e}, nonn’aj{e} cadut{e}_",
+        "italiano": null
+      },
+      {
+        "tipo": "proverbio",
+        "dialetto": "_Galz{e} ’u poid{e} e pass{e}: cum’acchi{e} ’u munn{e}, acch{e}ssì ’u lass{e}_",
+        "italiano": null
+      }
+    ],
+    "rimandi": [],
+    "pagina": 108,
+    "testo_libro": "galzè/-ars{e} _v._ (lat. tardo _altiare_) Alzare, elevare || _prov.: S{e} coid{e} e t{e} galz{e}, nonn’aj{e} cadut{e}; Galz{e} ’u poid{e} e pass{e}: cum’acchi{e} ’u munn{e}, acch{e}ssì ’u lass{e}_."
+  },
+  {
+    "id": "galzoite",
+    "lemma": "galzoite",
+    "grafia": "galzoit{e}",
+    "omografo": null,
+    "categoria": "agg.",
+    "etimologia": {
+      "testo": "da _galzè_",
+      "da_voci": [
+        "galzè"
+      ]
+    },
+    "significati": [
+      "Alzato"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 109,
+    "testo_libro": "galzoit{e} _agg._ (da _galzè_) Alzato."
+  },
+  {
+    "id": "gamma-gamme",
+    "lemma": "gamma-gamme",
+    "grafia": "gamma-gamm{e}",
+    "omografo": null,
+    "categoria": "loc.",
+    "etimologia": null,
+    "significati": [
+      "Lungo la gamba"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 109,
+    "testo_libro": "gamma-gamm{e} _loc._ Lungo la gamba."
+  },
+  {
+    "id": "gammalette",
+    "lemma": "gammalette",
+    "grafia": "gammalett{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "dim. di _gammoil{e}_",
+      "da_voci": [
+        "gammoile"
+      ]
+    },
+    "significati": [
+      "Gambaletto"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "espressione",
+        "dialetto": "_Scarp{e} a gammalett{e}_",
+        "italiano": "scarpe accollate"
+      }
+    ],
+    "rimandi": [],
+    "pagina": 109,
+    "testo_libro": "gammalett{e} _s.m._ (dim. di _gammoil{e}_) Gambaletto || _Scarp{e} a gammalett{e}:_ scarpe accollate."
+  },
+  {
+    "id": "gammaredde",
+    "lemma": "gammaredde",
+    "grafia": "gammaredd{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "dim. di _gamm{e}_",
+      "da_voci": [
+        "gamme"
+      ]
+    },
+    "significati": [
+      "Gambetta"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 109,
+    "testo_libro": "gammaredd{e} _s.f._ (dim. di _gamm{e}_) Gambetta."
+  },
+  {
+    "id": "gammaridde",
+    "lemma": "gammaridde",
+    "grafia": "gammaridd{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _gamm{e}_",
+      "da_voci": [
+        "gamme"
+      ]
+    },
+    "significati": [
+      "Parte inferiore dello stinco o della caviglia"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 109,
+    "testo_libro": "gammaridd{e} _s.m._ (da _gamm{e}_) Parte inferiore dello stinco o della caviglia."
+  },
+  {
+    "id": "gamme",
+    "lemma": "gamme",
+    "grafia": "gamm{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": null,
+    "significati": [
+      "Gamba"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "espressione",
+        "dialetto": "_Chi non t{e}n{e} bon{e} la coip{e}, ò t{e}n{e}j{e} bon{e} i gamm{e}_",
+        "italiano": null
+      },
+      {
+        "tipo": "espressione",
+        "dialetto": "_’U gamm{e} apirt{e} d{e} Canous{e}_",
+        "italiano": "rudere romano, costituito da una volta poggiante su due tozzi pilastri, sito a circa 1 km dal ponte sull’Ofanto, sulla strada Cerignola-Canosa, a destra (da lontano sembra il corpo di un uomo a gambe divaricate)"
+      }
+    ],
+    "rimandi": [],
+    "pagina": 109,
+    "testo_libro": "gamm{e} _s.f._ Gamba || _Chi non t{e}n{e} bon{e} la coip{e}, ò t{e}n{e}j{e} bon{e} i gamm{e}_ || _’U gamm{e} apirt{e} d{e} Canous{e}:_ rudere romano, costituito da una volta poggiante su due tozzi pilastri, sito a circa 1 km dal ponte sull’Ofanto, sulla strada Cerignola-Canosa, a destra (da lontano sembra il corpo di un uomo a gambe divaricate)."
+  },
+  {
+    "id": "gammoile",
+    "lemma": "gammoile",
+    "grafia": "gammoil{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _gamm{e}_",
+      "da_voci": [
+        "gamme"
+      ]
+    },
+    "significati": [
+      "Gambale, parte dello stivale che copre la gamba (può anche essere un pezzo a sè, chiuso da fibbiette laterali)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 109,
+    "testo_libro": "gammoil{e} _s.m._ (da _gamm{e}_) Gambale, parte dello stivale che copre la gamba (può anche essere un pezzo a sè, chiuso da fibbiette laterali)."
+  },
+  {
+    "id": "gammungidde",
+    "lemma": "gammungidde",
+    "grafia": "gammungidd{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _gamm{e}_",
+      "da_voci": [
+        "gamme"
+      ]
+    },
+    "significati": [
+      "Girello (taglio di carne della coscia di vitello)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 109,
+    "testo_libro": "gammungidd{e} _s.m._ (da _gamm{e}_) Girello (taglio di carne della coscia di vitello)."
+  },
+  {
+    "id": "ganasse",
+    "lemma": "ganasse",
+    "grafia": "ganass{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "lat. med. _ganathia_",
+      "da_voci": []
+    },
+    "significati": [
+      "Mascella"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 109,
+    "testo_libro": "ganass{e} _s.f._ (lat. med. _ganathia_) Mascella."
+  },
+  {
+    "id": "gandrie",
+    "lemma": "Gandrie",
+    "grafia": "Gandri{e}",
+    "omografo": null,
+    "categoria": "n.pr.",
+    "etimologia": null,
+    "significati": [
+      "Andria"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 109,
+    "testo_libro": "Gandri{e} _n.pr._ Andria."
+  },
+  {
+    "id": "ganghe-1",
+    "lemma": "ganghe",
+    "grafia": "gangh{e}",
+    "omografo": 1,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "sp. _ganga_",
+      "da_voci": []
+    },
+    "significati": [
+      "Dente (da cui: _agganghè_)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 109,
+    "testo_libro": "gangh{e}^1 _s.f._ (sp. _ganga_) Dente (da cui: _agganghè_)."
+  },
+  {
+    "id": "ganghe-2",
+    "lemma": "ganghe",
+    "grafia": "gangh{e}",
+    "omografo": 2,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "got. _wango_",
+      "da_voci": []
+    },
+    "significati": [
+      "Spazio fra la mascella e l’interno della guancia"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 109,
+    "testo_libro": "gangh{e}^2 _s.f._ (got. _wango_) Spazio fra la mascella e l’interno della guancia."
+  },
+  {
+    "id": "gangoile",
+    "lemma": "gangoile",
+    "grafia": "gangoil{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _gangh{e}_",
+      "da_voci": [
+        "ganghe"
+      ]
+    },
+    "significati": [
+      "Dente molare"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "proverbio",
+        "dialetto": "_Sciuppoit{e} ’u gangoil{e}, passoit{e} ’u d{e}lour{e}_",
+        "italiano": null
+      }
+    ],
+    "rimandi": [],
+    "pagina": 109,
+    "testo_libro": "gangoil{e} _s.m._ (da _gangh{e}_) Dente molare || _prov.: Sciuppoit{e} ’u gangoil{e}, passoit{e} ’u d{e}lour{e}_."
+  },
+  {
+    "id": "ganne",
+    "lemma": "ganne",
+    "grafia": "gann{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": null,
+    "significati": [
+      "Anno, annata"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 109,
+    "testo_libro": "gann{e} _s.m._ Anno, annata."
+  },
+  {
+    "id": "ganne-pe-ganne",
+    "lemma": "ganne pe ganne",
+    "grafia": "gann{e} p{e} gann{e}",
+    "omografo": null,
+    "categoria": "loc.",
+    "etimologia": null,
+    "significati": [
+      "Annualmente"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 109,
+    "testo_libro": "gann{e} p{e} gann{e} _loc._ Annualmente."
+  },
+  {
+    "id": "garbe",
+    "lemma": "garbe",
+    "grafia": "garb{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "prob. germ. _garwjan_",
+      "da_voci": []
+    },
+    "significati": [
+      "Garbo, forma",
+      "Linea giusta di vestito"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 109,
+    "testo_libro": "garb{e} _s.m._ (prob. germ. _garwjan_) Garbo, forma; Linea giusta di vestito."
+  },
+  {
+    "id": "garbè",
+    "lemma": "garbè",
+    "grafia": "garbè",
+    "omografo": null,
+    "categoria": "v.",
+    "etimologia": {
+      "testo": "da _garb{e}_",
+      "da_voci": [
+        "garbe"
+      ]
+    },
+    "significati": [
+      "Garbare, convincere, andare a genio"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 109,
+    "testo_libro": "garbè _v._ (da _garb{e}_) Garbare, convincere, andare a genio."
+  },
+  {
+    "id": "garboite",
+    "lemma": "garboite",
+    "grafia": "garboit{e}",
+    "omografo": null,
+    "categoria": "agg.",
+    "etimologia": {
+      "testo": "da _garbè_",
+      "da_voci": [
+        "garbè"
+      ]
+    },
+    "significati": [
+      "Ben fatto, garbato, aggraziato, gentile, cortese (anche: _aggarboit{e}_)"
+    ],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "variante",
+        "voce": "aggarboite",
+        "grafia": "aggarboit{e}"
+      }
+    ],
+    "pagina": 109,
+    "testo_libro": "garboit{e} _agg._ (da _garbè_) Ben fatto, garbato, aggraziato, gentile, cortese (anche: _aggarboit{e}_)."
+  },
+  {
+    "id": "garde",
+    "lemma": "garde",
+    "grafia": "gard{e}",
+    "omografo": null,
+    "categoria": "v.",
+    "etimologia": {
+      "testo": "lat. _ardere_",
+      "da_voci": []
+    },
+    "significati": [
+      "Bruciare, ardere"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "espressione",
+        "dialetto": "_Gard{e} ’u pagghioun{e}_",
+        "italiano": "coire senza pagare il prezzo pattuito (dall’espediente di chi, dopo essere giaciuto con una prostituta su di un materasso pieno di paglia, gli dette fuoco di nascosto. Per badare a spegnere l’incendio la donna si distrasse, e l’uomo se la svignò)"
+      },
+      {
+        "tipo": "proverbio",
+        "dialetto": "_Quann{e} arr{e}iv{e} au furnoir{e}, s{e} gard{e} la pizz{e}_",
+        "italiano": null
+      }
+    ],
+    "rimandi": [],
+    "pagina": 109,
+    "testo_libro": "gard{e} _v._ (lat. _ardere_) Bruciare, ardere || _Gard{e} ’u pagghioun{e}:_ coire senza pagare il prezzo pattuito (dall’espediente di chi, dopo essere giaciuto con una prostituta su di un materasso pieno di paglia, gli dette fuoco di nascosto. Per badare a spegnere l’incendio la donna si distrasse, e l’uomo se la svignò) || _prov.: Quann{e} arr{e}iv{e} au furnoir{e}, s{e} gard{e} la pizz{e}_."
+  },
+  {
+    "id": "garde-la-restocce",
+    "lemma": "garde la restocce",
+    "grafia": "gard{e} la r{e}stocc{e}",
+    "omografo": null,
+    "categoria": "loc.",
+    "etimologia": null,
+    "significati": [
+      "Debbiare, bruciare le stoppie"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 109,
+    "testo_libro": "gard{e} la r{e}stocc{e} _loc._ Debbiare, bruciare le stoppie."
+  },
+  {
+    "id": "gargarizze",
+    "lemma": "gargarizze",
+    "grafia": "gargarizz{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "gr. _gargarizo_",
+      "da_voci": []
+    },
+    "significati": [
+      "Gargarismo"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 109,
+    "testo_libro": "gargarizz{e} _s.m._ (gr. _gargarizo_) Gargarismo."
+  },
+  {
+    "id": "gargaruzze",
+    "lemma": "gargaruzze",
+    "grafia": "gargaruzz{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "gr. _gargarizo_",
+      "da_voci": []
+    },
+    "significati": [
+      "Gozzo, gola"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 109,
+    "testo_libro": "gargaruzz{e} _s.m._ (gr. _gargarizo_) Gozzo, gola."
+  },
+  {
+    "id": "garghe",
+    "lemma": "garghe",
+    "grafia": "gargh{e}",
+    "omografo": null,
+    "categoria": "agg.",
+    "etimologia": {
+      "testo": "lat. _acre_",
+      "da_voci": []
+    },
+    "significati": [
+      "Acre (anche: _gagr{e}_)"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "proverbio",
+        "dialetto": "_Gaj{e} gargh{e}, e t{e} l’à gnott{e}_",
+        "italiano": null
+      }
+    ],
+    "rimandi": [
+      {
+        "tipo": "variante",
+        "voce": "gagre",
+        "grafia": "gagr{e}"
+      }
+    ],
+    "pagina": 109,
+    "testo_libro": "gargh{e} _agg._ (lat. _acre_) Acre (anche: _gagr{e}_) || _prov.: Gaj{e} gargh{e}, e t{e} l’à gnott{e}_."
+  },
+  {
+    "id": "garse",
+    "lemma": "garse",
+    "grafia": "gars{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _gard{e}_",
+      "da_voci": [
+        "garde"
+      ]
+    },
+    "significati": [
+      "Bruciato"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "espressione",
+        "dialetto": "_Puzz{e} d{e} gars{e}_",
+        "italiano": "puzza di bruciato"
+      }
+    ],
+    "rimandi": [],
+    "pagina": 109,
+    "testo_libro": "gars{e} _s.m._ (da _gard{e}_) Bruciato || _Puzz{e} d{e} gars{e}:_ puzza di bruciato."
+  },
+  {
+    "id": "garte",
+    "lemma": "garte",
+    "grafia": "gart{e}",
+    "omografo": null,
+    "categoria": null,
+    "etimologia": null,
+    "significati": [],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "vedi",
+        "voce": "arte",
+        "grafia": "art{e}"
+      }
+    ],
+    "pagina": 109,
+    "testo_libro": "gart{e} v. _art{e}._"
+  },
+  {
+    "id": "garùffele",
+    "lemma": "garùffele",
+    "grafia": "garùff{e}l{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _caryophillum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Garofano",
+      "Pomodoro"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 109,
+    "testo_libro": "garùff{e}l{e} _s.m._ (lat. _caryophillum_) Garofano; Pomodoro."
+  },
+  {
+    "id": "garve",
+    "lemma": "garve",
+    "grafia": "garv{e}",
+    "omografo": null,
+    "categoria": null,
+    "etimologia": null,
+    "significati": [],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "vedi",
+        "voce": "arve",
+        "grafia": "arv{e}"
+      }
+    ],
+    "pagina": 109,
+    "testo_libro": "garv{e} v. _arv{e}._"
+  },
+  {
+    "id": "garze-1",
+    "lemma": "garze",
+    "grafia": "garz{e}",
+    "omografo": 1,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "sp. _gargia_",
+      "da_voci": []
+    },
+    "significati": [
+      "Guancia"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 109,
+    "testo_libro": "garz{e}^1 _s.f._ (sp. _gargia_) Guancia."
+  },
+  {
+    "id": "garze-2",
+    "lemma": "garze",
+    "grafia": "garz{e}",
+    "omografo": 2,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "fr. _gaze_",
+      "da_voci": []
+    },
+    "significati": [
+      "Velo di cotone per medicatura"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 109,
+    "testo_libro": "garz{e}^2 _s.f._ (fr. _gaze_) Velo di cotone per medicatura."
+  },
+  {
+    "id": "garzoile",
+    "lemma": "garzoile",
+    "grafia": "garzoil{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _garz{e}_",
+      "da_voci": [
+        "garze"
+      ]
+    },
+    "significati": [
+      "Schiaffo sulla guancia"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 109,
+    "testo_libro": "garzoil{e} _s.m._ (da _garz{e}_) Schiaffo sulla guancia."
+  },
+  {
+    "id": "garzoune",
+    "lemma": "garzoune",
+    "grafia": "garzoun{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _cardeonem_",
+      "da_voci": []
+    },
+    "significati": [
+      "Garzone di bottega"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "proverbio",
+        "dialetto": "_Megghi{e} a che fè ch{e} cind{e} patroun{e}, e noun{e} ch{e} nu garzoun{e}_",
+        "italiano": null
+      }
+    ],
+    "rimandi": [],
+    "pagina": 109,
+    "testo_libro": "garzoun{e} _s.m._ (lat. _cardeonem_) Garzone di bottega || _prov.: Megghi{e} a che fè ch{e} cind{e} patroun{e}, e noun{e} ch{e} nu garzoun{e}_."
+  },
+  {
+    "id": "gasce",
+    "lemma": "gasce",
+    "grafia": "gasc{e}",
+    "omografo": null,
+    "categoria": null,
+    "etimologia": null,
+    "significati": [],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "vedi",
+        "voce": "asce",
+        "grafia": "asc{e}"
+      }
+    ],
+    "pagina": 109,
+    "testo_libro": "gasc{e} v. _asc{e}._"
+  },
+  {
+    "id": "gàscule",
+    "lemma": "Gàscule",
+    "grafia": "Gàscul{e}",
+    "omografo": null,
+    "categoria": "n.pr.",
+    "etimologia": null,
+    "significati": [
+      "Ascoli Satriano"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 109,
+    "testo_libro": "Gàscul{e} _n.pr._ Ascoli Satriano."
+  },
+  {
+    "id": "gaspre",
+    "lemma": "gaspre",
+    "grafia": "gaspr{e}",
+    "omografo": null,
+    "categoria": "agg.",
+    "etimologia": {
+      "testo": "lat. _asperum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Aspro"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 109,
+    "testo_libro": "gaspr{e} _agg._ (lat. _asperum_) Aspro."
+  },
+  {
+    "id": "gastaime",
+    "lemma": "gastaime",
+    "grafia": "gastaim{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _gast{e}mè_",
+      "da_voci": [
+        "gastemè"
+      ]
+    },
+    "significati": [
+      "Bestemmia"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 109,
+    "testo_libro": "gastaim{e} _s.m._ (da _gast{e}mè_) Bestemmia."
+  },
+  {
+    "id": "gastemaite",
+    "lemma": "gastemaite",
+    "grafia": "gast{e}mait{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "da _gast{e}mè_",
+      "da_voci": [
+        "gastemè"
+      ]
+    },
+    "significati": [
+      "Sequela di bestemmie"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 109,
+    "testo_libro": "gast{e}mait{e} _s.f._ (da _gast{e}mè_) Sequela di bestemmie."
+  },
+  {
+    "id": "gastematoure",
+    "lemma": "gastematoure",
+    "grafia": "gast{e}matour{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _gast{e}mè_",
+      "da_voci": [
+        "gastemè"
+      ]
+    },
+    "significati": [
+      "Bestemmiatore"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 109,
+    "testo_libro": "gast{e}matour{e} _s.m._ (da _gast{e}mè_) Bestemmiatore."
+  },
+  {
+    "id": "gastemè",
+    "lemma": "gastemè",
+    "grafia": "gast{e}mè",
+    "omografo": null,
+    "categoria": "v.",
+    "etimologia": {
+      "testo": "lat. _blasphemare_",
+      "da_voci": []
+    },
+    "significati": [
+      "Bestemmiare"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "espressione",
+        "dialetto": "_Non vogghi{e} ghess{e} gast{e}moit{e}, doup{e} murt{e}_",
+        "italiano": "non voglio essere maledetto da morto"
+      }
+    ],
+    "rimandi": [],
+    "pagina": 109,
+    "testo_libro": "gast{e}mè _v._ (lat. _blasphemare_) Bestemmiare || _Non vogghi{e} ghess{e} gast{e}moit{e}, doup{e} murt{e}:_ non voglio essere maledetto da morto."
+  },
+  {
+    "id": "gattaredde",
+    "lemma": "gattaredde",
+    "grafia": "gattaredd{e}",
+    "omografo": null,
+    "categoria": "f.",
+    "etimologia": null,
+    "significati": [],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "femminile",
+        "voce": "gattaridde",
+        "grafia": "gattaridd{e}"
+      }
+    ],
+    "pagina": 109,
+    "testo_libro": "gattaredd{e} _f._ di _gattaridd{e}_."
+  },
+  {
+    "id": "gattaridde",
+    "lemma": "gattaridde",
+    "grafia": "gattaridd{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "dim. di _gatt{e}_",
+      "da_voci": [
+        "gatte"
+      ]
+    },
+    "significati": [
+      "Gattino"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 109,
+    "testo_libro": "gattaridd{e} _s.m._ (dim. di _gatt{e}_) Gattino."
+  },
+  {
+    "id": "gattaroule",
+    "lemma": "gattaroule",
+    "grafia": "gattaroul{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _gatt{e}_",
+      "da_voci": [
+        "gatte"
+      ]
+    },
+    "significati": [
+      "Buco a piè d’uscio per far passare il gatto"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 109,
+    "testo_libro": "gattaroul{e} _s.m._ (da _gatt{e}_) Buco a piè d’uscio per far passare il gatto."
+  },
+  {
+    "id": "gatte",
+    "lemma": "gatte",
+    "grafia": "gatt{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "lat. _catum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Gatto, micio"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "espressione",
+        "dialetto": "_Gatt{e} faddous{e}_",
+        "italiano": "gatto fellone, ladro"
+      },
+      {
+        "tipo": "proverbio",
+        "dialetto": "_La gatt{e} d{e} Putenz{e}, cum{e} foic{e} acch{e}ssì penz{e}_",
+        "italiano": null
+      },
+      {
+        "tipo": "proverbio",
+        "dialetto": "_Che vù da la gatt{e}, quann{e} la patron{e} è matt{e}?_",
+        "italiano": null
+      }
+    ],
+    "rimandi": [],
+    "pagina": 109,
+    "testo_libro": "gatt{e} _s.f._ (lat. _catum_) Gatto, micio || _Gatt{e} faddous{e}:_ gatto fellone, ladro || _prov.: La gatt{e} d{e} Putenz{e}, cum{e} foic{e} acch{e}ssì penz{e}; Che vù da la gatt{e}, quann{e} la patron{e} è matt{e}?_"
+  },
+  {
+    "id": "gattemamoune",
+    "lemma": "gattemamoune",
+    "grafia": "gatt{e}mamoun{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _gatt{e}_+_mamoun{e}_",
+      "da_voci": [
+        "gatte",
+        "mamoune"
+      ]
+    },
+    "significati": [
+      "Mammone, diavolo in forma di gatto"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 109,
+    "testo_libro": "gatt{e}mamoun{e} _s.m._ (da _gatt{e}_+_mamoun{e}_) Mammone, diavolo in forma di gatto."
+  },
+  {
+    "id": "gattiè",
+    "lemma": "gattiè",
+    "grafia": "gattiè",
+    "omografo": null,
+    "categoria": "v.",
+    "etimologia": {
+      "testo": "da _gatt{e}_",
+      "da_voci": [
+        "gatte"
+      ]
+    },
+    "significati": [
+      "Gironzolare"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 109,
+    "testo_libro": "gattiè _v._ (da _gatt{e}_) Gironzolare."
+  },
+  {
+    "id": "gattigne",
+    "lemma": "gattigne",
+    "grafia": "gattign{e}",
+    "omografo": null,
+    "categoria": "agg.",
+    "etimologia": {
+      "testo": "da _gatt{e}_",
+      "da_voci": [
+        "gatte"
+      ]
+    },
+    "significati": [
+      "Chi vuole prendere qualcosa come fa il gatto, gattesco"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 109,
+    "testo_libro": "gattign{e} _agg._ (da _gatt{e}_) Chi vuole prendere qualcosa come fa il gatto, gattesco."
+  },
+  {
+    "id": "gattò",
+    "lemma": "gattò",
+    "grafia": "gattò",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "fr. _gateau_",
+      "da_voci": []
+    },
+    "significati": [
+      "Torta dolce",
+      "Timballo di patate lesse"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 109,
+    "testo_libro": "gattò _s.m._ (fr. _gateau_) Torta dolce; Timballo di patate lesse."
+  },
+  {
+    "id": "gausce",
+    "lemma": "gausce",
+    "grafia": "gausc{e}",
+    "omografo": null,
+    "categoria": "s.m. desueto",
+    "etimologia": {
+      "testo": "lat. _gaudium_",
+      "da_voci": []
+    },
+    "significati": [
+      "Gaudio, gioia"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 110,
+    "testo_libro": "gausc{e} _s.m. desueto_ (lat. _gaudium_) Gaudio, gioia."
+  },
+  {
+    "id": "gàvete",
+    "lemma": "gàvete",
+    "grafia": "gàv{e}t{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _gabatam_",
+      "da_voci": []
+    },
+    "significati": [
+      "Gavitello di legno di forma rettangolare per lavare i panni"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 110,
+    "testo_libro": "gàv{e}t{e} _s.m._ (lat. _gabatam_) Gavitello di legno di forma rettangolare per lavare i panni."
+  },
+  {
+    "id": "gavetè-1",
+    "lemma": "gavetè",
+    "grafia": "gav{e}tè",
+    "omografo": 1,
+    "categoria": "v.",
+    "etimologia": {
+      "testo": "lat. _habitare_",
+      "da_voci": []
+    },
+    "significati": [
+      "Abitare"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 110,
+    "testo_libro": "gav{e}tè^1 _v._ (lat. _habitare_) Abitare."
+  },
+  {
+    "id": "gavetè-arse-2",
+    "lemma": "gavetè/-arse",
+    "grafia": "gav{e}tè/-ars{e}",
+    "omografo": 2,
+    "categoria": "v.",
+    "etimologia": {
+      "testo": "lat. _cavere_",
+      "da_voci": []
+    },
+    "significati": [
+      "Guardarsi, stare attento, evitare"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "proverbio",
+        "dialetto": "_Da tutt{e} t{e} put{e} gav{e}tè, four{e} ca da ’u v{e}cioin{e}_",
+        "italiano": null
+      },
+      {
+        "tipo": "proverbio",
+        "dialetto": "_Gavìt{e}t{e} da p{e}zzind{e} arr{e}ccout{e} e da ricch{e} sfallout{e}_",
+        "italiano": null
+      }
+    ],
+    "rimandi": [],
+    "pagina": 110,
+    "testo_libro": "gav{e}tè^2/-ars{e} _v._ (lat. _cavere_) Guardarsi, stare attento, evitare || _prov.: Da tutt{e} t{e} put{e} gav{e}tè, four{e} ca da ’u v{e}cioin{e}; Gavìt{e}t{e} da p{e}zzind{e} arr{e}ccout{e} e da ricch{e} sfallout{e}_."
+  },
+  {
+    "id": "gazzarre",
+    "lemma": "gazzarre",
+    "grafia": "gazzarr{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "sp. _algazara_",
+      "da_voci": []
+    },
+    "significati": [
+      "Rissa, chiasso"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 110,
+    "testo_libro": "gazzarr{e} _s.f._ (sp. _algazara_) Rissa, chiasso."
+  },
+  {
+    "id": "gechesse",
+    "lemma": "Gechesse",
+    "grafia": "G{e}chess{e}",
+    "omografo": null,
+    "categoria": "n.pr. immaginario",
+    "etimologia": null,
+    "significati": [
+      "Lei"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 110,
+    "testo_libro": "G{e}chess{e} _n.pr. immaginario_ Lei."
+  },
+  {
+    "id": "gechisse",
+    "lemma": "Gechisse",
+    "grafia": "G{e}chiss{e}",
+    "omografo": null,
+    "categoria": "n.pr. immaginario",
+    "etimologia": null,
+    "significati": [
+      "Lui"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 110,
+    "testo_libro": "G{e}chiss{e} _n.pr. immaginario_ Lui."
+  },
+  {
+    "id": "gelaite",
+    "lemma": "gelaite",
+    "grafia": "g{e}lait{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "da _g{e}lè_",
+      "da_voci": [
+        "gelè"
+      ]
+    },
+    "significati": [
+      "Gelata, brina, gelo"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 110,
+    "testo_libro": "g{e}lait{e} _s.f._ (da _g{e}lè_) Gelata, brina, gelo."
+  },
+  {
+    "id": "gelarde",
+    "lemma": "Gelarde",
+    "grafia": "G{e}lard{e}",
+    "omografo": null,
+    "categoria": "n.pr.",
+    "etimologia": null,
+    "significati": [
+      "Gerarda/o (dim.: _G{e}lardain{e}, G{e}lardoin{e}_)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 110,
+    "testo_libro": "G{e}lard{e} _n.pr._ Gerarda/o (dim.: _G{e}lardain{e}, G{e}lardoin{e}_)."
+  },
+  {
+    "id": "gelatijre",
+    "lemma": "gelatijre",
+    "grafia": "g{e}latijr{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _g{e}loit{e}_",
+      "da_voci": [
+        "geloite"
+      ]
+    },
+    "significati": [
+      "Gelataio"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 110,
+    "testo_libro": "g{e}latijr{e} _s.m._ (da _g{e}loit{e}_) Gelataio."
+  },
+  {
+    "id": "gelè-1",
+    "lemma": "gelè",
+    "grafia": "g{e}lè",
+    "omografo": 1,
+    "categoria": "v.",
+    "etimologia": {
+      "testo": "lat. _gelare_",
+      "da_voci": []
+    },
+    "significati": [
+      "Gelare, patire per il freddo"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 110,
+    "testo_libro": "g{e}lè^1 _v._ (lat. _gelare_) Gelare, patire per il freddo."
+  },
+  {
+    "id": "gelè-2",
+    "lemma": "gelè",
+    "grafia": "g{e}lè",
+    "omografo": 2,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "fr. _gilet_",
+      "da_voci": []
+    },
+    "significati": [
+      "Panciotto con taschini"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 110,
+    "testo_libro": "g{e}lè^2 _s.m._ (fr. _gilet_) Panciotto con taschini."
+  },
+  {
+    "id": "geleppe",
+    "lemma": "geleppe",
+    "grafia": "g{e}lepp{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. med. _gileppum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Sciroppo composto da zucchero bollito in acqua"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 110,
+    "testo_libro": "g{e}lepp{e} _s.m._ (lat. med. _gileppum_) Sciroppo composto da zucchero bollito in acqua."
+  },
+  {
+    "id": "gelestroine",
+    "lemma": "Gelestroine",
+    "grafia": "G{e}l{e}stroin{e}",
+    "omografo": null,
+    "categoria": "n.pr.",
+    "etimologia": {
+      "testo": "lat. _coelestem_",
+      "da_voci": []
+    },
+    "significati": [
+      "Celestino (anche: _C{e}l{e}stroin{e}_)"
+    ],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "variante",
+        "voce": "Celestroine",
+        "grafia": "C{e}l{e}stroin{e}"
+      }
+    ],
+    "pagina": 110,
+    "testo_libro": "G{e}l{e}stroin{e} _n.pr._ (lat. _coelestem_) Celestino (anche: _C{e}l{e}stroin{e}_)."
+  },
+  {
+    "id": "geloite",
+    "lemma": "geloite",
+    "grafia": "g{e}loit{e}",
+    "omografo": null,
+    "categoria": "agg. e s.m.",
+    "etimologia": {
+      "testo": "da _g{e}lè^1_",
+      "da_voci": [
+        "gelè"
+      ]
+    },
+    "significati": [
+      "Ghiacciato, freddo",
+      "Gelato, rinfresco"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 110,
+    "testo_libro": "g{e}loit{e} _agg._ e _s.m._ (da _g{e}lè^1_) Ghiacciato, freddo; Gelato, rinfresco."
+  },
+  {
+    "id": "gelorme",
+    "lemma": "Gelorme",
+    "grafia": "G{e}lorm{e}",
+    "omografo": null,
+    "categoria": "n.pr.",
+    "etimologia": null,
+    "significati": [
+      "Girolamo"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 110,
+    "testo_libro": "G{e}lorm{e} _n.pr._ Girolamo."
+  },
+  {
+    "id": "gelose",
+    "lemma": "gelose",
+    "grafia": "g{e}los{e}",
+    "omografo": null,
+    "categoria": "f.",
+    "etimologia": null,
+    "significati": [],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "femminile",
+        "voce": "gelouse",
+        "grafia": "g{e}lous{e}"
+      }
+    ],
+    "pagina": 110,
+    "testo_libro": "g{e}los{e} _f._ di _g{e}lous{e}._"
+  },
+  {
+    "id": "geloune",
+    "lemma": "geloune",
+    "grafia": "g{e}loun{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _g{e}lè_",
+      "da_voci": [
+        "gelè"
+      ]
+    },
+    "significati": [
+      "Gelone (male delle mani, dei piedi e del lobo dell’orecchio, con rossore, prurito, bruciore e ulcerazione)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 110,
+    "testo_libro": "g{e}loun{e} _s.m._ (da _g{e}lè_) Gelone (male delle mani, dei piedi e del lobo dell’orecchio, con rossore, prurito, bruciore e ulcerazione)."
+  },
+  {
+    "id": "gelouse",
+    "lemma": "gelouse",
+    "grafia": "g{e}lous{e}",
+    "omografo": null,
+    "categoria": "agg.",
+    "etimologia": {
+      "testo": "gr. _zelos_",
+      "da_voci": []
+    },
+    "significati": [
+      "Geloso, sensibile"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "espressione",
+        "dialetto": "_G{e}lous{e} d{e} nois{e}_",
+        "italiano": "così si dichiaravano preliminarmente i ragazzi impegnati in una lotta corpo a corpo, per indicare che il naso non andava colpito"
+      }
+    ],
+    "rimandi": [],
+    "pagina": 110,
+    "testo_libro": "g{e}lous{e} _agg._ (gr. _zelos_) Geloso, sensibile || _G{e}lous{e} d{e} nois{e}:_ così si dichiaravano preliminarmente i ragazzi impegnati in una lotta corpo a corpo, per indicare che il naso non andava colpito."
+  },
+  {
+    "id": "gelusije",
+    "lemma": "gelusije",
+    "grafia": "g{e}lusij{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "da _g{e}lous{e}_",
+      "da_voci": [
+        "gelouse"
+      ]
+    },
+    "significati": [
+      "Gelosia"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "proverbio",
+        "dialetto": "_La g{e}lusij{e} gaj{e} ’na brutta malatij{e}_",
+        "italiano": null
+      }
+    ],
+    "rimandi": [],
+    "pagina": 110,
+    "testo_libro": "g{e}lusij{e} _s.f._ (da _g{e}lous{e}_) Gelosia || _prov.: La g{e}lusij{e} gaj{e} ’na brutta malatij{e}._"
+  },
+  {
+    "id": "gemende",
+    "lemma": "gemende",
+    "grafia": "g{e}mend{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _caementum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Cemento"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 110,
+    "testo_libro": "g{e}mend{e} _s.m._ (lat. _caementum_) Cemento."
+  },
+  {
+    "id": "gemendè",
+    "lemma": "gemendè",
+    "grafia": "g{e}m{e}ndè",
+    "omografo": null,
+    "categoria": "v.",
+    "etimologia": {
+      "testo": "lat. _gemere_ o _cimentare_",
+      "da_voci": []
+    },
+    "significati": [
+      "Provocare, insultare"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 110,
+    "testo_libro": "g{e}m{e}ndè _v._ (lat. _gemere_ o _cimentare_) Provocare, insultare."
+  },
+  {
+    "id": "gemendoite",
+    "lemma": "gemendoite",
+    "grafia": "g{e}m{e}ndoit{e}",
+    "omografo": null,
+    "categoria": "agg.",
+    "etimologia": {
+      "testo": "da _g{e}m{e}ndè_",
+      "da_voci": [
+        "gemendè"
+      ]
+    },
+    "significati": [
+      "Insultato"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 110,
+    "testo_libro": "g{e}m{e}ndoit{e} _agg._ (da _g{e}m{e}ndè_) Insultato."
+  },
+  {
+    "id": "geminde",
+    "lemma": "geminde",
+    "grafia": "g{e}mind{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _g{e}m{e}ndè_",
+      "da_voci": [
+        "gemendè"
+      ]
+    },
+    "significati": [
+      "Provocazione, insulto"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 110,
+    "testo_libro": "g{e}mind{e} _s.m._ (da _g{e}m{e}ndè_) Provocazione, insulto."
+  },
+  {
+    "id": "gendaredde",
+    "lemma": "gendaredde",
+    "grafia": "g{e}ndaredd{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "dim. di _gend{e}_",
+      "da_voci": [
+        "gende"
+      ]
+    },
+    "significati": [
+      "Gente da poco",
+      "Gentaglia"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 110,
+    "testo_libro": "g{e}ndaredd{e} _s.f._ (dim. di _gend{e}_) Gente da poco; Gentaglia."
+  },
+  {
+    "id": "gende",
+    "lemma": "gende",
+    "grafia": "gend{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "lat. _gentem_",
+      "da_voci": []
+    },
+    "significati": [
+      "Gente, popolo"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 110,
+    "testo_libro": "gend{e} _s.f._ (lat. _gentem_) Gente, popolo."
+  },
+  {
+    "id": "genie",
+    "lemma": "genie",
+    "grafia": "geni{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _ingenium_",
+      "da_voci": []
+    },
+    "significati": [
+      "Voglia, volontà, fantasia desta"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "proverbio",
+        "dialetto": "_Mang{e} a geni{e} tou{e} e vist{e} a geni{e} d{e} l’out{e}_",
+        "italiano": null
+      }
+    ],
+    "rimandi": [],
+    "pagina": 110,
+    "testo_libro": "geni{e} _s.m._ (lat. _ingenium_) Voglia, volontà, fantasia desta || _prov.: Mang{e} a geni{e} tou{e} e vist{e} a geni{e} d{e} l’out{e}_."
+  },
+  {
+    "id": "geniose",
+    "lemma": "geniose",
+    "grafia": "g{e}nios{e}",
+    "omografo": null,
+    "categoria": "f.",
+    "etimologia": null,
+    "significati": [],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "femminile",
+        "voce": "geniouse",
+        "grafia": "g{e}nious{e}"
+      }
+    ],
+    "pagina": 110,
+    "testo_libro": "g{e}nios{e} _f._ di _g{e}nious{e}._"
+  },
+  {
+    "id": "geniouse",
+    "lemma": "geniouse",
+    "grafia": "g{e}nious{e}",
+    "omografo": null,
+    "categoria": "agg.",
+    "etimologia": {
+      "testo": "da _geni{e}_",
+      "da_voci": [
+        "genie"
+      ]
+    },
+    "significati": [
+      "Geniale, volenteroso, ingegnoso"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 110,
+    "testo_libro": "g{e}nious{e} _agg._ (da _geni{e}_) Geniale, volenteroso, ingegnoso."
+  },
+  {
+    "id": "gennoire",
+    "lemma": "Gennoire",
+    "grafia": "G{e}nnoir{e}",
+    "omografo": null,
+    "categoria": "n.pr.",
+    "etimologia": null,
+    "significati": [
+      "Gennaro (dim.: _G{e}nnaroin{e};_ arc. _J{e}nnoir{e}_)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 110,
+    "testo_libro": "G{e}nnoir{e} _n.pr._ Gennaro (dim.: _G{e}nnaroin{e};_ arc. _J{e}nnoir{e}_)."
+  },
+  {
+    "id": "gennoire-sm",
+    "lemma": "gennoire",
+    "grafia": "g{e}nnoir{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _Ianuarium_",
+      "da_voci": []
+    },
+    "significati": [
+      "Gennaio"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "proverbio",
+        "dialetto": "_Gennoir{e} assutt{e}, groin{e} p{e} tutt{e}_",
+        "italiano": null
+      },
+      {
+        "tipo": "proverbio",
+        "dialetto": "_G{e}nnoir{e} sicch{e}, massoir{e} ricch{e}_",
+        "italiano": null
+      }
+    ],
+    "rimandi": [],
+    "pagina": 110,
+    "testo_libro": "g{e}nnoir{e} _s.m._ (lat. _Ianuarium_) Gennaio || _prov.: Gennoir{e} assutt{e}, groin{e} p{e} tutt{e}; G{e}nnoir{e} sicch{e}, massoir{e} ricch{e}_."
+  },
+  {
+    "id": "gendoile",
+    "lemma": "gendoile",
+    "grafia": "g{e}ndoil{e}",
+    "omografo": null,
+    "categoria": "agg.",
+    "etimologia": {
+      "testo": "lat. _gentilem_",
+      "da_voci": []
+    },
+    "significati": [
+      "Delicato, gentile"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 110,
+    "testo_libro": "g{e}ndoil{e} _agg._ (lat. _gentilem_) Delicato, gentile."
+  },
+  {
+    "id": "geracchie",
+    "lemma": "geracchie",
+    "grafia": "g{e}racchi{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _gir{e}_",
+      "da_voci": [
+        "gire"
+      ]
+    },
+    "significati": [
+      "Alone lunare"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 110,
+    "testo_libro": "g{e}racchi{e} _s.m._ (da _gir{e}_) Alone lunare."
+  },
+  {
+    "id": "geremoje",
+    "lemma": "Geremoje",
+    "grafia": "G{e}r{e}moj{e}",
+    "omografo": null,
+    "categoria": "n.pr.",
+    "etimologia": null,
+    "significati": [
+      "Geremia"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 110,
+    "testo_libro": "G{e}r{e}moj{e} _n.pr._ Geremia."
+  },
+  {
+    "id": "germanaise",
+    "lemma": "germanaise",
+    "grafia": "germanais{e}",
+    "omografo": null,
+    "categoria": "f.",
+    "etimologia": null,
+    "significati": [],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "femminile",
+        "voce": "germanoise",
+        "grafia": "germanois{e}"
+      }
+    ],
+    "pagina": 110,
+    "testo_libro": "germanais{e} _f._ di _germanois{e}._"
+  },
+  {
+    "id": "germanoise",
+    "lemma": "germanoise",
+    "grafia": "g{e}rmanois{e}",
+    "omografo": null,
+    "categoria": "agg. e s.m.",
+    "etimologia": null,
+    "significati": [
+      "Germanico, tedesco"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 110,
+    "testo_libro": "g{e}rmanois{e} _agg._ e _s.m._ Germanico, tedesco."
+  },
+  {
+    "id": "gesecriste",
+    "lemma": "Gesecriste",
+    "grafia": "Ges{e}crist{e}",
+    "omografo": null,
+    "categoria": "n.pr.",
+    "etimologia": {
+      "testo": "lat. _Jesum Cristum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Gesù Cristo"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "espressione",
+        "dialetto": "_Macoir{e} a Ges{e}crist{e}!_",
+        "italiano": "magari volesse Gesù!"
+      },
+      {
+        "tipo": "espressione",
+        "dialetto": "_Ges{e}crist{e}!_",
+        "italiano": "esclamazione, alle prime ombre della sera, quando si accendeva il lume (corrisponde all’invocazione: _Lumen Cristi!_)"
+      }
+    ],
+    "rimandi": [],
+    "pagina": 110,
+    "testo_libro": "Ges{e}crist{e} _n.pr._ (lat. _Jesum Cristum_) Gesù Cristo || _Macoir{e} a Ges{e}crist{e}!:_ magari volesse Gesù!; _Ges{e}crist{e}!:_ esclamazione, alle prime ombre della sera, quando si accendeva il lume (corrisponde all’invocazione: _Lumen Cristi!_)."
+  },
+  {
+    "id": "geseppe",
+    "lemma": "Geseppe",
+    "grafia": "G{e}sepp{e}",
+    "omografo": null,
+    "categoria": "n.pr.",
+    "etimologia": null,
+    "significati": [
+      "Giuseppe (dim. e vezz.: _Geppin{e}, G{e}s{e}ppudd{e}, Pepp{e}, Peppin{e}, P{e}pp{e}nill{e}, Pinucc{e}_)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 110,
+    "testo_libro": "G{e}sepp{e} _n.pr._ Giuseppe (dim. e vezz.: _Geppin{e}, G{e}s{e}ppudd{e}, Pepp{e}, Peppin{e}, P{e}pp{e}nill{e}, Pinucc{e}_)."
+  },
+  {
+    "id": "gesuite",
+    "lemma": "gesuite",
+    "grafia": "g{e}suit{e}",
+    "omografo": null,
+    "categoria": "agg.",
+    "etimologia": {
+      "testo": "da _gesuita_",
+      "da_voci": [
+        "gesuita"
+      ]
+    },
+    "significati": [
+      "Ipocrita, falso"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 110,
+    "testo_libro": "g{e}suit{e} _agg._ (da _gesuita_) Ipocrita, falso."
+  },
+  {
+    "id": "gevendù",
+    "lemma": "gevendù",
+    "grafia": "g{e}v{e}ndù",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "lat. _iuventutem_",
+      "da_voci": []
+    },
+    "significati": [
+      "Giovinezza"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "espressione",
+        "dialetto": "_G{e}v{e}ndù!_",
+        "italiano": "escl. per chiamare o chiedere un’informazione a un giovane sconosciuto"
+      }
+    ],
+    "rimandi": [],
+    "pagina": 110,
+    "testo_libro": "g{e}v{e}ndù _s.f._ (lat. _iuventutem_) Giovinezza || _G{e}v{e}ndù!:_ escl. per chiamare o chiedere un’informazione a un giovane sconosciuto."
+  },
+  {
+    "id": "gevenotte",
+    "lemma": "gevenotte",
+    "grafia": "g{e}v{e}nott{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _giòv{e}n{e}_",
+      "da_voci": [
+        "giòvene"
+      ]
+    },
+    "significati": [
+      "Giovanotto"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 110,
+    "testo_libro": "g{e}v{e}nott{e} _s.m._ (da _giòv{e}n{e}_) Giovanotto."
+  },
+  {
+    "id": "ghedde",
+    "lemma": "ghedde",
+    "grafia": "ghedd{e}",
+    "omografo": null,
+    "categoria": "pron. pers.",
+    "etimologia": {
+      "testo": "lat. _illam_",
+      "da_voci": []
+    },
+    "significati": [
+      "Ella, essa, lei"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 110,
+    "testo_libro": "ghedd{e} _pron. pers._ (lat. _illam_) Ella, essa, lei."
+  },
+  {
+    "id": "ghegne-rse",
+    "lemma": "ghegne/-rse",
+    "grafia": "ghegn{e}/-rs{e}",
+    "omografo": null,
+    "categoria": "v.",
+    "etimologia": {
+      "testo": "gr. _ekganazo_",
+      "da_voci": []
+    },
+    "significati": [
+      "Riempire, mescere (anche: _anghij{e}_)"
+    ],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "variante",
+        "voce": "anghije",
+        "grafia": "anghij{e}"
+      }
+    ],
+    "pagina": 110,
+    "testo_libro": "ghegn{e}/-rs{e} _v._ (gr. _ekganazo_) Riempire, mescere (anche: _anghij{e}_)."
+  },
+  {
+    "id": "ghelme",
+    "lemma": "ghelme",
+    "grafia": "ghelm{e}",
+    "omografo": null,
+    "categoria": null,
+    "etimologia": null,
+    "significati": [],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "vedi",
+        "voce": "elme",
+        "grafia": "elm{e}"
+      }
+    ],
+    "pagina": 110,
+    "testo_libro": "ghelm{e} v. _elm{e}._"
+  },
+  {
+    "id": "ghenghe",
+    "lemma": "ghenghe",
+    "grafia": "ghengh{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "ingl. _gang_",
+      "da_voci": []
+    },
+    "significati": [
+      "Masnada, gruppo di giovinastri o di uomini facinorosi"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 110,
+    "testo_libro": "ghengh{e} _s.f._ (ingl. _gang_) Masnada, gruppo di giovinastri o di uomini facinorosi."
+  },
+  {
+    "id": "gherebbizze",
+    "lemma": "gherebbizze",
+    "grafia": "gh{e}r{e}bbizz{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "ted. ant. _krebiz_",
+      "da_voci": []
+    },
+    "significati": [
+      "Capriccio"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 110,
+    "testo_libro": "gh{e}r{e}bbizz{e} _s.m._ (ted. ant. _krebiz_) Capriccio."
+  },
+  {
+    "id": "gherghegghioune",
+    "lemma": "gherghegghioune",
+    "grafia": "gh{e}rgh{e}gghioun{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _gurgulionem_",
+      "da_voci": []
+    },
+    "significati": [
+      "Gorgoglione (calandra del grano, della farina, della pasta)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 110,
+    "testo_libro": "gh{e}rgh{e}gghioun{e} _s.m._ (lat. _gurgulionem_) Gorgoglione (calandra del grano, della farina, della pasta)."
+  },
+  {
+    "id": "ghervature",
+    "lemma": "ghervature",
+    "grafia": "ghervatur{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "prost. di _ervatur{e}_",
+      "da_voci": []
+    },
+    "significati": [
+      "Falciatura di erba"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 110,
+    "testo_libro": "ghervatur{e} _s.f._ (prost. di _ervatur{e}_) Falciatura di erba."
+  },
+  {
+    "id": "gherve",
+    "lemma": "gherve",
+    "grafia": "gherv{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "prost. di _erv{e}_",
+      "da_voci": []
+    },
+    "significati": [
+      "Erba"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 110,
+    "testo_libro": "gherv{e} _s.f._ (prost. di _erv{e}_) Erba."
+  },
+  {
+    "id": "ghesse",
+    "lemma": "ghesse",
+    "grafia": "ghess{e}",
+    "omografo": null,
+    "categoria": "v.",
+    "etimologia": {
+      "testo": "lat. _esse_",
+      "da_voci": []
+    },
+    "significati": [
+      "Essere",
+      "Voce del v. _assij{e}_"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 110,
+    "testo_libro": "ghess{e} _v._ (lat. _esse_) Essere; Voce del v. _assij{e}_."
+  },
+  {
+    "id": "ghette",
+    "lemma": "ghette",
+    "grafia": "ghett{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "fr. _guêtre_",
+      "da_voci": []
+    },
+    "significati": [
+      "Soprascarpe di pelle o di panno"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 110,
+    "testo_libro": "ghett{e} _s.f._ (fr. _guêtre_) Soprascarpe di pelle o di panno."
+  },
+  {
+    "id": "ghiànele-1",
+    "lemma": "ghiànele",
+    "grafia": "ghiàn{e}l{e}",
+    "omografo": 1,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "lat. _glandem_",
+      "da_voci": []
+    },
+    "significati": [
+      "Ghianda"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 110,
+    "testo_libro": "ghiàn{e}l{e}^1 _s.f._ (lat. _glandem_) Ghianda."
+  },
+  {
+    "id": "ghiànele-2",
+    "lemma": "ghiànele",
+    "grafia": "ghiàn{e}l{e}",
+    "omografo": 2,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "lat. _glandula_",
+      "da_voci": []
+    },
+    "significati": [
+      "Ghiandola"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 110,
+    "testo_libro": "ghiàn{e}l{e}^2 _s.f._ (lat. _glandula_) Ghiandola."
+  },
+  {
+    "id": "ghidde",
+    "lemma": "ghidde",
+    "grafia": "ghidd{e}",
+    "omografo": null,
+    "categoria": "pron. pers.",
+    "etimologia": {
+      "testo": "lat. _illum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Egli, esso, lui"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 111,
+    "testo_libro": "ghidd{e} _pron. pers._ (lat. _illum_) Egli, esso, lui."
+  },
+  {
+    "id": "ghiette",
+    "lemma": "ghiette",
+    "grafia": "ghiett{e}",
+    "omografo": null,
+    "categoria": "s.f. desueto",
+    "etimologia": {
+      "testo": "cal. _jetta_ dal lat. _flectam_",
+      "da_voci": []
+    },
+    "significati": [
+      "Treccia di capelli muliebri"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 111,
+    "testo_libro": "ghiett{e} _s.f. desueto_ (cal. _jetta_ dal lat. _flectam_) Treccia di capelli muliebri."
+  },
+  {
+    "id": "ghije",
+    "lemma": "ghije",
+    "grafia": "ghij{e}",
+    "omografo": null,
+    "categoria": "pron. pers.",
+    "etimologia": {
+      "testo": "fr. _je_",
+      "da_voci": []
+    },
+    "significati": [
+      "Io"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 111,
+    "testo_libro": "ghij{e} _pron. pers._ (fr. _je_) Io."
+  },
+  {
+    "id": "ghilte",
+    "lemma": "ghilte",
+    "grafia": "ghilt{e}",
+    "omografo": null,
+    "categoria": "arc.",
+    "etimologia": null,
+    "significati": [],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "forma_arcaica",
+        "voce": "galte",
+        "grafia": "galt{e}"
+      }
+    ],
+    "pagina": 111,
+    "testo_libro": "ghilt{e} _arc._ di _galt{e}._"
+  },
+  {
+    "id": "ghinde",
+    "lemma": "ghinde",
+    "grafia": "ghind{e}",
+    "omografo": null,
+    "categoria": "avv. e prep.",
+    "etimologia": {
+      "testo": "lat. _intra_",
+      "da_voci": []
+    },
+    "significati": [
+      "Dentro, fra, in, tra (anche: _ind{e}_ e _ghindr{e}_)"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "espressione",
+        "dialetto": "_Ghind{e} au c{e}t{e}fagn{e}, ghind{e} a la ch{e}cozz{e}, ghind{e} au fiocch{e}, ghind{e} au s{e}nd{e}mend{e}, ghind{e} a la tign{e}_",
+        "italiano": "nella testa"
+      },
+      {
+        "tipo": "espressione",
+        "dialetto": "_Ghind{e} au cuddoir{e}_",
+        "italiano": "nel collare dei cavalli (vi si collocavano immaginette di san Matteo e amuleti vari)"
+      },
+      {
+        "tipo": "espressione",
+        "dialetto": "_Ghind{e} au p{e}damend{e}_",
+        "italiano": "nelle fondamenta di una casa in costruzione (vi si collocavano monete per augurare ricchezza al proprietario)"
+      },
+      {
+        "tipo": "espressione",
+        "dialetto": "_O ghind{e} o four{e}_",
+        "italiano": "la soluzione è una: dentro o fuori"
+      }
+    ],
+    "rimandi": [
+      {
+        "tipo": "variante",
+        "voce": "inde",
+        "grafia": "ind{e}"
+      },
+      {
+        "tipo": "variante",
+        "voce": "ghindre",
+        "grafia": "ghindr{e}"
+      }
+    ],
+    "pagina": 111,
+    "testo_libro": "ghind{e} _avv._ e _prep._ (lat. _intra_) Dentro, fra, in, tra (anche: _ind{e}_ e _ghindr{e}_) || _Ghind{e} au c{e}t{e}fagn{e}, ghind{e} a la ch{e}cozz{e}, ghind{e} au fiocch{e}, ghind{e} au s{e}nd{e}mend{e}, ghind{e} a la tign{e}:_ nella testa; _Ghind{e} au cuddoir{e}:_ nel collare dei cavalli (vi si collocavano immaginette di san Matteo e amuleti vari); _Ghind{e} au p{e}damend{e}:_ nelle fondamenta di una casa in costruzione (vi si collocavano monete per augurare ricchezza al proprietario); _O ghind{e} o four{e}:_ la soluzione è una: dentro o fuori."
+  },
+  {
+    "id": "ghinde-ai",
+    "lemma": "ghinde ai",
+    "grafia": "ghind{e} ai",
+    "omografo": null,
+    "categoria": "prep.art.",
+    "etimologia": null,
+    "significati": [
+      "Nei, nelle"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 111,
+    "testo_libro": "ghind{e} ai _prep.art._ Nei, nelle."
+  },
+  {
+    "id": "ghinde-a-la",
+    "lemma": "ghinde a la",
+    "grafia": "ghind{e} a la",
+    "omografo": null,
+    "categoria": "prep.art.",
+    "etimologia": null,
+    "significati": [
+      "Nella"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 111,
+    "testo_libro": "ghind{e} a la _prep.art._ Nella."
+  },
+  {
+    "id": "ghinde-au",
+    "lemma": "ghinde au",
+    "grafia": "ghind{e} au",
+    "omografo": null,
+    "categoria": "prep.art.",
+    "etimologia": null,
+    "significati": [
+      "Nel, nello"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 111,
+    "testo_libro": "ghind{e} au _prep.art._ Nel, nello."
+  },
+  {
+    "id": "ghinde-pe-ghinde",
+    "lemma": "ghinde pe ghinde",
+    "grafia": "ghind{e} p{e} ghind{e}",
+    "omografo": null,
+    "categoria": "loc.",
+    "etimologia": null,
+    "significati": [
+      "Dentro per dentro, attraverso camere intercomunicanti"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 111,
+    "testo_libro": "ghind{e} p{e} ghind{e} _loc._ Dentro per dentro, attraverso camere intercomunicanti."
+  },
+  {
+    "id": "ghindre",
+    "lemma": "ghindre",
+    "grafia": "ghindr{e}",
+    "omografo": null,
+    "categoria": null,
+    "etimologia": null,
+    "significati": [],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "vedi",
+        "voce": "ghinde",
+        "grafia": "ghind{e}"
+      }
+    ],
+    "pagina": 111,
+    "testo_libro": "ghindr{e} v. _ghind{e}._"
+  },
+  {
+    "id": "ghiùmmere",
+    "lemma": "ghiùmmere",
+    "grafia": "ghiùmm{e}r{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _glomerem_",
+      "da_voci": []
+    },
+    "significati": [
+      "Gomitolo (in particolare il filo che, raggomitolato intorno a _’u zìpp{e}r{e}_ con movimento da sinistra a destra e viceversa, serve a tenere l’aquilone)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 111,
+    "testo_libro": "ghiùmm{e}r{e} _s.m._ (lat. _glomerem_) Gomitolo (in particolare il filo che, raggomitolato intorno a _’u zìpp{e}r{e}_ con movimento da sinistra a destra e viceversa, serve a tenere l’aquilone)."
+  },
+  {
+    "id": "ghiummeridde",
+    "lemma": "ghiummeridde",
+    "grafia": "ghiumm{e}ridd{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "dim. di _ghiùmm{e}r{e}_",
+      "da_voci": [
+        "ghiùmmere"
+      ]
+    },
+    "significati": [
+      "Gomitolino",
+      "Lampredotto (_turc{e}nidd{e}_)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 111,
+    "testo_libro": "ghiumm{e}ridd{e} _s.m._ (dim. di _ghiùmm{e}r{e}_) Gomitolino; Lampredotto (_turc{e}nidd{e}_)."
+  },
+  {
+    "id": "giacchette",
+    "lemma": "giacchette",
+    "grafia": "giacchett{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "fr. _jaquette_",
+      "da_voci": []
+    },
+    "significati": [
+      "Giacca da uomo a uno o due petti"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "espressione",
+        "dialetto": "_Vultars{e} la giacchett{e}_",
+        "italiano": "dicharare fallimento"
+      }
+    ],
+    "rimandi": [],
+    "pagina": 111,
+    "testo_libro": "giacchett{e} _s.f._ (fr. _jaquette_) Giacca da uomo a uno o due petti || _Vultars{e} la giacchett{e}:_ dicharare fallimento."
+  },
+  {
+    "id": "giacchettedde",
+    "lemma": "giacchettedde",
+    "grafia": "giacch{e}ttedd{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "dim. di _giacchett{e}_",
+      "da_voci": [
+        "giacchette"
+      ]
+    },
+    "significati": [
+      "Giacchettina"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 111,
+    "testo_libro": "giacch{e}ttedd{e} _s.f._ (dim. di _giacchett{e}_) Giacchettina."
+  },
+  {
+    "id": "giacchettidde",
+    "lemma": "giacchettidde",
+    "grafia": "giacch{e}ttidd{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "da _giacchett{e}_",
+      "da_voci": [
+        "giacchette"
+      ]
+    },
+    "significati": [
+      "Cervello, lume della ragione"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "espressione",
+        "dialetto": "_Ò pers{e} ’u giacch{e}ttidd{e}_",
+        "italiano": "si è innamorato alla follia senza essere ricambiato"
+      }
+    ],
+    "rimandi": [],
+    "pagina": 111,
+    "testo_libro": "giacch{e}ttidd{e} _s.f._ (da _giacchett{e}_) Cervello, lume della ragione || _Ò pers{e} ’u giacch{e}ttidd{e}:_ si è innamorato alla follia senza essere ricambiato."
+  },
+  {
+    "id": "giacchettoune",
+    "lemma": "giacchettoune",
+    "grafia": "giacch{e}ttoun{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "accr. di _giacchett{e}_",
+      "da_voci": [
+        "giacchette"
+      ]
+    },
+    "significati": [
+      "Giaccone, corto paltò"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 111,
+    "testo_libro": "giacch{e}ttoun{e} _s.m._ (accr. di _giacchett{e}_) Giaccone, corto paltò."
+  },
+  {
+    "id": "giaccoine",
+    "lemma": "Giaccoine",
+    "grafia": "Giaccoin{e}",
+    "omografo": null,
+    "categoria": "n.pr.",
+    "etimologia": {
+      "testo": "ebr. _jakin_",
+      "da_voci": []
+    },
+    "significati": [
+      "Gioacchino (dim. m.: _Giacch{e}nill{e}, N{e}nill{e};_ dim. f. _Giacch{e}nell{e}, Nell{e}_)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 111,
+    "testo_libro": "Giaccoin{e} _n.pr._ (ebr. _jakin_) Gioacchino (dim. m.: _Giacch{e}nill{e}, N{e}nill{e};_ dim. f. _Giacch{e}nell{e}, Nell{e}_)."
+  },
+  {
+    "id": "giacubbaine",
+    "lemma": "giacubbaine",
+    "grafia": "giacubbain{e}",
+    "omografo": null,
+    "categoria": "f.",
+    "etimologia": null,
+    "significati": [],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "femminile",
+        "voce": "giacubboine",
+        "grafia": "giacubboin{e}"
+      }
+    ],
+    "pagina": 111,
+    "testo_libro": "giacubbain{e} _f._ di _giacubboin{e}._"
+  },
+  {
+    "id": "giacubboine",
+    "lemma": "giacubboine",
+    "grafia": "giacubboin{e}",
+    "omografo": null,
+    "categoria": "s.m. desueto",
+    "etimologia": {
+      "testo": "fr. _jacobin_",
+      "da_voci": []
+    },
+    "significati": [
+      "Chi mangia poco, inappetente (dal nome dei frati domenicani di Rue Saint-Jacques di Parigi, noti per il digiuno che la regola imponeva loro)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 111,
+    "testo_libro": "giacubboin{e} _s.m. desueto_ (fr. _jacobin_) Chi mangia poco, inappetente (dal nome dei frati domenicani di Rue Saint-Jacques di Parigi, noti per il digiuno che la regola imponeva loro)."
+  },
+  {
+    "id": "giàcume",
+    "lemma": "Giàcume",
+    "grafia": "Giàcum{e}",
+    "omografo": null,
+    "categoria": "n.pr.",
+    "etimologia": {
+      "testo": "ebr. _iabacol_",
+      "da_voci": []
+    },
+    "significati": [
+      "Giacomo (dim.: _Giacumoin{e}, Mimoin{e}_)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 111,
+    "testo_libro": "Giàcum{e} _n.pr._ (ebr. _iabacol_) Giacomo (dim.: _Giacumoin{e}, Mimoin{e}_)."
+  },
+  {
+    "id": "giàcume-escl",
+    "lemma": "giàcume!",
+    "grafia": "giàcum{e}!",
+    "omografo": null,
+    "categoria": "escl.",
+    "etimologia": null,
+    "significati": [
+      "Minchione!"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 111,
+    "testo_libro": "giàcum{e}! _escl._ Minchione!"
+  },
+  {
+    "id": "giàcume-giàcume",
+    "lemma": "giàcume-giàcume",
+    "grafia": "giàcum{e}-giàcum{e}",
+    "omografo": null,
+    "categoria": "loc.",
+    "etimologia": null,
+    "significati": [
+      "Languore di stomaco (dalla stanchezza che prendeva i pellegrini che si recavano in Galizia a venerare la tomba di san Giacomo di Compostela, che così lo invocavano quando sostavano un po’)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 111,
+    "testo_libro": "giàcum{e}-giàcum{e} _loc._ Languore di stomaco (dalla stanchezza che prendeva i pellegrini che si recavano in Galizia a venerare la tomba di san Giacomo di Compostela, che così lo invocavano quando sostavano un po’)."
+  },
+  {
+    "id": "giagande",
+    "lemma": "giagande",
+    "grafia": "giagand{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _gigantem_",
+      "da_voci": []
+    },
+    "significati": [
+      "Gigante"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "espressione",
+        "dialetto": "_’U giagand{e} Ferragù_",
+        "italiano": "noto personaggio del teatro dei burattini"
+      }
+    ],
+    "rimandi": [],
+    "pagina": 111,
+    "testo_libro": "giagand{e} _s.m._ (lat. _gigantem_) Gigante || _’U giagand{e} Ferragù:_ noto personaggio del teatro dei burattini."
+  },
+  {
+    "id": "gialloure",
+    "lemma": "gialloure",
+    "grafia": "giallour{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "afr. _jalne_",
+      "da_voci": []
+    },
+    "significati": [
+      "Colorito giallastro del viso"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 111,
+    "testo_libro": "giallour{e} _s.m._ (afr. _jalne_) Colorito giallastro del viso."
+  },
+  {
+    "id": "giammattiste",
+    "lemma": "Giammattiste",
+    "grafia": "Giammattist{e}",
+    "omografo": null,
+    "categoria": "n.pr.",
+    "etimologia": null,
+    "significati": [
+      "Giovanni Battista"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 111,
+    "testo_libro": "Giammattist{e} _n.pr._ Giovanni Battista."
+  },
+  {
+    "id": "giangalasse",
+    "lemma": "giangalasse",
+    "grafia": "giangalass{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da Giangaleazzo",
+      "da_voci": []
+    },
+    "significati": [
+      "Sfaticato"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 111,
+    "testo_libro": "giangalass{e} _s.m._ (da Giangaleazzo) Sfaticato."
+  },
+  {
+    "id": "giappone",
+    "lemma": "giappone",
+    "grafia": "giappon{e}",
+    "omografo": null,
+    "categoria": "s.",
+    "etimologia": {
+      "testo": "da _Giappone_",
+      "da_voci": [
+        "Giappone"
+      ]
+    },
+    "significati": [
+      "Nespola, nespolo"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 111,
+    "testo_libro": "giappon{e} _s._ (da _Giappone_) Nespola, nespolo."
+  },
+  {
+    "id": "giardenette",
+    "lemma": "Giardenette",
+    "grafia": "Giard{e}nett{e}",
+    "omografo": null,
+    "categoria": "n.pr.",
+    "etimologia": null,
+    "significati": [
+      "Giardinetto (masseria dell’agro di Cerignola)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 111,
+    "testo_libro": "Giard{e}nett{e} _n.pr._ Giardinetto (masseria dell’agro di Cerignola)."
+  },
+  {
+    "id": "giardenette-sm",
+    "lemma": "giardenette",
+    "grafia": "giard{e}nett{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "fr. _jardin_",
+      "da_voci": []
+    },
+    "significati": [
+      "Misto di salame, prosciutto, provolone, mortadella, ecc., per cena o per sostanziosi panini (è detto così, probabilmente, per la varietà dei colori che lo rendono simile a un giardino fiorito)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 111,
+    "testo_libro": "giard{e}nett{e} _s.m._ (fr. _jardin_) Misto di salame, prosciutto, provolone, mortadella, ecc., per cena o per sostanziosi panini (è detto così, probabilmente, per la varietà dei colori che lo rendono simile a un giardino fiorito)."
+  },
+  {
+    "id": "giardenijre",
+    "lemma": "giardenijre",
+    "grafia": "giard{e}nijr{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _giardoin{e}_",
+      "da_voci": [
+        "giardoine"
+      ]
+    },
+    "significati": [
+      "Giardiniere"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 111,
+    "testo_libro": "giard{e}nijr{e} _s.m._ (da _giardoin{e}_) Giardiniere."
+  },
+  {
+    "id": "giardoine",
+    "lemma": "Giardoine",
+    "grafia": "Giardoin{e}",
+    "omografo": null,
+    "categoria": "n.pr.",
+    "etimologia": null,
+    "significati": [
+      "Giardino (masseria dell’agro di Cerignola)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 111,
+    "testo_libro": "Giardoin{e} _n.pr._ Giardino (masseria dell’agro di Cerignola)."
+  },
+  {
+    "id": "giardoine-sm",
+    "lemma": "giardoine",
+    "grafia": "giardoin{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "fr. _jardin_",
+      "da_voci": []
+    },
+    "significati": [
+      "Giardino"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 111,
+    "testo_libro": "giardoin{e} _s.m._ (fr. _jardin_) Giardino."
+  },
+  {
+    "id": "giargianaise",
+    "lemma": "giargianaise",
+    "grafia": "giargianais{e}",
+    "omografo": null,
+    "categoria": "f.",
+    "etimologia": null,
+    "significati": [],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "femminile",
+        "voce": "giargianoise",
+        "grafia": "giargianois{e}"
+      }
+    ],
+    "pagina": 111,
+    "testo_libro": "giargianais{e} _f._ di _giargianois{e}._"
+  },
+  {
+    "id": "giargianoise",
+    "lemma": "giargianoise",
+    "grafia": "giargianois{e}",
+    "omografo": null,
+    "categoria": "agg.",
+    "etimologia": {
+      "testo": "alter. di _germanois{e}_",
+      "da_voci": [
+        "germanoise"
+      ]
+    },
+    "significati": [
+      "Chi parla in maniera incomprensibile per il popolano",
+      "Settentrionale",
+      "Straniero"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 111,
+    "testo_libro": "giargianois{e} _agg._ (alter. di _germanois{e}_) Chi parla in maniera incomprensibile per il popolano; Settentrionale; Straniero."
+  },
+  {
+    "id": "giarraire",
+    "lemma": "giarraire",
+    "grafia": "giarrair{e}",
+    "omografo": null,
+    "categoria": "f.",
+    "etimologia": null,
+    "significati": [],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "femminile",
+        "voce": "giarroire",
+        "grafia": "giarroir{e}"
+      }
+    ],
+    "pagina": 111,
+    "testo_libro": "giarrair{e} _f._ di _giarroir{e}_."
+  },
+  {
+    "id": "giarre",
+    "lemma": "giarre",
+    "grafia": "giarr{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "ar. _gjrrah_",
+      "da_voci": []
+    },
+    "significati": [
+      "Vaso di creta per acqua o vino con manico e bocca larga a forma di trifoglio o quadrifoglio (v. anche: _portaggiarr{e}_)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 111,
+    "testo_libro": "giarr{e} _s.f._ (ar. _gjrrah_) Vaso di creta per acqua o vino con manico e bocca larga a forma di trifoglio o quadrifoglio (v. anche: _portaggiarr{e}_)."
+  },
+  {
+    "id": "giarredde",
+    "lemma": "giarredde",
+    "grafia": "giarredd{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "dim. di _giarr{e}_",
+      "da_voci": [
+        "giarre"
+      ]
+    },
+    "significati": [
+      "Anforetta (anche: _giarr{e}tedd{e}_)"
+    ],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "variante",
+        "voce": "giarretedde",
+        "grafia": "giarr{e}tedd{e}"
+      }
+    ],
+    "pagina": 111,
+    "testo_libro": "giarredd{e} _s.f._ (dim. di _giarr{e}_) Anforetta (anche: _giarr{e}tedd{e}_)."
+  },
+  {
+    "id": "giarroire",
+    "lemma": "giarroire",
+    "grafia": "giarroir{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _giarr{e}_",
+      "da_voci": [
+        "giarre"
+      ]
+    },
+    "significati": [
+      "Venditore di orci"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 111,
+    "testo_libro": "giarroir{e} _s.m._ (da _giarr{e}_) Venditore di orci."
+  },
+  {
+    "id": "giarroune",
+    "lemma": "giarroune",
+    "grafia": "giarroun{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _giarr{e}_",
+      "da_voci": [
+        "giarre"
+      ]
+    },
+    "significati": [
+      "Caraffa",
+      "Grosso bicchiere con manico"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 111,
+    "testo_libro": "giarroun{e} _s.m._ (da _giarr{e}_) Caraffa; Grosso bicchiere con manico."
+  },
+  {
+    "id": "giasamande",
+    "lemma": "giasamande",
+    "grafia": "giasamand{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "fr. _je suis amant_",
+      "da_voci": []
+    },
+    "significati": [
+      "Misantropo (letter.: sono amante di me stesso)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 111,
+    "testo_libro": "giasamand{e} _s.m._ (fr. _je suis amant_) Misantropo (letter.: sono amante di me stesso)."
+  },
+  {
+    "id": "giasaminghe",
+    "lemma": "giasaminghe!",
+    "grafia": "giasamingh{e}!",
+    "omografo": null,
+    "categoria": "escl.",
+    "etimologia": {
+      "testo": "fr. _jas_+_ramener_",
+      "da_voci": []
+    },
+    "significati": [
+      "Va’ via!"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 111,
+    "testo_libro": "giasamingh{e}! _escl._ (fr. _jas_+_ramener_) Va’ via!"
+  },
+  {
+    "id": "ginnannà",
+    "lemma": "ginnannà",
+    "grafia": "ginnannà",
+    "omografo": null,
+    "categoria": "s.m. pl. onom.",
+    "etimologia": null,
+    "significati": [
+      "Piatti musicali"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 111,
+    "testo_libro": "ginnannà _s.m. pl. onom._ Piatti musicali."
+  },
+  {
+    "id": "giorgette",
+    "lemma": "giorgette",
+    "grafia": "giorgett{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "fr. _georquien_",
+      "da_voci": []
+    },
+    "significati": [
+      "Giorgetta, tessuto di velo"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 112,
+    "testo_libro": "giorgett{e} _s.f._ (fr. _georquien_) Giorgetta, tessuto di velo."
+  },
+  {
+    "id": "gioude",
+    "lemma": "Gioude",
+    "grafia": "Gioud{e}",
+    "omografo": null,
+    "categoria": "n.pr.",
+    "etimologia": null,
+    "significati": [
+      "Giuda"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "espressione",
+        "dialetto": "_Sì nu Gioud{e}!_",
+        "italiano": "sei un traditore!"
+      }
+    ],
+    "rimandi": [],
+    "pagina": 112,
+    "testo_libro": "Gioud{e} _n.pr._ Giuda || _Sì nu Gioud{e}!:_ sei un traditore!"
+  },
+  {
+    "id": "giòvene",
+    "lemma": "giòvene",
+    "grafia": "giòv{e}n{e}",
+    "omografo": null,
+    "categoria": "agg. e s.",
+    "etimologia": {
+      "testo": "lat. _iuvenem_",
+      "da_voci": []
+    },
+    "significati": [
+      "Giovane, garzone di bottega"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "espressione",
+        "dialetto": "_’U giòv{e}n{e} e la giòv{e}n{e}_",
+        "italiano": "l’attore e l’attrice giovani di un film"
+      },
+      {
+        "tipo": "espressione",
+        "dialetto": "_Forz{e} d{e} giòv{e}n{e} e cunzigli{e} d{e} vecchi{e}_",
+        "italiano": null
+      }
+    ],
+    "rimandi": [],
+    "pagina": 112,
+    "testo_libro": "giòv{e}n{e} _agg._ e _s._ (lat. _iuvenem_) Giovane, garzone di bottega || _’U giòv{e}n{e} e la giòv{e}n{e}:_ l’attore e l’attrice giovani di un film || _Forz{e} d{e} giòv{e}n{e} e cunzigli{e} d{e} vecchi{e}_."
+  },
+  {
+    "id": "giòvene-giòvene",
+    "lemma": "giòvene-giòvene",
+    "grafia": "giòv{e}n{e}-giòv{e}n{e}",
+    "omografo": null,
+    "categoria": "loc.",
+    "etimologia": null,
+    "significati": [
+      "Giovanissimo"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "espressione",
+        "dialetto": "_Ò murt{e} giòv{e}n{e}-giòv{e}n{e}_",
+        "italiano": "è morto giovanissimo"
+      },
+      {
+        "tipo": "espressione",
+        "dialetto": "_S{e} ’nzurè giòv{e}n{e}-giòv{e}n{e}_",
+        "italiano": "si sposò giovanissimo"
+      }
+    ],
+    "rimandi": [],
+    "pagina": 112,
+    "testo_libro": "giòv{e}n{e}-giòv{e}n{e} _loc._ Giovanissimo || _Ò murt{e} giòv{e}n{e}-giòv{e}n{e}:_ è morto giovanissimo; _S{e} ’nzurè giòv{e}n{e}-giòv{e}n{e}:_ si sposò giovanissimo."
+  },
+  {
+    "id": "gire",
+    "lemma": "gire",
+    "grafia": "gir{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _gyrum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Apertura della manica di un indumento",
+      "Giro"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 112,
+    "testo_libro": "gir{e} _s.m._ (lat. _gyrum_) Apertura della manica di un indumento; Giro."
+  },
+  {
+    "id": "gisse",
+    "lemma": "gisse",
+    "grafia": "giss{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _gypsum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Gesso"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 112,
+    "testo_libro": "giss{e} _s.m._ (lat. _gypsum_) Gesso."
+  },
+  {
+    "id": "giuanne",
+    "lemma": "Giuanne",
+    "grafia": "Giuann{e}",
+    "omografo": null,
+    "categoria": "n.pr.",
+    "etimologia": {
+      "testo": "ebr. _Jehova-han_",
+      "da_voci": []
+    },
+    "significati": [
+      "Giovanni (dim.: _Giuannain{e}, Giuannoin{e}, Giannin{e}_)"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "espressione",
+        "dialetto": "_’U San Giuann{e}_",
+        "italiano": "il comparatico di battesimo"
+      },
+      {
+        "tipo": "proverbio",
+        "dialetto": "_’U San Giuann{e} non vol{e} ’ngann{e}_",
+        "italiano": null
+      }
+    ],
+    "rimandi": [],
+    "pagina": 112,
+    "testo_libro": "Giuann{e} _n.pr._ (ebr. _Jehova-han_) Giovanni (dim.: _Giuannain{e}, Giuannoin{e}, Giannin{e}_) || _’U San Giuann{e}:_ il comparatico di battesimo || _prov.: ’U San Giuann{e} non vol{e} ’ngann{e}_."
+  },
+  {
+    "id": "giuannematrofie",
+    "lemma": "giuannematrofie",
+    "grafia": "giuann{e}matrofi{e}",
+    "omografo": null,
+    "categoria": "s.m. desueto",
+    "etimologia": null,
+    "significati": [
+      "Cinematografo"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 112,
+    "testo_libro": "giuann{e}matrofi{e} _s.m. desueto_ Cinematografo."
+  },
+  {
+    "id": "giubbette",
+    "lemma": "giubbette",
+    "grafia": "giubbett{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "ar. _giubba_",
+      "da_voci": []
+    },
+    "significati": [
+      "Giubba"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 112,
+    "testo_libro": "giubbett{e} _s.f._ (ar. _giubba_) Giubba."
+  },
+  {
+    "id": "giubboine",
+    "lemma": "giubboine",
+    "grafia": "giubboin{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _giubbett{e}_",
+      "da_voci": [
+        "giubbette"
+      ]
+    },
+    "significati": [
+      "Giacchettina di lana"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 112,
+    "testo_libro": "giubboin{e} _s.m._ (da _giubbett{e}_) Giacchettina di lana."
+  },
+  {
+    "id": "giugne",
+    "lemma": "giugne",
+    "grafia": "giugn{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _Iunium_",
+      "da_voci": []
+    },
+    "significati": [
+      "Giugno"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "proverbio",
+        "dialetto": "_Sìm{e}n{e} quann{e} vù, ca a giugn{e} à m{e}t{e}_",
+        "italiano": null
+      }
+    ],
+    "rimandi": [],
+    "pagina": 112,
+    "testo_libro": "giugn{e} _s.m._ (lat. _Iunium_) Giugno || _prov.: Sìm{e}n{e} quann{e} vù, ca a giugn{e} à m{e}t{e}_."
+  },
+  {
+    "id": "giuramende",
+    "lemma": "giuramende",
+    "grafia": "giuramend{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _giurè_",
+      "da_voci": [
+        "giurè"
+      ]
+    },
+    "significati": [
+      "Giuramento, promessa solenne"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 112,
+    "testo_libro": "giuramend{e} _s.m._ (da _giurè_) Giuramento, promessa solenne."
+  },
+  {
+    "id": "giurè",
+    "lemma": "giurè",
+    "grafia": "giurè",
+    "omografo": null,
+    "categoria": "v.",
+    "etimologia": {
+      "testo": "lat. _jurare_",
+      "da_voci": []
+    },
+    "significati": [
+      "Giurare"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "espressione",
+        "dialetto": "_Giurè e sagram{e}ndè_",
+        "italiano": "giurare sul SS. Sacramento"
+      }
+    ],
+    "rimandi": [],
+    "pagina": 112,
+    "testo_libro": "giurè _v._ (lat. _jurare_) Giurare || _Giurè e sagram{e}ndè:_ giurare sul SS. Sacramento."
+  },
+  {
+    "id": "giurgiaire",
+    "lemma": "giurgiaire",
+    "grafia": "giurgiair{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "fr. _gorge_",
+      "da_voci": []
+    },
+    "significati": [
+      "Gorgiera (parte di vestito che copriva la gola)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 112,
+    "testo_libro": "giurgiair{e} _s.f._ (fr. _gorge_) Gorgiera (parte di vestito che copriva la gola)."
+  },
+  {
+    "id": "giuseppaine",
+    "lemma": "Giuseppaine",
+    "grafia": "Giuseppain{e}",
+    "omografo": null,
+    "categoria": "n.pr.",
+    "etimologia": {
+      "testo": "_f._ di _G{e}sepp{e}_",
+      "da_voci": [
+        "f",
+        "Geseppe"
+      ]
+    },
+    "significati": [
+      "Giuseppina (dim.: _Pinucc{e}, P{e}pp{e}nell{e}_ e, desueto, _G{e}s{e}ppodd{e}_)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 112,
+    "testo_libro": "Giuseppain{e} _n.pr._ (_f._ di _G{e}sepp{e}_) Giuseppina (dim.: _Pinucc{e}, P{e}pp{e}nell{e}_ e, desueto, _G{e}s{e}ppodd{e}_)."
+  },
+  {
+    "id": "giuste",
+    "lemma": "giuste",
+    "grafia": "giust{e}",
+    "omografo": null,
+    "categoria": "agg. e s.m.",
+    "etimologia": null,
+    "significati": [
+      "Giusto, esatto, preciso, dovuto"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "proverbio",
+        "dialetto": "_Circh{e} d{e} chiù s{e} vu ’u giust{e}_",
+        "italiano": null
+      }
+    ],
+    "rimandi": [],
+    "pagina": 112,
+    "testo_libro": "giust{e} _agg._ e _s.m._ Giusto, esatto, preciso, dovuto || _prov.: Circh{e} d{e} chiù s{e} vu ’u giust{e}_."
+  },
+  {
+    "id": "giuste-giuste",
+    "lemma": "giuste-giuste",
+    "grafia": "giust{e}-giust{e}",
+    "omografo": null,
+    "categoria": "avv.",
+    "etimologia": null,
+    "significati": [
+      "Opportunamente, appena in tempo, esattamente"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 112,
+    "testo_libro": "giust{e}-giust{e} _avv._ Opportunamente, appena in tempo, esattamente."
+  },
+  {
+    "id": "giuvedije",
+    "lemma": "giuvedije",
+    "grafia": "giuv{e}dij{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _Iovis diem_",
+      "da_voci": []
+    },
+    "significati": [
+      "Giovedì"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "espressione",
+        "dialetto": "_Giuv{e}dij{e} d’i cumboir{e}, giuv{e}dij{e} d’i parind{e} e giuv{e}dij{e} grass{e}_",
+        "italiano": "terz’ultimo, penultimo e ultimo giovedì di Carnevale"
+      },
+      {
+        "tipo": "proverbio",
+        "dialetto": "_S{e} ’u giuv{e}dij{e} ’u sol{e} ’nzacch{e}, pr{e}im{e} d{e} lun{e}dij{e} arr{e}iv{e} l’acqu{e}_",
+        "italiano": null
+      },
+      {
+        "tipo": "proverbio",
+        "dialetto": "_’Mmizz{e}-’mmizz{e} cum’u giuv{e}dij{e}_",
+        "italiano": null
+      }
+    ],
+    "rimandi": [],
+    "pagina": 112,
+    "testo_libro": "giuv{e}dij{e} _s.m._ (lat. _Iovis diem_) Giovedì || _Giuv{e}dij{e} d’i cumboir{e}, giuv{e}dij{e} d’i parind{e} e giuv{e}dij{e} grass{e}:_ terz’ultimo, penultimo e ultimo giovedì di Carnevale || _prov.: S{e} ’u giuv{e}dij{e} ’u sol{e} ’nzacch{e}, pr{e}im{e} d{e} lun{e}dij{e} arr{e}iv{e} l’acqu{e}; ’Mmizz{e}-’mmizz{e} cum’u giuv{e}dij{e}_."
+  },
+  {
+    "id": "globbe",
+    "lemma": "globbe",
+    "grafia": "globb{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _globum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Globo, sfera di vetro per lampadari"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 112,
+    "testo_libro": "globb{e} _s.m._ (lat. _globum_) Globo, sfera di vetro per lampadari."
+  },
+  {
+    "id": "gloriapatre",
+    "lemma": "gloriapatre",
+    "grafia": "gloriapatr{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _Gloria Patri_",
+      "da_voci": []
+    },
+    "significati": [
+      "Preghiera del gloria al Padre"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 112,
+    "testo_libro": "gloriapatr{e} _s.m._ (lat. _Gloria Patri_) Preghiera del gloria al Padre."
+  },
+  {
+    "id": "glorie",
+    "lemma": "Glorie",
+    "grafia": "Glori{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "lat. _gloriam_",
+      "da_voci": []
+    },
+    "significati": [
+      "Momento della funzione del Sabato Santo (_Gloria in excelsis Deo_)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 112,
+    "testo_libro": "Glori{e} _s.f._ (lat. _gloriam_) Momento della funzione del Sabato Santo (_Gloria in excelsis Deo_)."
+  },
+  {
+    "id": "glorie-sf",
+    "lemma": "glorie",
+    "grafia": "glori{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "lat. _gloriam_",
+      "da_voci": []
+    },
+    "significati": [
+      "Chiasso"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 112,
+    "testo_libro": "glori{e} _s.f._ (lat. _gloriam_) Chiasso."
+  },
+  {
+    "id": "gnazzie",
+    "lemma": "’Gnazzie",
+    "grafia": "’Gnazzi{e}",
+    "omografo": null,
+    "categoria": "n.pr.",
+    "etimologia": {
+      "testo": "prob. lat. _ignem_",
+      "da_voci": []
+    },
+    "significati": [
+      "Ignazio (dim.: _’Gniazziucc{e}_)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 112,
+    "testo_libro": "’Gnazzi{e} _n.pr._ (prob. lat. _ignem_) Ignazio (dim.: _’Gniazziucc{e}_)."
+  },
+  {
+    "id": "gnernò",
+    "lemma": "’gnernò",
+    "grafia": "’gnernò",
+    "omografo": null,
+    "categoria": "arc.",
+    "etimologia": null,
+    "significati": [],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "forma_arcaica",
+        "voce": "’gnornò",
+        "grafia": "’gnornò"
+      }
+    ],
+    "pagina": 112,
+    "testo_libro": "’gnernò _arc._ di _’gnornò_."
+  },
+  {
+    "id": "gnettoute",
+    "lemma": "gnettoute",
+    "grafia": "gn{e}ttout{e}",
+    "omografo": null,
+    "categoria": "agg.",
+    "etimologia": {
+      "testo": "da _gnott{e}_",
+      "da_voci": [
+        "gnotte"
+      ]
+    },
+    "significati": [
+      "Inghiottito"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 112,
+    "testo_libro": "gn{e}ttout{e} _agg._ (da _gnott{e}_) Inghiottito."
+  },
+  {
+    "id": "gniffe",
+    "lemma": "gniffe",
+    "grafia": "gniff{e}",
+    "omografo": null,
+    "categoria": "agg. indef.",
+    "etimologia": {
+      "testo": "fr. _gniouf_",
+      "da_voci": []
+    },
+    "significati": [
+      "Brutto (specialmente detto di donna)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 112,
+    "testo_libro": "gniff{e} _agg. indef._ (fr. _gniouf_) Brutto (specialmente detto di donna)."
+  },
+  {
+    "id": "gno",
+    "lemma": "’gno?",
+    "grafia": "’gno?",
+    "omografo": null,
+    "categoria": "int.",
+    "etimologia": {
+      "testo": "abbr. di _signor_",
+      "da_voci": [
+        "signor"
+      ]
+    },
+    "significati": [
+      "Prego?"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 112,
+    "testo_libro": "’gno? _int._ (abbr. di _signor_) Prego?"
+  },
+  {
+    "id": "gnocche",
+    "lemma": "gnocche",
+    "grafia": "gnocch{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "ven. _gnoco_",
+      "da_voci": []
+    },
+    "significati": [
+      "Sciocco"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 112,
+    "testo_libro": "gnocch{e} _s.m._ (ven. _gnoco_) Sciocco."
+  },
+  {
+    "id": "gnornò",
+    "lemma": "’gnornò",
+    "grafia": "’gnornò",
+    "omografo": null,
+    "categoria": "escl.",
+    "etimologia": {
+      "testo": "afer. di _signornò_",
+      "da_voci": [
+        "signornò"
+      ]
+    },
+    "significati": [
+      "Nossignore!"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 112,
+    "testo_libro": "’gnornò _escl._ (afer. di _signornò_) Nossignore!"
+  },
+  {
+    "id": "gnorsì",
+    "lemma": "’gnorsì",
+    "grafia": "’gnorsì",
+    "omografo": null,
+    "categoria": "escl.",
+    "etimologia": {
+      "testo": "afer. di _signorsì_",
+      "da_voci": [
+        "signorsì"
+      ]
+    },
+    "significati": [
+      "Sì!, sissignore!"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 112,
+    "testo_libro": "’gnorsì _escl._ (afer. di _signorsì_) Sì!, sissignore!"
+  },
+  {
+    "id": "gnostre",
+    "lemma": "gnostre",
+    "grafia": "gnostr{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _encaustum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Inchiostro",
+      "Vino nero"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 112,
+    "testo_libro": "gnostr{e} _s.m._ (lat. _encaustum_) Inchiostro; Vino nero."
+  },
+  {
+    "id": "gnotte",
+    "lemma": "gnotte",
+    "grafia": "gnott{e}",
+    "omografo": null,
+    "categoria": "v.",
+    "etimologia": {
+      "testo": "lat. _inglutire_",
+      "da_voci": []
+    },
+    "significati": [
+      "Deglutire, inghiottire"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 112,
+    "testo_libro": "gnott{e} _v._ (lat. _inglutire_) Deglutire, inghiottire."
+  },
+  {
+    "id": "gnoure",
+    "lemma": "’gnoure",
+    "grafia": "’gnour{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "afer. di _s{e}gnour{e}_",
+      "da_voci": [
+        "segnoure"
+      ]
+    },
+    "significati": [
+      "Signore"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 112,
+    "testo_libro": "’gnour{e} _s.m._ (afer. di _s{e}gnour{e}_) Signore."
+  },
+  {
+    "id": "gnoure-zie",
+    "lemma": "’gnoure zie",
+    "grafia": "’gnour{e} zi{e}",
+    "omografo": null,
+    "categoria": "loc.",
+    "etimologia": {
+      "testo": "letter.: signor zio",
+      "da_voci": []
+    },
+    "significati": [
+      "Titolo dovuto dai nipoti a uno zio sacerdote"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 112,
+    "testo_libro": "’gnour{e} zi{e} _loc._ (letter.: signor zio) Titolo dovuto dai nipoti a uno zio sacerdote."
+  },
+  {
+    "id": "gnùcchele",
+    "lemma": "gnùcchele",
+    "grafia": "gnùcch{e}l{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "ven. _gnoco_",
+      "da_voci": []
+    },
+    "significati": [
+      "Pastume grossolano rotondeggiante",
+      "Gnocchi",
+      "Dispregiativo verso qualcuno"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 112,
+    "testo_libro": "gnùcch{e}l{e} _s.m._ (ven. _gnoco_) Pastume grossolano rotondeggiante; Gnocchi; Dispregiativo verso qualcuno."
+  },
+  {
+    "id": "gnurande",
+    "lemma": "’gnurande",
+    "grafia": "’gnurand{e}",
+    "omografo": null,
+    "categoria": "agg. e s.m.",
+    "etimologia": {
+      "testo": "lat. _ignorantem_",
+      "da_voci": []
+    },
+    "significati": [
+      "Ignorante"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 112,
+    "testo_libro": "’gnurand{e} _agg._ e _s.m._ (lat. _ignorantem_) Ignorante."
+  },
+  {
+    "id": "gnutte",
+    "lemma": "gnutte",
+    "grafia": "gnutt{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _gnott{e}_",
+      "da_voci": [
+        "gnotte"
+      ]
+    },
+    "significati": [
+      "Boccata di acqua o di fumo"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 112,
+    "testo_libro": "gnutt{e} _s.m._ (da _gnott{e}_) Boccata di acqua o di fumo."
+  },
+  {
+    "id": "gocce",
+    "lemma": "gocce",
+    "grafia": "gocc{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "gr. _oxina_",
+      "da_voci": []
+    },
+    "significati": [
+      "Apoplessia (dim.: _gucc{e}tedd{e}_)"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "proverbio",
+        "dialetto": "_La s{e}mbatij{e} è cume la gocc{e}: a chi pigghia pigghi{e}_",
+        "italiano": null
+      }
+    ],
+    "rimandi": [],
+    "pagina": 112,
+    "testo_libro": "gocc{e} _s.f._ (gr. _oxina_) Apoplessia (dim.: _gucc{e}tedd{e}_) || _prov.: La s{e}mbatij{e} è cume la gocc{e}: a chi pigghia pigghi{e}_."
+  },
+  {
+    "id": "gocce-escl",
+    "lemma": "gocce!",
+    "grafia": "gocc{e}!",
+    "omografo": null,
+    "categoria": "escl.",
+    "etimologia": null,
+    "significati": [
+      "Che tu possa avere un colpo apoplettico!"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 112,
+    "testo_libro": "gocc{e}! _escl._ Che tu possa avere un colpo apoplettico!"
+  },
+  {
+    "id": "gogghie",
+    "lemma": "gogghie",
+    "grafia": "gogghi{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "prob. da _gagghi{e}_",
+      "da_voci": []
+    },
+    "significati": [
+      "Gambo dell’aglio o della cipolla"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 112,
+    "testo_libro": "gogghi{e} _s.m._ (prob. da _gagghi{e}_) Gambo dell’aglio o della cipolla."
+  },
+  {
+    "id": "gonge-rse",
+    "lemma": "gonge/-rse",
+    "grafia": "gong{e}/-rs{e}",
+    "omografo": null,
+    "categoria": "v.",
+    "etimologia": {
+      "testo": "lat. _ungere_",
+      "da_voci": []
+    },
+    "significati": [
+      "Ungere, ingrassare, ungersi la pelle",
+      "Bastonare",
+      "Dare somme sottomano in cambio di favori"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "proverbio",
+        "dialetto": "_S{e} vù ca la rout{e} agg{e}ir{e}, à gong{e} l’ass{e}_",
+        "italiano": null
+      }
+    ],
+    "rimandi": [],
+    "pagina": 112,
+    "testo_libro": "gong{e}/-rs{e} _v._ (lat. _ungere_) Ungere, ingrassare, ungersi la pelle; Bastonare; Dare somme sottomano in cambio di favori || _prov.: S{e} vù ca la rout{e} agg{e}ir{e}, à gong{e} l’ass{e}_."
+  },
+  {
+    "id": "gonze",
+    "lemma": "gonze",
+    "grafia": "gonz{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "lat. _unciam_",
+      "da_voci": []
+    },
+    "significati": [
+      "Oncia"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "proverbio",
+        "dialetto": "_I malatij{e} vèn{e}n{e} a train{e} e s{e} n{e} vann{e} a gonz{e}_",
+        "italiano": null
+      },
+      {
+        "tipo": "proverbio",
+        "dialetto": "_La terr{e} s{e} m{e}sur{e} a palm{e}, l’oume a gonz{e}_",
+        "italiano": null
+      }
+    ],
+    "rimandi": [],
+    "pagina": 112,
+    "testo_libro": "gonz{e} _s.f._ (lat. _unciam_) Oncia || _prov.: I malatij{e} vèn{e}n{e} a train{e} e s{e} n{e} vann{e} a gonz{e}; La terr{e} s{e} m{e}sur{e} a palm{e}, l’oume a gonz{e}_."
+  },
+  {
+    "id": "gòrdene",
+    "lemma": "gòrdene",
+    "grafia": "gòrd{e}n{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "prost. di _òrd{e}n{e}_ dal lat. _ordinem_",
+      "da_voci": []
+    },
+    "significati": [
+      "Ordine (sia come assetto che come comando)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 112,
+    "testo_libro": "gòrd{e}n{e} _s.m._ (prost. di _òrd{e}n{e}_ dal lat. _ordinem_) Ordine (sia come assetto che come comando)."
+  },
+  {
+    "id": "gorte",
+    "lemma": "Gorte",
+    "grafia": "Gort{e}",
+    "omografo": null,
+    "categoria": "n.pr.",
+    "etimologia": null,
+    "significati": [
+      "Orta Nova"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 112,
+    "testo_libro": "Gort{e} _n.pr._ Orta Nova."
+  },
+  {
+    "id": "gotte",
+    "lemma": "gotte",
+    "grafia": "gott{e}",
+    "omografo": null,
+    "categoria": "agg. num.",
+    "etimologia": {
+      "testo": "lat. _octo_",
+      "da_voci": []
+    },
+    "significati": [
+      "Otto"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "proverbio",
+        "dialetto": "_D{e}ic{e} giugn{e}: s{e} non arr{e}iv{e} ’u gott{e}, non m{e} l{e}v{e} ’u cappott{e}_",
+        "italiano": null
+      }
+    ],
+    "rimandi": [],
+    "pagina": 112,
+    "testo_libro": "gott{e} _agg. num._ (lat. _octo_) Otto || _prov.: D{e}ic{e} giugn{e}: s{e} non arr{e}iv{e} ’u gott{e}, non m{e} l{e}v{e} ’u cappott{e}_."
+  },
+  {
+    "id": "goume",
+    "lemma": "goume",
+    "grafia": "goum{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _hominem_",
+      "da_voci": []
+    },
+    "significati": [
+      "Uomo, maschio"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "espressione",
+        "dialetto": "_Goum{e} d’assitt{e}_",
+        "italiano": "uomo savio"
+      },
+      {
+        "tipo": "espressione",
+        "dialetto": "_Goum{e} abbasoit{e}_",
+        "italiano": "uomo saggio"
+      }
+    ],
+    "rimandi": [],
+    "pagina": 113,
+    "testo_libro": "goum{e} _s.m._ (lat. _hominem_) Uomo, maschio || _Goum{e} d’assitt{e}:_ uomo savio; _Goum{e} abbasoit{e}:_ uomo saggio."
+  },
+  {
+    "id": "goune",
+    "lemma": "goune",
+    "grafia": "goun{e}",
+    "omografo": null,
+    "categoria": "agg. num. e art.",
+    "etimologia": null,
+    "significati": [
+      "_ind._ (lat. _unum_) Uno"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "proverbio",
+        "dialetto": "_Goun{e} skitt{e} fu giust{e}, e murij{e} ’ngrouc{e}_",
+        "italiano": null
+      },
+      {
+        "tipo": "proverbio",
+        "dialetto": "_Mort{e}, mort{e}: a goun{e} a goun{e} s{e} li port{e}_",
+        "italiano": null
+      },
+      {
+        "tipo": "proverbio",
+        "dialetto": "_La grazzi{e} d{e} Scazzett{e}: n{e} c{e}rchè goun{e} e n’avij{e} sett{e}_",
+        "italiano": null
+      }
+    ],
+    "rimandi": [],
+    "pagina": 113,
+    "testo_libro": "goun{e} _agg. num._ e _art. ind._ (lat. _unum_) Uno || _prov.: Goun{e} skitt{e} fu giust{e}, e murij{e} ’ngrouc{e}; Mort{e}, mort{e}: a goun{e} a goun{e} s{e} li port{e}; La grazzi{e} d{e} Scazzett{e}: n{e} c{e}rchè goun{e} e n’avij{e} sett{e}_."
+  },
+  {
+    "id": "gousce",
+    "lemma": "gousce",
+    "grafia": "gousc{e}",
+    "omografo": null,
+    "categoria": "avv.",
+    "etimologia": {
+      "testo": "lat. _hodie_",
+      "da_voci": []
+    },
+    "significati": [
+      "Oggi"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "espressione",
+        "dialetto": "_La gousc{e}_",
+        "italiano": "al pomeriggio, il pomeriggio, dopo pranzo"
+      },
+      {
+        "tipo": "proverbio",
+        "dialetto": "_Quidd{e} ca put{e} fè gousc{e}, non r{e}mannann{e} a crè_",
+        "italiano": null
+      }
+    ],
+    "rimandi": [],
+    "pagina": 113,
+    "testo_libro": "gousc{e} _avv._ (lat. _hodie_) Oggi || _La gousc{e}:_ al pomeriggio, il pomeriggio, dopo pranzo || _prov.: Quidd{e} ca put{e} fè gousc{e}, non r{e}mannann{e} a crè._"
+  },
+  {
+    "id": "grabbioile",
+    "lemma": "Grabbioile",
+    "grafia": "Grabbioil{e}",
+    "omografo": null,
+    "categoria": "n.pr.",
+    "etimologia": {
+      "testo": "assiro _gabri-El_",
+      "da_voci": []
+    },
+    "significati": [
+      "Gabriele"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 113,
+    "testo_libro": "Grabbioil{e} _n.pr._ (assiro _gabri-El_) Gabriele."
+  },
+  {
+    "id": "gradoine",
+    "lemma": "gradoine",
+    "grafia": "gradoin{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "dim. di _groid{e}_",
+      "da_voci": [
+        "groide"
+      ]
+    },
+    "significati": [
+      "Scalino"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 113,
+    "testo_libro": "gradoin{e} _s.m._ (dim. di _groid{e}_) Scalino."
+  },
+  {
+    "id": "gradoune",
+    "lemma": "gradoune",
+    "grafia": "gradoun{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "accr. di _groid{e}_",
+      "da_voci": [
+        "groide"
+      ]
+    },
+    "significati": [
+      "Gradone"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 113,
+    "testo_libro": "gradoun{e} _s.m._ (accr. di _groid{e}_) Gradone."
+  },
+  {
+    "id": "graite",
+    "lemma": "graite",
+    "grafia": "grait{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "lat. _cretam_",
+      "da_voci": []
+    },
+    "significati": [
+      "Argilla, creta"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 113,
+    "testo_libro": "grait{e} _s.f._ (lat. _cretam_) Argilla, creta."
+  },
+  {
+    "id": "grambescè",
+    "lemma": "grambescè",
+    "grafia": "gramb{e}scè",
+    "omografo": null,
+    "categoria": "v.",
+    "etimologia": {
+      "testo": "lat. _gramineam_+_petere_",
+      "da_voci": []
+    },
+    "significati": [
+      "Andar per campi a racimolare legna, verdura, aglio o cipolle"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 113,
+    "testo_libro": "gramb{e}scè _v._ (lat. _gramineam_+_petere_) Andar per campi a racimolare legna, verdura, aglio o cipolle."
+  },
+  {
+    "id": "gramegne",
+    "lemma": "gramegne",
+    "grafia": "gramegn{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "lat. _gramineam_",
+      "da_voci": []
+    },
+    "significati": [
+      "Gramigna"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 113,
+    "testo_libro": "gramegn{e} _s.f._ (lat. _gramineam_) Gramigna."
+  },
+  {
+    "id": "grammofie",
+    "lemma": "grammofie",
+    "grafia": "grammofi{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "gr. _gramma_+_fonè_",
+      "da_voci": []
+    },
+    "significati": [
+      "Grammofono, fonografo"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 113,
+    "testo_libro": "grammofi{e} _s.f._ (gr. _gramma_+_fonè_) Grammofono, fonografo."
+  },
+  {
+    "id": "granaite",
+    "lemma": "granaite",
+    "grafia": "granait{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": null,
+    "significati": [
+      "Granita al caffè o al limone"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 113,
+    "testo_libro": "granait{e} _s.f._ Granita al caffè o al limone."
+  },
+  {
+    "id": "granarse",
+    "lemma": "granarse",
+    "grafia": "granars{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "letter.: grano arso",
+      "da_voci": []
+    },
+    "significati": [
+      "Spighe di grano rinvenute sui campi dopo la bruciatura delle stoppie"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 113,
+    "testo_libro": "granars{e} _s.m._ (letter.: grano arso) Spighe di grano rinvenute sui campi dopo la bruciatura delle stoppie."
+  },
+  {
+    "id": "gràncede",
+    "lemma": "gràncede",
+    "grafia": "grànc{e}d{e}",
+    "omografo": null,
+    "categoria": "agg.",
+    "etimologia": {
+      "testo": "lat. _rancidum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Rancido"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 113,
+    "testo_libro": "grànc{e}d{e} _agg._ (lat. _rancidum_) Rancido."
+  },
+  {
+    "id": "grandatenute",
+    "lemma": "grandatenute",
+    "grafia": "grandat{e}nut{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": null,
+    "significati": [
+      "Divisa di gala, alta uniforme"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 113,
+    "testo_libro": "grandat{e}nut{e} _s.f._ Divisa di gala, alta uniforme."
+  },
+  {
+    "id": "grànele",
+    "lemma": "grànele",
+    "grafia": "gràn{e}l{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "lat. _grandinem_",
+      "da_voci": []
+    },
+    "significati": [
+      "Grandine"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "espressione",
+        "dialetto": "_I gràn{e}l{e}_",
+        "italiano": "i chicchi di grandine (dim.: _grananidd{e}_)"
+      }
+    ],
+    "rimandi": [],
+    "pagina": 113,
+    "testo_libro": "gràn{e}l{e} _s.f._ (lat. _grandinem_) Grandine || _I gràn{e}l{e}:_ i chicchi di grandine (dim.: _grananidd{e}_)."
+  },
+  {
+    "id": "granenaite",
+    "lemma": "granenaite",
+    "grafia": "gran{e}nait{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "da _gran{e}nè_",
+      "da_voci": [
+        "granenè"
+      ]
+    },
+    "significati": [
+      "Grandinata"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 113,
+    "testo_libro": "gran{e}nait{e} _s.f._ (da _gran{e}nè_) Grandinata."
+  },
+  {
+    "id": "granenè",
+    "lemma": "granenè",
+    "grafia": "gran{e}nè",
+    "omografo": null,
+    "categoria": "v.",
+    "etimologia": {
+      "testo": "da _gràn{e}l{e}_",
+      "da_voci": [
+        "grànele"
+      ]
+    },
+    "significati": [
+      "Grandinare"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 113,
+    "testo_libro": "gran{e}nè _v._ (da _gràn{e}l{e}_) Grandinare."
+  },
+  {
+    "id": "granescè",
+    "lemma": "granescè",
+    "grafia": "gran{e}scè",
+    "omografo": null,
+    "categoria": "v.",
+    "etimologia": {
+      "testo": "lat. _granum_+_manum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Raccogliere frammenti di spighe dove erano stati ammassati i covoni"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 113,
+    "testo_libro": "gran{e}scè _v._ (lat. _granum_+_manum_) Raccogliere frammenti di spighe dove erano stati ammassati i covoni."
+  },
+  {
+    "id": "granezzose",
+    "lemma": "granezzose",
+    "grafia": "gran{e}zzos{e}",
+    "omografo": null,
+    "categoria": "f.",
+    "etimologia": null,
+    "significati": [],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "femminile",
+        "voce": "granezzouse",
+        "grafia": "gran{e}zzous{e}"
+      }
+    ],
+    "pagina": 113,
+    "testo_libro": "gran{e}zzos{e} _f._ di _gran{e}zzous{e}._"
+  },
+  {
+    "id": "granezzouse",
+    "lemma": "granezzouse",
+    "grafia": "gran{e}zzous{e}",
+    "omografo": null,
+    "categoria": "agg.",
+    "etimologia": {
+      "testo": "da _grannezz{e}_",
+      "da_voci": [
+        "grannezze"
+      ]
+    },
+    "significati": [
+      "Altero, con mania di grandezza"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "espressione",
+        "dialetto": "_P{e}zzend{e} e gran{e}zzous{e}_",
+        "italiano": "povero e superbo"
+      }
+    ],
+    "rimandi": [],
+    "pagina": 113,
+    "testo_libro": "gran{e}zzous{e} _agg._ (da _grannezz{e}_) Altero, con mania di grandezza || _P{e}zzend{e} e gran{e}zzous{e}:_ povero e superbo."
+  },
+  {
+    "id": "granfe",
+    "lemma": "granfe",
+    "grafia": "granf{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "long. _krampf_",
+      "da_voci": []
+    },
+    "significati": [
+      "Zampa, artiglio"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 113,
+    "testo_libro": "granf{e} _s.f._ (long. _krampf_) Zampa, artiglio."
+  },
+  {
+    "id": "grange",
+    "lemma": "grange",
+    "grafia": "grang{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _cancrum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Granchio"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 113,
+    "testo_libro": "grang{e} _s.m._ (lat. _cancrum_) Granchio."
+  },
+  {
+    "id": "grànghele",
+    "lemma": "grànghele",
+    "grafia": "gràngh{e}l{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _cranculum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Crampo, contrazione muscolare di braccio o gamba"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 113,
+    "testo_libro": "gràngh{e}l{e} _s.m._ (lat. _cranculum_) Crampo, contrazione muscolare di braccio o gamba."
+  },
+  {
+    "id": "granne",
+    "lemma": "granne",
+    "grafia": "grann{e}",
+    "omografo": null,
+    "categoria": "agg.",
+    "etimologia": {
+      "testo": "lat. _grandem_",
+      "da_voci": []
+    },
+    "significati": [
+      "Grande"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 113,
+    "testo_libro": "grann{e} _agg._ (lat. _grandem_) Grande."
+  },
+  {
+    "id": "granogne",
+    "lemma": "granogne",
+    "grafia": "granogn{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "lat. _ranunculum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Ranocchio, rana (anche: _rusp{e}_)"
+    ],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "variante",
+        "voce": "ruspe",
+        "grafia": "rusp{e}"
+      }
+    ],
+    "pagina": 113,
+    "testo_libro": "granogn{e} _s.f._ (lat. _ranunculum_) Ranocchio, rana (anche: _rusp{e}_)."
+  },
+  {
+    "id": "granoire",
+    "lemma": "granoire",
+    "grafia": "granoir{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _groin{e}_",
+      "da_voci": [
+        "groine"
+      ]
+    },
+    "significati": [
+      "Granaio, silos"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 113,
+    "testo_libro": "granoir{e} _s.m._ (da _groin{e}_) Granaio, silos."
+  },
+  {
+    "id": "granoite",
+    "lemma": "granoite",
+    "grafia": "granoit{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _granatum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Melograno, melagrana",
+      "Colore rosso cupo"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 113,
+    "testo_libro": "granoit{e} _s.m._ (lat. _granatum_) Melograno, melagrana; Colore rosso cupo."
+  },
+  {
+    "id": "granoune",
+    "lemma": "granoune",
+    "grafia": "granoun{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _groin{e}_",
+      "da_voci": [
+        "groine"
+      ]
+    },
+    "significati": [
+      "Granturco"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "proverbio",
+        "dialetto": "_Cant{e}, gall{e} mij{e}, finghè tin{e} ’u granoun{e}_",
+        "italiano": null
+      }
+    ],
+    "rimandi": [],
+    "pagina": 113,
+    "testo_libro": "granoun{e} _s.m._ (da _groin{e}_) Granturco || _prov.: Cant{e}, gall{e} mij{e}, finghè tin{e} ’u granoun{e}_."
+  },
+  {
+    "id": "grasce",
+    "lemma": "grasce",
+    "grafia": "grasc{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "lat. _crassiam_",
+      "da_voci": []
+    },
+    "significati": [
+      "Abbondanza, eccessivo benessere"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "proverbio",
+        "dialetto": "_Mitt{e} la chiaiv{e} a la casc{e} quann{e} stè la grasc{e}_",
+        "italiano": null
+      }
+    ],
+    "rimandi": [],
+    "pagina": 113,
+    "testo_libro": "grasc{e} _s.f._ (lat. _crassiam_) Abbondanza, eccessivo benessere || _prov.: Mitt{e} la chiaiv{e} a la casc{e} quann{e} stè la grasc{e}_."
+  },
+  {
+    "id": "grascelè",
+    "lemma": "grascelè",
+    "grafia": "grasc{e}lè",
+    "omografo": null,
+    "categoria": "v.",
+    "etimologia": {
+      "testo": "lat. _gracitare_",
+      "da_voci": []
+    },
+    "significati": [
+      "Gracidare"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 113,
+    "testo_libro": "grasc{e}lè _v._ (lat. _gracitare_) Gracidare."
+  },
+  {
+    "id": "grassatoure",
+    "lemma": "grassatoure",
+    "grafia": "grassatour{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _grassatorem_",
+      "da_voci": []
+    },
+    "significati": [
+      "Brigante, ladro da strada, malandrino"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 113,
+    "testo_libro": "grassatour{e} _s.m._ (lat. _grassatorem_) Brigante, ladro da strada, malandrino."
+  },
+  {
+    "id": "graste",
+    "lemma": "graste",
+    "grafia": "grast{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "gr. _gastra_",
+      "da_voci": []
+    },
+    "significati": [
+      "Vaso da fiori"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 113,
+    "testo_libro": "grast{e} _s.f._ (gr. _gastra_) Vaso da fiori."
+  },
+  {
+    "id": "gratìcule",
+    "lemma": "gratìcule",
+    "grafia": "gratìcul{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "lat. _graticulam_",
+      "da_voci": []
+    },
+    "significati": [
+      "Graticola, arnese in ferro per arrosto"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 113,
+    "testo_libro": "gratìcul{e} _s.f._ (lat. _graticulam_) Graticola, arnese in ferro per arrosto."
+  },
+  {
+    "id": "grattacoise",
+    "lemma": "grattacoise",
+    "grafia": "grattacois{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "da _grattè_+_cois{e}_",
+      "da_voci": [
+        "grattè",
+        "coise"
+      ]
+    },
+    "significati": [
+      "Grattugia"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 113,
+    "testo_libro": "grattacois{e} _s.f._ (da _grattè_+_cois{e}_) Grattugia."
+  },
+  {
+    "id": "grattaite",
+    "lemma": "grattaite",
+    "grafia": "grattait{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "da _grattè_",
+      "da_voci": [
+        "grattè"
+      ]
+    },
+    "significati": [
+      "Grattata (gesto volgare di scongiuro)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 113,
+    "testo_libro": "grattait{e} _s.f._ (da _grattè_) Grattata (gesto volgare di scongiuro)."
+  },
+  {
+    "id": "grattamarianne",
+    "lemma": "grattamarianne",
+    "grafia": "grattamariann{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "letter.: gratta, Marianna",
+      "da_voci": []
+    },
+    "significati": [
+      "Ghiaccio grattugiato venduto in bicchieri e condito con essenze colorate"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "espressione",
+        "dialetto": "_Gratt{e}, Mariann{e}, ca quand{e} chiù gratt{e} chiù guadagn{e}_",
+        "italiano": "grido del venditore"
+      }
+    ],
+    "rimandi": [],
+    "pagina": 113,
+    "testo_libro": "grattamariann{e} _s.m._ (letter.: gratta, Marianna) Ghiaccio grattugiato venduto in bicchieri e condito con essenze colorate || _Gratt{e}, Mariann{e}, ca quand{e} chiù gratt{e} chiù guadagn{e}:_ grido del venditore."
+  },
+  {
+    "id": "grattapoune",
+    "lemma": "grattapoune",
+    "grafia": "grattapoun{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": null,
+    "significati": [
+      "Luogo scosceso, ripido e franoso, tipico della riva sinistra dell’Ofanto"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 113,
+    "testo_libro": "grattapoun{e} _s.m._ Luogo scosceso, ripido e franoso, tipico della riva sinistra dell’Ofanto."
+  },
+  {
+    "id": "grattatoure",
+    "lemma": "grattatoure",
+    "grafia": "grattatour{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _grattè_",
+      "da_voci": [
+        "grattè"
+      ]
+    },
+    "significati": [
+      "Raschiatoio"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 113,
+    "testo_libro": "grattatour{e} _s.m._ (da _grattè_) Raschiatoio."
+  },
+  {
+    "id": "grattè-arse",
+    "lemma": "grattè/-arse",
+    "grafia": "grattè/-ars{e}",
+    "omografo": null,
+    "categoria": "v.",
+    "etimologia": {
+      "testo": "fr. _gratter_",
+      "da_voci": []
+    },
+    "significati": [
+      "Grattare, raschiare",
+      "Rubare",
+      "Grattugiare"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 113,
+    "testo_libro": "grattè/-ars{e} _v._ (fr. _gratter_) Grattare, raschiare; Rubare; Grattugiare."
+  },
+  {
+    "id": "grattè",
+    "lemma": "grattè",
+    "grafia": "grattè",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "fr. _gratin_",
+      "da_voci": []
+    },
+    "significati": [
+      "Crostata di pasta, pesce, carne o verdure"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 113,
+    "testo_libro": "grattè _s.m._ (fr. _gratin_) Crostata di pasta, pesce, carne o verdure."
+  },
+  {
+    "id": "grattoite",
+    "lemma": "grattoite",
+    "grafia": "grattoit{e}",
+    "omografo": null,
+    "categoria": "agg.",
+    "etimologia": {
+      "testo": "da _grattè_",
+      "da_voci": [
+        "grattè"
+      ]
+    },
+    "significati": [
+      "Grattato"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 113,
+    "testo_libro": "grattoit{e} _agg._ (da _grattè_) Grattato."
+  },
+  {
+    "id": "grattouse",
+    "lemma": "grattouse",
+    "grafia": "grattous{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _grattè_",
+      "da_voci": [
+        "grattè"
+      ]
+    },
+    "significati": [
+      "Formaggio"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 113,
+    "testo_libro": "grattous{e} _s.m._ (da _grattè_) Formaggio."
+  },
+  {
+    "id": "gratusse",
+    "lemma": "gratusse",
+    "grafia": "gratuss{e}",
+    "omografo": null,
+    "categoria": "avv.",
+    "etimologia": {
+      "testo": "lat. _gratis_",
+      "da_voci": []
+    },
+    "significati": [
+      "Gratuitamente, senza pagare (anche: _francous{e}_)"
+    ],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "variante",
+        "voce": "francouse",
+        "grafia": "francous{e}"
+      }
+    ],
+    "pagina": 113,
+    "testo_libro": "gratuss{e} _avv._ (lat. _gratis_) Gratuitamente, senza pagare (anche: _francous{e}_)."
+  },
+  {
+    "id": "gravande",
+    "lemma": "gravande",
+    "grafia": "gravand{e}",
+    "omografo": null,
+    "categoria": "agg.",
+    "etimologia": {
+      "testo": "lat. _gravem_",
+      "da_voci": []
+    },
+    "significati": [
+      "Pesante di corporatura, greve"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 113,
+    "testo_libro": "gravand{e} _agg._ (lat. _gravem_) Pesante di corporatura, greve."
+  },
+  {
+    "id": "gravatte",
+    "lemma": "gravatte",
+    "grafia": "gravatt{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "fr. _cravate_",
+      "da_voci": []
+    },
+    "significati": [
+      "Grosso recipiente di terracotta per il cibo dei cani"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 113,
+    "testo_libro": "gravatt{e} _s.m._ (fr. _cravate_) Grosso recipiente di terracotta per il cibo dei cani."
+  },
+  {
+    "id": "gravedanze",
+    "lemma": "gravedanze",
+    "grafia": "grav{e}danz{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "da _gràv{e}d{e}_",
+      "da_voci": [
+        "gràvede"
+      ]
+    },
+    "significati": [
+      "Gravidanza"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 113,
+    "testo_libro": "grav{e}danz{e} _s.f._ (da _gràv{e}d{e}_) Gravidanza."
+  },
+  {
+    "id": "gràvede",
+    "lemma": "gràvede",
+    "grafia": "gràv{e}d{e}",
+    "omografo": null,
+    "categoria": "agg.",
+    "etimologia": {
+      "testo": "lat. _gravidam_",
+      "da_voci": []
+    },
+    "significati": [
+      "Gravida, incinta"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 113,
+    "testo_libro": "gràv{e}d{e} _agg._ (lat. _gravidam_) Gravida, incinta."
+  },
+  {
+    "id": "grazziaddije",
+    "lemma": "grazziaddije",
+    "grafia": "grazziaddij{e}",
+    "omografo": null,
+    "categoria": "loc.",
+    "etimologia": null,
+    "significati": [
+      "Ringraziando Dio"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 113,
+    "testo_libro": "grazziaddij{e} _loc._ Ringraziando Dio."
+  },
+  {
+    "id": "grazzie",
+    "lemma": "Grazzie",
+    "grafia": "Grazzi{e}",
+    "omografo": null,
+    "categoria": "n.pr.",
+    "etimologia": {
+      "testo": "lat. _gratiam_",
+      "da_voci": []
+    },
+    "significati": [
+      "Grazia (dim.: _Graziell{e}, Jalell{e}, Jalodd{e}, Ziell{e}_)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 113,
+    "testo_libro": "Grazzi{e} _n.pr._ (lat. _gratiam_) Grazia (dim.: _Graziell{e}, Jalell{e}, Jalodd{e}, Ziell{e}_)."
+  },
+  {
+    "id": "grazzie-sf",
+    "lemma": "grazzie",
+    "grafia": "grazzi{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "lat. _gratiam_",
+      "da_voci": []
+    },
+    "significati": [
+      "Grazia, miracolo"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "espressione",
+        "dialetto": "_Non luann{e} la grazzi{e}_",
+        "italiano": "non escludendo la grazia vostra"
+      }
+    ],
+    "rimandi": [],
+    "pagina": 113,
+    "testo_libro": "grazzi{e} _s.f._ (lat. _gratiam_) Grazia, miracolo || _Non luann{e} la grazzi{e}:_ non escludendo la grazia vostra."
+  },
+  {
+    "id": "grazzie-escl",
+    "lemma": "grazzie!",
+    "grafia": "grazzi{e}!",
+    "omografo": null,
+    "categoria": "escl.",
+    "etimologia": null,
+    "significati": [
+      "Grazie!, non è una novità!"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 114,
+    "testo_libro": "grazzi{e}! _escl._ Grazie!, non è una novità!"
+  },
+  {
+    "id": "grazziobbeine",
+    "lemma": "grazziobbeine!",
+    "grafia": "grazziobb{e}in{e}!",
+    "omografo": null,
+    "categoria": "escl.",
+    "etimologia": {
+      "testo": "letter.: grazie e bene",
+      "da_voci": []
+    },
+    "significati": [
+      "Risposta al “salute” dopo uno starnuto"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 114,
+    "testo_libro": "grazziobb{e}in{e}! _escl._ (letter.: grazie e bene) Risposta al “salute” dopo uno starnuto."
+  },
+  {
+    "id": "gredazzaire",
+    "lemma": "gredazzaire",
+    "grafia": "gr{e}dazzair{e}",
+    "omografo": null,
+    "categoria": "f.",
+    "etimologia": null,
+    "significati": [],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "femminile",
+        "voce": "gredazzoire",
+        "grafia": "gr{e}dazzoir{e}"
+      }
+    ],
+    "pagina": 114,
+    "testo_libro": "gr{e}dazzair{e} _f._ di _gr{e}dazzoir{e}._"
+  },
+  {
+    "id": "gredazzoire",
+    "lemma": "gredazzoire",
+    "grafia": "gr{e}dazzoir{e}",
+    "omografo": null,
+    "categoria": "agg.",
+    "etimologia": {
+      "testo": "da _gr{e}dè_",
+      "da_voci": [
+        "gredè"
+      ]
+    },
+    "significati": [
+      "Chiassoso"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 114,
+    "testo_libro": "gr{e}dazzoir{e} _agg._ (da _gr{e}dè_) Chiassoso."
+  },
+  {
+    "id": "gredè",
+    "lemma": "gredè",
+    "grafia": "gr{e}dè",
+    "omografo": null,
+    "categoria": "v.",
+    "etimologia": {
+      "testo": "lat. _quiritare_",
+      "da_voci": []
+    },
+    "significati": [
+      "Gridare (anche: _allucchè, alluzzè_ e _lucch{e}lè_)"
+    ],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "variante",
+        "voce": "allucchè, alluzzè",
+        "grafia": "allucchè, alluzzè"
+      },
+      {
+        "tipo": "variante",
+        "voce": "lucchelè",
+        "grafia": "lucch{e}lè"
+      }
+    ],
+    "pagina": 114,
+    "testo_libro": "gr{e}dè _v._ (lat. _quiritare_) Gridare (anche: _allucchè, alluzzè_ e _lucch{e}lè_)."
+  },
+  {
+    "id": "gregne",
+    "lemma": "gregne",
+    "grafia": "gregn{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "lat. _gremium_",
+      "da_voci": []
+    },
+    "significati": [
+      "Mannello, fascio di spighe mietute"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "proverbio",
+        "dialetto": "_Palma ’mboss{e}, gregna gross{e}_",
+        "italiano": null
+      }
+    ],
+    "rimandi": [],
+    "pagina": 114,
+    "testo_libro": "gregn{e} _s.f._ (lat. _gremium_) Mannello, fascio di spighe mietute || _prov.: Palma ’mboss{e}, gregna gross{e}_."
+  },
+  {
+    "id": "greide",
+    "lemma": "greide",
+    "grafia": "gr{e}id{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _gr{e}dè_",
+      "da_voci": [
+        "gredè"
+      ]
+    },
+    "significati": [
+      "Grido, urlo"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 114,
+    "testo_libro": "gr{e}id{e} _s.m._ (da _gr{e}dè_) Grido, urlo."
+  },
+  {
+    "id": "greise",
+    "lemma": "greise",
+    "grafia": "gr{e}is{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "fr. _gris_",
+      "da_voci": []
+    },
+    "significati": [
+      "Manto del coniglio"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 114,
+    "testo_libro": "gr{e}is{e} _s.m._ (fr. _gris_) Manto del coniglio."
+  },
+  {
+    "id": "grellande",
+    "lemma": "grellande",
+    "grafia": "gr{e}lland{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "prov. _giarlanda_",
+      "da_voci": []
+    },
+    "significati": [
+      "Ghirlanda, serto floreale"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 114,
+    "testo_libro": "gr{e}lland{e} _s.f._ (prov. _giarlanda_) Ghirlanda, serto floreale."
+  },
+  {
+    "id": "grellette",
+    "lemma": "grellette",
+    "grafia": "gr{e}llett{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "dim. di _grill{e}_",
+      "da_voci": [
+        "grille"
+      ]
+    },
+    "significati": [
+      "Grilletto di pistola, fucile, ecc",
+      "Clitoride"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 114,
+    "testo_libro": "gr{e}llett{e} _s.m._ (dim. di _grill{e}_) Grilletto di pistola, fucile, ecc.; Clitoride."
+  },
+  {
+    "id": "grice",
+    "lemma": "grice",
+    "grafia": "gric{e}",
+    "omografo": null,
+    "categoria": "s.m. pl.",
+    "etimologia": {
+      "testo": "letter.: Greci",
+      "da_voci": []
+    },
+    "significati": [
+      "Figliolanza numerosa"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 114,
+    "testo_libro": "gric{e} _s.m. pl._ (letter.: Greci) Figliolanza numerosa."
+  },
+  {
+    "id": "gridde-1",
+    "lemma": "gridde",
+    "grafia": "gridd{e}",
+    "omografo": 1,
+    "categoria": "agg.",
+    "etimologia": {
+      "testo": "fr. _griller_",
+      "da_voci": []
+    },
+    "significati": [
+      "Maturo ma sodo (particolarmente di pomodoro per salsa, o di frutto)"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "espressione",
+        "dialetto": "_Sap{e}j{e} ’mmocch{e} gridd{e}-gridd{e}_",
+        "italiano": "sapore di legumi crudetti"
+      }
+    ],
+    "rimandi": [],
+    "pagina": 114,
+    "testo_libro": "gridd{e}^1 _agg._ (fr. _griller_) Maturo ma sodo (particolarmente di pomodoro per salsa, o di frutto) || _Sap{e}j{e} ’mmocch{e} gridd{e}-gridd{e}:_ sapore di legumi crudetti."
+  },
+  {
+    "id": "gridde-2",
+    "lemma": "gridde",
+    "grafia": "gridd{e}",
+    "omografo": 2,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "arc. di _grill{e}_ dal lat. _grillum_",
+      "da_voci": [
+        "grille",
+        "grillum"
+      ]
+    },
+    "significati": [
+      "Grillo, capriccio"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "proverbio",
+        "dialetto": "_Gridd{e} gridd{e}, ognegoun{e} penz{e} p{e} ghidd{e}_",
+        "italiano": null
+      }
+    ],
+    "rimandi": [],
+    "pagina": 114,
+    "testo_libro": "gridd{e}^2 _s.m._ (arc. di _grill{e}_ dal lat. _grillum_) Grillo, capriccio || _prov.: Gridd{e} gridd{e}, ognegoun{e} penz{e} p{e} ghidd{e}_."
+  },
+  {
+    "id": "grimbie",
+    "lemma": "grimbie",
+    "grafia": "grimbi{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "ted. ant. _grifan_",
+      "da_voci": []
+    },
+    "significati": [
+      "Grinfia"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 114,
+    "testo_libro": "grimbi{e} _s.f._ (ted. ant. _grifan_) Grinfia."
+  },
+  {
+    "id": "groide",
+    "lemma": "groide",
+    "grafia": "groid{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _gradum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Grado",
+      "Scalinata (anche: _fr{e}is{e}_)"
+    ],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "variante",
+        "voce": "freise",
+        "grafia": "fr{e}is{e}"
+      }
+    ],
+    "pagina": 114,
+    "testo_libro": "groid{e} _s.m._ (lat. _gradum_) Grado; Scalinata (anche: _fr{e}is{e}_)."
+  },
+  {
+    "id": "grogrè",
+    "lemma": "grogrè",
+    "grafia": "grogrè",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "fr._gros-grain_",
+      "da_voci": []
+    },
+    "significati": [
+      "Fettuccia rigata"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 114,
+    "testo_libro": "grogrè _s.m._ (fr._gros-grain_) Fettuccia rigata."
+  },
+  {
+    "id": "groine",
+    "lemma": "groine",
+    "grafia": "groin{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _granum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Grano, cereale",
+      "Grano (moneta del Regno delle Due Sicilie pari a 0,0425 lire: 1/10 di carlino, 1/100 di ducato e 1/120 di piastra)",
+      "Grano (peso pari a 1/576 di oncia)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 114,
+    "testo_libro": "groin{e} _s.m._ (lat. _granum_) Grano, cereale; Grano (moneta del Regno delle Due Sicilie pari a 0,0425 lire: 1/10 di carlino, 1/100 di ducato e 1/120 di piastra); Grano (peso pari a 1/576 di oncia)."
+  },
+  {
+    "id": "groinedinje",
+    "lemma": "groinedinje",
+    "grafia": "groin{e}dinj{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _groin{e}_+_d{e}_+_Jnie_",
+      "da_voci": [
+        "groine",
+        "de",
+        "Jnie"
+      ]
+    },
+    "significati": [
+      "Mais"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 114,
+    "testo_libro": "groin{e}dinj{e} _s.m._ (da _groin{e}_+_d{e}_+_Jnie_) Mais."
+  },
+  {
+    "id": "groineroise",
+    "lemma": "groineroise",
+    "grafia": "groin{e}rois{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _groin{e}_+_rois{e}_",
+      "da_voci": [
+        "groine",
+        "roise"
+      ]
+    },
+    "significati": [
+      "Riso commestibile (anche: _rois{e}_)"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "proverbio",
+        "dialetto": "_’U groin{e}rois{e} ch{e} ’n’our{e} t{e} toin{e} tis{e}_",
+        "italiano": null
+      }
+    ],
+    "rimandi": [
+      {
+        "tipo": "variante",
+        "voce": "roise",
+        "grafia": "rois{e}"
+      }
+    ],
+    "pagina": 114,
+    "testo_libro": "groin{e}rois{e} _s.m._ (da _groin{e}_+_rois{e}_) Riso commestibile (anche: _rois{e}_) || _prov.: ’U groin{e}rois{e} ch{e} ’n’our{e} t{e} toin{e} tis{e}_."
+  },
+  {
+    "id": "groive",
+    "lemma": "groive",
+    "grafia": "groiv{e}",
+    "omografo": null,
+    "categoria": "agg.",
+    "etimologia": {
+      "testo": "lat. _gravem_",
+      "da_voci": []
+    },
+    "significati": [
+      "Grave, greve"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 114,
+    "testo_libro": "groiv{e} _agg._ (lat. _gravem_) Grave, greve."
+  },
+  {
+    "id": "groppe",
+    "lemma": "groppe",
+    "grafia": "gropp{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "germ. _kruppa_",
+      "da_voci": []
+    },
+    "significati": [
+      "Dorso di quadrupede"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 114,
+    "testo_libro": "gropp{e} _s.f._ (germ. _kruppa_) Dorso di quadrupede."
+  },
+  {
+    "id": "grosse",
+    "lemma": "grosse",
+    "grafia": "gross{e}",
+    "omografo": null,
+    "categoria": "f.",
+    "etimologia": null,
+    "significati": [],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "femminile",
+        "voce": "grusse",
+        "grafia": "gruss{e}"
+      }
+    ],
+    "pagina": 114,
+    "testo_libro": "gross{e} _f._ di _gruss{e}_."
+  },
+  {
+    "id": "grotte",
+    "lemma": "grotte",
+    "grafia": "grott{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "fr. _grott{e}_",
+      "da_voci": []
+    },
+    "significati": [
+      "Grotta, spelonca (particolarmente la grotta del presepe)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 114,
+    "testo_libro": "grott{e} _s.f._ (fr. _grott{e}_) Grotta, spelonca (particolarmente la grotta del presepe)."
+  },
+  {
+    "id": "grùffele",
+    "lemma": "grùffele",
+    "grafia": "grùff{e}l{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _gryphsum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Grugnito del maiale"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 114,
+    "testo_libro": "grùff{e}l{e} _s.m._ (lat. _gryphsum_) Grugnito del maiale."
+  },
+  {
+    "id": "gruffelè",
+    "lemma": "gruffelè",
+    "grafia": "gruff{e}lè",
+    "omografo": null,
+    "categoria": "v.",
+    "etimologia": {
+      "testo": "da _gruff{e}l{e}_",
+      "da_voci": [
+        "gruffele"
+      ]
+    },
+    "significati": [
+      "Grugnire",
+      "Russare"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 114,
+    "testo_libro": "gruff{e}lè _v._ (da _gruff{e}l{e}_) Grugnire; Russare."
+  },
+  {
+    "id": "grùgnele",
+    "lemma": "grùgnele",
+    "grafia": "grùgn{e}l{e}",
+    "omografo": null,
+    "categoria": "agg.",
+    "etimologia": {
+      "testo": "prob. lat. _congruum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Succubo, che subisce"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 114,
+    "testo_libro": "grùgn{e}l{e} _agg._ (prob. lat. _congruum_) Succubo, che subisce."
+  },
+  {
+    "id": "gruppaire",
+    "lemma": "gruppaire",
+    "grafia": "gruppair{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "germ. _kruppe_",
+      "da_voci": []
+    },
+    "significati": [
+      "Cinghia di cuoio che ferma il basto sul dorso dei muli"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 114,
+    "testo_libro": "gruppair{e} _s.f._ (germ. _kruppe_) Cinghia di cuoio che ferma il basto sul dorso dei muli."
+  },
+  {
+    "id": "gruppe",
+    "lemma": "gruppe",
+    "grafia": "grupp{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "germ. _kruppa_",
+      "da_voci": []
+    },
+    "significati": [
+      "Malattia della gola"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "espressione",
+        "dialetto": "_Grupp{e} ’ngann{e}_",
+        "italiano": "difterite; Groppo di pianto alla gola"
+      }
+    ],
+    "rimandi": [],
+    "pagina": 114,
+    "testo_libro": "grupp{e} _s.m._ (germ. _kruppa_) Malattia della gola || _Grupp{e} ’ngann{e}:_ difterite; Groppo di pianto alla gola."
+  },
+  {
+    "id": "grusse",
+    "lemma": "grusse",
+    "grafia": "gruss{e}",
+    "omografo": null,
+    "categoria": "agg.",
+    "etimologia": {
+      "testo": "lat. tardo _grossum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Grande, grosso, robusto, adulto"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "espressione",
+        "dialetto": "_’U chiù gruss{e}_",
+        "italiano": "il maggiore"
+      },
+      {
+        "tipo": "espressione",
+        "dialetto": "_Gruss{e} assè_",
+        "italiano": "enorme"
+      },
+      {
+        "tipo": "proverbio",
+        "dialetto": "_’U pesc{e} gruss{e} non pot{e} scij{e} ’mmocch{e} au p{e}cc{e}nunn{e}_",
+        "italiano": null
+      }
+    ],
+    "rimandi": [],
+    "pagina": 114,
+    "testo_libro": "gruss{e} _agg._ (lat. tardo _grossum_) Grande, grosso, robusto, adulto || _’U chiù gruss{e}:_ il maggiore; _Gruss{e} assè:_ enorme || _prov.: ’U pesc{e} gruss{e} non pot{e} scij{e} ’mmocch{e} au p{e}cc{e}nunn{e}_."
+  },
+  {
+    "id": "grussetedde",
+    "lemma": "grussetedde",
+    "grafia": "gruss{e}tedd{e}",
+    "omografo": null,
+    "categoria": "f.",
+    "etimologia": null,
+    "significati": [],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "femminile",
+        "voce": "grussetidde",
+        "grafia": "gruss{e}tidd{e}"
+      }
+    ],
+    "pagina": 114,
+    "testo_libro": "gruss{e}tedd{e} _f._ di _gruss{e}tidd{e}._"
+  },
+  {
+    "id": "grussetidde-1",
+    "lemma": "grussetidde",
+    "grafia": "gruss{e}tidd{e}",
+    "omografo": 1,
+    "categoria": "agg.",
+    "etimologia": {
+      "testo": "dim. di _gruss{e}_",
+      "da_voci": [
+        "grusse"
+      ]
+    },
+    "significati": [
+      "Grandicello"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 114,
+    "testo_libro": "gruss{e}tidd{e}^1 _agg._ (dim. di _gruss{e}_) Grandicello."
+  },
+  {
+    "id": "grussetidde-2",
+    "lemma": "grussetidde",
+    "grafia": "gruss{e}tidd{e}",
+    "omografo": 2,
+    "categoria": "s.m.",
+    "etimologia": null,
+    "significati": [
+      "Crusca fine"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 114,
+    "testo_libro": "gruss{e}tidd{e}^2 _s.m._ Crusca fine."
+  },
+  {
+    "id": "guadambie",
+    "lemma": "guadambie",
+    "grafia": "guadambi{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _guadambiè_",
+      "da_voci": [
+        "guadambiè"
+      ]
+    },
+    "significati": [
+      "Guadagno"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 114,
+    "testo_libro": "guadambi{e} _s.m._ (da _guadambiè_) Guadagno."
+  },
+  {
+    "id": "guadambiè",
+    "lemma": "guadambiè",
+    "grafia": "guadambiè",
+    "omografo": null,
+    "categoria": "v.",
+    "etimologia": {
+      "testo": "germ. _waidanian_",
+      "da_voci": []
+    },
+    "significati": [
+      "Guadagnare"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 114,
+    "testo_libro": "guadambiè _v._ (germ. _waidanian_) Guadagnare."
+  },
+  {
+    "id": "guagghiardije",
+    "lemma": "guagghiardije",
+    "grafia": "guagghiardij{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "prov. _galhart_",
+      "da_voci": []
+    },
+    "significati": [
+      "Gagliardia, arrogante supremazia"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 114,
+    "testo_libro": "guagghiardij{e} _s.f._ (prov. _galhart_) Gagliardia, arrogante supremazia."
+  },
+  {
+    "id": "guagghioime",
+    "lemma": "guagghioime",
+    "grafia": "guagghioim{e}",
+    "omografo": null,
+    "categoria": "s.f. arc.",
+    "etimologia": null,
+    "significati": [
+      "Associazione di guardie campestri"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 114,
+    "testo_libro": "guagghioim{e} _s.f. arc._ Associazione di guardie campestri."
+  },
+  {
+    "id": "guagliarde",
+    "lemma": "guagliarde",
+    "grafia": "guagliard{e}",
+    "omografo": null,
+    "categoria": "agg.",
+    "etimologia": {
+      "testo": "letter.: gagliardo",
+      "da_voci": []
+    },
+    "significati": [
+      "Detto di pianta che fruttifica in maniera rigogliosa"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 114,
+    "testo_libro": "guagliard{e} _agg._ (letter.: gagliardo) Detto di pianta che fruttifica in maniera rigogliosa."
+  },
+  {
+    "id": "guagnaridde",
+    "lemma": "guagnaridde",
+    "grafia": "guagnaridd{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "dim. di _guagnoun{e}_",
+      "da_voci": [
+        "guagnoune"
+      ]
+    },
+    "significati": [
+      "Ragazzino"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 114,
+    "testo_libro": "guagnaridd{e} _s.m._ (dim. di _guagnoun{e}_) Ragazzino."
+  },
+  {
+    "id": "guagnoune",
+    "lemma": "guagnoune",
+    "grafia": "guagnoun{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": null,
+    "significati": [
+      "Ragazzo"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 114,
+    "testo_libro": "guagnoun{e} _s.m._ Ragazzo."
+  },
+  {
+    "id": "guagnunaime",
+    "lemma": "guagnunaime",
+    "grafia": "guagnunaim{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "da _guagnoun{e}_",
+      "da_voci": [
+        "guagnoune"
+      ]
+    },
+    "significati": [
+      "Ragazzaglia"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 114,
+    "testo_libro": "guagnunaim{e} _s.f._ (da _guagnoun{e}_) Ragazzaglia."
+  },
+  {
+    "id": "guagnunaite",
+    "lemma": "guagnunaite",
+    "grafia": "guagnunait{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "da _guagnoun{e}_",
+      "da_voci": [
+        "guagnoune"
+      ]
+    },
+    "significati": [
+      "Ragazzata"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 114,
+    "testo_libro": "guagnunait{e} _s.f._ (da _guagnoun{e}_) Ragazzata."
+  },
+  {
+    "id": "guagnunastre",
+    "lemma": "guagnunastre",
+    "grafia": "guagnunastr{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "dispr. di _guagnoun{e}_",
+      "da_voci": [
+        "guagnoune"
+      ]
+    },
+    "significati": [
+      "Giovinastro"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 114,
+    "testo_libro": "guagnunastr{e} _s.m._ (dispr. di _guagnoun{e}_) Giovinastro."
+  },
+  {
+    "id": "guagnungidde",
+    "lemma": "guagnungidde",
+    "grafia": "guagnungidd{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "dim. di _guagnoun{e}_",
+      "da_voci": [
+        "guagnoune"
+      ]
+    },
+    "significati": [
+      "Ragazzino"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 114,
+    "testo_libro": "guagnungidd{e} _s.m._ (dim. di _guagnoun{e}_) Ragazzino."
+  },
+  {
+    "id": "guaguoine",
+    "lemma": "guaguoine",
+    "grafia": "guaguoin{e}",
+    "omografo": null,
+    "categoria": "s.m. onom.",
+    "etimologia": null,
+    "significati": [
+      "Persona di infima condizione sociale e litigiosa",
+      "Famiglia di basso ceto numerosa e chiassosa"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 114,
+    "testo_libro": "guaguoin{e} _s.m. onom._ Persona di infima condizione sociale e litigiosa; Famiglia di basso ceto numerosa e chiassosa."
+  },
+  {
+    "id": "guaje",
+    "lemma": "guaje",
+    "grafia": "guaj{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": null,
+    "significati": [
+      "Guaio, malanno (arc.: _guè_)"
+    ],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "forma_arcaica",
+        "voce": "guè",
+        "grafia": "guè"
+      }
+    ],
+    "pagina": 114,
+    "testo_libro": "guaj{e} _s.m._ Guaio, malanno (arc.: _guè_)."
+  },
+  {
+    "id": "gualanidde",
+    "lemma": "gualanidde",
+    "grafia": "gualanidd{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "dim. di _gualoin{e}_",
+      "da_voci": [
+        "gualoine"
+      ]
+    },
+    "significati": [
+      "Pastorello, piccolo mandriano"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 114,
+    "testo_libro": "gualanidd{e} _s.m._ (dim. di _gualoin{e}_) Pastorello, piccolo mandriano."
+  },
+  {
+    "id": "gualoine",
+    "lemma": "gualoine",
+    "grafia": "gualoin{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _equalanum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Operaio della masseria addetto ai cavalli"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "espressione",
+        "dialetto": "_Fè la mort{e} du gualoin{e}_",
+        "italiano": "fare una brutta fine (letter.: far la morte del cavallaro, bruciato nel letto in cui dormiva o ucciso dal calcio di un cavallo)"
+      }
+    ],
+    "rimandi": [],
+    "pagina": 114,
+    "testo_libro": "gualoin{e} _s.m._ (lat. _equalanum_) Operaio della masseria addetto ai cavalli || _Fè la mort{e} du gualoin{e}:_ fare una brutta fine (letter.: far la morte del cavallaro, bruciato nel letto in cui dormiva o ucciso dal calcio di un cavallo)."
+  },
+  {
+    "id": "guande",
+    "lemma": "guande",
+    "grafia": "guand{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "franco _want_",
+      "da_voci": []
+    },
+    "significati": [
+      "Guanto"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 114,
+    "testo_libro": "guand{e} _s.m._ (franco _want_) Guanto."
+  },
+  {
+    "id": "guanderedde",
+    "lemma": "guanderedde",
+    "grafia": "guand{e}redd{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "dim. di _guandijr{e}_",
+      "da_voci": [
+        "guandijre"
+      ]
+    },
+    "significati": [
+      "Vassoietto"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 114,
+    "testo_libro": "guand{e}redd{e} _s.f._ (dim. di _guandijr{e}_) Vassoietto."
+  },
+  {
+    "id": "guandijre",
+    "lemma": "guandijre",
+    "grafia": "guandijr{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "da _guand{e}_",
+      "da_voci": [
+        "guande"
+      ]
+    },
+    "significati": [
+      "Vassoio per dolci e liquori (in origine, vassoio sul quale, entrando in una casa, si ponevano i guanti)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 115,
+    "testo_libro": "guandijr{e} _s.f._ (da _guand{e}_) Vassoio per dolci e liquori (in origine, vassoio sul quale, entrando in una casa, si ponevano i guanti)."
+  },
+  {
+    "id": "guandoire",
+    "lemma": "guandoire",
+    "grafia": "guandoir{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _guand{e}_",
+      "da_voci": [
+        "guande"
+      ]
+    },
+    "significati": [
+      "Guantaio, chi fa o vende guanti"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 115,
+    "testo_libro": "guandoir{e} _s.m._ (da _guand{e}_) Guantaio, chi fa o vende guanti."
+  },
+  {
+    "id": "guapparije",
+    "lemma": "guapparije",
+    "grafia": "guapparij{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "da _guapp{e}_",
+      "da_voci": [
+        "guappe"
+      ]
+    },
+    "significati": [
+      "Azione da guappi"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 115,
+    "testo_libro": "guapparij{e} _s.f._ (da _guapp{e}_) Azione da guappi."
+  },
+  {
+    "id": "guappe",
+    "lemma": "guappe",
+    "grafia": "guapp{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "sp. _guapo_",
+      "da_voci": []
+    },
+    "significati": [
+      "Guappo, smargiasso"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 115,
+    "testo_libro": "guapp{e} _s.m._ (sp. _guapo_) Guappo, smargiasso."
+  },
+  {
+    "id": "guardapasse",
+    "lemma": "guardapasse",
+    "grafia": "guardapass{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _guardè_+_pass{e}_",
+      "da_voci": [
+        "guardè",
+        "passe"
+      ]
+    },
+    "significati": [
+      "Serpentello che ama crogiolarsi al sole sui sentieri"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 115,
+    "testo_libro": "guardapass{e} _s.m._ (da _guardè_+_pass{e}_) Serpentello che ama crogiolarsi al sole sui sentieri."
+  },
+  {
+    "id": "guardaporte",
+    "lemma": "guardaporte",
+    "grafia": "guardaport{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _guardè_+_port{e}_",
+      "da_voci": [
+        "guardè",
+        "porte"
+      ]
+    },
+    "significati": [
+      "Portiere"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 115,
+    "testo_libro": "guardaport{e} _s.m._ (da _guardè_+_port{e}_) Portiere."
+  },
+  {
+    "id": "guardaspadde",
+    "lemma": "guardaspadde",
+    "grafia": "guardaspadd{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _guardè_+_spadd{e}_",
+      "da_voci": [
+        "guardè",
+        "spadde"
+      ]
+    },
+    "significati": [
+      "Gorilla, persona posta a difesa di un’altra"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 115,
+    "testo_libro": "guardaspadd{e} _s.m._ (da _guardè_+_spadd{e}_) Gorilla, persona posta a difesa di un’altra."
+  },
+  {
+    "id": "guardature",
+    "lemma": "guardature",
+    "grafia": "guardatur{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "da _guardè_",
+      "da_voci": [
+        "guardè"
+      ]
+    },
+    "significati": [
+      "Guardata, sguardo accigliato (anche: _c{e}ratur{e}_)"
+    ],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "variante",
+        "voce": "cerature",
+        "grafia": "c{e}ratur{e}"
+      }
+    ],
+    "pagina": 115,
+    "testo_libro": "guardatur{e} _s.f._ (da _guardè_) Guardata, sguardo accigliato (anche: _c{e}ratur{e}_)."
+  },
+  {
+    "id": "guardè-arse",
+    "lemma": "guardè/-arse",
+    "grafia": "guardè/-ars{e}",
+    "omografo": null,
+    "categoria": "v.",
+    "etimologia": {
+      "testo": "germ. _wardon_",
+      "da_voci": []
+    },
+    "significati": [
+      "Guardare, vedere",
+      "Proteggere",
+      "Difendersi"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "espressione",
+        "dialetto": "_Guardè ’u murt{e}_",
+        "italiano": "vegliare una salma"
+      },
+      {
+        "tipo": "proverbio",
+        "dialetto": "_La brutt{e}, la guàrd{e}n{e} tutt{e}_",
+        "italiano": null
+      }
+    ],
+    "rimandi": [],
+    "pagina": 115,
+    "testo_libro": "guardè/-ars{e} _v._ (germ. _wardon_) Guardare, vedere; Proteggere; Difendersi || _Guardè ’u murt{e}:_ vegliare una salma || _prov.: La brutt{e}, la guàrd{e}n{e} tutt{e}._"
+  },
+  {
+    "id": "guardengidde",
+    "lemma": "guardengidde",
+    "grafia": "guard{e}ngidd{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _guardè_",
+      "da_voci": [
+        "guardè"
+      ]
+    },
+    "significati": [
+      "Guardione (sottile striscia in cuoio che attornia la scarpa, collegando la tomaia alla suola con la cucitura)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 115,
+    "testo_libro": "guard{e}ngidd{e} _s.m._ (da _guardè_) Guardione (sottile striscia in cuoio che attornia la scarpa, collegando la tomaia alla suola con la cucitura)."
+  },
+  {
+    "id": "guardie",
+    "lemma": "guardie",
+    "grafia": "guardi{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "ger. _wardon_",
+      "da_voci": []
+    },
+    "significati": [
+      "Vigile urbano (dispr.: _guardiap{e}sciacchi{e}_)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 115,
+    "testo_libro": "guardi{e} _s.f._ (ger. _wardon_) Vigile urbano (dispr.: _guardiap{e}sciacchi{e}_)."
+  },
+  {
+    "id": "guardioine",
+    "lemma": "guardioine",
+    "grafia": "guardioin{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _guardi{e}_",
+      "da_voci": [
+        "guardie"
+      ]
+    },
+    "significati": [
+      "Guardia campestre"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 115,
+    "testo_libro": "guardioin{e} _s.m._ (da _guardi{e}_) Guardia campestre."
+  },
+  {
+    "id": "guardiole",
+    "lemma": "guardiole",
+    "grafia": "guardiol{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "da _guardi{e}_",
+      "da_voci": [
+        "guardie"
+      ]
+    },
+    "significati": [
+      "Garitta, posto di guardia"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 115,
+    "testo_libro": "guardiol{e} _s.f._ (da _guardi{e}_) Garitta, posto di guardia."
+  },
+  {
+    "id": "guarije",
+    "lemma": "guarije",
+    "grafia": "guarij{e}",
+    "omografo": null,
+    "categoria": "v.",
+    "etimologia": {
+      "testo": "germ. _warjan_",
+      "da_voci": []
+    },
+    "significati": [
+      "Guarire, sanare"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 115,
+    "testo_libro": "guarij{e} _v._ (germ. _warjan_) Guarire, sanare."
+  },
+  {
+    "id": "guarnaire",
+    "lemma": "guarnaire",
+    "grafia": "guarnair{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "ingl. _war_",
+      "da_voci": []
+    },
+    "significati": [
+      "Carniere",
+      "Sacca da viaggio (una volta da guerra, per contenere bombe a mano)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 115,
+    "testo_libro": "guarnair{e} _s.f._ (ingl. _war_) Carniere; Sacca da viaggio (una volta da guerra, per contenere bombe a mano)."
+  },
+  {
+    "id": "guarneminde",
+    "lemma": "guarneminde",
+    "grafia": "guarn{e}mind{e}",
+    "omografo": null,
+    "categoria": "s.m. pl.",
+    "etimologia": {
+      "testo": "germ. _warnjan_",
+      "da_voci": []
+    },
+    "significati": [
+      "Finimenti per animali da tiro o da soma (anche: _f{e}n{e}mind{e}_)"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "espressione",
+        "dialetto": "_I guarn{e}mind{e} d{e} Vuzzaridd{e}: tutt{e} zuch{e} e zuch{e}lidd{e}_",
+        "italiano": "oggetti di scarso valore"
+      }
+    ],
+    "rimandi": [
+      {
+        "tipo": "variante",
+        "voce": "feneminde",
+        "grafia": "f{e}n{e}mind{e}"
+      }
+    ],
+    "pagina": 115,
+    "testo_libro": "guarn{e}mind{e} _s.m. pl._ (germ. _warnjan_) Finimenti per animali da tiro o da soma (anche: _f{e}n{e}mind{e}_) || _I guarn{e}mind{e} d{e} Vuzzaridd{e}: tutt{e} zuch{e} e zuch{e}lidd{e}:_ oggetti di scarso valore."
+  },
+  {
+    "id": "guarnije",
+    "lemma": "guarnije",
+    "grafia": "guarnij{e}",
+    "omografo": null,
+    "categoria": "v.",
+    "etimologia": {
+      "testo": "germ. _warnjan_",
+      "da_voci": []
+    },
+    "significati": [
+      "Arredare, guarnire"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 115,
+    "testo_libro": "guarnij{e} _v._ (germ. _warnjan_) Arredare, guarnire."
+  },
+  {
+    "id": "guarroune",
+    "lemma": "guarroune",
+    "grafia": "guarroun{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "sp. _esgarrar_",
+      "da_voci": []
+    },
+    "significati": [
+      "Coscia di bestiame (da cui: _sguarrè_)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 115,
+    "testo_libro": "guarroun{e} _s.m._ (sp. _esgarrar_) Coscia di bestiame (da cui: _sguarrè_)."
+  },
+  {
+    "id": "guastamestijre",
+    "lemma": "guastamestijre",
+    "grafia": "guastam{e}stijr{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _guastè_+_m{e}stijr{e}_",
+      "da_voci": [
+        "guastè",
+        "mestijre"
+      ]
+    },
+    "significati": [
+      "Artigiano maldestro"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 115,
+    "testo_libro": "guastam{e}stijr{e} _s.m._ (da _guastè_+_m{e}stijr{e}_) Artigiano maldestro."
+  },
+  {
+    "id": "guaste",
+    "lemma": "guaste",
+    "grafia": "guast{e}",
+    "omografo": null,
+    "categoria": "agg.",
+    "etimologia": {
+      "testo": "lat. _vastatum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Guasto, guastato, non più sano"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 115,
+    "testo_libro": "guast{e} _agg._ (lat. _vastatum_) Guasto, guastato, non più sano."
+  },
+  {
+    "id": "guastè",
+    "lemma": "guastè",
+    "grafia": "guastè",
+    "omografo": null,
+    "categoria": "v.",
+    "etimologia": {
+      "testo": "lat. _vastare_",
+      "da_voci": []
+    },
+    "significati": [
+      "Guastare, demolire, disfare"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "espressione",
+        "dialetto": "_Guastè la facc{e}_",
+        "italiano": "sfregiare"
+      },
+      {
+        "tipo": "espressione",
+        "dialetto": "_Guastè l’am{e}cizzi{e}_",
+        "italiano": "litigare, rompere i rapporti"
+      }
+    ],
+    "rimandi": [],
+    "pagina": 115,
+    "testo_libro": "guastè _v._ (lat. _vastare_) Guastare, demolire, disfare || _Guastè la facc{e}:_ sfregiare; _Guastè l’am{e}cizzi{e}:_ litigare, rompere i rapporti."
+  },
+  {
+    "id": "gubbie",
+    "lemma": "gubbie",
+    "grafia": "gubbi{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _gubbum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Scalpello ricurvo del maniscalco per pulire unghie di equini"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 115,
+    "testo_libro": "gubbi{e} _s.m._ (lat. _gubbum_) Scalpello ricurvo del maniscalco per pulire unghie di equini."
+  },
+  {
+    "id": "gubbiette",
+    "lemma": "gubbiette",
+    "grafia": "gubbiett{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "dim. di _gubbi{e}_",
+      "da_voci": [
+        "gubbie"
+      ]
+    },
+    "significati": [
+      "Scalpellino"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 115,
+    "testo_libro": "gubbiett{e} _s.m._ (dim. di _gubbi{e}_) Scalpellino."
+  },
+  {
+    "id": "gudeje-erse",
+    "lemma": "gudeje/-erse",
+    "grafia": "gud{e}j{e}/-ers{e}",
+    "omografo": null,
+    "categoria": "v.",
+    "etimologia": {
+      "testo": "lat. _gaudere_",
+      "da_voci": []
+    },
+    "significati": [
+      "Godere, provar piacere"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "proverbio",
+        "dialetto": "_S{e} goun{e} non mour{e}, l’out{e} non goud{e}_",
+        "italiano": null
+      },
+      {
+        "tipo": "proverbio",
+        "dialetto": "_La robb{e} gaj{e} d{e} chi s{e} la goud{e}, noun{e} d{e} chi s{e} la foic{e}_",
+        "italiano": null
+      },
+      {
+        "tipo": "proverbio",
+        "dialetto": "_Chi mostr{e} goud{e}, e chi t{e}n{e} mend{e} skatt{e}_",
+        "italiano": null
+      }
+    ],
+    "rimandi": [],
+    "pagina": 115,
+    "testo_libro": "gud{e}j{e}/-ers{e} _v._ (lat. _gaudere_) Godere, provar piacere || _prov.: S{e} goun{e} non mour{e}, l’out{e} non goud{e}; La robb{e} gaj{e} d{e} chi s{e} la goud{e}, noun{e} d{e} chi s{e} la foic{e}; Chi mostr{e} goud{e}, e chi t{e}n{e} mend{e} skatt{e}._"
+  },
+  {
+    "id": "gudiè",
+    "lemma": "gudiè",
+    "grafia": "gudiè",
+    "omografo": null,
+    "categoria": "v.",
+    "etimologia": null,
+    "significati": [
+      "Odiare"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 115,
+    "testo_libro": "gudiè _v._ Odiare."
+  },
+  {
+    "id": "gudioite",
+    "lemma": "gudioite",
+    "grafia": "gudioit{e}",
+    "omografo": null,
+    "categoria": "agg.",
+    "etimologia": {
+      "testo": "da _gudiè_",
+      "da_voci": [
+        "gudiè"
+      ]
+    },
+    "significati": [
+      "Odiato"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 115,
+    "testo_libro": "gudioit{e} _agg._ (da _gudiè_) Odiato."
+  },
+  {
+    "id": "guè",
+    "lemma": "guè",
+    "grafia": "guè",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "germ. _wai_",
+      "da_voci": []
+    },
+    "significati": [
+      "Guaio, malanno"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "proverbio",
+        "dialetto": "_Chi non t{e}n{e} guè e i vè truann{e}, b{e}n{e}dett{e} Dij{e} ca c{e} li mann{e}_",
+        "italiano": null
+      },
+      {
+        "tipo": "proverbio",
+        "dialetto": "_Capidd{e} e guè non màngh{e}n{e} mè_",
+        "italiano": null
+      },
+      {
+        "tipo": "proverbio",
+        "dialetto": "_Guè e sopa guè, e mort{e} mè_",
+        "italiano": null
+      }
+    ],
+    "rimandi": [],
+    "pagina": 115,
+    "testo_libro": "guè _s.m._ (germ. _wai_) Guaio, malanno || _prov.: Chi non t{e}n{e} guè e i vè truann{e}, b{e}n{e}dett{e} Dij{e} ca c{e} li mann{e}; Capidd{e} e guè non màngh{e}n{e} mè; Guè e sopa guè, e mort{e} mè._"
+  },
+  {
+    "id": "guerre",
+    "lemma": "guerre",
+    "grafia": "guerr{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "germ. _werre_",
+      "da_voci": []
+    },
+    "significati": [
+      "Guerra",
+      "Battaglia a sassate tra _razz{e}_ ostili"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "espressione",
+        "dialetto": "_Fè ’u fess{e} p{e} non scij{e} a la guerr{e}_",
+        "italiano": "fare lo gnorri"
+      },
+      {
+        "tipo": "proverbio",
+        "dialetto": "_Doup{e} ogne guerr{e} voin{e} la poic{e}_",
+        "italiano": null
+      }
+    ],
+    "rimandi": [],
+    "pagina": 115,
+    "testo_libro": "guerr{e} _s.f._ (germ. _werre_) Guerra; Battaglia a sassate tra _razz{e}_ ostili || _Fè ’u fess{e} p{e} non scij{e} a la guerr{e}:_ fare lo gnorri || _prov.: Doup{e} ogne guerr{e} voin{e} la poic{e}._"
+  },
+  {
+    "id": "guerrijre",
+    "lemma": "guerrijre",
+    "grafia": "guerrijr{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _guerr{e}_",
+      "da_voci": [
+        "guerre"
+      ]
+    },
+    "significati": [
+      "Guerriero, paladino"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 115,
+    "testo_libro": "guerrijr{e} _s.m._ (da _guerr{e}_) Guerriero, paladino."
+  },
+  {
+    "id": "gùffele",
+    "lemma": "gùffele",
+    "grafia": "gùff{e}l{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "germ. _goffa_",
+      "da_voci": []
+    },
+    "significati": [
+      "Ganascia"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 115,
+    "testo_libro": "gùff{e}l{e} _s.f._ (germ. _goffa_) Ganascia."
+  },
+  {
+    "id": "guidardoune",
+    "lemma": "guidardoune",
+    "grafia": "guidardoun{e}",
+    "omografo": null,
+    "categoria": "s.m. sing.",
+    "etimologia": {
+      "testo": "prov. _guizardon_",
+      "da_voci": []
+    },
+    "significati": [
+      "Guiderdone, premio per bambini buoni"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 115,
+    "testo_libro": "guidardoun{e} _s.m. sing._ (prov. _guizardon_) Guiderdone, premio per bambini buoni."
+  },
+  {
+    "id": "gumbiè-arse",
+    "lemma": "gumbiè/-arse",
+    "grafia": "gumbiè/-ars{e}",
+    "omografo": null,
+    "categoria": "v.",
+    "etimologia": {
+      "testo": "lat. _conflare_",
+      "da_voci": []
+    },
+    "significati": [
+      "Gonfiare/-arsi"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 115,
+    "testo_libro": "gumbiè/-ars{e} _v._ (lat. _conflare_) Gonfiare/-arsi."
+  },
+  {
+    "id": "gumbioite",
+    "lemma": "gumbioite",
+    "grafia": "gumbioit{e}",
+    "omografo": null,
+    "categoria": "agg.",
+    "etimologia": {
+      "testo": "da _gumbiè_",
+      "da_voci": [
+        "gumbiè"
+      ]
+    },
+    "significati": [
+      "Gonfiato"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 115,
+    "testo_libro": "gumbioit{e} _agg._ (da _gumbiè_) Gonfiato."
+  },
+  {
+    "id": "gùnece",
+    "lemma": "gùnece",
+    "grafia": "gùn{e}c{e}",
+    "omografo": null,
+    "categoria": "agg. num.",
+    "etimologia": {
+      "testo": "lat. _undecim_",
+      "da_voci": []
+    },
+    "significati": [
+      "Undici"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 115,
+    "testo_libro": "gùn{e}c{e} _agg. num._ (lat. _undecim_) Undici."
+  },
+  {
+    "id": "gurdenanze",
+    "lemma": "gurdenanze",
+    "grafia": "gurd{e}nanz{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "da _gurd{e}nè_",
+      "da_voci": [
+        "gurdenè"
+      ]
+    },
+    "significati": [
+      "Editto, ordinanza municipale"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 115,
+    "testo_libro": "gurd{e}nanz{e} _s.f._ (da _gurd{e}nè_) Editto, ordinanza municipale."
+  },
+  {
+    "id": "gusanze",
+    "lemma": "gusanze",
+    "grafia": "gusanz{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "lat. _usum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Usanza, prassi, uso, procedura, abitudine (arc.: _ausanz{e}_)"
+    ],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "forma_arcaica",
+        "voce": "ausanze",
+        "grafia": "ausanz{e}"
+      }
+    ],
+    "pagina": 115,
+    "testo_libro": "gusanz{e} _s.f._ (lat. _usum_) Usanza, prassi, uso, procedura, abitudine (arc.: _ausanz{e}_)."
+  },
+  {
+    "id": "guse",
+    "lemma": "guse",
+    "grafia": "gus{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "prost. di _us{e}_",
+      "da_voci": []
+    },
+    "significati": [
+      "Uso, usanza"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 115,
+    "testo_libro": "gus{e} _s.m._ (prost. di _us{e}_) Uso, usanza."
+  },
+  {
+    "id": "gusè",
+    "lemma": "gusè",
+    "grafia": "gusè",
+    "omografo": null,
+    "categoria": "v.",
+    "etimologia": {
+      "testo": "prost. di _usè_",
+      "da_voci": []
+    },
+    "significati": [
+      "Usare, adoperare"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 115,
+    "testo_libro": "gusè _v._ (prost. di _usè_) Usare, adoperare."
+  },
+  {
+    "id": "gusoite",
+    "lemma": "gusoite",
+    "grafia": "gusoit{e}",
+    "omografo": null,
+    "categoria": "agg.",
+    "etimologia": {
+      "testo": "da _gusè_",
+      "da_voci": [
+        "gusè"
+      ]
+    },
+    "significati": [
+      "Usato"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 115,
+    "testo_libro": "gusoit{e} _agg._ (da _gusè_) Usato."
+  },
+  {
+    "id": "guste",
+    "lemma": "guste",
+    "grafia": "gust{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _gustum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Gusto, sapore, piacere (arc.: _ust{e}_)"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "espressione",
+        "dialetto": "_S{e} aspitt{e} è gust{e}_",
+        "italiano": "se attendi, sarai soddisfatto"
+      },
+      {
+        "tipo": "proverbio",
+        "dialetto": "_Addò stè gust{e}, non c{e} stè p{e}rdenz{e}_",
+        "italiano": null
+      },
+      {
+        "tipo": "proverbio",
+        "dialetto": "_Ogne goun{e} toin{e} ’u gust{e} su{e}_",
+        "italiano": null
+      }
+    ],
+    "rimandi": [
+      {
+        "tipo": "forma_arcaica",
+        "voce": "uste",
+        "grafia": "ust{e}"
+      }
+    ],
+    "pagina": 115,
+    "testo_libro": "gust{e} _s.m._ (lat. _gustum_) Gusto, sapore, piacere (arc.: _ust{e}_) || _S{e} aspitt{e} è gust{e}:_ se attendi, sarai soddisfatto || _prov.: Addò stè gust{e}, non c{e} stè p{e}rdenz{e}; Ogne goun{e} toin{e} ’u gust{e} su{e}._"
+  },
+  {
+    "id": "gustè",
+    "lemma": "gustè",
+    "grafia": "gustè",
+    "omografo": null,
+    "categoria": "v.",
+    "etimologia": {
+      "testo": "lat. _gustare_",
+      "da_voci": []
+    },
+    "significati": [
+      "Gustare, sentire il sapore"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 115,
+    "testo_libro": "gustè _v._ (lat. _gustare_) Gustare, sentire il sapore."
+  },
+  {
+    "id": "guttaperie",
+    "lemma": "guttaperie",
+    "grafia": "guttaperi{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "ingl. _gutta percha_",
+      "da_voci": []
+    },
+    "significati": [
+      "Guttaperca (sostanza flessibile un tempo usata come cerotto su bubboni e foruncoli)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 115,
+    "testo_libro": "guttaperi{e} _s.f._ (ingl. _gutta percha_) Guttaperca (sostanza flessibile un tempo usata come cerotto su bubboni e foruncoli)."
+  },
+  {
+    "id": "guvernè",
+    "lemma": "guvernè",
+    "grafia": "guv{e}rnè",
+    "omografo": null,
+    "categoria": "v.",
+    "etimologia": {
+      "testo": "lat. _gubernare_",
+      "da_voci": []
+    },
+    "significati": [
+      "Curare equini col pulirli, abbeverarli, abbiadarli, spazzolarli, ecc"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 115,
+    "testo_libro": "guv{e}rnè _v._ (lat. _gubernare_) Curare equini col pulirli, abbeverarli, abbiadarli, spazzolarli, ecc."
+  },
+  {
+    "id": "guvetaite",
+    "lemma": "guvetaite",
+    "grafia": "guv{e}tait{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "da _gùv{e}t{e}_",
+      "da_voci": [
+        "gùvete"
+      ]
+    },
+    "significati": [
+      "Gomitata"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 115,
+    "testo_libro": "guv{e}tait{e} _s.f._ (da _gùv{e}t{e}_) Gomitata."
+  },
+  {
+    "id": "gùvete",
+    "lemma": "Gùvete",
+    "grafia": "Gùv{e}t{e}",
+    "omografo": null,
+    "categoria": "n.pr.",
+    "etimologia": null,
+    "significati": [
+      "Gubito (masseria dell’agro di Cerignola)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 115,
+    "testo_libro": "Gùv{e}t{e} _n.pr._ Gubito (masseria dell’agro di Cerignola)."
+  },
+  {
+    "id": "gùvete-sm",
+    "lemma": "gùvete",
+    "grafia": "gùv{e}t{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _cubitum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Gomito, cubito, osso del braccio. [Questa lettera assume la forma di “j” allorché costutuisce dittongo o iato con altra vocale o con altra “i”.]"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 115,
+    "testo_libro": "gùv{e}t{e} _s.m._ (lat. _cubitum_) Gomito, cubito, osso del braccio. [Questa lettera assume la forma di “j” allorché costutuisce dittongo o iato con altra vocale o con altra “i”.]"
+  }
+]

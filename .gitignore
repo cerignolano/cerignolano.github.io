@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+estrazione/output/
+pubblico/
+
+# File originali del libro: restano sul computer, fuori dal repository
+# (sono grandi e, se il repository diventasse pubblico, renderebbero pubblico il libro intero)
+Dizionario-dialettale-cerignolano-2010.pdf
+Dizionario-dialettale-cerignolano-2010.html
+
+# Impostazioni personali di Claude Code
+.claude/settings.local.json

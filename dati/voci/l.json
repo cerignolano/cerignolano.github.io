@@ -1,0 +1,6150 @@
+[
+  {
+    "id": "la-bì-e-la-bà",
+    "lemma": "la bì e la bà",
+    "grafia": "la bì e la bà",
+    "omografo": null,
+    "categoria": "loc.",
+    "etimologia": null,
+    "significati": [
+      "L’abbiccì (detto di una ragazza sfacciata che sa tutto della vita)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 118,
+    "testo_libro": "la bì e la bà _loc._ L’abbiccì (detto di una ragazza sfacciata che sa tutto della vita)."
+  },
+  {
+    "id": "lacce",
+    "lemma": "lacce",
+    "grafia": "lacc{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _laccum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Laccio",
+      "Liquirizia a forma di laccio"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 118,
+    "testo_libro": "lacc{e} _s.m._ (lat. _laccum_) Laccio; Liquirizia a forma di laccio."
+  },
+  {
+    "id": "lacerte",
+    "lemma": "lacerte",
+    "grafia": "lacert{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "lat. _lacertam_",
+      "da_voci": []
+    },
+    "significati": [
+      "Lucertola"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 118,
+    "testo_libro": "lacert{e} _s.f._ (lat. _lacertam_) Lucertola."
+  },
+  {
+    "id": "lacirte",
+    "lemma": "lacirte",
+    "grafia": "lacirt{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _lacertum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Lacerto"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 118,
+    "testo_libro": "lacirt{e} _s.m._ (lat. _lacertum_) Lacerto."
+  },
+  {
+    "id": "laganedde",
+    "lemma": "laganedde",
+    "grafia": "laganedd{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "da _làgh{e}n{e}_",
+      "da_voci": [
+        "làghene"
+      ]
+    },
+    "significati": [
+      "Fettuccina di pasta (mod.: _laganell{e}_)"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "espressione",
+        "dialetto": "_Lìv{e}t{e} da què, ca sò laganedd{e}_",
+        "italiano": "scansati, ché sono botte"
+      }
+    ],
+    "rimandi": [
+      {
+        "tipo": "forma_moderna",
+        "voce": "laganelle",
+        "grafia": "laganell{e}"
+      }
+    ],
+    "pagina": 118,
+    "testo_libro": "laganedd{e} _s.f._ (da _làgh{e}n{e}_) Fettuccina di pasta (mod.: _laganell{e}_) || _Lìv{e}t{e} da què, ca sò laganedd{e}:_ scansati, ché sono botte."
+  },
+  {
+    "id": "laghenatoure",
+    "lemma": "laghenatoure",
+    "grafia": "lagh{e}natour{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _làgh{e}n{e}_",
+      "da_voci": [
+        "làghene"
+      ]
+    },
+    "significati": [
+      "Mattarello"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 118,
+    "testo_libro": "lagh{e}natour{e} _s.m._ (da _làgh{e}n{e}_) Mattarello."
+  },
+  {
+    "id": "làghene",
+    "lemma": "làghene",
+    "grafia": "làgh{e}n{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "gr. _lagana_",
+      "da_voci": []
+    },
+    "significati": [
+      "Sfoglia di pasta"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 118,
+    "testo_libro": "làgh{e}n{e} _s.f._ (gr. _lagana_) Sfoglia di pasta."
+  },
+  {
+    "id": "làghene-rizze",
+    "lemma": "làghene rizze",
+    "grafia": "làgh{e}n{e} rizz{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": null,
+    "significati": [
+      "Sfoglia riccia di pasta"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 118,
+    "testo_libro": "làgh{e}n{e} rizz{e} _s.f._ Sfoglia riccia di pasta."
+  },
+  {
+    "id": "lagne",
+    "lemma": "lagne",
+    "grafia": "lagn{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "lat. _laniam_",
+      "da_voci": []
+    },
+    "significati": [
+      "Lamento, afflizione"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "proverbio",
+        "dialetto": "_Au maloit{e}, lìv{e}l{e} ’u lagn{e} .._",
+        "italiano": null
+      }
+    ],
+    "rimandi": [],
+    "pagina": 118,
+    "testo_libro": "lagn{e} _s.f._ (lat. _laniam_) Lamento, afflizione || _prov.: Au maloit{e}, lìv{e}l{e} ’u lagn{e} ..._"
+  },
+  {
+    "id": "lagnoine",
+    "lemma": "Lagnoine",
+    "grafia": "Lagnoin{e}",
+    "omografo": null,
+    "categoria": "n.pr.",
+    "etimologia": null,
+    "significati": [
+      "Lagnano (masseria dell’agro di Cerignola)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 118,
+    "testo_libro": "Lagnoin{e} _n.pr._ Lagnano (masseria dell’agro di Cerignola)."
+  },
+  {
+    "id": "lagnose",
+    "lemma": "lagnose",
+    "grafia": "lagnos{e}",
+    "omografo": null,
+    "categoria": "f.",
+    "etimologia": null,
+    "significati": [],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "femminile",
+        "voce": "lagnouse",
+        "grafia": "lagnous{e}"
+      }
+    ],
+    "pagina": 118,
+    "testo_libro": "lagnos{e} _f._ di _lagnous{e}_."
+  },
+  {
+    "id": "lagnouse",
+    "lemma": "lagnouse",
+    "grafia": "lagnous{e}",
+    "omografo": null,
+    "categoria": "agg.",
+    "etimologia": {
+      "testo": "da _lagn{e}_",
+      "da_voci": [
+        "lagne"
+      ]
+    },
+    "significati": [
+      "Lamentevole"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 118,
+    "testo_libro": "lagnous{e} _agg._ (da _lagn{e}_) Lamentevole."
+  },
+  {
+    "id": "lagoine",
+    "lemma": "lagoine",
+    "grafia": "lagoin{e}",
+    "omografo": null,
+    "categoria": "s.m. pl.",
+    "etimologia": {
+      "testo": "dim. di _loigh{e}_",
+      "da_voci": [
+        "loighe"
+      ]
+    },
+    "significati": [
+      "Pozzanghere d’acqua che si formano intorno alla tinozza quando si lavano i panni"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 118,
+    "testo_libro": "lagoin{e} _s.m. pl._ (dim. di _loigh{e}_) Pozzanghere d’acqua che si formano intorno alla tinozza quando si lavano i panni."
+  },
+  {
+    "id": "làgreme",
+    "lemma": "làgreme",
+    "grafia": "làgr{e}m{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "lat. _lacrimam_",
+      "da_voci": []
+    },
+    "significati": [
+      "Lacrima, pianto"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "espressione",
+        "dialetto": "_Làgr{e}m{e} d{e} ciucc{e}_",
+        "italiano": "falso pentimento, pianto tardivo"
+      }
+    ],
+    "rimandi": [],
+    "pagina": 118,
+    "testo_libro": "làgr{e}m{e} _s.f._ (lat. _lacrimam_) Lacrima, pianto || _Làgr{e}m{e} d{e} ciucc{e}:_ falso pentimento, pianto tardivo."
+  },
+  {
+    "id": "lagremoire",
+    "lemma": "Lagremoire",
+    "grafia": "Lagr{e}moir{e}",
+    "omografo": null,
+    "categoria": "n.pr.",
+    "etimologia": null,
+    "significati": [
+      "Lagrimaro (contrada dell’agro di Cerignola detta anche: _C{e}r{e}gnoula Cambagn{e}_)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 118,
+    "testo_libro": "Lagr{e}moir{e} _n.pr._ Lagrimaro (contrada dell’agro di Cerignola detta anche: _C{e}r{e}gnoula Cambagn{e}_)."
+  },
+  {
+    "id": "laighe",
+    "lemma": "laighe",
+    "grafia": "laigh{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "lat. _ligare_",
+      "da_voci": []
+    },
+    "significati": [
+      "Lega contadina"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 118,
+    "testo_libro": "laigh{e} _s.f._ (lat. _ligare_) Lega contadina."
+  },
+  {
+    "id": "laime",
+    "lemma": "laime",
+    "grafia": "laim{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "fr. _lame_",
+      "da_voci": []
+    },
+    "significati": [
+      "Lama di coltello"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 118,
+    "testo_libro": "laim{e} _s.f._ (fr. _lame_) Lama di coltello."
+  },
+  {
+    "id": "laine",
+    "lemma": "laine",
+    "grafia": "lain{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "lat. _lanam_",
+      "da_voci": []
+    },
+    "significati": [
+      "Lana"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "proverbio",
+        "dialetto": "_’U diàv{e}le non t{e}n{e} pècur{e} e vè v{e}nnenn{e} lain{e}_",
+        "italiano": null
+      }
+    ],
+    "rimandi": [],
+    "pagina": 118,
+    "testo_libro": "lain{e} _s.f._ (lat. _lanam_) Lana || _prov.: ’U diàv{e}le non t{e}n{e} pècur{e} e vè v{e}nnenn{e} lain{e}._"
+  },
+  {
+    "id": "laine-npr",
+    "lemma": "Laine",
+    "grafia": "Lain{e}",
+    "omografo": null,
+    "categoria": "n.pr.",
+    "etimologia": {
+      "testo": "dim. di _Matalain{e}_",
+      "da_voci": [
+        "Matalaine"
+      ]
+    },
+    "significati": [
+      "Lena"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "proverbio",
+        "dialetto": "_E va b{e}in{e}, diss{e} donna Lain{e}, quann{e} s{e} truè la figghia prain{e}_",
+        "italiano": null
+      }
+    ],
+    "rimandi": [],
+    "pagina": 118,
+    "testo_libro": "Lain{e} _n.pr._ (dim. di _Matalain{e}_) Lena || _prov.: E va b{e}in{e}, diss{e} donna Lain{e}, quann{e} s{e} truè la figghia prain{e}._"
+  },
+  {
+    "id": "laise",
+    "lemma": "laise",
+    "grafia": "lais{e}",
+    "omografo": null,
+    "categoria": "f.",
+    "etimologia": null,
+    "significati": [],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "femminile",
+        "voce": "loise",
+        "grafia": "lois{e}"
+      }
+    ],
+    "pagina": 118,
+    "testo_libro": "lais{e} _f._ di _lois{e}._"
+  },
+  {
+    "id": "lamaire",
+    "lemma": "lamaire",
+    "grafia": "lamair{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "fr. _lame_",
+      "da_voci": []
+    },
+    "significati": [
+      "Lamiera, ferro laminato"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 118,
+    "testo_libro": "lamair{e} _s.f._ (fr. _lame_) Lamiera, ferro laminato."
+  },
+  {
+    "id": "lambaire",
+    "lemma": "lambaire",
+    "grafia": "lambair{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "lat. _lampada_",
+      "da_voci": []
+    },
+    "significati": [
+      "Lampara, rete e lume per la pesca notturna"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 118,
+    "testo_libro": "lambair{e} _s.f._ (lat. _lampada_) Lampara, rete e lume per la pesca notturna."
+  },
+  {
+    "id": "lambande",
+    "lemma": "lambande",
+    "grafia": "lamband{e}",
+    "omografo": null,
+    "categoria": "agg.",
+    "etimologia": {
+      "testo": "da _lamb{e}_",
+      "da_voci": [
+        "lambe"
+      ]
+    },
+    "significati": [
+      "Evidente"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 118,
+    "testo_libro": "lamband{e} _agg._ (da _lamb{e}_) Evidente."
+  },
+  {
+    "id": "lambaredde",
+    "lemma": "lambaredde",
+    "grafia": "lambaredd{e}",
+    "omografo": null,
+    "categoria": "f.",
+    "etimologia": null,
+    "significati": [],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "femminile",
+        "voce": "lambaridde",
+        "grafia": "lambaridd{e}"
+      }
+    ],
+    "pagina": 118,
+    "testo_libro": "lambaredd{e} _f._ di _lambaridd{e}_."
+  },
+  {
+    "id": "lambaridde",
+    "lemma": "lambaridde",
+    "grafia": "lambaridd{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "dim. di _lamb{e}_",
+      "da_voci": [
+        "lambe"
+      ]
+    },
+    "significati": [
+      "Lumicino"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 118,
+    "testo_libro": "lambaridd{e} _s.m._ (dim. di _lamb{e}_) Lumicino."
+  },
+  {
+    "id": "lambaroule",
+    "lemma": "lambaroule",
+    "grafia": "lambaroul{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _lamb{e}_",
+      "da_voci": [
+        "lambe"
+      ]
+    },
+    "significati": [
+      "Reggilucignolo (triangolino di stagno con sugherini ai vertici per tenere a galla il lucignolo nelle lampade ad olio)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 118,
+    "testo_libro": "lambaroul{e} _s.m._ (da _lamb{e}_) Reggilucignolo (triangolino di stagno con sugherini ai vertici per tenere a galla il lucignolo nelle lampade ad olio)."
+  },
+  {
+    "id": "lambascioune",
+    "lemma": "lambascioune",
+    "grafia": "lambascioun{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _lambadionem_",
+      "da_voci": []
+    },
+    "significati": [
+      "Lampascione (pianta gigliacea con fiori rossi a ciuffo, il cui bulbo si mangia cotto)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 118,
+    "testo_libro": "lambascioun{e} _s.m._ (lat. _lambadionem_) Lampascione (pianta gigliacea con fiori rossi a ciuffo, il cui bulbo si mangia cotto)."
+  },
+  {
+    "id": "lambasciunoire",
+    "lemma": "lambasciunoire",
+    "grafia": "lambasciunoir{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _lambascioun{e}_",
+      "da_voci": [
+        "lambascioune"
+      ]
+    },
+    "significati": [
+      "Cercatore e venditore di lampascioni"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 118,
+    "testo_libro": "lambasciunoir{e} _s.m._ (da _lambascioun{e}_) Cercatore e venditore di lampascioni."
+  },
+  {
+    "id": "lambe-1",
+    "lemma": "lambe",
+    "grafia": "lamb{e}",
+    "omografo": 1,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "fr. _lampe_",
+      "da_voci": []
+    },
+    "significati": [
+      "Lampada"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "cantilena",
+        "dialetto": "_A la lamb{e} a la lamb{e}, chi mor{e} e chi camb{e}_",
+        "italiano": null
+      }
+    ],
+    "rimandi": [],
+    "pagina": 118,
+    "testo_libro": "lamb{e}^1 _s.f._ (fr. _lampe_) Lampada || _cant.: A la lamb{e} a la lamb{e}, chi mor{e} e chi camb{e}._"
+  },
+  {
+    "id": "lambe-2",
+    "lemma": "lambe",
+    "grafia": "lamb{e}",
+    "omografo": 2,
+    "categoria": "s.m.",
+    "etimologia": null,
+    "significati": [
+      "Lampo, baleno"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "proverbio",
+        "dialetto": "_Senza lamb{e} non stè trun{e} e non stè fest{e} senza sun{e}_",
+        "italiano": null
+      },
+      {
+        "tipo": "proverbio",
+        "dialetto": "_Doup{e} ’u lamb{e} voin{e} ’u trun{e}: tou{e} si fess{e} e non t’addun{e}_",
+        "italiano": null
+      }
+    ],
+    "rimandi": [],
+    "pagina": 118,
+    "testo_libro": "lamb{e}^2 _s.m._ Lampo, baleno || _prov.: Senza lamb{e} non stè trun{e} e non stè fest{e} senza sun{e}; Doup{e} ’u lamb{e} voin{e} ’u trun{e}: tou{e} si fess{e} e non t’addun{e}._"
+  },
+  {
+    "id": "lambe-3",
+    "lemma": "lambe",
+    "grafia": "lamb{e}",
+    "omografo": 3,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _ambo_",
+      "da_voci": []
+    },
+    "significati": [
+      "Ambo, giocata di due numeri al lotto o alla tombola"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 118,
+    "testo_libro": "lamb{e}^3 _s.m._ (lat. _ambo_) Ambo, giocata di due numeri al lotto o alla tombola."
+  },
+  {
+    "id": "lambe-4",
+    "lemma": "lambe",
+    "grafia": "lamb{e}",
+    "omografo": 4,
+    "categoria": "s.f.",
+    "etimologia": null,
+    "significati": [
+      "Prezzo per la protezione da parte della mafia, estorsione"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 118,
+    "testo_libro": "lamb{e}^4 _s.f._ Prezzo per la protezione da parte della mafia, estorsione."
+  },
+  {
+    "id": "lambescè",
+    "lemma": "lambescè",
+    "grafia": "lamb{e}scè",
+    "omografo": null,
+    "categoria": "v.",
+    "etimologia": {
+      "testo": "da _lamb{e}^2_",
+      "da_voci": [
+        "lambe"
+      ]
+    },
+    "significati": [
+      "Lampeggiare (anche: _sd{e}rlambè_)"
+    ],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "variante",
+        "voce": "sderlambè",
+        "grafia": "sd{e}rlambè"
+      }
+    ],
+    "pagina": 118,
+    "testo_libro": "lamb{e}scè _v._ (da _lamb{e}^2_) Lampeggiare (anche: _sd{e}rlambè_)."
+  },
+  {
+    "id": "lambicchie",
+    "lemma": "lambicchie",
+    "grafia": "lambicchi{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "ar. _alambiq_",
+      "da_voci": []
+    },
+    "significati": [
+      "Alambicco"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 118,
+    "testo_libro": "lambicchi{e} _s.m._ (ar. _alambiq_) Alambicco."
+  },
+  {
+    "id": "lambioune",
+    "lemma": "lambioune",
+    "grafia": "lambioun{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _lamb{e}^1_",
+      "da_voci": [
+        "lambe"
+      ]
+    },
+    "significati": [
+      "Fanale stradale"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 118,
+    "testo_libro": "lambioun{e} _s.m._ (da _lamb{e}^1_) Fanale stradale."
+  },
+  {
+    "id": "lambijre",
+    "lemma": "lambijre",
+    "grafia": "lambijr{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _lamb{e}^1_",
+      "da_voci": [
+        "lambe"
+      ]
+    },
+    "significati": [
+      "Lampadario, lampione di processione"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 118,
+    "testo_libro": "lambijr{e} _s.m._ (da _lamb{e}^1_) Lampadario, lampione di processione."
+  },
+  {
+    "id": "lambiungidde",
+    "lemma": "lambiungidde",
+    "grafia": "lambiungidd{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "dim. di _lambioun{e}_",
+      "da_voci": [
+        "lambioune"
+      ]
+    },
+    "significati": [
+      "Lampioncino, fanalino"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 118,
+    "testo_libro": "lambiungidd{e} _s.m._ (dim. di _lambioun{e}_) Lampioncino, fanalino."
+  },
+  {
+    "id": "lambiunoire",
+    "lemma": "lambiunoire",
+    "grafia": "lambiunoir{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _lambioun{e}_",
+      "da_voci": [
+        "lambioune"
+      ]
+    },
+    "significati": [
+      "Lampionaio, accenditore e spegnitore di lampioni stradali a gas o a petrolio"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 119,
+    "testo_libro": "lambiunoir{e} _s.m._ (da _lambioun{e}_) Lampionaio, accenditore e spegnitore di lampioni stradali a gas o a petrolio."
+  },
+  {
+    "id": "lamboire",
+    "lemma": "lamboire",
+    "grafia": "lamboir{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _lamb{e}^1_",
+      "da_voci": [
+        "lambe"
+      ]
+    },
+    "significati": [
+      "Lampada portatile",
+      "Fanale stradale (anche: _lambioun{e}_)"
+    ],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "variante",
+        "voce": "lambioune",
+        "grafia": "lambioun{e}"
+      }
+    ],
+    "pagina": 119,
+    "testo_libro": "lamboir{e} _s.m._ (da _lamb{e}^1_) Lampada portatile; Fanale stradale (anche: _lambioun{e}_)."
+  },
+  {
+    "id": "lamendarse",
+    "lemma": "lamendarse",
+    "grafia": "lam{e}ndars{e}",
+    "omografo": null,
+    "categoria": "v.",
+    "etimologia": null,
+    "significati": [
+      "Lamentarsi (arc.: _cagn{e}lè_)"
+    ],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "forma_arcaica",
+        "voce": "cagnelè",
+        "grafia": "cagn{e}lè"
+      }
+    ],
+    "pagina": 119,
+    "testo_libro": "lam{e}ndars{e} _v._ Lamentarsi (arc.: _cagn{e}lè_)."
+  },
+  {
+    "id": "lamie",
+    "lemma": "lamie",
+    "grafia": "lami{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "gr. _lamia_",
+      "da_voci": []
+    },
+    "significati": [
+      "Volta, copertura"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 119,
+    "testo_libro": "lami{e} _s.f._ (gr. _lamia_) Volta, copertura."
+  },
+  {
+    "id": "laminde",
+    "lemma": "laminde",
+    "grafia": "lamind{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _lamentum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Lamento"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 119,
+    "testo_libro": "lamind{e} _s.m._ (lat. _lamentum_) Lamento."
+  },
+  {
+    "id": "lamioune",
+    "lemma": "Lamioune",
+    "grafia": "Lamioun{e}",
+    "omografo": null,
+    "categoria": "n.pr.",
+    "etimologia": null,
+    "significati": [
+      "Lamione (masseria dell’agro di Cerignola)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 119,
+    "testo_libro": "Lamioun{e} _n.pr._ Lamione (masseria dell’agro di Cerignola)."
+  },
+  {
+    "id": "lamioune-sm",
+    "lemma": "lamioune",
+    "grafia": "lamioun{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "accr. di _lami{e}_",
+      "da_voci": [
+        "lamie"
+      ]
+    },
+    "significati": [
+      "Grande locale rustico delle masserie nel quale si conservano paglia, fieno e attrezzi agricoli"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 119,
+    "testo_libro": "lamioun{e} _s.m._ (accr. di _lami{e}_) Grande locale rustico delle masserie nel quale si conservano paglia, fieno e attrezzi agricoli."
+  },
+  {
+    "id": "lanaire",
+    "lemma": "lanaire",
+    "grafia": "lanair{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "lat. _lanariam_",
+      "da_voci": []
+    },
+    "significati": [
+      "Pecora di buona lana ma inadatta alla riproduzione",
+      "Erba campagnola simile alla cicoria, con leggera lanugine sulle foglie"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 119,
+    "testo_libro": "lanair{e} _s.f._ (lat. _lanariam_) Pecora di buona lana ma inadatta alla riproduzione; Erba campagnola simile alla cicoria, con leggera lanugine sulle foglie."
+  },
+  {
+    "id": "landerne",
+    "lemma": "landerne",
+    "grafia": "landern{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "lat. _lanternam_",
+      "da_voci": []
+    },
+    "significati": [
+      "Lanterna"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 119,
+    "testo_libro": "landern{e} _s.f._ (lat. _lanternam_) Lanterna."
+  },
+  {
+    "id": "landernoune",
+    "lemma": "landernoune",
+    "grafia": "land{e}rnoun{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _landern{e}_",
+      "da_voci": [
+        "landerne"
+      ]
+    },
+    "significati": [
+      "Spilungone"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 119,
+    "testo_libro": "land{e}rnoun{e} _s.m._ (da _landern{e}_) Spilungone."
+  },
+  {
+    "id": "landò",
+    "lemma": "landò",
+    "grafia": "landò",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "fr. _landau_",
+      "da_voci": []
+    },
+    "significati": [
+      "Carrozza a quattro ruote con doppio mantice"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 119,
+    "testo_libro": "landò _s.m._ (fr. _landau_) Carrozza a quattro ruote con doppio mantice."
+  },
+  {
+    "id": "làneche",
+    "lemma": "làneche",
+    "grafia": "làn{e}ch{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "da _lan{e}chè_",
+      "da_voci": [
+        "lanechè"
+      ]
+    },
+    "significati": [
+      "Attesa lunga e angosciosa"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 119,
+    "testo_libro": "làn{e}ch{e} _s.f._ (da _lan{e}chè_) Attesa lunga e angosciosa."
+  },
+  {
+    "id": "lanechè-arse",
+    "lemma": "lanechè/-arse",
+    "grafia": "lan{e}chè/-ars{e}",
+    "omografo": null,
+    "categoria": "v.",
+    "etimologia": {
+      "testo": "lat. _anhelare_",
+      "da_voci": []
+    },
+    "significati": [
+      "Languire, struggersi"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 119,
+    "testo_libro": "lan{e}chè/-ars{e} _v._ (lat. _anhelare_) Languire, struggersi."
+  },
+  {
+    "id": "lange",
+    "lemma": "lange",
+    "grafia": "lang{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "lat. _lanceam_",
+      "da_voci": []
+    },
+    "significati": [
+      "Lecca-lecca, caramella schiacciata a forma di lancia munita di stecchino"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 119,
+    "testo_libro": "lang{e} _s.f._ (lat. _lanceam_) Lecca-lecca, caramella schiacciata a forma di lancia munita di stecchino."
+  },
+  {
+    "id": "lanose",
+    "lemma": "lanose",
+    "grafia": "lanos{e}",
+    "omografo": null,
+    "categoria": "f.",
+    "etimologia": null,
+    "significati": [],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "femminile",
+        "voce": "lanouse",
+        "grafia": "lanous{e}"
+      }
+    ],
+    "pagina": 119,
+    "testo_libro": "lanos{e} _f._ di _lanous{e}_."
+  },
+  {
+    "id": "lanouse",
+    "lemma": "lanouse",
+    "grafia": "lanous{e}",
+    "omografo": null,
+    "categoria": "agg.",
+    "etimologia": {
+      "testo": "da _lain{e}_",
+      "da_voci": [
+        "laine"
+      ]
+    },
+    "significati": [
+      "Lanoso (di pecora o di tessuto)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 119,
+    "testo_libro": "lanous{e} _agg._ (da _lain{e}_) Lanoso (di pecora o di tessuto)."
+  },
+  {
+    "id": "lanzette",
+    "lemma": "lanzette",
+    "grafia": "lanzett{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "lat. _lanceam_",
+      "da_voci": []
+    },
+    "significati": [
+      "Lancetta di orologio"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 119,
+    "testo_libro": "lanzett{e} _s.f._ (lat. _lanceam_) Lancetta di orologio."
+  },
+  {
+    "id": "lanzoune",
+    "lemma": "lanzoune",
+    "grafia": "lanzoun{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _linteam_",
+      "da_voci": []
+    },
+    "significati": [
+      "Appezzamento di terreno di forma triangolare irregolare"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 119,
+    "testo_libro": "lanzoun{e} _s.m._ (lat. _linteam_) Appezzamento di terreno di forma triangolare irregolare."
+  },
+  {
+    "id": "lanzoute",
+    "lemma": "lanzoute",
+    "grafia": "lanzout{e}",
+    "omografo": null,
+    "categoria": "agg. arc.",
+    "etimologia": {
+      "testo": "prob. da _v{e}lanz{e}_",
+      "da_voci": []
+    },
+    "significati": [
+      "Impaziente di muoversi, e quindi oscillante"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 119,
+    "testo_libro": "lanzout{e} _agg. arc._ (prob. da _v{e}lanz{e}_) Impaziente di muoversi, e quindi oscillante."
+  },
+  {
+    "id": "lappe",
+    "lemma": "lappe",
+    "grafia": "lapp{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _lappa_",
+      "da_voci": []
+    },
+    "significati": [
+      "Lappa (pianta appiccicosa)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 119,
+    "testo_libro": "lapp{e} _s.m._ (lat. _lappa_) Lappa (pianta appiccicosa)."
+  },
+  {
+    "id": "lappescè",
+    "lemma": "lappescè",
+    "grafia": "lapp{e}scè",
+    "omografo": null,
+    "categoria": "v. onom.",
+    "etimologia": null,
+    "significati": [
+      "Lappare, bere suggendo rumorosamente (detto specie dei cani)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 119,
+    "testo_libro": "lapp{e}scè _v. onom._ Lappare, bere suggendo rumorosamente (detto specie dei cani)."
+  },
+  {
+    "id": "lappescioite",
+    "lemma": "lappescioite",
+    "grafia": "lapp{e}scioit{e}",
+    "omografo": null,
+    "categoria": "agg.",
+    "etimologia": {
+      "testo": "da _lapp{e}scè_",
+      "da_voci": [
+        "lappescè"
+      ]
+    },
+    "significati": [
+      "Lappato"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 119,
+    "testo_libro": "lapp{e}scioit{e} _agg._ (da _lapp{e}scè_) Lappato."
+  },
+  {
+    "id": "lappose",
+    "lemma": "lappose",
+    "grafia": "lappos{e}",
+    "omografo": null,
+    "categoria": "f.",
+    "etimologia": null,
+    "significati": [],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "femminile",
+        "voce": "lappouse",
+        "grafia": "lappous{e}"
+      }
+    ],
+    "pagina": 119,
+    "testo_libro": "lappos{e} _f._ di _lappous{e}_."
+  },
+  {
+    "id": "lappouse",
+    "lemma": "lappouse",
+    "grafia": "lappous{e}",
+    "omografo": null,
+    "categoria": "agg.",
+    "etimologia": {
+      "testo": "da _lapp{e}_",
+      "da_voci": [
+        "lappe"
+      ]
+    },
+    "significati": [
+      "Appiccicaticcio al palato"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 119,
+    "testo_libro": "lappous{e} _agg._ (da _lapp{e}_) Appiccicaticcio al palato."
+  },
+  {
+    "id": "lapse",
+    "lemma": "lapse",
+    "grafia": "laps{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _lapis_",
+      "da_voci": []
+    },
+    "significati": [
+      "Matita"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 119,
+    "testo_libro": "laps{e} _s.m._ (lat. _lapis_) Matita."
+  },
+  {
+    "id": "larde",
+    "lemma": "larde",
+    "grafia": "lard{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _lardum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Strutto, lardo, unto"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 119,
+    "testo_libro": "lard{e} _s.m._ (lat. _lardum_) Strutto, lardo, unto."
+  },
+  {
+    "id": "lardiè",
+    "lemma": "lardiè",
+    "grafia": "lardiè",
+    "omografo": null,
+    "categoria": "v.",
+    "etimologia": {
+      "testo": "fr. _larder_",
+      "da_voci": []
+    },
+    "significati": [
+      "Ingrassare l’arrosto facendo gocciolare su di esso lardo liquido",
+      "Sporcare di lardo o di unto"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 119,
+    "testo_libro": "lardiè _v._ (fr. _larder_) Ingrassare l’arrosto facendo gocciolare su di esso lardo liquido; Sporcare di lardo o di unto."
+  },
+  {
+    "id": "lardose",
+    "lemma": "lardose",
+    "grafia": "lardos{e}",
+    "omografo": null,
+    "categoria": "f.",
+    "etimologia": null,
+    "significati": [],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "femminile",
+        "voce": "lardouse",
+        "grafia": "lardous{e}"
+      }
+    ],
+    "pagina": 119,
+    "testo_libro": "lardos{e} _f._ di _lardous{e}._"
+  },
+  {
+    "id": "lardouse",
+    "lemma": "lardouse",
+    "grafia": "lardous{e}",
+    "omografo": null,
+    "categoria": "agg.",
+    "etimologia": {
+      "testo": "da _lard{e}_",
+      "da_voci": [
+        "larde"
+      ]
+    },
+    "significati": [
+      "Sporco, untuoso"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 119,
+    "testo_libro": "lardous{e} _agg. (_da _lard{e}_) Sporco, untuoso."
+  },
+  {
+    "id": "lardume",
+    "lemma": "lardume",
+    "grafia": "lardum{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _lard{e}_",
+      "da_voci": [
+        "larde"
+      ]
+    },
+    "significati": [
+      "Luridume, sporcizia"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 119,
+    "testo_libro": "lardum{e} _s.m._ (da _lard{e}_) Luridume, sporcizia."
+  },
+  {
+    "id": "larghe",
+    "lemma": "larghe",
+    "grafia": "largh{e}",
+    "omografo": null,
+    "categoria": "agg. e s.m.",
+    "etimologia": {
+      "testo": "lat. _largum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Largo",
+      "Spiazzo"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 119,
+    "testo_libro": "largh{e} _agg._ e _s.m._ (lat. _largum_) Largo; Spiazzo."
+  },
+  {
+    "id": "larghette",
+    "lemma": "larghette",
+    "grafia": "larghett{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "dim. di _largh{e}_",
+      "da_voci": [
+        "larghe"
+      ]
+    },
+    "significati": [
+      "Piazzetta"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 119,
+    "testo_libro": "larghett{e} _s.m._ (dim. di _largh{e}_) Piazzetta."
+  },
+  {
+    "id": "largoune",
+    "lemma": "largoune",
+    "grafia": "largoun{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "accr. di _largh{e}_",
+      "da_voci": [
+        "larghe"
+      ]
+    },
+    "significati": [
+      "Grande spiazzo"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 119,
+    "testo_libro": "largoun{e} _s.m._ (accr. di _largh{e}_) Grande spiazzo."
+  },
+  {
+    "id": "larie",
+    "lemma": "larie",
+    "grafia": "lari{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _aream_",
+      "da_voci": []
+    },
+    "significati": [
+      "Spazio, suolo, superficie, largo, piazza, spiazzo"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 119,
+    "testo_libro": "lari{e} _s.m._ (lat. _aream_) Spazio, suolo, superficie, largo, piazza, spiazzo."
+  },
+  {
+    "id": "larinze",
+    "lemma": "Larinze",
+    "grafia": "Larinz{e}",
+    "omografo": null,
+    "categoria": "n.pr.",
+    "etimologia": {
+      "testo": "lat. _Laurentium_",
+      "da_voci": []
+    },
+    "significati": [
+      "Lorenzo (dim.: _Renzin{e}_)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 119,
+    "testo_libro": "Larinz{e} _n.pr._ (lat. _Laurentium_) Lorenzo (dim.: _Renzin{e}_)."
+  },
+  {
+    "id": "larioune",
+    "lemma": "larioune",
+    "grafia": "larioun{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "ital. antico _laghirone_",
+      "da_voci": []
+    },
+    "significati": [
+      "Airone"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 119,
+    "testo_libro": "larioun{e} _s.m._ (ital. antico _laghirone_) Airone."
+  },
+  {
+    "id": "lasagne",
+    "lemma": "lasagne",
+    "grafia": "lasagn{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "sp. _lasaña_",
+      "da_voci": []
+    },
+    "significati": [
+      "Lasagna"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 119,
+    "testo_libro": "lasagn{e} _s.f._ (sp. _lasaña_) Lasagna."
+  },
+  {
+    "id": "lasche",
+    "lemma": "lasche",
+    "grafia": "lasch{e}",
+    "omografo": null,
+    "categoria": "agg.",
+    "etimologia": {
+      "testo": "lat. _laxum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Largo, allentato"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "espressione",
+        "dialetto": "_Dind{e} lasch{e}_",
+        "italiano": "denti non vicini, distaccati"
+      }
+    ],
+    "rimandi": [],
+    "pagina": 119,
+    "testo_libro": "lasch{e} _agg._ (lat. _laxum_) Largo, allentato || _Dind{e} lasch{e}:_ denti non vicini, distaccati."
+  },
+  {
+    "id": "la-si",
+    "lemma": "la si’?",
+    "grafia": "la si’?",
+    "omografo": null,
+    "categoria": "int.",
+    "etimologia": null,
+    "significati": [
+      "La senti?"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 119,
+    "testo_libro": "la si’? _int._ La senti?"
+  },
+  {
+    "id": "lassè-arse",
+    "lemma": "lassè/-arse",
+    "grafia": "lassè/-ars{e}",
+    "omografo": null,
+    "categoria": "v.",
+    "etimologia": {
+      "testo": "fr. _laisser_",
+      "da_voci": []
+    },
+    "significati": [
+      "Lasciare; sfidanzarsi"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "proverbio",
+        "dialetto": "_Chi lass{e} la robb{e} pr{e}im{e} ca mour{e}, da ghind{e} s{e} trov{e} four{e}_",
+        "italiano": null
+      },
+      {
+        "tipo": "proverbio",
+        "dialetto": "_Lass{e} fè l’art{e} a chi la soip{e} fè_",
+        "italiano": null
+      }
+    ],
+    "rimandi": [],
+    "pagina": 119,
+    "testo_libro": "lassè/-ars{e} _v._ (fr. _laisser_) Lasciare; sfidanzarsi || _prov.: Chi lass{e} la robb{e} pr{e}im{e} ca mour{e}, da ghind{e} s{e} trov{e} four{e}; Lass{e} fè l’art{e} a chi la soip{e} fè_."
+  },
+  {
+    "id": "lasse-e-pigghie",
+    "lemma": "lasse e pigghie",
+    "grafia": "lass{e} e pigghi{e}",
+    "omografo": null,
+    "categoria": "loc.",
+    "etimologia": null,
+    "significati": [
+      "Frequente interruzione di lavoro o faccenda domestica"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 119,
+    "testo_libro": "lass{e} e pigghi{e} _loc._ Frequente interruzione di lavoro o faccenda domestica."
+  },
+  {
+    "id": "làssete",
+    "lemma": "làssete",
+    "grafia": "làss{e}t{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _laxatum_ da _laxare_",
+      "da_voci": []
+    },
+    "significati": [
+      "Lascito, legato per testamento"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 119,
+    "testo_libro": "làss{e}t{e} _s.m._ (lat. _laxatum_ da _laxare_) Lascito, legato per testamento."
+  },
+  {
+    "id": "lassoite",
+    "lemma": "lassoite",
+    "grafia": "lassoit{e}",
+    "omografo": null,
+    "categoria": "agg.",
+    "etimologia": {
+      "testo": "da _lassè_",
+      "da_voci": [
+        "lassè"
+      ]
+    },
+    "significati": [
+      "Lasciato"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 119,
+    "testo_libro": "lassoit{e} _agg._ (da _lassè_) Lasciato."
+  },
+  {
+    "id": "lastre",
+    "lemma": "lastre",
+    "grafia": "lastr{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _lastram_",
+      "da_voci": []
+    },
+    "significati": [
+      "Vetro per porta, finestra, ecc"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 119,
+    "testo_libro": "lastr{e} _s.m._ (lat. _lastram_) Vetro per porta, finestra, ecc."
+  },
+  {
+    "id": "latre",
+    "lemma": "latre",
+    "grafia": "latr{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _latronem_",
+      "da_voci": []
+    },
+    "significati": [
+      "Ladro"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "proverbio",
+        "dialetto": "_La m{e}gghi{e}r{e} du latr{e} non semb{e} sciouqu{e} e r{e}ir{e}_",
+        "italiano": null
+      }
+    ],
+    "rimandi": [],
+    "pagina": 119,
+    "testo_libro": "latr{e} _s.m._ (lat. _latronem_) Ladro || _prov.: La m{e}gghi{e}r{e} du latr{e} non semb{e} sciouqu{e} e r{e}ir{e}_."
+  },
+  {
+    "id": "latrucinie",
+    "lemma": "latrucinie",
+    "grafia": "latrucini{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _latrocinium_",
+      "da_voci": []
+    },
+    "significati": [
+      "Furto, ruberia"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 119,
+    "testo_libro": "latrucini{e} _s.m._ (lat. _latrocinium_) Furto, ruberia."
+  },
+  {
+    "id": "lattaroule",
+    "lemma": "lattaroule",
+    "grafia": "lattaroul{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _latt{e}_",
+      "da_voci": [
+        "latte"
+      ]
+    },
+    "significati": [
+      "Dente di latte"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 119,
+    "testo_libro": "lattaroul{e} _s.m._ (da _latt{e}_) Dente di latte."
+  },
+  {
+    "id": "latte",
+    "lemma": "latte",
+    "grafia": "latt{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "gr. _gala_",
+      "da_voci": []
+    },
+    "significati": [
+      "Latte"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 119,
+    "testo_libro": "latt{e} _s.m._ (gr. _gala_) Latte."
+  },
+  {
+    "id": "latteccafè",
+    "lemma": "latteccafè",
+    "grafia": "latteccafè",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _latt{e}_+_cafè_",
+      "da_voci": [
+        "latte",
+        "cafè"
+      ]
+    },
+    "significati": [
+      "Cappuccino"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 119,
+    "testo_libro": "latteccafè _s.m._ (da _latt{e}_+_cafè_) Cappuccino."
+  },
+  {
+    "id": "latte-de-foiche",
+    "lemma": "latte de foiche",
+    "grafia": "latt{e} de foich{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": null,
+    "significati": [
+      "Latte di fico (medicamento popolare contro i porri)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 119,
+    "testo_libro": "latt{e} de foich{e} _s.m._ Latte di fico (medicamento popolare contro i porri)."
+  },
+  {
+    "id": "lattoire",
+    "lemma": "lattoire",
+    "grafia": "lattoir{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _lactarium_",
+      "da_voci": []
+    },
+    "significati": [
+      "Lattaio"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 119,
+    "testo_libro": "lattoir{e} _s.m._ (lat. _lactarium_) Lattaio."
+  },
+  {
+    "id": "lattuche",
+    "lemma": "lattuche",
+    "grafia": "lattuch{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _herbam lactucam_",
+      "da_voci": []
+    },
+    "significati": [
+      "Lattuga"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "espressione",
+        "dialetto": "_Lattuch{e} ’nghiuppait{e} e ch{e} l’ov{e} da ghind{e}_",
+        "italiano": "lattuga con la parte centrale appallottolata"
+      }
+    ],
+    "rimandi": [],
+    "pagina": 119,
+    "testo_libro": "lattuch{e} _s.m._ (lat. _herbam lactucam_) Lattuga || _Lattuch{e} ’nghiuppait{e} e ch{e} l’ov{e} da ghind{e}:_ lattuga con la parte centrale appallottolata."
+  },
+  {
+    "id": "lattuchedde",
+    "lemma": "lattuchedde",
+    "grafia": "lattuchedd{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "dim. di _lattouch{e}_",
+      "da_voci": [
+        "lattouche"
+      ]
+    },
+    "significati": [
+      "Lattughina (medicamento empirico contro gli ascessi dentali)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 119,
+    "testo_libro": "lattuchedd{e} _s.f._ (dim. di _lattouch{e}_) Lattughina (medicamento empirico contro gli ascessi dentali)."
+  },
+  {
+    "id": "lattuchidde",
+    "lemma": "lattuchidde",
+    "grafia": "lattuchidd{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _lattuch{e}_",
+      "da_voci": [
+        "lattuche"
+      ]
+    },
+    "significati": [
+      "Lattugaccio (pianta campagnola data in pasto ai conigli)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 119,
+    "testo_libro": "lattuchidd{e} _s.m._ (da _lattuch{e}_) Lattugaccio (pianta campagnola data in pasto ai conigli)."
+  },
+  {
+    "id": "laturne",
+    "lemma": "laturne",
+    "grafia": "laturn{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _latratum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Lamento prolungato e fastidioso proprio delle prefiche, donne che piangevano a pagamento su di un cadavere (anche: _latun{e}_ e _talurn{e}_)"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "proverbio",
+        "dialetto": "_’Na volt{e} a l’ann{e}, Dij{e} ’u cumann{e}_",
+        "italiano": null
+      },
+      {
+        "tipo": "proverbio",
+        "dialetto": "_’na volt{e} au jurn{e}, gaj{e} nu laturn{e}_",
+        "italiano": null
+      }
+    ],
+    "rimandi": [
+      {
+        "tipo": "variante",
+        "voce": "latune",
+        "grafia": "latun{e}"
+      },
+      {
+        "tipo": "variante",
+        "voce": "talurne",
+        "grafia": "talurn{e}"
+      }
+    ],
+    "pagina": 122,
+    "testo_libro": "laturn{e} _s.m._ (lat. _latratum_) Lamento prolungato e fastidioso proprio delle prefiche, donne che piangevano a pagamento su di un cadavere (anche: _latun{e}_ e _talurn{e}_) || _prov.: ’Na volt{e} a l’ann{e}, Dij{e} ’u cumann{e}; ’na volt{e} au jurn{e}, gaj{e} nu laturn{e}_."
+  },
+  {
+    "id": "laude",
+    "lemma": "laude",
+    "grafia": "laud{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _ladanum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Laudano (medicamento liquido antidolorifico)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 122,
+    "testo_libro": "laud{e} _s.m._ (lat. _ladanum_) Laudano (medicamento liquido antidolorifico)."
+  },
+  {
+    "id": "laure",
+    "lemma": "Laure",
+    "grafia": "Laur{e}",
+    "omografo": null,
+    "categoria": "n.pr.",
+    "etimologia": {
+      "testo": "lat. _laurum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Laura (dim.: _Laurett{e}, Laurin{e}_)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 122,
+    "testo_libro": "Laur{e} _n.pr._ (lat. _laurum_) Laura (dim.: _Laurett{e}, Laurin{e}_)."
+  },
+  {
+    "id": "laure-sm",
+    "lemma": "laure",
+    "grafia": "laur{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _laurum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Alloro"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 122,
+    "testo_libro": "laur{e} _s.m._ (lat. _laurum_) Alloro."
+  },
+  {
+    "id": "lavagge",
+    "lemma": "lavagge",
+    "grafia": "lavagg{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "fr. _lavage_",
+      "da_voci": []
+    },
+    "significati": [
+      "Lavatura"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 122,
+    "testo_libro": "lavagg{e} _s.m._ (fr. _lavage_) Lavatura."
+  },
+  {
+    "id": "lavaminde",
+    "lemma": "lavaminde",
+    "grafia": "lavamind{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _lavè_",
+      "da_voci": [
+        "lavè"
+      ]
+    },
+    "significati": [
+      "Lavacro"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 122,
+    "testo_libro": "lavamind{e} _s.m._ (da _lavè_) Lavacro."
+  },
+  {
+    "id": "lavamoine",
+    "lemma": "lavamoine",
+    "grafia": "lavamoin{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _lavè_+_moin{e}_",
+      "da_voci": [
+        "lavè",
+        "moine"
+      ]
+    },
+    "significati": [
+      "Lavamani (alto trespolo in ferro con anello portacatino, a volte munito di specchio e poggiasapone)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 122,
+    "testo_libro": "lavamoin{e} _s.m._ (da _lavè_+_moin{e}_) Lavamani (alto trespolo in ferro con anello portacatino, a volte munito di specchio e poggiasapone)."
+  },
+  {
+    "id": "lavannaire",
+    "lemma": "lavannaire",
+    "grafia": "lavannair{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "da _lavè_",
+      "da_voci": [
+        "lavè"
+      ]
+    },
+    "significati": [
+      "Lavandaia"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 122,
+    "testo_libro": "lavannair{e} _s.f._ (da _lavè_) Lavandaia."
+  },
+  {
+    "id": "lavatoive",
+    "lemma": "lavatoive",
+    "grafia": "lavatoiv{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "fr. _lavatif_",
+      "da_voci": []
+    },
+    "significati": [
+      "Clistere",
+      "Scansafatiche"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 122,
+    "testo_libro": "lavatoiv{e} _s.m._ (fr. _lavatif_) Clistere; Scansafatiche."
+  },
+  {
+    "id": "lavatoure",
+    "lemma": "lavatoure",
+    "grafia": "lavatour{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _lavatorium_",
+      "da_voci": []
+    },
+    "significati": [
+      "Lavatoio"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 122,
+    "testo_libro": "lavatour{e} _s.m._ (lat. _lavatorium_) Lavatoio."
+  },
+  {
+    "id": "lavè",
+    "lemma": "lavè",
+    "grafia": "lavè",
+    "omografo": null,
+    "categoria": "v.",
+    "etimologia": {
+      "testo": "lat. _lavare_",
+      "da_voci": []
+    },
+    "significati": [
+      "Lavare, lavarsi"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 122,
+    "testo_libro": "lavè _v._ (lat. _lavare_) Lavare, lavarsi."
+  },
+  {
+    "id": "laveddaise",
+    "lemma": "laveddaise",
+    "grafia": "lav{e}ddais{e}",
+    "omografo": null,
+    "categoria": "f.",
+    "etimologia": null,
+    "significati": [],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "femminile",
+        "voce": "laveddoise",
+        "grafia": "lav{e}ddois{e}"
+      }
+    ],
+    "pagina": 122,
+    "testo_libro": "lav{e}ddais{e} _f._ di _lav{e}ddois{e}._"
+  },
+  {
+    "id": "laveddoise",
+    "lemma": "laveddoise",
+    "grafia": "lav{e}ddois{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _Lavidd{e}_",
+      "da_voci": [
+        "Lavidde"
+      ]
+    },
+    "significati": [
+      "Lavellese"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 122,
+    "testo_libro": "lav{e}ddois{e} _s.m._ (da _Lavidd{e}_) Lavellese."
+  },
+  {
+    "id": "la-vi",
+    "lemma": "la vi’?",
+    "grafia": "la vi’?",
+    "omografo": null,
+    "categoria": "escl.",
+    "etimologia": null,
+    "significati": [
+      "La vedi?, è arrivata!"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 122,
+    "testo_libro": "la vi’? _escl._ La vedi?, è arrivata!"
+  },
+  {
+    "id": "lavidde",
+    "lemma": "Lavidde",
+    "grafia": "Lavidd{e}",
+    "omografo": null,
+    "categoria": "n.pr.",
+    "etimologia": null,
+    "significati": [
+      "Lavello"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 122,
+    "testo_libro": "Lavidd{e} _n.pr._ Lavello."
+  },
+  {
+    "id": "lavidde-sm",
+    "lemma": "lavidde",
+    "grafia": "lavidd{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _labellum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Lavello, recipiente nel quale il fabbro bagna il ferro rovente per temprarlo"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 122,
+    "testo_libro": "lavidd{e} _s.m._ (lat. _labellum_) Lavello, recipiente nel quale il fabbro bagna il ferro rovente per temprarlo."
+  },
+  {
+    "id": "lavoite",
+    "lemma": "lavoite",
+    "grafia": "lavoit{e}",
+    "omografo": null,
+    "categoria": "agg.",
+    "etimologia": {
+      "testo": "da _lavè_",
+      "da_voci": [
+        "lavè"
+      ]
+    },
+    "significati": [
+      "Lavato"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 122,
+    "testo_libro": "lavoit{e} _agg._ (da _lavè_) Lavato."
+  },
+  {
+    "id": "lazzaredde",
+    "lemma": "lazzaredde",
+    "grafia": "lazzaredd{e}",
+    "omografo": null,
+    "categoria": "f.",
+    "etimologia": null,
+    "significati": [],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "femminile",
+        "voce": "lazzaridde",
+        "grafia": "lazzaridd{e}"
+      }
+    ],
+    "pagina": 122,
+    "testo_libro": "lazzaredd{e} _f._ di _lazzaridd{e}_."
+  },
+  {
+    "id": "lazzaridde",
+    "lemma": "lazzaridde",
+    "grafia": "lazzaridd{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "sp. _lazaro_",
+      "da_voci": []
+    },
+    "significati": [
+      "Piccolo vagabondo, fannullone"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 122,
+    "testo_libro": "lazzaridd{e} _s.m._ (sp. _lazaro_) Piccolo vagabondo, fannullone."
+  },
+  {
+    "id": "lazzariè",
+    "lemma": "lazzariè",
+    "grafia": "lazzariè",
+    "omografo": null,
+    "categoria": "v.",
+    "etimologia": {
+      "testo": "da _san Lazzaro_",
+      "da_voci": [
+        "san Lazzaro"
+      ]
+    },
+    "significati": [
+      "Piagare"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 122,
+    "testo_libro": "lazzariè _v._ (da _san Lazzaro_) Piagare."
+  },
+  {
+    "id": "lazzarioite",
+    "lemma": "lazzarioite",
+    "grafia": "lazzarioit{e}",
+    "omografo": null,
+    "categoria": "agg.",
+    "etimologia": {
+      "testo": "da _lazzariè_",
+      "da_voci": [
+        "lazzariè"
+      ]
+    },
+    "significati": [
+      "Piagato"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 122,
+    "testo_libro": "lazzarioit{e} _agg._ (da _lazzariè_) Piagato."
+  },
+  {
+    "id": "lazzaroune-1",
+    "lemma": "lazzaroune",
+    "grafia": "lazzaroun{e}",
+    "omografo": 1,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "sp. _lazaro_",
+      "da_voci": []
+    },
+    "significati": [
+      "Briccone",
+      "Palo con biforcazione laterale al quale i pastori appendono la caldaia"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 122,
+    "testo_libro": "lazzaroun{e}^1 _s.m._ (sp. _lazaro_) Briccone; Palo con biforcazione laterale al quale i pastori appendono la caldaia."
+  },
+  {
+    "id": "lazzaroune-2",
+    "lemma": "lazzaroune",
+    "grafia": "lazzaroun{e}",
+    "omografo": 2,
+    "categoria": "s.f.",
+    "etimologia": null,
+    "significati": [
+      "Lazzaruola (frutto acidulo rosso e bianco)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 122,
+    "testo_libro": "lazzaroun{e}^2 _s.f._ Lazzaruola (frutto acidulo rosso e bianco)."
+  },
+  {
+    "id": "lazze",
+    "lemma": "lazze",
+    "grafia": "lazz{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "sp. _lazo_",
+      "da_voci": []
+    },
+    "significati": [
+      "Laccio, cordicella, stringa",
+      "Rievocazione del passato"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "espressione",
+        "dialetto": "_I lazz{e} d{e} Pasqualoin{e}_",
+        "italiano": "discorso preso molto alla lontana"
+      }
+    ],
+    "rimandi": [],
+    "pagina": 122,
+    "testo_libro": "lazz{e} _s.m._ (sp. _lazo_) Laccio, cordicella, stringa; Rievocazione del passato || _I lazz{e} d{e} Pasqualoin{e}:_ discorso preso molto alla lontana."
+  },
+  {
+    "id": "lazzetidde",
+    "lemma": "lazzetidde",
+    "grafia": "lazz{e}tidd{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "dim. di _lazz{e}_",
+      "da_voci": [
+        "lazze"
+      ]
+    },
+    "significati": [
+      "Laccetto"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 122,
+    "testo_libro": "lazz{e}tidd{e} _s.m._ (dim. di _lazz{e}_) Laccetto."
+  },
+  {
+    "id": "làzzule",
+    "lemma": "làzzule",
+    "grafia": "làzzul{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _lazz{e}_",
+      "da_voci": [
+        "lazze"
+      ]
+    },
+    "significati": [
+      "Propaggine, ramo sotterrato perché diventi a sua volta pianta"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 122,
+    "testo_libro": "làzzul{e} _s.m._ (da _lazz{e}_) Propaggine, ramo sotterrato perché diventi a sua volta pianta."
+  },
+  {
+    "id": "lè-lè",
+    "lemma": "lè-lè!",
+    "grafia": "lè-lè!",
+    "omografo": null,
+    "categoria": "escl.",
+    "etimologia": null,
+    "significati": [
+      "_imper._ (apoc. di _luè_ ) Levati di torno!"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 122,
+    "testo_libro": "lè-lè! _escl. imper._ (apoc. di _luè_ ) Levati di torno!"
+  },
+  {
+    "id": "lebbedenose",
+    "lemma": "lebbedenose",
+    "grafia": "l{e}bb{e}d{e}nos{e}",
+    "omografo": null,
+    "categoria": "f.",
+    "etimologia": null,
+    "significati": [],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "femminile",
+        "voce": "lebbedenouse",
+        "grafia": "l{e}bb{e}d{e}nous{e}"
+      }
+    ],
+    "pagina": 122,
+    "testo_libro": "l{e}bb{e}d{e}nos{e} _f._ di _l{e}bb{e}d{e}nous{e}._"
+  },
+  {
+    "id": "lebbedenouse",
+    "lemma": "lebbedenouse",
+    "grafia": "l{e}bb{e}d{e}nous{e}",
+    "omografo": null,
+    "categoria": "agg.",
+    "etimologia": {
+      "testo": "lat. _libidinem_",
+      "da_voci": []
+    },
+    "significati": [
+      "Libidinoso"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 122,
+    "testo_libro": "l{e}bb{e}d{e}nous{e} _agg._ (lat. _libidinem_) Libidinoso."
+  },
+  {
+    "id": "lebbre",
+    "lemma": "lebbre",
+    "grafia": "lebbr{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _leporem_",
+      "da_voci": []
+    },
+    "significati": [
+      "Lepre"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "espressione",
+        "dialetto": "_P{e}gghiè ’u lebbr{e} pu carr{e}_",
+        "italiano": "lentezza, indecisione"
+      }
+    ],
+    "rimandi": [],
+    "pagina": 122,
+    "testo_libro": "lebbr{e} _s.m._ (lat. _leporem_) Lepre || _P{e}gghiè ’u lebbr{e} pu carr{e}:_ lentezza, indecisione."
+  },
+  {
+    "id": "lebbrette-1",
+    "lemma": "lebbrette",
+    "grafia": "l{e}bbrett{e}",
+    "omografo": 1,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "dim. di _libbr{e}_",
+      "da_voci": [
+        "libbre"
+      ]
+    },
+    "significati": [
+      "Libricino",
+      "Libretto di opera lirica"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 122,
+    "testo_libro": "l{e}bbrett{e}^1 _s.m._ (dim. di _libbr{e}_) Libricino; Libretto di opera lirica."
+  },
+  {
+    "id": "lebbrette-2",
+    "lemma": "lebbrette",
+    "grafia": "l{e}bbrett{e}",
+    "omografo": 2,
+    "categoria": "s.f.",
+    "etimologia": null,
+    "significati": [
+      "Agendina (senza indicazione di date con fogli a quadretti e copertina in cartoncino nero sulla quale, da parte dei venditori di generi alimentari e persino del caffettiere ambulante, si segnavano le vendite a credito da saldare periodicamente)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 122,
+    "testo_libro": "l{e}bbrett{e}^2 _s.f._ Agendina (senza indicazione di date con fogli a quadretti e copertina in cartoncino nero sulla quale, da parte dei venditori di generi alimentari e persino del caffettiere ambulante, si segnavano le vendite a credito da saldare periodicamente)."
+  },
+  {
+    "id": "lebbrigne",
+    "lemma": "lebbrigne",
+    "grafia": "l{e}bbrign{e}",
+    "omografo": null,
+    "categoria": "agg.",
+    "etimologia": {
+      "testo": "da _lebbr{e}_",
+      "da_voci": [
+        "lebbre"
+      ]
+    },
+    "significati": [
+      "Leprino, leprigno"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "espressione",
+        "dialetto": "_Muss{e} l{e}bbrign{e}_",
+        "italiano": "labbro leporino"
+      }
+    ],
+    "rimandi": [],
+    "pagina": 122,
+    "testo_libro": "l{e}bbrign{e} _agg._ (da _lebbr{e}_) Leprino, leprigno || _Muss{e} l{e}bbrign{e}:_ labbro leporino."
+  },
+  {
+    "id": "lebbroune",
+    "lemma": "lebbroune",
+    "grafia": "l{e}bbroun{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "accr. di _libbr{e}_",
+      "da_voci": [
+        "libbre"
+      ]
+    },
+    "significati": [
+      "Librone, grosso registro o volume"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 122,
+    "testo_libro": "l{e}bbroun{e} _s.m._ (accr. di _libbr{e}_) Librone, grosso registro o volume."
+  },
+  {
+    "id": "lebbruzze",
+    "lemma": "lebbruzze",
+    "grafia": "l{e}bbruzz{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "dim. di _lebbr{e}_",
+      "da_voci": [
+        "lebbre"
+      ]
+    },
+    "significati": [
+      "Leprotto"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 122,
+    "testo_libro": "l{e}bbruzz{e} _s.m._ (dim. di _lebbr{e}_) Leprotto."
+  },
+  {
+    "id": "leccacule",
+    "lemma": "leccacule",
+    "grafia": "l{e}ccacul{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _all{e}cchè_+_cul{e}_",
+      "da_voci": [
+        "allecchè",
+        "cule"
+      ]
+    },
+    "significati": [
+      "Lecchino"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 122,
+    "testo_libro": "l{e}ccacul{e} _s.m._ (da _all{e}cchè_+_cul{e}_) Lecchino."
+  },
+  {
+    "id": "leccaminde",
+    "lemma": "leccaminde",
+    "grafia": "l{e}ccamind{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _all{e}cchè_",
+      "da_voci": [
+        "allecchè"
+      ]
+    },
+    "significati": [
+      "Adulazione"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 122,
+    "testo_libro": "l{e}ccamind{e} _s.m._ (da _all{e}cchè_) Adulazione."
+  },
+  {
+    "id": "leccamusse",
+    "lemma": "leccamusse",
+    "grafia": "l{e}ccamuss{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _all{e}cchè_+_muss{e}_",
+      "da_voci": [
+        "allecchè",
+        "musse"
+      ]
+    },
+    "significati": [
+      "Schiaffo dato sulle labbra"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 122,
+    "testo_libro": "l{e}ccamuss{e} _s.m._ (da _all{e}cchè_+_muss{e}_) Schiaffo dato sulle labbra."
+  },
+  {
+    "id": "leccandredde",
+    "lemma": "leccandredde",
+    "grafia": "l{e}ccandredd{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "lat. _leccatricem_",
+      "da_voci": []
+    },
+    "significati": [
+      "Leccornia, sugo tanto squisito da far leccare le dita"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 122,
+    "testo_libro": "l{e}ccandredd{e} _s.f._ (lat. _leccatricem_) Leccornia, sugo tanto squisito da far leccare le dita."
+  },
+  {
+    "id": "leccarde",
+    "lemma": "Leccarde",
+    "grafia": "L{e}ccard{e}",
+    "omografo": null,
+    "categoria": "n.pr.",
+    "etimologia": {
+      "testo": "germ. _ric_+_hard_",
+      "da_voci": []
+    },
+    "significati": [
+      "Riccardo"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 122,
+    "testo_libro": "L{e}ccard{e} _n.pr._ (germ. _ric_+_hard_) Riccardo."
+  },
+  {
+    "id": "leccarde-sf",
+    "lemma": "leccarde",
+    "grafia": "l{e}ccard{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": null,
+    "significati": [
+      "Leccarda (cassetta metallica che si pone sotto organi in movimento per raccogliere l’olio lubrificante)",
+      "Teglia di rame o alluminio per raccogliere il grasso colante dall’arrosto"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 122,
+    "testo_libro": "l{e}ccard{e} _s.f._ Leccarda (cassetta metallica che si pone sotto organi in movimento per raccogliere l’olio lubrificante); Teglia di rame o alluminio per raccogliere il grasso colante dall’arrosto."
+  },
+  {
+    "id": "leccioise-1",
+    "lemma": "leccioise",
+    "grafia": "l{e}cciois{e}",
+    "omografo": 1,
+    "categoria": "s.m.",
+    "etimologia": null,
+    "significati": [
+      "Leccese"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 122,
+    "testo_libro": "l{e}cciois{e}^1 _s.m._ Leccese."
+  },
+  {
+    "id": "leccioise-2",
+    "lemma": "leccioise",
+    "grafia": "l{e}cciois{e}",
+    "omografo": 2,
+    "categoria": "s.f.",
+    "etimologia": null,
+    "significati": [
+      "Grande campanaccio da viaggio per bovini tipico del Salento"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 122,
+    "testo_libro": "l{e}cciois{e}^2 _s.f._ Grande campanaccio da viaggio per bovini tipico del Salento."
+  },
+  {
+    "id": "lecenziè",
+    "lemma": "lecenziè",
+    "grafia": "l{e}c{e}nziè",
+    "omografo": null,
+    "categoria": "v.",
+    "etimologia": {
+      "testo": "lat. _licentiam_",
+      "da_voci": []
+    },
+    "significati": [
+      "Licenziare, mandar via"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 122,
+    "testo_libro": "l{e}c{e}nziè _v._ (lat. _licentiam_) Licenziare, mandar via."
+  },
+  {
+    "id": "lecenzioite",
+    "lemma": "lecenzioite",
+    "grafia": "l{e}c{e}nzioit{e}",
+    "omografo": null,
+    "categoria": "agg.",
+    "etimologia": {
+      "testo": "da _l{e}c{e}nziè_",
+      "da_voci": [
+        "lecenziè"
+      ]
+    },
+    "significati": [
+      "Licenziato"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 122,
+    "testo_libro": "l{e}c{e}nzioit{e} _agg._ (da _l{e}c{e}nziè_) Licenziato."
+  },
+  {
+    "id": "legatoure",
+    "lemma": "legatoure",
+    "grafia": "l{e}gatour{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _ligare_",
+      "da_voci": []
+    },
+    "significati": [
+      "Rilegatore di libri"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 122,
+    "testo_libro": "l{e}gatour{e} _s.m._ (lat. _ligare_) Rilegatore di libri."
+  },
+  {
+    "id": "legature",
+    "lemma": "legature",
+    "grafia": "l{e}gatur{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "lat. _ligaturam_",
+      "da_voci": []
+    },
+    "significati": [
+      "Legaccio (arc.: _attaccator{e}_)"
+    ],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "forma_arcaica",
+        "voce": "attaccatore",
+        "grafia": "attaccator{e}"
+      }
+    ],
+    "pagina": 122,
+    "testo_libro": "l{e}gatur{e} _s.f._ (lat. _ligaturam_) Legaccio (arc.: _attaccator{e}_)."
+  },
+  {
+    "id": "legge-1",
+    "lemma": "legge",
+    "grafia": "legg{e}",
+    "omografo": 1,
+    "categoria": "v.",
+    "etimologia": {
+      "testo": "lat. _legere_",
+      "da_voci": []
+    },
+    "significati": [
+      "Leggere"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "espressione",
+        "dialetto": "_Senza legg{e} e scriv{e}_",
+        "italiano": "senza perdere tempo"
+      }
+    ],
+    "rimandi": [],
+    "pagina": 122,
+    "testo_libro": "legg{e}^1 _v._ (lat. _legere_) Leggere || _Senza legg{e} e scriv{e}:_ senza perdere tempo."
+  },
+  {
+    "id": "legge-2",
+    "lemma": "legge",
+    "grafia": "legg{e}",
+    "omografo": 2,
+    "categoria": "f.",
+    "etimologia": null,
+    "significati": [],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "femminile",
+        "voce": "ligge",
+        "grafia": "ligg{e}"
+      }
+    ],
+    "pagina": 122,
+    "testo_libro": "legg{e}^2 _f._ di _ligg{e}._"
+  },
+  {
+    "id": "legge-3",
+    "lemma": "legge",
+    "grafia": "legg{e}",
+    "omografo": 3,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "lat. _legem_",
+      "da_voci": []
+    },
+    "significati": [
+      "Legge"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 122,
+    "testo_libro": "legg{e}^3 _s.f._ (lat. _legem_) Legge."
+  },
+  {
+    "id": "leggia-legge",
+    "lemma": "leggia-legge",
+    "grafia": "leggia-legg{e}",
+    "omografo": null,
+    "categoria": "f.",
+    "etimologia": null,
+    "significati": [],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "femminile",
+        "voce": "ligge-ligge",
+        "grafia": "ligg{e}-ligg{e}"
+      }
+    ],
+    "pagina": 122,
+    "testo_libro": "leggia-legg{e} _f._ di _ligg{e}-ligg{e}._"
+  },
+  {
+    "id": "leggije",
+    "lemma": "leggije",
+    "grafia": "l{e}ggij{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _legg{e}^1_",
+      "da_voci": [
+        "legge"
+      ]
+    },
+    "significati": [
+      "Leggio, colonnina sormontata da tavoletta reggilibro"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 122,
+    "testo_libro": "l{e}ggij{e} _s.m._ (da _legg{e}^1_) Leggio, colonnina sormontata da tavoletta reggilibro."
+  },
+  {
+    "id": "leggijre",
+    "lemma": "Leggijre",
+    "grafia": "L{e}ggijr{e}",
+    "omografo": null,
+    "categoria": "n.pr.",
+    "etimologia": {
+      "testo": "germ. _hrod_+_ger_",
+      "da_voci": []
+    },
+    "significati": [
+      "Ruggiero (dim.: _Gerin{e}_)"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "proverbio",
+        "dialetto": "_Sand{e} L{e}ggijr{e}, gousc{e} nonn’aj{e} cume aijr{e}_",
+        "italiano": null
+      }
+    ],
+    "rimandi": [],
+    "pagina": 122,
+    "testo_libro": "L{e}ggijr{e} _n.pr._ (germ. _hrod_+_ger_) Ruggiero (dim.: _Gerin{e}_) || _prov.: Sand{e} L{e}ggijr{e}, gousc{e} nonn’aj{e} cume aijr{e}._"
+  },
+  {
+    "id": "leggijre-agg",
+    "lemma": "leggijre",
+    "grafia": "l{e}ggijr{e}",
+    "omografo": null,
+    "categoria": "agg.",
+    "etimologia": {
+      "testo": "fr. _legier_",
+      "da_voci": []
+    },
+    "significati": [
+      "Leggero, lieve"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 123,
+    "testo_libro": "l{e}ggijr{e} _agg._ (fr. _legier_) Leggero, lieve."
+  },
+  {
+    "id": "leggìtteme-1",
+    "lemma": "leggìtteme",
+    "grafia": "l{e}ggìtt{e}m{e}",
+    "omografo": 1,
+    "categoria": "agg.",
+    "etimologia": {
+      "testo": "lat. _legitimum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Sano, non bacato (di frutto)",
+      "Legittimo"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 123,
+    "testo_libro": "l{e}ggìtt{e}m{e}^1 _agg._ (lat. _legitimum_) Sano, non bacato (di frutto); Legittimo."
+  },
+  {
+    "id": "leggìtteme-2",
+    "lemma": "leggìtteme",
+    "grafia": "l{e}ggìtt{e}m{e}",
+    "omografo": 2,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "lat. _legem_",
+      "da_voci": []
+    },
+    "significati": [
+      "Quota di eredità spettante per legge ad alcuni congiunti, in caso di morte del proprietario di beni mobili o immobili"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 123,
+    "testo_libro": "l{e}ggìtt{e}m{e}^2 _s.f._ (lat. _legem_) Quota di eredità spettante per legge ad alcuni congiunti, in caso di morte del proprietario di beni mobili o immobili."
+  },
+  {
+    "id": "legnaroule",
+    "lemma": "legnaroule",
+    "grafia": "l{e}gnaroul{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _legn{e}_",
+      "da_voci": [
+        "legne"
+      ]
+    },
+    "significati": [
+      "Legnaiolo"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 123,
+    "testo_libro": "l{e}gnaroul{e} _s.m._ (da _legn{e}_) Legnaiolo."
+  },
+  {
+    "id": "legnesande",
+    "lemma": "legnesande",
+    "grafia": "legn{e}sand{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": null,
+    "significati": [
+      "Kaki, loto del Giappone (detto anche albero delle dee o albero santo)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 123,
+    "testo_libro": "legn{e}sand{e} _s.m._ Kaki, loto del Giappone (detto anche albero delle dee o albero santo)."
+  },
+  {
+    "id": "legne",
+    "lemma": "legne",
+    "grafia": "legn{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _lignum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Nave (termine usato dagli emigranti italiani in America)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 123,
+    "testo_libro": "legn{e} _s.m._ (lat. _lignum_) Nave (termine usato dagli emigranti italiani in America)."
+  },
+  {
+    "id": "legnoime",
+    "lemma": "legnoime",
+    "grafia": "l{e}gnoim{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _lignamen_",
+      "da_voci": []
+    },
+    "significati": [
+      "Legname, catasta di tavole di legno"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "proverbio",
+        "dialetto": "_Da ’stu l{e}gnoim{e} s{e} fann{e} i zùcch{e}l{e}_",
+        "italiano": null
+      },
+      {
+        "tipo": "proverbio",
+        "dialetto": "_Ogne l{e}gnoim{e} t{e}n{e} ’u fum{e} su{e}_",
+        "italiano": null
+      }
+    ],
+    "rimandi": [],
+    "pagina": 123,
+    "testo_libro": "l{e}gnoim{e} _s.m._ (lat. _lignamen_) Legname, catasta di tavole di legno || _prov.: Da ’stu l{e}gnoim{e} s{e} fann{e} i zùcch{e}l{e}; Ogne l{e}gnoim{e} t{e}n{e} ’u fum{e} su{e}_."
+  },
+  {
+    "id": "leire",
+    "lemma": "leire",
+    "grafia": "l{e}ir{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "lat. _libram_",
+      "da_voci": []
+    },
+    "significati": [
+      "Lira, denaro"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "espressione",
+        "dialetto": "_Li mangh{e} diciannouv{e} sold{e} p’accucchiè ’na l{e}ir{e}_",
+        "italiano": null
+      }
+    ],
+    "rimandi": [],
+    "pagina": 123,
+    "testo_libro": "l{e}ir{e} _s.f._ (lat. _libram_) Lira, denaro || _Li mangh{e} diciannouv{e} sold{e} p’accucchiè ’na l{e}ir{e}_."
+  },
+  {
+    "id": "leite",
+    "lemma": "leite",
+    "grafia": "l{e}it{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "lat. _litem_",
+      "da_voci": []
+    },
+    "significati": [
+      "Lite"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "proverbio",
+        "dialetto": "_Non t{e} m{e}ttenn{e} a fè a l{e}it{e} ch{e} chi gaj{e} chiù fort{e} d{e} t{e}j{e}_",
+        "italiano": null
+      }
+    ],
+    "rimandi": [],
+    "pagina": 123,
+    "testo_libro": "l{e}it{e} _s.f._ (lat. _litem_) Lite || _prov.: Non t{e} m{e}ttenn{e} a fè a l{e}it{e} ch{e} chi gaj{e} chiù fort{e} d{e} t{e}j{e}_."
+  },
+  {
+    "id": "lemature",
+    "lemma": "lemature",
+    "grafia": "l{e}matur{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "da _lim{e}_",
+      "da_voci": [
+        "lime"
+      ]
+    },
+    "significati": [
+      "Limatura"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 123,
+    "testo_libro": "l{e}matur{e} _s.f._ (da _lim{e}_) Limatura."
+  },
+  {
+    "id": "lemazze",
+    "lemma": "lemazze",
+    "grafia": "l{e}mazz{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "lat. _limaceam_",
+      "da_voci": []
+    },
+    "significati": [
+      "Schiuma di lumaca"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 123,
+    "testo_libro": "l{e}mazz{e} _s.f._ (lat. _limaceam_) Schiuma di lumaca."
+  },
+  {
+    "id": "lèmete",
+    "lemma": "lèmete",
+    "grafia": "lèm{e}t{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _limitem_",
+      "da_voci": []
+    },
+    "significati": [
+      "Confine"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 123,
+    "testo_libro": "lèm{e}t{e} _s.m._ (lat. _limitem_) Confine."
+  },
+  {
+    "id": "lemette",
+    "lemma": "lemette",
+    "grafia": "l{e}mett{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "dim. di _lim{e}_",
+      "da_voci": [
+        "lime"
+      ]
+    },
+    "significati": [
+      "Limetta per unghie"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 123,
+    "testo_libro": "l{e}mett{e} _s.f._ (dim. di _lim{e}_) Limetta per unghie."
+  },
+  {
+    "id": "lemijre",
+    "lemma": "lemijre",
+    "grafia": "l{e}mijr{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "fr. _limier_",
+      "da_voci": []
+    },
+    "significati": [
+      "Cane bracco"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 123,
+    "testo_libro": "l{e}mijr{e} _s.m._ (fr. _limier_) Cane bracco."
+  },
+  {
+    "id": "lemòsene",
+    "lemma": "lemòsene",
+    "grafia": "l{e}mòs{e}n{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "lat. tardo _elemosynam_",
+      "da_voci": []
+    },
+    "significati": [
+      "Elemosina, obolo"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "proverbio",
+        "dialetto": "_Tutt’i prèd{e}ch{e} f{e}rnèsc{e}n{e} ch{e} la l{e}mòs{e}n{e}_",
+        "italiano": null
+      }
+    ],
+    "rimandi": [],
+    "pagina": 123,
+    "testo_libro": "l{e}mòs{e}n{e} _s.f._ (lat. tardo _elemosynam_) Elemosina, obolo || _prov.: Tutt’i prèd{e}ch{e} f{e}rnèsc{e}n{e} ch{e} la l{e}mòs{e}n{e}_."
+  },
+  {
+    "id": "lemoune",
+    "lemma": "lemoune",
+    "grafia": "l{e}moun{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "ar. _limun_",
+      "da_voci": []
+    },
+    "significati": [
+      "Limone"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "espressione",
+        "dialetto": "_T{e} l’à ’bbuskoit{e} ’u l{e}moun{e}!_",
+        "italiano": "hai avuto la fregatura!"
+      },
+      {
+        "tipo": "espressione",
+        "dialetto": "_P{e}gghiàt{e}v{e} ’u l{e}moun{e}, ca è semb{e} bun{e}_",
+        "italiano": "grido del venditore di limoni"
+      }
+    ],
+    "rimandi": [],
+    "pagina": 123,
+    "testo_libro": "l{e}moun{e} _s.m._ (ar. _limun_) Limone || _T{e} l’à ’bbuskoit{e} ’u l{e}moun{e}!:_ hai avuto la fregatura!; _P{e}gghiàt{e}v{e} ’u l{e}moun{e}, ca è semb{e} bun{e}:_ grido del venditore di limoni."
+  },
+  {
+    "id": "lemungedde",
+    "lemma": "lemungedde",
+    "grafia": "l{e}mungedd{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "da _l{e}moun{e}_",
+      "da_voci": [
+        "lemoune"
+      ]
+    },
+    "significati": [
+      "Limoncella (mela gialla saporitissima, oblunga e grinzosa)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 123,
+    "testo_libro": "l{e}mungedd{e} _s.f._ (da _l{e}moun{e}_) Limoncella (mela gialla saporitissima, oblunga e grinzosa)."
+  },
+  {
+    "id": "lemunoire",
+    "lemma": "lemunoire",
+    "grafia": "l{e}munoir{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _l{e}moune_",
+      "da_voci": [
+        "lemoune"
+      ]
+    },
+    "significati": [
+      "Venditore di limoni"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 123,
+    "testo_libro": "l{e}munoir{e} _s.m._ (da _l{e}moune_) Venditore di limoni."
+  },
+  {
+    "id": "lemusenè",
+    "lemma": "lemusenè",
+    "grafia": "l{e}mus{e}nè",
+    "omografo": null,
+    "categoria": "v.",
+    "etimologia": {
+      "testo": "da _l{e}mòs{e}n{e}_",
+      "da_voci": [
+        "lemòsene"
+      ]
+    },
+    "significati": [
+      "Mendicare"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 123,
+    "testo_libro": "l{e}mus{e}nè _v._ (da _l{e}mòs{e}n{e}_) Mendicare."
+  },
+  {
+    "id": "lemusenijre",
+    "lemma": "lemusenijre",
+    "grafia": "l{e}mus{e}nijr{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _l{e}mòs{e}n{e}_",
+      "da_voci": [
+        "lemòsene"
+      ]
+    },
+    "significati": [
+      "Elemosiniere (carica ecclesiastica)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 123,
+    "testo_libro": "l{e}mus{e}nijr{e} _s.m._ (da _l{e}mòs{e}n{e}_) Elemosiniere (carica ecclesiastica)."
+  },
+  {
+    "id": "lenazze",
+    "lemma": "lenazze",
+    "grafia": "l{e}nazz{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "gr. _linon_",
+      "da_voci": []
+    },
+    "significati": [
+      "Vinaccia"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 123,
+    "testo_libro": "l{e}nazz{e} _s.m._ (gr. _linon_) Vinaccia."
+  },
+  {
+    "id": "lende",
+    "lemma": "lende",
+    "grafia": "lend{e}",
+    "omografo": null,
+    "categoria": "f.",
+    "etimologia": null,
+    "significati": [],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "femminile",
+        "voce": "linde",
+        "grafia": "lind{e}"
+      }
+    ],
+    "pagina": 123,
+    "testo_libro": "lend{e} _f._ di _lind{e}._"
+  },
+  {
+    "id": "lendecchie",
+    "lemma": "lendecchie",
+    "grafia": "l{e}ndecchi{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "lat. _lenticulam_",
+      "da_voci": []
+    },
+    "significati": [
+      "Lenticchia (anche: _mìccul{e}_)"
+    ],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "variante",
+        "voce": "mìccule",
+        "grafia": "mìccul{e}"
+      }
+    ],
+    "pagina": 123,
+    "testo_libro": "l{e}ndecchi{e} _s.f._ (lat. _lenticulam_) Lenticchia (anche: _mìccul{e}_)."
+  },
+  {
+    "id": "lendinie",
+    "lemma": "lendinie",
+    "grafia": "l{e}ndini{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "lat. _lentiginem_",
+      "da_voci": []
+    },
+    "significati": [
+      "Lentiggine"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 123,
+    "testo_libro": "l{e}ndini{e} _s.f._ (lat. _lentiginem_) Lentiggine."
+  },
+  {
+    "id": "lengoute",
+    "lemma": "lengoute",
+    "grafia": "l{e}ngout{e}",
+    "omografo": null,
+    "categoria": "agg.",
+    "etimologia": {
+      "testo": "da _lengu{e}_",
+      "da_voci": [
+        "lengue"
+      ]
+    },
+    "significati": [
+      "Maldicente"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 123,
+    "testo_libro": "l{e}ngout{e} _agg._ (da _lengu{e}_) Maldicente."
+  },
+  {
+    "id": "lenguaine",
+    "lemma": "lenguaine",
+    "grafia": "l{e}nguain{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "da _lengu{e}_",
+      "da_voci": [
+        "lengue"
+      ]
+    },
+    "significati": [
+      "Linguina"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 123,
+    "testo_libro": "l{e}nguain{e} _s.f._ (da _lengu{e}_) Linguina."
+  },
+  {
+    "id": "lengualonghe",
+    "lemma": "lengualonghe",
+    "grafia": "lengualongh{e}",
+    "omografo": null,
+    "categoria": "s.",
+    "etimologia": null,
+    "significati": [
+      "(da _lengu{e}_+_longh{e}_ Linguacciuta/o (anche: _l{e}ngout{e}_)"
+    ],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "variante",
+        "voce": "lengoute",
+        "grafia": "l{e}ngout{e}"
+      }
+    ],
+    "pagina": 123,
+    "testo_libro": "lengualongh{e} _s._ (da _lengu{e}_+_longh{e}_ Linguacciuta/o (anche: _l{e}ngout{e}_)."
+  },
+  {
+    "id": "lengue",
+    "lemma": "lengue",
+    "grafia": "lengu{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "sp. _lengua_",
+      "da_voci": []
+    },
+    "significati": [
+      "Lingua, favella, parlata",
+      "Vanto di supremazia"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "proverbio",
+        "dialetto": "_La lengu{e}, non t{e}n{e} uss{e}, ma romb{e} l’uss{e}_",
+        "italiano": null
+      },
+      {
+        "tipo": "proverbio",
+        "dialetto": "_Chi t{e}n{e} lengu{e} vè ’nzardegn{e}_",
+        "italiano": null
+      }
+    ],
+    "rimandi": [],
+    "pagina": 123,
+    "testo_libro": "lengu{e} _s.f._ (sp. _lengua_) Lingua, favella, parlata; Vanto di supremazia || _prov.: La lengu{e}, non t{e}n{e} uss{e}, ma romb{e} l’uss{e}; Chi t{e}n{e} lengu{e} vè ’nzardegn{e}_."
+  },
+  {
+    "id": "lengue-de-vouve",
+    "lemma": "lengue de vouve",
+    "grafia": "lengu{e} d{e} vouv{e}",
+    "omografo": null,
+    "categoria": "loc.",
+    "etimologia": {
+      "testo": "letter.: lingua di bue, dalla forma lunga e stretta del modulo",
+      "da_voci": []
+    },
+    "significati": [
+      "Cartella esattoriale, notifica di morosità, notula di pagamento"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 123,
+    "testo_libro": "lengu{e} d{e} vouv{e} _loc._ (letter.: lingua di bue, dalla forma lunga e stretta del modulo) Cartella esattoriale, notifica di morosità, notula di pagamento."
+  },
+  {
+    "id": "lenguette",
+    "lemma": "lenguette",
+    "grafia": "l{e}nguett{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "dim. di _lengu{e}_",
+      "da_voci": [
+        "lengue"
+      ]
+    },
+    "significati": [
+      "Linguetta (striscia di pelle posta sotto l’allacciatura della scarpa)",
+      "Tutto ciò che abbia forma simile ad una lingua, da tirare, strappare o alzare per l’apertura di scatole o barattoli"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 123,
+    "testo_libro": "l{e}nguett{e} _s.f._ (dim. di _lengu{e}_) Linguetta (striscia di pelle posta sotto l’allacciatura della scarpa); Tutto ciò che abbia forma simile ad una lingua, da tirare, strappare o alzare per l’apertura di scatole o barattoli."
+  },
+  {
+    "id": "lenguzze",
+    "lemma": "lenguzze",
+    "grafia": "l{e}nguzz{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "dim. di _lengu{e}_",
+      "da_voci": [
+        "lengue"
+      ]
+    },
+    "significati": [
+      "Linguetta",
+      "Donna linguacciuta"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 123,
+    "testo_libro": "l{e}nguzz{e} _s.f._ (dim. di _lengu{e}_) Linguetta; Donna linguacciuta."
+  },
+  {
+    "id": "leniette",
+    "lemma": "leniette",
+    "grafia": "l{e}niett{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "dim. di _lini{e}_",
+      "da_voci": [
+        "linie"
+      ]
+    },
+    "significati": [
+      "Lineetta"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 123,
+    "testo_libro": "l{e}niett{e} _s.f._ (dim. di _lini{e}_) Lineetta."
+  },
+  {
+    "id": "lenze",
+    "lemma": "lenze",
+    "grafia": "lenz{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "lat. _linteam_",
+      "da_voci": []
+    },
+    "significati": [
+      "Striscia di terreno o tela"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 123,
+    "testo_libro": "lenz{e} _s.f._ (lat. _linteam_) Striscia di terreno o tela."
+  },
+  {
+    "id": "lenziè",
+    "lemma": "lenziè",
+    "grafia": "l{e}nziè",
+    "omografo": null,
+    "categoria": "v.",
+    "etimologia": {
+      "testo": "da _lenz{e}_",
+      "da_voci": [
+        "lenze"
+      ]
+    },
+    "significati": [
+      "Ridurre in strisce"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 123,
+    "testo_libro": "l{e}nziè _v._ (da _lenz{e}_) Ridurre in strisce."
+  },
+  {
+    "id": "lenzioite",
+    "lemma": "lenzioite",
+    "grafia": "l{e}nzioit{e}",
+    "omografo": null,
+    "categoria": "agg.",
+    "etimologia": {
+      "testo": "da _l{e}nziè_",
+      "da_voci": [
+        "lenziè"
+      ]
+    },
+    "significati": [
+      "Ridotto a strisce"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 123,
+    "testo_libro": "l{e}nzioit{e} _agg._ (da _l{e}nziè_) Ridotto a strisce."
+  },
+  {
+    "id": "lenzule",
+    "lemma": "lenzule",
+    "grafia": "l{e}nzul{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _linteolum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Lenzuolo",
+      "Moneta cartacea prebellica del valore di 1000 lire (così detta per le sue dimensioni)"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "proverbio",
+        "dialetto": "_À stenn{e} i pid{e} p{e} quand{e} è lungh{e} ’u l{e}nzul{e}_",
+        "italiano": null
+      },
+      {
+        "tipo": "proverbio",
+        "dialetto": "_Ò guastoit{e} nu l{e}nzul{e} e non ò fatt{e} nu fazz{e}lett{e}_",
+        "italiano": null
+      }
+    ],
+    "rimandi": [],
+    "pagina": 123,
+    "testo_libro": "l{e}nzul{e} _s.m._ (lat. _linteolum_) Lenzuolo; Moneta cartacea prebellica del valore di 1000 lire (così detta per le sue dimensioni) || _prov.: À stenn{e} i pid{e} p{e} quand{e} è lungh{e} ’u l{e}nzul{e}; Ò guastoit{e} nu l{e}nzul{e} e non ò fatt{e} nu fazz{e}lett{e}_."
+  },
+  {
+    "id": "lenzuledde",
+    "lemma": "lenzuledde",
+    "grafia": "l{e}nzuledd{e}",
+    "omografo": null,
+    "categoria": "s.f. pl.",
+    "etimologia": {
+      "testo": "da _l{e}nzulidd{e}_",
+      "da_voci": [
+        "lenzulidde"
+      ]
+    },
+    "significati": [
+      "Lenzuoline a una piazza"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 123,
+    "testo_libro": "l{e}nzuledd{e} _s.f. pl._ (da _l{e}nzulidd{e}_) Lenzuoline a una piazza."
+  },
+  {
+    "id": "lenzulidde",
+    "lemma": "lenzulidde",
+    "grafia": "l{e}nzulidd{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "dim. di _l{e}nzul{e}_",
+      "da_voci": [
+        "lenzule"
+      ]
+    },
+    "significati": [
+      "Lenzuolino a una piazza per lettini di bambini",
+      "Moneta cartacea prebellica del valore di 500 lire"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 123,
+    "testo_libro": "l{e}nzulidd{e} _s.m._ (dim. di _l{e}nzul{e}_) Lenzuolino a una piazza per lettini di bambini; Moneta cartacea prebellica del valore di 500 lire."
+  },
+  {
+    "id": "leprigne",
+    "lemma": "leprigne",
+    "grafia": "l{e}prign{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _leporem_",
+      "da_voci": []
+    },
+    "significati": [
+      "Pallini di media grandezza per fucile da caccia"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 123,
+    "testo_libro": "l{e}prign{e} _s.m._ (lat. _leporem_) Pallini di media grandezza per fucile da caccia."
+  },
+  {
+    "id": "lequedè",
+    "lemma": "lequedè",
+    "grafia": "l{e}qu{e}dè",
+    "omografo": null,
+    "categoria": "v.",
+    "etimologia": {
+      "testo": "lat. _liquere_",
+      "da_voci": []
+    },
+    "significati": [
+      "Liquidare",
+      "Uccidere"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 123,
+    "testo_libro": "l{e}qu{e}dè _v._ (lat. _liquere_) Liquidare; Uccidere."
+  },
+  {
+    "id": "lequorizie",
+    "lemma": "lequorizie",
+    "grafia": "l{e}quorizi{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "gr. _glukouriza_",
+      "da_voci": []
+    },
+    "significati": [
+      "Liquirizia"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 123,
+    "testo_libro": "l{e}quorizi{e} _s.f._ (gr. _glukouriza_) Liquirizia."
+  },
+  {
+    "id": "lescè",
+    "lemma": "lescè",
+    "grafia": "l{e}scè",
+    "omografo": null,
+    "categoria": "v.",
+    "etimologia": {
+      "testo": "lat. _lixare_",
+      "da_voci": []
+    },
+    "significati": [
+      "Lisciare",
+      "Adulare (arc.: _all{e}scè_)"
+    ],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "forma_arcaica",
+        "voce": "allescè",
+        "grafia": "all{e}scè"
+      }
+    ],
+    "pagina": 123,
+    "testo_libro": "l{e}scè _v._ (lat. _lixare_) Lisciare; Adulare (arc.: _all{e}scè_)."
+  },
+  {
+    "id": "lescioite",
+    "lemma": "lescioite",
+    "grafia": "l{e}scioit{e}",
+    "omografo": null,
+    "categoria": "agg.",
+    "etimologia": {
+      "testo": "da _l{e}scè_",
+      "da_voci": [
+        "lescè"
+      ]
+    },
+    "significati": [
+      "Lisciato"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 123,
+    "testo_libro": "l{e}scioit{e} _agg._ (da _l{e}scè_) Lisciato."
+  },
+  {
+    "id": "lessaive",
+    "lemma": "lessaive",
+    "grafia": "l{e}ssaiv{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "lat. _lixiviam_",
+      "da_voci": []
+    },
+    "significati": [
+      "Lisciva (acqua bollente mescolata con cenere o con potassa caustica e soda, per il bucato)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 123,
+    "testo_libro": "l{e}ssaiv{e} _s.f._ (lat. _lixiviam_) Lisciva (acqua bollente mescolata con cenere o con potassa caustica e soda, per il bucato)."
+  },
+  {
+    "id": "letanije",
+    "lemma": "letanije",
+    "grafia": "l{e}tanij{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "gr. _litaneia_",
+      "da_voci": []
+    },
+    "significati": [
+      "Litania che completa il Rosario",
+      "Lunga serie di imprecazioni"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 123,
+    "testo_libro": "l{e}tanij{e} _s.f._ (gr. _litaneia_) Litania che completa il Rosario; Lunga serie di imprecazioni."
+  },
+  {
+    "id": "letecajole",
+    "lemma": "letecajole",
+    "grafia": "l{e}t{e}cajol{e}",
+    "omografo": null,
+    "categoria": "f.",
+    "etimologia": null,
+    "significati": [],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "femminile",
+        "voce": "letecajule",
+        "grafia": "l{e}t{e}cajul{e}"
+      }
+    ],
+    "pagina": 123,
+    "testo_libro": "l{e}t{e}cajol{e} _f._ di _l{e}t{e}cajul{e}._"
+  },
+  {
+    "id": "letecajule",
+    "lemma": "letecajule",
+    "grafia": "l{e}t{e}cajul{e}",
+    "omografo": null,
+    "categoria": "agg.",
+    "etimologia": {
+      "testo": "da _l{e}it{e}_",
+      "da_voci": [
+        "leite"
+      ]
+    },
+    "significati": [
+      "Litigioso"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 124,
+    "testo_libro": "l{e}t{e}cajul{e} _agg._ (da _l{e}it{e}_) Litigioso."
+  },
+  {
+    "id": "lettaire",
+    "lemma": "lettaire",
+    "grafia": "l{e}ttair{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "fr. _litier_",
+      "da_voci": []
+    },
+    "significati": [
+      "Strame, letto di paglia per bestiame",
+      "Tavole di legno sulle quali si poggia il materasso",
+      "Letto del carretto",
+      "Ecatacombe, strage",
+      "Strato di frutti caduti ai piedi dell’albero per maturazione"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 124,
+    "testo_libro": "l{e}ttair{e} _s.f._ (fr. _litier_) Strame, letto di paglia per bestiame; Tavole di legno sulle quali si poggia il materasso; Letto del carretto; Ecatacombe, strage; Strato di frutti caduti ai piedi dell’albero per maturazione."
+  },
+  {
+    "id": "letizzie",
+    "lemma": "Letizzie",
+    "grafia": "L{e}tizzi{e}",
+    "omografo": null,
+    "categoria": "n.pr.",
+    "etimologia": {
+      "testo": "lat. _laetitiam_",
+      "da_voci": []
+    },
+    "significati": [
+      "Letizia (dim.: _Ziell{e}_)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 124,
+    "testo_libro": "L{e}tizzi{e} _n.pr._ (lat. _laetitiam_) Letizia (dim.: _Ziell{e}_)."
+  },
+  {
+    "id": "lettecidde",
+    "lemma": "lettecidde",
+    "grafia": "l{e}tt{e}cidd{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "dim. di _litt{e}_",
+      "da_voci": [
+        "litte"
+      ]
+    },
+    "significati": [
+      "Lettino"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 124,
+    "testo_libro": "l{e}tt{e}cidd{e} _s.m._ (dim. di _litt{e}_) Lettino."
+  },
+  {
+    "id": "lettoraine",
+    "lemma": "lettoraine",
+    "grafia": "l{e}ttorain{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "da _Littorio_",
+      "da_voci": [
+        "Littorio"
+      ]
+    },
+    "significati": [
+      "Littorina (elegante automotrice ferroviaria dotata di motore anteriore e posteriore)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 124,
+    "testo_libro": "l{e}ttorain{e} _s.f._ (da _Littorio_) Littorina (elegante automotrice ferroviaria dotata di motore anteriore e posteriore)."
+  },
+  {
+    "id": "lettriciste",
+    "lemma": "lettriciste",
+    "grafia": "lettricist{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": null,
+    "significati": [
+      "Elettricista"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 124,
+    "testo_libro": "lettricist{e} _s.m._ Elettricista."
+  },
+  {
+    "id": "letturaine",
+    "lemma": "letturaine",
+    "grafia": "l{e}tturain{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "lat. med. _lecturam_",
+      "da_voci": []
+    },
+    "significati": [
+      "Leggio per libri corali, spartiti musicali, e per il canto delle profezie pasquali in chiesa"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 124,
+    "testo_libro": "l{e}tturain{e} _s.f._ (lat. med. _lecturam_) Leggio per libri corali, spartiti musicali, e per il canto delle profezie pasquali in chiesa."
+  },
+  {
+    "id": "levellatoure",
+    "lemma": "levellatoure",
+    "grafia": "l{e}v{e}llatour{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _libellam_",
+      "da_voci": []
+    },
+    "significati": [
+      "Livellatoio (cilindro per spianare la terra)",
+      "Strumento per mettere a livello parti dell’orologio"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 124,
+    "testo_libro": "l{e}v{e}llatour{e} _s.m._ (lat. _libellam_) Livellatoio (cilindro per spianare la terra); Strumento per mettere a livello parti dell’orologio."
+  },
+  {
+    "id": "levelle",
+    "lemma": "levelle",
+    "grafia": "l{e}vell{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "lat. _libellam_",
+      "da_voci": []
+    },
+    "significati": [
+      "Livella"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 124,
+    "testo_libro": "l{e}vell{e} _s.f._ (lat. _libellam_) Livella."
+  },
+  {
+    "id": "levellè",
+    "lemma": "levellè",
+    "grafia": "l{e}v{e}llè",
+    "omografo": null,
+    "categoria": "v.",
+    "etimologia": {
+      "testo": "da _l{e}vell{e}_",
+      "da_voci": [
+        "levelle"
+      ]
+    },
+    "significati": [
+      "Livellare, spianare"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 124,
+    "testo_libro": "l{e}v{e}llè _v._ (da _l{e}vell{e}_) Livellare, spianare."
+  },
+  {
+    "id": "levelloite",
+    "lemma": "levelloite",
+    "grafia": "l{e}v{e}lloit{e}",
+    "omografo": null,
+    "categoria": "agg.",
+    "etimologia": {
+      "testo": "da _l{e}v{e}llè_",
+      "da_voci": [
+        "levellè"
+      ]
+    },
+    "significati": [
+      "Livellato"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 124,
+    "testo_libro": "l{e}v{e}lloit{e} _agg._ (da _l{e}v{e}llè_) Livellato."
+  },
+  {
+    "id": "levoite",
+    "lemma": "’levoite",
+    "grafia": "’l{e}voit{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _olivetum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Oliveto"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 124,
+    "testo_libro": "’l{e}voit{e} _s.m._ (lat. _olivetum_) Oliveto."
+  },
+  {
+    "id": "levrijre",
+    "lemma": "levrijre",
+    "grafia": "l{e}vrijr{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _leporarium_",
+      "da_voci": []
+    },
+    "significati": [
+      "Levriero",
+      "Persona molto magra"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 124,
+    "testo_libro": "l{e}vrijr{e} _s.m._ (lat. _leporarium_) Levriero; Persona molto magra."
+  },
+  {
+    "id": "lezzieune",
+    "lemma": "lezzieune",
+    "grafia": "l{e}zzi{e}un{e}",
+    "omografo": null,
+    "categoria": "s.f. pl.",
+    "etimologia": {
+      "testo": "lat. _lamentationes_",
+      "da_voci": []
+    },
+    "significati": [
+      "Lamentazioni (canto delle profezie su Gesù, lento e lamentevole, che si eseguiva nelle chiese il Giovedì Santo da parte dei confratelli. Dopo il canto di ogni profezia si spegneva una candela dall’apposito candelabro)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 124,
+    "testo_libro": "l{e}zzi{e}un{e} _s.f. pl._ (lat. _lamentationes_) Lamentazioni (canto delle profezie su Gesù, lento e lamentevole, che si eseguiva nelle chiese il Giovedì Santo da parte dei confratelli. Dopo il canto di ogni profezia si spegneva una candela dall’apposito candelabro)."
+  },
+  {
+    "id": "lezzione",
+    "lemma": "lezzione",
+    "grafia": "l{e}zzion{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "lat. _lectionem_",
+      "da_voci": []
+    },
+    "significati": [
+      "Lezione"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 124,
+    "testo_libro": "l{e}zzion{e} _s.f._ (lat. _lectionem_) Lezione."
+  },
+  {
+    "id": "lezziunarie",
+    "lemma": "lezziunarie",
+    "grafia": "l{e}zziunari{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _lectionarium_",
+      "da_voci": []
+    },
+    "significati": [
+      "Lezionario, libro liturgico contenente brani della Bibbia"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 124,
+    "testo_libro": "l{e}zziunari{e} _s.m._ (lat. _lectionarium_) Lezionario, libro liturgico contenente brani della Bibbia."
+  },
+  {
+    "id": "lìbbere",
+    "lemma": "lìbbere",
+    "grafia": "lìbb{e}r{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "lat. _liberare_",
+      "da_voci": []
+    },
+    "significati": [
+      "Sequenza dei defunti (_Libera me, Domine, da morte aeterna_)"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "proverbio",
+        "dialetto": "_Sop{e} au murt{e} s{e} cant{e} la lìbb{e}r{e}_ (o: _’u diasill{e}_)",
+        "italiano": null
+      }
+    ],
+    "rimandi": [],
+    "pagina": 124,
+    "testo_libro": "lìbb{e}r{e} _s.f._ (lat. _liberare_) Sequenza dei defunti (_Libera me, Domine, da morte aeterna_) || _prov.: Sop{e} au murt{e} s{e} cant{e} la lìbb{e}r{e}_ (o: _’u diasill{e}_)."
+  },
+  {
+    "id": "libbre",
+    "lemma": "libbre",
+    "grafia": "libbr{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _librum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Libro, volume"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 124,
+    "testo_libro": "libbr{e} _s.m._ (lat. _librum_) Libro, volume."
+  },
+  {
+    "id": "licce",
+    "lemma": "licce",
+    "grafia": "licc{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "sp. _leche_",
+      "da_voci": []
+    },
+    "significati": [
+      "Inappetente"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 124,
+    "testo_libro": "licc{e} _s.m._ (sp. _leche_) Inappetente."
+  },
+  {
+    "id": "lìcete",
+    "lemma": "lìcete",
+    "grafia": "lìc{e}t{e}",
+    "omografo": null,
+    "categoria": "s.m. arc.",
+    "etimologia": {
+      "testo": "lat. _licet_",
+      "da_voci": []
+    },
+    "significati": [
+      "Gabinetto"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 124,
+    "testo_libro": "lìc{e}t{e} _s.m._ arc. (lat. _licet_) Gabinetto."
+  },
+  {
+    "id": "ligge",
+    "lemma": "ligge",
+    "grafia": "ligg{e}",
+    "omografo": null,
+    "categoria": "agg.",
+    "etimologia": {
+      "testo": "fr. _lieger_",
+      "da_voci": []
+    },
+    "significati": [
+      "Leggero"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "espressione",
+        "dialetto": "_Poid{e} ligg{e}_",
+        "italiano": "svelto di andatura"
+      },
+      {
+        "tipo": "espressione",
+        "dialetto": "_Moin{e} ligg{e}_",
+        "italiano": "borsaiolo, ladro"
+      }
+    ],
+    "rimandi": [],
+    "pagina": 124,
+    "testo_libro": "ligg{e} _agg._ (fr. _lieger_) Leggero || _Poid{e} ligg{e}:_ svelto di andatura; _Moin{e} ligg{e}:_ borsaiolo, ladro."
+  },
+  {
+    "id": "ligge-ligge",
+    "lemma": "ligge-ligge",
+    "grafia": "ligg{e}-ligg{e}",
+    "omografo": null,
+    "categoria": "agg. superl. e avv.",
+    "etimologia": null,
+    "significati": [
+      "Leggerissimo",
+      "Leggermente"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 124,
+    "testo_libro": "ligg{e}-ligg{e} _agg_. _superl_. e _avv._ Leggerissimo; Leggermente."
+  },
+  {
+    "id": "lillà",
+    "lemma": "lillà",
+    "grafia": "lillà",
+    "omografo": null,
+    "categoria": "agg.",
+    "etimologia": {
+      "testo": "pers. _lilak_",
+      "da_voci": []
+    },
+    "significati": [
+      "Viola pallido"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 124,
+    "testo_libro": "lillà _agg._ (pers. _lilak_) Viola pallido."
+  },
+  {
+    "id": "lime",
+    "lemma": "lime",
+    "grafia": "lim{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "lat. _limam_",
+      "da_voci": []
+    },
+    "significati": [
+      "Lima"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 124,
+    "testo_libro": "lim{e} _s.f._ (lat. _limam_) Lima."
+  },
+  {
+    "id": "lìmene",
+    "lemma": "lìmene",
+    "grafia": "lìm{e}n{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _limen_",
+      "da_voci": []
+    },
+    "significati": [
+      "Soglia, limitare dell’uscio"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "espressione",
+        "dialetto": "_Vìs{e}t{e} au lìm{e}n{e}_",
+        "italiano": "visita vescovile"
+      }
+    ],
+    "rimandi": [],
+    "pagina": 124,
+    "testo_libro": "lìm{e}n{e} _s.m._ (lat. _limen_) Soglia, limitare dell’uscio || _Vìs{e}t{e} au lìm{e}n{e}:_ visita vescovile."
+  },
+  {
+    "id": "linde",
+    "lemma": "linde",
+    "grafia": "lind{e}",
+    "omografo": null,
+    "categoria": "agg.",
+    "etimologia": {
+      "testo": "lat. _lentum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Lento, pigro; allentato"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 124,
+    "testo_libro": "lind{e} _agg._ (lat. _lentum_) Lento, pigro; allentato."
+  },
+  {
+    "id": "linde-linde",
+    "lemma": "linde linde",
+    "grafia": "lind{e} lind{e}",
+    "omografo": null,
+    "categoria": "avv. e agg.",
+    "etimologia": null,
+    "significati": [
+      "Lentamente",
+      "Allentato"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 124,
+    "testo_libro": "lind{e} lind{e} _avv. e agg._ Lentamente; Allentato."
+  },
+  {
+    "id": "linde-e-pinde",
+    "lemma": "linde e pinde",
+    "grafia": "lind{e} e pind{e}",
+    "omografo": null,
+    "categoria": "loc.",
+    "etimologia": null,
+    "significati": [
+      "Pulito e in ordine (detto di persona molto curata)"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "espressione",
+        "dialetto": "_Sc{e}rsinn{e} lind{e} e pind{e}_",
+        "italiano": "presentarsi a mani vuote quando si è invitati per una ricorrenza"
+      }
+    ],
+    "rimandi": [],
+    "pagina": 124,
+    "testo_libro": "lind{e} e pind{e} _loc._ Pulito e in ordine (detto di persona molto curata) || _Sc{e}rsinn{e} lind{e} e pind{e}:_ presentarsi a mani vuote quando si è invitati per una ricorrenza."
+  },
+  {
+    "id": "linie",
+    "lemma": "linie",
+    "grafia": "lini{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "lat. _lineam_",
+      "da_voci": []
+    },
+    "significati": [
+      "Linea, riga"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 124,
+    "testo_libro": "lini{e} _s.f._ (lat. _lineam_) Linea, riga."
+  },
+  {
+    "id": "linne",
+    "lemma": "linne",
+    "grafia": "linn{e}",
+    "omografo": null,
+    "categoria": "s.m. desueto",
+    "etimologia": {
+      "testo": "lat. _lentem_",
+      "da_voci": []
+    },
+    "significati": [
+      "Lendine di pidocchio"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 124,
+    "testo_libro": "linn{e} _s.m. desueto_ (lat. _lentem_) Lendine di pidocchio."
+  },
+  {
+    "id": "lìnnere",
+    "lemma": "lìnnere",
+    "grafia": "lìnn{e}r{e}",
+    "omografo": null,
+    "categoria": "pl.",
+    "etimologia": null,
+    "significati": [],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "plurale",
+        "voce": "linne",
+        "grafia": "linn{e}"
+      }
+    ],
+    "pagina": 124,
+    "testo_libro": "lìnn{e}r{e} _pl._ di _linn{e}_."
+  },
+  {
+    "id": "lioune",
+    "lemma": "lioune",
+    "grafia": "lioun{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _leonem_",
+      "da_voci": []
+    },
+    "significati": [
+      "Leone"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 124,
+    "testo_libro": "lioun{e} _s.m._ (lat. _leonem_) Leone."
+  },
+  {
+    "id": "lippe",
+    "lemma": "lippe",
+    "grafia": "lipp{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "gr. _lipos_",
+      "da_voci": []
+    },
+    "significati": [
+      "Velo verdastro che si forma sui pantani"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 124,
+    "testo_libro": "lipp{e} _s.m._ (gr. _lipos_) Velo verdastro che si forma sui pantani."
+  },
+  {
+    "id": "lisce",
+    "lemma": "lisce",
+    "grafia": "lisc{e}",
+    "omografo": null,
+    "categoria": "agg.",
+    "etimologia": {
+      "testo": "lat. medio _lixatum_ da _lixare_",
+      "da_voci": []
+    },
+    "significati": [
+      "Liscio, piallato, levigato"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "espressione",
+        "dialetto": "_Scij{e} lisc{e}_",
+        "italiano": "giocare una carta di nessun valore nel tressette, riservandosi l’utilizzo di quelle migliori"
+      }
+    ],
+    "rimandi": [],
+    "pagina": 124,
+    "testo_libro": "lisc{e} _agg._ (lat. medio _lixatum_ da _lixare_) Liscio, piallato, levigato || _Scij{e} lisc{e}:_ giocare una carta di nessun valore nel tressette, riservandosi l’utilizzo di quelle migliori."
+  },
+  {
+    "id": "liscebbusse",
+    "lemma": "liscebbusse",
+    "grafia": "liscebbuss{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "nap. _liscia ’o busso_",
+      "da_voci": []
+    },
+    "significati": [
+      "Sgridata, rimprovero violento",
+      "Voce del tressette per dichiarare che si ha l’asso e altre due carte dello stesso seme, ma non il due o il tre che si chiedono per liberare la propria giocata"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 124,
+    "testo_libro": "liscebbuss{e} _s.m._ (nap. _liscia ’o busso_) Sgridata, rimprovero violento; Voce del tressette per dichiarare che si ha l’asso e altre due carte dello stesso seme, ma non il due o il tre che si chiedono per liberare la propria giocata."
+  },
+  {
+    "id": "liscembitte",
+    "lemma": "liscembitte",
+    "grafia": "lisc{e}mbitt{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _lisc{e}_+_’mbitt{e}_",
+      "da_voci": [
+        "lisce",
+        "’mbitte"
+      ]
+    },
+    "significati": [
+      "Persona o animale dallo scarso rendimento sul lavoro"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 124,
+    "testo_libro": "lisc{e}mbitt{e} _s.m._ (da _lisc{e}_+_’mbitt{e}_) Persona o animale dallo scarso rendimento sul lavoro."
+  },
+  {
+    "id": "liste",
+    "lemma": "liste",
+    "grafia": "list{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "germ. _lista_",
+      "da_voci": []
+    },
+    "significati": [
+      "Elenco"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 124,
+    "testo_libro": "list{e} _s.f._ (germ. _lista_) Elenco."
+  },
+  {
+    "id": "litte",
+    "lemma": "litte",
+    "grafia": "litt{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _lectum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Letto, giaciglio"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 124,
+    "testo_libro": "litt{e} _s.m._ (lat. _lectum_) Letto, giaciglio."
+  },
+  {
+    "id": "lìvede",
+    "lemma": "lìvede",
+    "grafia": "lìv{e}d{e}",
+    "omografo": null,
+    "categoria": "agg. e s.m.",
+    "etimologia": {
+      "testo": "lat. _lividum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Grigio, bigio, livido per infreddatura",
+      "Ecchimosi"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 124,
+    "testo_libro": "lìv{e}d{e} _agg._ e _s.m._ (lat. _lividum_) Grigio, bigio, livido per infreddatura; Ecchimosi."
+  },
+  {
+    "id": "lìvene",
+    "lemma": "lìvene",
+    "grafia": "lìv{e}n{e}",
+    "omografo": null,
+    "categoria": "s.f. pl.",
+    "etimologia": {
+      "testo": "lat. _ligna_",
+      "da_voci": []
+    },
+    "significati": [
+      "Legna da ardere"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 124,
+    "testo_libro": "lìv{e}n{e} _s.f. pl._ (lat. _ligna_) Legna da ardere."
+  },
+  {
+    "id": "lìvete",
+    "lemma": "lìvete!",
+    "grafia": "lìv{e}t{e}!",
+    "omografo": null,
+    "categoria": "escl.",
+    "etimologia": null,
+    "significati": [
+      "Togliti!"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 124,
+    "testo_libro": "lìv{e}t{e}! _escl._ Togliti!"
+  },
+  {
+    "id": "lizze",
+    "lemma": "lizze",
+    "grafia": "lizz{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "gr. _lissos_",
+      "da_voci": []
+    },
+    "significati": [
+      "Sorta di bastone con il quale due contendenti si battevano"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 124,
+    "testo_libro": "lizz{e} _s.m._ (gr. _lissos_) Sorta di bastone con il quale due contendenti si battevano."
+  },
+  {
+    "id": "locche-locche",
+    "lemma": "locche-locche",
+    "grafia": "locch{e}-locch{e}",
+    "omografo": null,
+    "categoria": "loc. avv.",
+    "etimologia": {
+      "testo": "lat. _locus locus_",
+      "da_voci": []
+    },
+    "significati": [
+      "Piano piano"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 124,
+    "testo_libro": "locch{e}-locch{e} _loc. avv._ (lat. _locus locus_) Piano piano."
+  },
+  {
+    "id": "loffe",
+    "lemma": "loffe",
+    "grafia": "loff{e}",
+    "omografo": null,
+    "categoria": "s.f. onom.",
+    "etimologia": null,
+    "significati": [
+      "Scorreggia silenziosa"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 124,
+    "testo_libro": "loff{e} _s.f. onom._ Scorreggia silenziosa."
+  },
+  {
+    "id": "loffie",
+    "lemma": "loffie",
+    "grafia": "loffi{e}",
+    "omografo": null,
+    "categoria": "agg.",
+    "etimologia": {
+      "testo": "da _loff{e}_",
+      "da_voci": [
+        "loffe"
+      ]
+    },
+    "significati": [
+      "Mogio, floscio"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 124,
+    "testo_libro": "loffi{e} _agg._ (da _loff{e}_) Mogio, floscio."
+  },
+  {
+    "id": "logge",
+    "lemma": "logge",
+    "grafia": "logg{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "fr. _loge_",
+      "da_voci": []
+    },
+    "significati": [
+      "Terrazza"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 124,
+    "testo_libro": "logg{e} _s.f._ (fr. _loge_) Terrazza."
+  },
+  {
+    "id": "loighe",
+    "lemma": "loighe",
+    "grafia": "loigh{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _lacum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Lago, pozza"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 124,
+    "testo_libro": "loigh{e} _s.m._ (lat. _lacum_) Lago, pozza."
+  },
+  {
+    "id": "loise",
+    "lemma": "loise",
+    "grafia": "lois{e}",
+    "omografo": null,
+    "categoria": "agg.",
+    "etimologia": {
+      "testo": "lat. _laesum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Leso, danneggiato"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 124,
+    "testo_libro": "lois{e} _agg._ (lat. _laesum_) Leso, danneggiato."
+  },
+  {
+    "id": "londre",
+    "lemma": "londre",
+    "grafia": "londr{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "lat. _luntrem_",
+      "da_voci": []
+    },
+    "significati": [
+      "Calcinara, truogolo per spegnere e stemperare la calce (anche: _calc{e}nair{e}_)"
+    ],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "variante",
+        "voce": "calcenaire",
+        "grafia": "calc{e}nair{e}"
+      }
+    ],
+    "pagina": 124,
+    "testo_libro": "londr{e} _s.f._ (lat. _luntrem_) Calcinara, truogolo per spegnere e stemperare la calce (anche: _calc{e}nair{e}_)."
+  },
+  {
+    "id": "longasije",
+    "lemma": "longasije",
+    "grafia": "longasij{e}",
+    "omografo": null,
+    "categoria": null,
+    "etimologia": {
+      "testo": "da _a_+_lungh{e}_+_sij{e}_",
+      "da_voci": [
+        "a",
+        "lunghe",
+        "sije"
+      ]
+    },
+    "significati": [
+      "Che sia lontano nel tempo, mai sia"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "espressione",
+        "dialetto": "_Longasij{e} ’na morte_",
+        "italiano": "mai sia un decesso"
+      }
+    ],
+    "rimandi": [],
+    "pagina": 125,
+    "testo_libro": "longasij{e} (da _a_+_lungh{e}_+_sij{e}_) Che sia lontano nel tempo, mai sia || _Longasij{e} ’na morte:_ mai sia un decesso."
+  },
+  {
+    "id": "longhe",
+    "lemma": "longhe",
+    "grafia": "longh{e}",
+    "omografo": null,
+    "categoria": "f.",
+    "etimologia": null,
+    "significati": [],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "femminile",
+        "voce": "lunghe",
+        "grafia": "lungh{e}"
+      }
+    ],
+    "pagina": 125,
+    "testo_libro": "longh{e} _f._ di _lungh{e}._"
+  },
+  {
+    "id": "lonne",
+    "lemma": "lonne",
+    "grafia": "lonn{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "lat. _undam_",
+      "da_voci": []
+    },
+    "significati": [
+      "Onda, ciocca di capelli ondulati"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 125,
+    "testo_libro": "lonn{e} _s.f._ (lat. _undam_) Onda, ciocca di capelli ondulati."
+  },
+  {
+    "id": "lorde",
+    "lemma": "lorde",
+    "grafia": "lord{e}",
+    "omografo": null,
+    "categoria": "f.",
+    "etimologia": null,
+    "significati": [],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "femminile",
+        "voce": "lurde",
+        "grafia": "lurd{e}"
+      }
+    ],
+    "pagina": 125,
+    "testo_libro": "lord{e} _f._ di _lurd{e}_."
+  },
+  {
+    "id": "lòtene",
+    "lemma": "lòtene",
+    "grafia": "lòt{e}n{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "prob. lat. _lutum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Petulanza, continua seccatura"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 125,
+    "testo_libro": "lòt{e}n{e} _s.m._ (prob. lat. _lutum_) Petulanza, continua seccatura."
+  },
+  {
+    "id": "louche",
+    "lemma": "Louche",
+    "grafia": "Louch{e}",
+    "omografo": null,
+    "categoria": "n.pr.",
+    "etimologia": {
+      "testo": "lat. _lucem_",
+      "da_voci": []
+    },
+    "significati": [
+      "Luca (dim.: _Lucaridd{e}, Luchidd{e}_)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 125,
+    "testo_libro": "Louch{e} _n.pr._ (lat. _lucem_) Luca (dim.: _Lucaridd{e}, Luchidd{e}_)."
+  },
+  {
+    "id": "loume",
+    "lemma": "loume",
+    "grafia": "loum{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _lumen_",
+      "da_voci": []
+    },
+    "significati": [
+      "Lume a petrolio o ad acetilene",
+      "Lucidità di mente, intelligenza, ragione"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "espressione",
+        "dialetto": "_Perd{e} i loum{e}_",
+        "italiano": "impazzire"
+      }
+    ],
+    "rimandi": [],
+    "pagina": 125,
+    "testo_libro": "loum{e} _s.m._ (lat. _lumen_) Lume a petrolio o ad acetilene; Lucidità di mente, intelligenza, ragione || _Perd{e} i loum{e}:_ impazzire."
+  },
+  {
+    "id": "loume-ngrediende",
+    "lemma": "loume ’ngrediende",
+    "grafia": "loum{e} ’ngrediend{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "letter.: lume ingrediente",
+      "da_voci": []
+    },
+    "significati": [
+      "Lucernaio a forma di bassa piramide che dà luce a stanza interna o scalinata"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 125,
+    "testo_libro": "loum{e} ’ngrediend{e} _s.m._ (letter.: lume ingrediente) Lucernaio a forma di bassa piramide che dà luce a stanza interna o scalinata."
+  },
+  {
+    "id": "loune",
+    "lemma": "loune",
+    "grafia": "loun{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "lat. _lunam_",
+      "da_voci": []
+    },
+    "significati": [
+      "Luna"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "proverbio",
+        "dialetto": "_Quann{e} la loun{e} port{e} ’u gir{e}, è segn{e} ca ò chiov{e}_",
+        "italiano": null
+      },
+      {
+        "tipo": "proverbio",
+        "dialetto": "_Loun{e} chiain{e}, fèm{e}na prain{e}_",
+        "italiano": null
+      }
+    ],
+    "rimandi": [],
+    "pagina": 125,
+    "testo_libro": "loun{e} _s.f._ (lat. _lunam_) Luna || _prov.: Quann{e} la loun{e} port{e} ’u gir{e}, è segn{e} ca ò chiov{e}; Loun{e} chiain{e}, fèm{e}na prain{e}_."
+  },
+  {
+    "id": "loupe",
+    "lemma": "loupe",
+    "grafia": "loup{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "lat. _lupum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Fame insaziabile"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 125,
+    "testo_libro": "loup{e} _s.f._ (lat. _lupum_) Fame insaziabile."
+  },
+  {
+    "id": "loure",
+    "lemma": "loure",
+    "grafia": "lour{e}",
+    "omografo": null,
+    "categoria": "agg. e pron.",
+    "etimologia": null,
+    "significati": [
+      "Essi",
+      "Di loro"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 125,
+    "testo_libro": "lour{e} _agg._ e _pron._ Essi; Di loro."
+  },
+  {
+    "id": "loute",
+    "lemma": "loute",
+    "grafia": "lout{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "lat. _lutum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Fango"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 125,
+    "testo_libro": "lout{e} _s.f._ (lat. _lutum_) Fango."
+  },
+  {
+    "id": "lubberte",
+    "lemma": "Lubberte",
+    "grafia": "Lubbert{e}",
+    "omografo": null,
+    "categoria": "n.pr.",
+    "etimologia": {
+      "testo": "germ. _hruod_ e _bert_",
+      "da_voci": []
+    },
+    "significati": [
+      "Roberto (dim.: _Bertin{e}_)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 125,
+    "testo_libro": "Lubbert{e} _n.pr._ (germ. _hruod_ e _bert_) Roberto (dim.: _Bertin{e}_)."
+  },
+  {
+    "id": "lùcchele",
+    "lemma": "lùcchele",
+    "grafia": "lùcch{e}l{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _uluculum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Grido"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "espressione",
+        "dialetto": "_Scitt{e} nu lùcch{e}l{e} e fusciatinn{e}_",
+        "italiano": "dà un grido e scappa (detto di grande disordine)"
+      }
+    ],
+    "rimandi": [],
+    "pagina": 125,
+    "testo_libro": "lùcch{e}l{e} _s.m._ (lat. _uluculum_) Grido || _Scitt{e} nu lùcch{e}l{e} e fusciatinn{e}:_ dà un grido e scappa (detto di grande disordine)."
+  },
+  {
+    "id": "lucchelè",
+    "lemma": "lucchelè",
+    "grafia": "lucch{e}lè",
+    "omografo": null,
+    "categoria": "v.",
+    "etimologia": {
+      "testo": "lat. _uluculare_",
+      "da_voci": []
+    },
+    "significati": [
+      "Gridare, urlare"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 125,
+    "testo_libro": "lucch{e}lè _v._ (lat. _uluculare_) Gridare, urlare."
+  },
+  {
+    "id": "lucecaine",
+    "lemma": "lucecaine",
+    "grafia": "luc{e}cain{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "lat. _lucem_",
+      "da_voci": []
+    },
+    "significati": [
+      "Lucciola"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 125,
+    "testo_libro": "luc{e}cain{e} _s.f._ (lat. _lucem_) Lucciola."
+  },
+  {
+    "id": "lucedature",
+    "lemma": "lucedature",
+    "grafia": "luc{e}datur{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "da _luc{e}dè_",
+      "da_voci": [
+        "lucedè"
+      ]
+    },
+    "significati": [
+      "Lucidatura"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 125,
+    "testo_libro": "luc{e}datur{e} _s.f._ (da _luc{e}dè_) Lucidatura."
+  },
+  {
+    "id": "lùcede",
+    "lemma": "lùcede",
+    "grafia": "lùc{e}d{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _luc{e}dè_",
+      "da_voci": [
+        "lucedè"
+      ]
+    },
+    "significati": [
+      "Lucido (riferito sia a oggetti di cuoio o pelle che al riverbero della stoffa di un vestito liso)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 125,
+    "testo_libro": "lùc{e}d{e} _s.m._ (da _luc{e}dè_) Lucido (riferito sia a oggetti di cuoio o pelle che al riverbero della stoffa di un vestito liso)."
+  },
+  {
+    "id": "lucedè",
+    "lemma": "lucedè",
+    "grafia": "luc{e}dè",
+    "omografo": null,
+    "categoria": "v.",
+    "etimologia": {
+      "testo": "lat. _lucidare_",
+      "da_voci": []
+    },
+    "significati": [
+      "Lucidare, lustrare"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 125,
+    "testo_libro": "luc{e}dè _v._ (lat. _lucidare_) Lucidare, lustrare."
+  },
+  {
+    "id": "lucedoite",
+    "lemma": "lucedoite",
+    "grafia": "luc{e}doit{e}",
+    "omografo": null,
+    "categoria": "agg.",
+    "etimologia": {
+      "testo": "da _luc{e}dè_",
+      "da_voci": [
+        "lucedè"
+      ]
+    },
+    "significati": [
+      "Lucidato"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 125,
+    "testo_libro": "luc{e}doit{e} _agg._ (da _luc{e}dè_) Lucidato."
+  },
+  {
+    "id": "luceje",
+    "lemma": "luceje",
+    "grafia": "luc{e}j{e}",
+    "omografo": null,
+    "categoria": "v.",
+    "etimologia": {
+      "testo": "lat. _lucere_",
+      "da_voci": []
+    },
+    "significati": [
+      "Luccicare"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "espressione",
+        "dialetto": "_C{e} luc{e}_",
+        "italiano": "brilla, si fa notare, fa bella figura"
+      }
+    ],
+    "rimandi": [],
+    "pagina": 125,
+    "testo_libro": "luc{e}j{e} _v._ (lat. _lucere_) Luccicare || _C{e} luc{e}:_ brilla, si fa notare, fa bella figura."
+  },
+  {
+    "id": "lucende",
+    "lemma": "lucende",
+    "grafia": "lucend{e}",
+    "omografo": null,
+    "categoria": "agg.",
+    "etimologia": {
+      "testo": "da _luc{e}j{e}_",
+      "da_voci": [
+        "luceje"
+      ]
+    },
+    "significati": [
+      "Brillante, luccicante"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 125,
+    "testo_libro": "lucend{e} _agg._ (da _luc{e}j{e}_) Brillante, luccicante."
+  },
+  {
+    "id": "luche",
+    "lemma": "luche",
+    "grafia": "luch{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _locum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Luogo, sito, posto"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "proverbio",
+        "dialetto": "_Stopp{e} e fuch{e} non stann{e} bun{e} au stess{e} luch{e}_",
+        "italiano": null
+      },
+      {
+        "tipo": "proverbio",
+        "dialetto": "_A luch{e} strind{e}, fìcch{e}t{e} ’mmizz{e}_",
+        "italiano": null
+      }
+    ],
+    "rimandi": [],
+    "pagina": 125,
+    "testo_libro": "luch{e} _s.m._ (lat. _locum_) Luogo, sito, posto || _prov.: Stopp{e} e fuch{e} non stann{e} bun{e} au stess{e} luch{e}; A luch{e} strind{e}, fìcch{e}t{e} ’mmizz{e}_."
+  },
+  {
+    "id": "luchemòbbele",
+    "lemma": "luchemòbbele",
+    "grafia": "luch{e}mòbb{e}l{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "da _luch{e}_+_mòbb{e}l{e}_",
+      "da_voci": [
+        "luche",
+        "mòbbele"
+      ]
+    },
+    "significati": [
+      "Locomobile (macchina a vapore alimentata da paglia di grano che azionava la trebbiatrice)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 125,
+    "testo_libro": "luch{e}mòbb{e}l{e} _s.f._ (da _luch{e}_+_mòbb{e}l{e}_) Locomobile (macchina a vapore alimentata da paglia di grano che azionava la trebbiatrice)."
+  },
+  {
+    "id": "lucije",
+    "lemma": "Lucije",
+    "grafia": "Lucij{e}",
+    "omografo": null,
+    "categoria": "n.pr.",
+    "etimologia": {
+      "testo": "lat. _lucem_",
+      "da_voci": []
+    },
+    "significati": [
+      "Lucia (dim.: _Luciell{e}, Cettin{e}_)"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "proverbio",
+        "dialetto": "_Sanda Lucij{e}, a Natoil{e} trìd{e}c{e} dij{e}_",
+        "italiano": null
+      },
+      {
+        "tipo": "proverbio",
+        "dialetto": "_A Sanda Lucij{e} ammangh{e} la nott{e} e accresc{e} la dij{e}_",
+        "italiano": null
+      }
+    ],
+    "rimandi": [],
+    "pagina": 125,
+    "testo_libro": "Lucij{e} _n.pr._ (lat. _lucem_) Lucia (dim.: _Luciell{e}, Cettin{e}_) || _prov.: Sanda Lucij{e}, a Natoil{e} trìd{e}c{e} dij{e}; A Sanda Lucij{e} ammangh{e} la nott{e} e accresc{e} la dij{e}_."
+  },
+  {
+    "id": "lucifre",
+    "lemma": "Lucifre",
+    "grafia": "Lucifr{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _lucem_+_ferre_",
+      "da_voci": []
+    },
+    "significati": [
+      "Lucifero"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 125,
+    "testo_libro": "Lucifr{e} _s.m._ (lat. _lucem_+_ferre_) Lucifero."
+  },
+  {
+    "id": "lucigne",
+    "lemma": "lucigne",
+    "grafia": "lucign{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _licinium_",
+      "da_voci": []
+    },
+    "significati": [
+      "Lucignolo"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 125,
+    "testo_libro": "lucign{e} _s.m._ (lat. _licinium_) Lucignolo."
+  },
+  {
+    "id": "lucioine",
+    "lemma": "Lucioine",
+    "grafia": "Lucioin{e}",
+    "omografo": null,
+    "categoria": "n.pr.",
+    "etimologia": null,
+    "significati": [
+      "Luciano"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 125,
+    "testo_libro": "Lucioin{e} _n.pr._ Luciano."
+  },
+  {
+    "id": "lucrezzie",
+    "lemma": "Lucrezzie",
+    "grafia": "Lucrezzi{e}",
+    "omografo": null,
+    "categoria": "n.pr.",
+    "etimologia": {
+      "testo": "lat. _gentem Lucretiam_",
+      "da_voci": []
+    },
+    "significati": [
+      "Lucrezia (dim.: _Ziell{e};_ arc. _L{e}crezzi{e}_)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 125,
+    "testo_libro": "Lucrezzi{e} _n.pr._ (lat. _gentem Lucretiam_) Lucrezia (dim.: _Ziell{e};_ arc. _L{e}crezzi{e}_)."
+  },
+  {
+    "id": "luè-arse",
+    "lemma": "luè/-arse",
+    "grafia": "luè/-ars{e}",
+    "omografo": null,
+    "categoria": "v.",
+    "etimologia": {
+      "testo": "fr. _lever_",
+      "da_voci": []
+    },
+    "significati": [
+      "Levare, togliere"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "espressione",
+        "dialetto": "_Nind{e} luann{e} e nind{e} m{e}ttenn{e}_",
+        "italiano": "non c’è paragone"
+      }
+    ],
+    "rimandi": [],
+    "pagina": 125,
+    "testo_libro": "luè/-ars{e} _v._ (fr. _lever_) Levare, togliere || _Nind{e} luann{e} e nind{e} m{e}ttenn{e}:_ non c’è paragone."
+  },
+  {
+    "id": "luè-da-nnande",
+    "lemma": "luè da ’nnande",
+    "grafia": "luè da ’nnand{e}",
+    "omografo": null,
+    "categoria": "loc.",
+    "etimologia": {
+      "testo": "letter.: togliere davanti",
+      "da_voci": []
+    },
+    "significati": [
+      "Eliminare, uccidere"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 125,
+    "testo_libro": "luè da ’nnand{e} _loc._ (letter.: togliere davanti) Eliminare, uccidere."
+  },
+  {
+    "id": "luè-da-sotte",
+    "lemma": "luè da sotte",
+    "grafia": "luè da sott{e}",
+    "omografo": null,
+    "categoria": "loc.",
+    "etimologia": null,
+    "significati": [
+      "Smettere un’attività commerciale o artigianale",
+      "Liberare un equino dal carro che trainava"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 125,
+    "testo_libro": "luè da sott{e} _loc._ Smettere un’attività commerciale o artigianale; Liberare un equino dal carro che trainava."
+  },
+  {
+    "id": "luere",
+    "lemma": "luere",
+    "grafia": "lu{e}r{e}",
+    "omografo": null,
+    "categoria": "avv.",
+    "etimologia": {
+      "testo": "letter.: il vero",
+      "da_voci": []
+    },
+    "significati": [
+      "Davvero, veramente"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 125,
+    "testo_libro": "lu{e}r{e} _avv._ (letter.: il vero) Davvero, veramente."
+  },
+  {
+    "id": "luffaiole",
+    "lemma": "luffaiole",
+    "grafia": "luffaiol{e}",
+    "omografo": null,
+    "categoria": "f.",
+    "etimologia": null,
+    "significati": [],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "femminile",
+        "voce": "luffaiule",
+        "grafia": "luffaiul{e}"
+      }
+    ],
+    "pagina": 125,
+    "testo_libro": "luffaiol{e} _f._ di _luffaiul{e}_."
+  },
+  {
+    "id": "luffaiule",
+    "lemma": "luffaiule",
+    "grafia": "luffaiul{e}",
+    "omografo": null,
+    "categoria": "agg.",
+    "etimologia": {
+      "testo": "da _loff{e}_",
+      "da_voci": [
+        "loffe"
+      ]
+    },
+    "significati": [
+      "Flatulente"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 125,
+    "testo_libro": "luffaiul{e} _agg._ (da _loff{e}_) Flatulente."
+  },
+  {
+    "id": "luffande",
+    "lemma": "luffande",
+    "grafia": "luffand{e}",
+    "omografo": null,
+    "categoria": "agg. e s.m.",
+    "etimologia": {
+      "testo": "long. _huff_",
+      "da_voci": []
+    },
+    "significati": [
+      "Animale da tiro dallo scarso o nullo rendimento"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 125,
+    "testo_libro": "luffand{e} _agg._ e _s.m._ (long. _huff_) Animale da tiro dallo scarso o nullo rendimento."
+  },
+  {
+    "id": "luffarde",
+    "lemma": "luffarde",
+    "grafia": "luffard{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "long. _huff_",
+      "da_voci": []
+    },
+    "significati": [
+      "Donna straordinariamente grassa e goffa"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 125,
+    "testo_libro": "luffard{e} _s.f._ (long. _huff_) Donna straordinariamente grassa e goffa."
+  },
+  {
+    "id": "luggette",
+    "lemma": "luggette",
+    "grafia": "luggett{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "dim. di _logg{e}_",
+      "da_voci": [
+        "logge"
+      ]
+    },
+    "significati": [
+      "Terrazzino"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 125,
+    "testo_libro": "luggett{e} _s.f._ (dim. di _logg{e}_) Terrazzino."
+  },
+  {
+    "id": "lugghie",
+    "lemma": "lugghie",
+    "grafia": "lugghi{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _Iulium mensem_",
+      "da_voci": []
+    },
+    "significati": [
+      "Luglio"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "proverbio",
+        "dialetto": "_Chi vè four{e} ’u mois{e} d{e} lugghi{e}, s{e} n{e} voin{e} ch{e} la cugghi{e}_",
+        "italiano": null
+      }
+    ],
+    "rimandi": [],
+    "pagina": 125,
+    "testo_libro": "lugghi{e} _s.m._ (lat. _Iulium mensem_) Luglio || _prov.: Chi vè four{e} ’u mois{e} d{e} lugghi{e}, s{e} n{e} voin{e} ch{e} la cugghi{e}_."
+  },
+  {
+    "id": "luigge",
+    "lemma": "Luigge",
+    "grafia": "Luigg{e}",
+    "omografo": null,
+    "categoria": "n.pr.",
+    "etimologia": {
+      "testo": "dall’ant. franco _wich_ e dal lat. _Aloisius_",
+      "da_voci": []
+    },
+    "significati": [
+      "Luigi/ia (dim. m.: _G{e}ggin{e}, Ginett{e}, G{e}nill{e}, Lu{e}ggill{e}, G{e}gg{e}nill{e};_ dim. f.: _Ginett{e}, Ginell{e}, Lu{e}ggell{e}, Lu{e}ggiodd{e}_)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 125,
+    "testo_libro": "Luigg{e} _n.pr._ (dall’ant. franco _wich_ e dal lat. _Aloisius_) Luigi/ia (dim. m.: _G{e}ggin{e}, Ginett{e}, G{e}nill{e}, Lu{e}ggill{e}, G{e}gg{e}nill{e};_ dim. f.: _Ginett{e}, Ginell{e}, Lu{e}ggell{e}, Lu{e}ggiodd{e}_)."
+  },
+  {
+    "id": "lumacaine",
+    "lemma": "lumacaine",
+    "grafia": "lumacain{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": null,
+    "significati": [
+      "Lumachina (varietà di pasta)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 125,
+    "testo_libro": "lumacain{e} _s.f._ Lumachina (varietà di pasta)."
+  },
+  {
+    "id": "lumaire",
+    "lemma": "lumaire",
+    "grafia": "lumair{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "fr. _lumière_",
+      "da_voci": []
+    },
+    "significati": [
+      "Portalampade da muro per stazioni di _Via Crucis_",
+      "Portacandele a più bracci"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 125,
+    "testo_libro": "lumair{e} _s.f._ (fr. _lumière_) Portalampade da muro per stazioni di _Via Crucis_; Portacandele a più bracci."
+  },
+  {
+    "id": "lume-lume",
+    "lemma": "lume-lume",
+    "grafia": "lum{e}-lum{e}",
+    "omografo": null,
+    "categoria": "avv.",
+    "etimologia": null,
+    "significati": [
+      "Impercettibilmente"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "espressione",
+        "dialetto": "_Agghi{e} s{e}ndout{e} nu lum{e}-lum{e}_",
+        "italiano": "ho avuto sentore di qualcosa"
+      }
+    ],
+    "rimandi": [],
+    "pagina": 125,
+    "testo_libro": "lum{e}-lum{e} _avv._ Impercettibilmente || _Agghi{e} s{e}ndout{e} nu lum{e}-lum{e}:_ ho avuto sentore di qualcosa."
+  },
+  {
+    "id": "lumme",
+    "lemma": "lumme",
+    "grafia": "lumm{e}",
+    "omografo": null,
+    "categoria": "s.m. arc.",
+    "etimologia": {
+      "testo": "da _lum{e}_",
+      "da_voci": [
+        "lume"
+      ]
+    },
+    "significati": [
+      "Fronte, testa, lume della ragione"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 125,
+    "testo_libro": "lumm{e} _s.m. arc._ (da _lum{e}_) Fronte, testa, lume della ragione."
+  },
+  {
+    "id": "lumoine",
+    "lemma": "lumoine",
+    "grafia": "lumoin{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _lum{e}_",
+      "da_voci": [
+        "lume"
+      ]
+    },
+    "significati": [
+      "Fiammifero",
+      "Piccolo cero votivo contenuto in un bicchiere di carta riccia o di plastica (anche: _lamb{e}^1_)"
+    ],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "variante",
+        "voce": "lambe",
+        "grafia": "lamb{e}^1"
+      }
+    ],
+    "pagina": 125,
+    "testo_libro": "lumoin{e} _s.m._ (da _lum{e}_) Fiammifero; Piccolo cero votivo contenuto in un bicchiere di carta riccia o di plastica (anche: _lamb{e}^1_)."
+  },
+  {
+    "id": "lunarde",
+    "lemma": "Lunarde",
+    "grafia": "Lunard{e}",
+    "omografo": null,
+    "categoria": "n.pr.",
+    "etimologia": {
+      "testo": "lat. _leo_+germ. _hard_",
+      "da_voci": []
+    },
+    "significati": [
+      "Leonardo (dim.: _Nardoin{e}, Dinucc{e}_)"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "proverbio",
+        "dialetto": "_A Sand{e} Lunard{e}, chiand{e} i faiv{e} ca gaj{e} già tard{e}_",
+        "italiano": null
+      }
+    ],
+    "rimandi": [],
+    "pagina": 125,
+    "testo_libro": "Lunard{e} _n.pr._ (lat. _leo_+germ. _hard_) Leonardo (dim.: _Nardoin{e}, Dinucc{e}_) || _prov.: A Sand{e} Lunard{e}, chiand{e} i faiv{e} ca gaj{e} già tard{e}._"
+  },
+  {
+    "id": "lunedije",
+    "lemma": "lunedije",
+    "grafia": "lun{e}dij{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _Lunae diem_",
+      "da_voci": []
+    },
+    "significati": [
+      "Lunedì"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 125,
+    "testo_libro": "lun{e}dij{e} _s.m._ (lat. _Lunae diem_) Lunedì."
+  },
+  {
+    "id": "lunghe",
+    "lemma": "lunghe",
+    "grafia": "lungh{e}",
+    "omografo": null,
+    "categoria": "agg.",
+    "etimologia": {
+      "testo": "lat. _longum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Alto, lungo"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "espressione",
+        "dialetto": "_Lungh{e}-lungh{e} e fess{e}-fess{e}: rara virtus in corpore longo_",
+        "italiano": null
+      }
+    ],
+    "rimandi": [],
+    "pagina": 126,
+    "testo_libro": "lungh{e} _agg._ (lat. _longum_) Alto, lungo || _Lungh{e}-lungh{e} e fess{e}-fess{e}: rara virtus in corpore longo._"
+  },
+  {
+    "id": "luoite",
+    "lemma": "luoite",
+    "grafia": "luoit{e}",
+    "omografo": null,
+    "categoria": "agg.",
+    "etimologia": {
+      "testo": "da _luè_",
+      "da_voci": [
+        "luè"
+      ]
+    },
+    "significati": [
+      "Levato"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 126,
+    "testo_libro": "luoit{e} _agg._ (da _luè_) Levato."
+  },
+  {
+    "id": "lupacchie",
+    "lemma": "lupacchie",
+    "grafia": "lupacchi{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "dim. di _lup{e}^1_",
+      "da_voci": [
+        "lupe"
+      ]
+    },
+    "significati": [
+      "Lupetto"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 126,
+    "testo_libro": "lupacchi{e} _s.m._ (dim. di _lup{e}^1_) Lupetto."
+  },
+  {
+    "id": "lupacchiotte",
+    "lemma": "lupacchiotte",
+    "grafia": "lupacchiott{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "dim. di _lup{e}^1_",
+      "da_voci": [
+        "lupe"
+      ]
+    },
+    "significati": [
+      "Lupetto"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 126,
+    "testo_libro": "lupacchiott{e} _s.m._ (dim. di _lup{e}^1_) Lupetto."
+  },
+  {
+    "id": "lupaire",
+    "lemma": "Lupaire",
+    "grafia": "Lupair{e}",
+    "omografo": null,
+    "categoria": "n.pr.",
+    "etimologia": null,
+    "significati": [
+      "Lupara (masseria dell’agro di Cerignola)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 126,
+    "testo_libro": "Lupair{e} _n.pr._ Lupara (masseria dell’agro di Cerignola)."
+  },
+  {
+    "id": "luparedde",
+    "lemma": "Luparedde",
+    "grafia": "Luparedd{e}",
+    "omografo": null,
+    "categoria": "n.pr.",
+    "etimologia": null,
+    "significati": [
+      "Luparella (masseria dell’agro di Cerignola)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 126,
+    "testo_libro": "Luparedd{e} _n.pr._ Luparella (masseria dell’agro di Cerignola)."
+  },
+  {
+    "id": "lupe-1",
+    "lemma": "lupe",
+    "grafia": "lup{e}",
+    "omografo": 1,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _lupum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Lupo"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "proverbio",
+        "dialetto": "_Raccumannè i pècur{e} au lup{e}_",
+        "italiano": null
+      },
+      {
+        "tipo": "proverbio",
+        "dialetto": "_Quann{e} ’u lup{e} ghess{e} da la tain{e}, è segn{e} ca t{e}n{e} faim{e}_",
+        "italiano": null
+      }
+    ],
+    "rimandi": [],
+    "pagina": 126,
+    "testo_libro": "lup{e}^1 _s.m._ (lat. _lupum_) Lupo || _prov.: Raccumannè i pècur{e} au lup{e}; Quann{e} ’u lup{e} ghess{e} da la tain{e}, è segn{e} ca t{e}n{e} faim{e}_."
+  },
+  {
+    "id": "lupe-2",
+    "lemma": "lupe",
+    "grafia": "lup{e}",
+    "omografo": 2,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "lat. med. _opulam_",
+      "da_voci": []
+    },
+    "significati": [
+      "Raffio (arnese munito di ganci con il quale si recupera il secchio caduto nel pozzo)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 126,
+    "testo_libro": "lup{e}^2 _s.f._ (lat. med. _opulam_) Raffio (arnese munito di ganci con il quale si recupera il secchio caduto nel pozzo)."
+  },
+  {
+    "id": "lupegne",
+    "lemma": "lupegne",
+    "grafia": "lupegn{e}",
+    "omografo": null,
+    "categoria": "agg.",
+    "etimologia": {
+      "testo": "da _lup{e}_",
+      "da_voci": [
+        "lupe"
+      ]
+    },
+    "significati": [
+      "Lupigno"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 126,
+    "testo_libro": "lupegn{e} _agg._ (da _lup{e}_) Lupigno."
+  },
+  {
+    "id": "lupenoire",
+    "lemma": "lupenoire",
+    "grafia": "lup{e}noir{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": null,
+    "significati": [
+      "Lupo mannaro, spauracchio per bambini, licantropo"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 126,
+    "testo_libro": "lup{e}noir{e} _s.m._ Lupo mannaro, spauracchio per bambini, licantropo."
+  },
+  {
+    "id": "lupoine",
+    "lemma": "lupoine",
+    "grafia": "lupoin{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _lupinum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Lupino, fava lupina (v. anche: _salatidd{e}_)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 126,
+    "testo_libro": "lupoin{e} _s.m._ (lat. _lupinum_) Lupino, fava lupina (v. anche: _salatidd{e}_)."
+  },
+  {
+    "id": "luppe",
+    "lemma": "luppe",
+    "grafia": "lupp{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _lupulam_",
+      "da_voci": []
+    },
+    "significati": [
+      "Capello crespo, capelli arruffati come il pelo della lupa"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 126,
+    "testo_libro": "lupp{e} _s.m._ (lat. _lupulam_) Capello crespo, capelli arruffati come il pelo della lupa."
+  },
+  {
+    "id": "lùppele",
+    "lemma": "lùppele",
+    "grafia": "lùpp{e}l{e}",
+    "omografo": null,
+    "categoria": "pl.",
+    "etimologia": null,
+    "significati": [],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "plurale",
+        "voce": "luppe",
+        "grafia": "lupp{e}"
+      }
+    ],
+    "pagina": 126,
+    "testo_libro": "lùpp{e}l{e} _pl._ di _lupp{e}_."
+  },
+  {
+    "id": "lurde",
+    "lemma": "lurde",
+    "grafia": "lurd{e}",
+    "omografo": null,
+    "categoria": "agg.",
+    "etimologia": {
+      "testo": "lat. _luridum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Lordo, lurido"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 126,
+    "testo_libro": "lurd{e} _agg._ (lat. _luridum_) Lordo, lurido."
+  },
+  {
+    "id": "lusse",
+    "lemma": "lusse",
+    "grafia": "luss{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _luxum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Lusso, eleganza, sfarzo"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 126,
+    "testo_libro": "luss{e} _s.m._ (lat. _luxum_) Lusso, eleganza, sfarzo."
+  },
+  {
+    "id": "lustre",
+    "lemma": "lustre",
+    "grafia": "lustr{e}",
+    "omografo": null,
+    "categoria": "agg.",
+    "etimologia": {
+      "testo": "da _lustrè_",
+      "da_voci": [
+        "lustrè"
+      ]
+    },
+    "significati": [
+      "Lucido"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 126,
+    "testo_libro": "lustr{e} _agg._ (da _lustrè_) Lucido."
+  },
+  {
+    "id": "lustrè",
+    "lemma": "lustrè",
+    "grafia": "lustrè",
+    "omografo": null,
+    "categoria": "v.",
+    "etimologia": {
+      "testo": "lat. _lustrare_",
+      "da_voci": []
+    },
+    "significati": [
+      "Lucidare"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 126,
+    "testo_libro": "lustrè _v._ (lat. _lustrare_) Lucidare."
+  },
+  {
+    "id": "lustroine",
+    "lemma": "lustroine",
+    "grafia": "lustroin{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _lustrè_",
+      "da_voci": [
+        "lustrè"
+      ]
+    },
+    "significati": [
+      "Lustrino (sferetta o dischetto luccicante di rame, argentato o dorato, forato al centro, usato per decorare indumenti femminili) (anche: _pajett{e}_ e _strass{e}_)"
+    ],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "variante",
+        "voce": "pajette",
+        "grafia": "pajett{e}"
+      },
+      {
+        "tipo": "variante",
+        "voce": "strasse",
+        "grafia": "strass{e}"
+      }
+    ],
+    "pagina": 126,
+    "testo_libro": "lustroin{e} _s.m._ (da _lustrè_) Lustrino (sferetta o dischetto luccicante di rame, argentato o dorato, forato al centro, usato per decorare indumenti femminili) (anche: _pajett{e}_ e _strass{e}_)."
+  },
+  {
+    "id": "lustroite",
+    "lemma": "lustroite",
+    "grafia": "lustroit{e}",
+    "omografo": null,
+    "categoria": "agg.",
+    "etimologia": {
+      "testo": "da _lustrè_",
+      "da_voci": [
+        "lustrè"
+      ]
+    },
+    "significati": [
+      "Lustrato"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 126,
+    "testo_libro": "lustroit{e} _agg._ (da _lustrè_) Lustrato."
+  },
+  {
+    "id": "lustroure",
+    "lemma": "lustroure",
+    "grafia": "lustrour{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "da _lustrè_",
+      "da_voci": [
+        "lustrè"
+      ]
+    },
+    "significati": [
+      "Chiarore, splendore"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 126,
+    "testo_libro": "lustrour{e} _s.m._ (da _lustrè_) Chiarore, splendore."
+  },
+  {
+    "id": "luttaine",
+    "lemma": "luttaine",
+    "grafia": "luttain{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": null,
+    "significati": [
+      "Forma pulita per _puttain{e}_"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 126,
+    "testo_libro": "luttain{e} _s.f._ Forma pulita per _puttain{e}_."
+  },
+  {
+    "id": "luttajole",
+    "lemma": "luttajole",
+    "grafia": "luttajole",
+    "omografo": null,
+    "categoria": "f.",
+    "etimologia": null,
+    "significati": [],
+    "fraseologia": [],
+    "rimandi": [
+      {
+        "tipo": "femminile",
+        "voce": "luttajule",
+        "grafia": "luttajul{e}"
+      }
+    ],
+    "pagina": 126,
+    "testo_libro": "luttajole _f._ di _luttajul{e}._"
+  },
+  {
+    "id": "luttajule",
+    "lemma": "luttajule",
+    "grafia": "luttajul{e}",
+    "omografo": null,
+    "categoria": "agg.",
+    "etimologia": {
+      "testo": "lat. _luctatorem_",
+      "da_voci": []
+    },
+    "significati": [
+      "Litigioso"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 126,
+    "testo_libro": "luttajul{e} _agg._ (lat. _luctatorem_) Litigioso."
+  },
+  {
+    "id": "lutte",
+    "lemma": "lutte",
+    "grafia": "lutt{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": {
+      "testo": "lat. _luctum_",
+      "da_voci": []
+    },
+    "significati": [
+      "Lutto, gramaglia"
+    ],
+    "fraseologia": [
+      {
+        "tipo": "espressione",
+        "dialetto": "_D{e} lutt{e}_",
+        "italiano": "in lutto"
+      },
+      {
+        "tipo": "espressione",
+        "dialetto": "_Sold{e} v{e}stout{e} a lutt{e}_",
+        "italiano": "denaro prestato che non sarà restituito"
+      }
+    ],
+    "rimandi": [],
+    "pagina": 126,
+    "testo_libro": "lutt{e} _s.m._ (lat. _luctum_) Lutto, gramaglia || _D{e} lutt{e}:_ in lutto; _Sold{e} v{e}stout{e} a lutt{e}:_ denaro prestato che non sarà restituito."
+  },
+  {
+    "id": "luttraine",
+    "lemma": "luttraine",
+    "grafia": "luttrain{e}",
+    "omografo": null,
+    "categoria": "s.f.",
+    "etimologia": {
+      "testo": "_lat. doctrinam_",
+      "da_voci": []
+    },
+    "significati": [
+      "Catechesi, corso elementare di dottrina cristiana (specie in preparazione della Prima Comunione)"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 126,
+    "testo_libro": "luttrain{e} _s.f. (lat. doctrinam)_ Catechesi, corso elementare di dottrina cristiana (specie in preparazione della Prima Comunione)."
+  },
+  {
+    "id": "luzzetidde",
+    "lemma": "luzzetidde",
+    "grafia": "luzz{e}tidd{e}",
+    "omografo": null,
+    "categoria": "s.m.",
+    "etimologia": null,
+    "significati": [
+      "Piccole alici"
+    ],
+    "fraseologia": [],
+    "rimandi": [],
+    "pagina": 126,
+    "testo_libro": "luzz{e}tidd{e} _s.m._ Piccole alici."
+  }
+]
